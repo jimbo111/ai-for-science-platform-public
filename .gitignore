@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Local / secrets (never commit credentials)
+.env
+.env.*
+!.env.example
+!**/.env.example
+*.key
+*.pem
+secrets/
+
+# Scratch / temp
+scratch/
+tmp/
+*.tmp
+
+# Phase-0 runtime state (provenance log, pdf cache)
+.aiscience/
+
+# local audit logs (never committed)
+receipts/
+review-receipts/

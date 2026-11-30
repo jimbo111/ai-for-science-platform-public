@@ -1,0 +1,420 @@
+/* AI for Science — single-page interface. Vanilla CSS, no fonts, no external assets.
+   This is the only stylesheet (the Lottie host rules live here too). Colour tokens are measured:
+   --text, --text-2, --text-3, --accent, --warn, --danger and --ok reach 4.5:1 on --bg, --surface and
+   --surface-2, and --border-strong (input and button borders) reaches 3:1 against the same three, in
+   both schemes; tests/ui/check_css.js checks the chips, badges, placeholder and borders. --accent,
+   --text-2, --border-strong and --danger are also named by the layer classes of the animation files
+   (.lx-<token> rules below): do not rename them. */
+
+:root {
+  color-scheme: light dark;
+  --bg: #f6f6f3;
+  --surface: #ffffff;
+  --surface-2: #eeeeea;
+  --border: #d8d8d1;
+  --border-strong: #878780;
+  --text: #1b1b19;
+  --text-2: #585851;
+  --text-3: #66665f;
+  --accent: #0e6a5a;
+  --accent-text: #ffffff;
+  --accent-soft: #e0efea;
+  --warn: #8a4b00;
+  --warn-soft: #fbefd9;
+  --danger: #a8231b;
+  --danger-soft: #fbe5e2;
+  --ok: #276b36;
+  --ok-soft: #e2f1e5;
+  --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --s1: 8px;
+  --s2: 16px;
+  --s3: 24px;
+  --s4: 32px;
+  --radius: 4px;
+  --nav-w: 224px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #151514;
+    --surface: #1e1e1c;
+    --surface-2: #282826;
+    --border: #363632;
+    --border-strong: #77776f;
+    --text: #ecece7;
+    --text-2: #aaaaa2;
+    --text-3: #9a9a92;
+    --accent: #4fc2a9;
+    --accent-text: #0d1f1b;
+    --accent-soft: #1b2f2a;
+    --warn: #e8aa4e;
+    --warn-soft: #2f2410;
+    --danger: #f0867d;
+    --danger-soft: #3a1b18;
+    --ok: #7fcf90;
+    --ok-soft: #1a2d1f;
+  }
+}
+
+/* ---------- base ---------- */
+* { box-sizing: border-box; }
+html { font-size: 14px; }
+body {
+  margin: 0;
+  font-family: var(--font);
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--bg);
+  display: grid;
+  grid-template-columns: var(--nav-w) minmax(0, 1fr);
+  min-height: 100vh;
+}
+h1, h2, h3 { margin: 0; font-weight: 600; line-height: 1.25; }
+h1 { font-size: 28px; letter-spacing: -0.01em; }
+h2 { font-size: 20px; }
+h3 { font-size: 16px; }
+p { margin: 0 0 var(--s1); }
+a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+a:hover { text-decoration-thickness: 2px; }
+code { font-family: var(--mono); font-size: 13px; }
+small, .muted { color: var(--text-2); font-size: 13px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.skip { position: absolute; left: -999px; top: var(--s1); background: var(--surface); padding: var(--s1) var(--s2); z-index: 10; }
+.skip:focus { left: var(--s1); }
+[hidden] { display: none !important; }
+/* Visually hidden, still read by screen readers. */
+.sr-only {
+  position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; border: 0;
+  overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap;
+}
+::placeholder { color: var(--text-3); opacity: 1; }
+/* The screen adds this class (with aria-busy=true) to a result kept on screen while a newer request is in flight. */
+.stale { opacity: 0.55; }
+
+/* ---------- navigation ---------- */
+.side {
+  position: sticky; top: 0; height: 100vh;
+  display: flex; flex-direction: column; gap: var(--s3);
+  padding: var(--s3) var(--s2);
+  border-right: 1px solid var(--border);
+  background: var(--surface);
+  overflow-y: auto;
+}
+.brand { display: flex; flex-direction: column; gap: 2px; }
+.brand-name { font-size: 16px; font-weight: 600; color: var(--text); text-decoration: none; }
+.brand-sub { font-size: 13px; color: var(--text-2); }
+.status { display: flex; flex-direction: column; gap: var(--s1); align-items: flex-start; }
+/* The first-start sentence sits at the foot of the sidebar, so the links above it do not move. */
+#first-start { margin: auto 0 0; font-size: 13px; color: var(--text-2); }
+#first-start + .nav-foot { margin-top: 0; }
+.status .chip { white-space: normal; line-height: 1.4; padding: 2px 8px; }
+/* The chip is a link to #about; the global link underline would read as body text. */
+.status a.chip { text-decoration: none; }
+/* One line is reserved so the nav below does not move when the corpus size or build stage appears. */
+.status-corpus { font-size: 13px; line-height: 1.5; min-height: 1.5em; color: var(--text-2); }
+.nav-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px; }
+.nav-list a {
+  display: block; padding: 6px var(--s1); border-radius: var(--radius);
+  color: var(--text); text-decoration: none;
+}
+.nav-list a:hover { background: var(--surface-2); }
+.nav-list a[aria-current="page"] { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+/* A one-line description under a nav item's name (inside the link); hidden on phones. */
+.nav-desc { display: block; font-size: 12px; font-weight: 400; line-height: 1.35; color: var(--text-2); }
+.nav-foot { margin-top: auto; font-size: 13px; color: var(--text-3); }
+
+.content { min-width: 0; }
+main { padding: var(--s4); max-width: 1120px; outline: none; }
+.banner {
+  padding: var(--s1) var(--s4); background: var(--danger-soft); color: var(--danger);
+  border-bottom: 1px solid var(--danger); font-weight: 600;
+}
+.notice, #notice { padding: var(--s2) var(--s4); }
+/* Dismissible status line above #main (unknown page, restarts). */
+#notice {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--s1) var(--s2);
+  background: var(--surface-2); color: var(--text); border-bottom: 1px solid var(--border);
+}
+
+/* ---------- screen scaffolding ---------- */
+.screen-head { margin-bottom: var(--s3); }
+.screen-head p { color: var(--text-2); max-width: 70ch; }
+.section { margin-top: var(--s4); }
+.section-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--s2); margin-bottom: var(--s2); }
+.stack { display: flex; flex-direction: column; gap: var(--s2); }
+.row { display: flex; flex-wrap: wrap; gap: var(--s2); align-items: flex-end; }
+/* Fields with help lines of different heights under them: line the labels and inputs up at the top. */
+.row-top { align-items: flex-start; }
+.split { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: var(--s3); align-items: start; }
+
+/* ---------- forms ---------- */
+form { display: flex; flex-direction: column; gap: var(--s2); }
+.field { display: flex; flex-direction: column; gap: 4px; }
+.field > span { font-size: 13px; color: var(--text-2); }
+.field-inline { flex-direction: row; align-items: center; gap: var(--s1); }
+.field.grow { flex: 1 1 320px; }
+.field.grow input { width: 100%; }
+fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+legend { padding: 0; margin-bottom: 4px; font-size: 13px; color: var(--text-2); }
+/* Muted help text under a field. */
+.help { margin: 0; font-size: 13px; color: var(--text-2); max-width: 70ch; }
+.char-count-wrap { display: contents; }
+input[type="text"], input[type="number"], input[type="search"], input[type="password"], textarea, select {
+  font: inherit; color: var(--text); background: var(--surface);
+  border: 1px solid var(--border-strong); border-radius: var(--radius);
+  padding: 6px var(--s1); min-width: 0;
+}
+input[type="number"] { width: 6em; }
+textarea { width: 100%; min-height: 72px; resize: vertical; }
+input:disabled, textarea:disabled { opacity: 0.6; }
+.checks { display: flex; flex-wrap: wrap; gap: var(--s1) var(--s2); }
+/* Research domains: one column per domain, equal widths. */
+.checks.domain-checks { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.checks label, .field-inline label { display: inline-flex; align-items: center; gap: 6px; }
+button {
+  font: inherit; font-weight: 600; cursor: pointer;
+  padding: 6px 14px; border-radius: var(--radius);
+  border: 1px solid var(--border-strong); background: var(--surface); color: var(--text);
+}
+button:hover { background: var(--surface-2); }
+button:disabled { cursor: default; opacity: 0.55; }
+button.primary { background: var(--accent); color: var(--accent-text); border-color: var(--accent); }
+button.primary:hover:not(:disabled) { filter: brightness(0.94); }
+button.link { padding: 2px 0; min-height: 24px; border: 0; background: none; color: var(--accent); font-weight: 400; text-decoration: underline; }
+summary { min-height: 24px; }
+.form-actions { display: flex; align-items: center; gap: var(--s2); }
+.pending { color: var(--text-2); }
+details { border: 1px solid var(--border); border-radius: var(--radius); padding: var(--s1) var(--s2); }
+details > summary { cursor: pointer; font-weight: 600; }
+details[open] > summary { margin-bottom: var(--s1); }
+/* Example inputs: a wrapping row of secondary buttons. */
+.examples { display: flex; flex-wrap: wrap; gap: var(--s1); }
+.examples button { font-weight: 400; text-align: left; white-space: normal; }
+progress {
+  appearance: none; display: block; width: 100%; height: 6px; margin: var(--s1) 0;
+  border: 0; border-radius: 3px; background: var(--surface-2); color: var(--accent); accent-color: var(--accent);
+  overflow: hidden;
+}
+progress::-webkit-progress-bar { background: var(--surface-2); border-radius: 3px; }
+progress::-webkit-progress-value { background: var(--accent); border-radius: 3px; }
+progress::-moz-progress-bar { background: var(--accent); border-radius: 3px; }
+
+/* ---------- chips and badges ---------- */
+.chip {
+  display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 13px;
+  line-height: 22px; background: var(--surface-2); color: var(--text-2); white-space: nowrap;
+}
+/* Chips in a chip list (supporting papers, categories) can be long: they wrap inside their card. */
+.chips .chip { white-space: normal; max-width: 100%; overflow-wrap: anywhere; border-radius: 12px; }
+.chip-ok { background: var(--ok-soft); color: var(--ok); }
+.chip-accent { background: var(--accent-soft); color: var(--accent); }
+.chip-warn { background: var(--warn-soft); color: var(--warn); }
+.chip-danger { background: var(--danger-soft); color: var(--danger); font-weight: 600; }
+.chip-muted { background: var(--surface-2); color: var(--text-3); }
+.gate { border: 1px solid var(--warn); }
+.chip.gate { white-space: normal; }
+.chips { display: flex; flex-wrap: wrap; gap: var(--s1); }
+.chips button { font-weight: 500; padding: 2px 10px; border-radius: 999px; }
+.chips button[aria-pressed="true"] { background: var(--text); color: var(--bg); border-color: var(--text); }
+.chips button[aria-pressed="true"]::before { content: "\2713  "; }
+.bars button.link { text-align: left; }
+.bars button[aria-pressed="true"] { font-weight: 600; text-decoration: none; }
+.bars button[aria-pressed="true"]::before { content: "\2713  "; }
+.filter .chip button.link { margin-left: 4px; padding: 0 4px; min-width: 24px; }
+
+/* ---------- cards, tables, lists ---------- */
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: var(--s2); min-width: 0; }
+/* Long unbroken text (a URL, a SMILES string, a pasted request) wraps instead of widening the page. */
+.result-head, .answer, .card h3, .card .statement, .error, .section-head h2, .form-actions [role="status"] { overflow-wrap: anywhere; min-width: 0; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: var(--s2); }
+.card h3 { margin-bottom: var(--s1); }
+.card .statement { font-size: 14px; margin: 0; }
+.chips a.chip { text-decoration: none; }
+.chips a.chip:hover { text-decoration: underline; }
+.meta { display: flex; flex-wrap: wrap; gap: var(--s1) var(--s2); font-size: 13px; color: var(--text-2); }
+.meta b { color: var(--text); font-weight: 600; }
+.sources a, .hit h3 a, .meta b { overflow-wrap: anywhere; }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th, td { text-align: left; padding: var(--s1); border-bottom: 1px solid var(--border); vertical-align: top; }
+th { color: var(--text-2); font-weight: 600; white-space: nowrap; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+tr.clickable { cursor: pointer; }
+tr.clickable:hover { background: var(--surface-2); }
+tr.clickable:focus-visible { outline-offset: -2px; }
+/* position: relative keeps .sr-only text inside a table within the scrolling box. */
+.table-wrap { overflow-x: auto; position: relative; }
+td.nowrap { white-space: nowrap; }
+td.wide { min-width: 320px; }
+.empty { color: var(--text-2); padding: var(--s2); border: 1px dashed var(--border); border-radius: var(--radius); }
+.empty:has(.lx) { display: flex; align-items: center; gap: var(--s2); }
+.error { padding: var(--s1) var(--s2); border-left: 3px solid var(--danger); background: var(--danger-soft); color: var(--danger); }
+.error code { color: inherit; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: var(--s2); }
+.tile { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: var(--s2); }
+.tile .n { font-size: 28px; font-weight: 600; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.tile .l { font-size: 13px; color: var(--text-2); }
+
+/* ---------- Ask ---------- */
+.answer-head { font-size: 13px; color: var(--text-2); text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: var(--s1); }
+.answer { font-size: 16px; line-height: 1.6; max-width: 70ch; }
+.answer p { margin-bottom: var(--s2); }
+.marker {
+  font: 600 12px/1 var(--mono); padding: 2px 5px; margin: 0 1px; vertical-align: 2px;
+  border-radius: 3px; border: 1px solid var(--accent); background: var(--accent-soft); color: var(--accent);
+}
+.marker:hover { background: var(--accent); color: var(--accent-text); }
+.ask-top > :empty, .hyp-top > :empty, .ledger > :empty { display: none; }
+/* A marker and the punctuation right after it stay on one line. */
+.cite { white-space: nowrap; }
+.answer ul { margin: 0 0 var(--s2); padding-left: 20px; }
+.answer li { margin-bottom: 4px; }
+.trust .big-note { margin-top: -4px; }
+.trust { position: sticky; top: var(--s3); }
+.trust .big { font-size: 28px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.bar { height: 6px; background: var(--surface-2); border-radius: 3px; overflow: hidden; margin: var(--s1) 0; }
+.bar > span { display: block; height: 100%; background: var(--accent); }
+.bar-neutral > span { background: var(--text-3); }
+.warnings { display: flex; flex-direction: column; gap: var(--s1); margin-top: var(--s2); }
+.warning { padding: var(--s1) 12px; border-radius: var(--radius); border-left: 3px solid; }
+.warning.warn { background: var(--warn-soft); border-color: var(--warn); color: var(--warn); }
+.warning.danger { background: var(--danger-soft); border-color: var(--danger); color: var(--danger); }
+.warning b { display: block; }
+.warning ul { margin: 4px 0 0; padding-left: 18px; }
+.warning.calm { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+/* A standing note (the same for every answer without a model): neutral, so it does not read as a warning. */
+.warning.note { background: var(--surface-2); border-color: var(--border-strong); color: var(--text); }
+.sources { list-style: none; margin: 0; padding: 0; }
+.sources li {
+  display: grid; grid-template-columns: 44px minmax(0, 1fr) 64px; gap: var(--s2); align-items: baseline;
+  padding: var(--s1) 0 var(--s1) var(--s1); border-bottom: 1px solid var(--border); scroll-margin-top: var(--s3);
+}
+.sources li:focus, .sources li:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; background: var(--accent-soft); }
+/* The cited passage under a source: a details element in the citation column. */
+.passage { grid-column: 2 / -1; border: 0; padding: 0; font-size: 13px; }
+.passage > summary { font-weight: 400; color: var(--accent); }
+.passage blockquote {
+  margin: 4px 0 0; padding: 0 0 0 12px; border-left: 2px solid var(--border-strong);
+  color: var(--text-2); white-space: pre-wrap; overflow-wrap: anywhere; max-width: 70ch;
+}
+.sources li.flash { background: var(--accent-soft); }
+
+/* ---------- Research ---------- */
+.job { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); }
+.job .id { font-family: var(--mono); font-size: 13px; color: var(--text-2); }
+.counts { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 1px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--border); overflow: hidden; }
+.counts > div { padding: var(--s1) var(--s2); background: var(--surface); }
+.counts .n { font-size: 20px; font-weight: 600; font-variant-numeric: tabular-nums; line-height: 1.2; }
+.counts .l { font-size: 13px; color: var(--text-2); }
+.prose { white-space: pre-wrap; max-width: 80ch; }
+.band { padding: var(--s1) var(--s2); border-radius: var(--radius); font-weight: 600; }
+.band.warn { background: var(--warn-soft); color: var(--warn); border: 1px solid var(--warn); }
+.claim { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.claim code, .claims code { font-family: var(--mono); font-size: 12px; word-break: break-all; }
+.claim .gt { color: var(--text-3); font-weight: 600; }
+/* The review column of the ledger: a fixed width, and the decision chip wraps inside it. */
+td.review-cell { width: 220px; min-width: 220px; }
+/* A wrapped chip with a pill radius becomes an oval: use the chip-list radius. */
+.review .chip { white-space: normal; overflow-wrap: anywhere; border-radius: 12px; }
+ul.claims, ol.claims { margin: 4px 0 var(--s1); padding-left: 20px; }
+ul.claims li, ol.claims li { margin-bottom: 4px; }
+
+/* ---------- Library ---------- */
+.bars { display: flex; flex-direction: column; gap: 6px; }
+.bars div { display: grid; grid-template-columns: minmax(120px, 220px) 1fr 56px; gap: var(--s1); align-items: center; font-size: 13px; }
+.bars span:last-child { text-align: right; font-variant-numeric: tabular-nums; color: var(--text-2); }
+.bars i { display: block; height: 10px; background: var(--accent); border-radius: 2px; }
+.years { display: flex; align-items: flex-end; gap: 3px; height: 132px; padding-top: var(--s1); border-bottom: 1px solid var(--border); }
+.years div { flex: 1 1 0; display: flex; flex-direction: column; justify-content: flex-end; height: 100%; min-width: 0; }
+.years i { display: block; background: var(--accent); border-radius: 2px 2px 0 0; min-height: 1px; }
+.years span { align-self: center; font-size: 11px; color: var(--text-3); text-align: center; margin-top: 4px; min-height: 16px; height: auto; overflow: visible; white-space: nowrap; }
+/* A label is wider than a narrow column: the end labels (always shown) grow inward so they stay inside the chart. */
+.years div:first-child span { align-self: flex-start; }
+.years div:last-child span { align-self: flex-end; }
+.hit h3 { font-size: 14px; }
+.hit .snippet { color: var(--text-2); font-size: 13px; margin: 4px 0; }
+
+/* ---------- status badges ---------- */
+.st-promoted { background: var(--accent-soft); color: var(--accent); }
+.st-supported { background: var(--ok-soft); color: var(--ok); }
+.st-unsupported { background: var(--surface-2); color: var(--text-2); }
+.st-designed, .st-untestable, .st-duplicate, .st-proposed { background: var(--surface-2); color: var(--text-3); }
+/* Refuted (failed held-out replication) and the stopped job states use warn; danger red is kept for errors. */
+.st-refuted { background: var(--warn-soft); color: var(--warn); }
+.st-running, .st-queued, .st-cancelling, .st-cancelled, .st-interrupted { background: var(--warn-soft); color: var(--warn); }
+.st-done { background: var(--ok-soft); color: var(--ok); }
+.st-blocked { background: var(--warn-soft); color: var(--warn); }
+.st-error { background: var(--danger-soft); color: var(--danger); }
+
+/* ---------- Lottie hosts ----------
+   Layers carry a class in their Lottie `cl` field; these rules override the JSON fallback colours
+   with the tokens above, so light and dark follow prefers-color-scheme with no script.
+   Fill classes: lx-<token>. Stroke classes: lx-<token>-stroke. */
+.lx { display: inline-block; flex: none; line-height: 0; vertical-align: middle; pointer-events: none; }
+.lx svg { display: block; }
+.lx-20 { width: 20px; height: 20px; }
+.lx-24 { width: 24px; height: 24px; }
+.lx-96 { width: 96px; height: 96px; }
+.lx-accent path[fill] { fill: var(--accent); }
+.lx-text-2 path[fill] { fill: var(--text-2); }
+.lx-border-strong path[fill] { fill: var(--border-strong); }
+.lx-danger path[fill] { fill: var(--danger); }
+.lx-accent-stroke path[stroke] { stroke: var(--accent); }
+.lx-text-2-stroke path[stroke] { stroke: var(--text-2); }
+.lx-border-strong-stroke path[stroke] { stroke: var(--border-strong); }
+.lx-danger-stroke path[stroke] { stroke: var(--danger); }
+/* research-loop while the poller has lost contact: the traveller turns to the warn colour. */
+.lx[data-state="retrying"] .lx-accent path[fill] { fill: var(--warn); }
+.lx[data-state="retrying"] .lx-accent-stroke path[stroke] { stroke: var(--warn); }
+
+/* ---------- motion ---------- */
+button, .nav-list a, .marker, tr.clickable { transition: background-color 120ms ease, color 120ms ease; }
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; scroll-behavior: auto !important; }
+}
+
+/* ---------- forced colours (Windows high contrast) ----------
+   Bars are drawn with background colours, which forced colours would turn into Canvas. */
+@media (forced-colors: active) {
+  .bars i, .years i, .bar > span { forced-color-adjust: none; background: CanvasText; }
+  .chips button[aria-pressed="true"] { outline: 3px solid Highlight; outline-offset: 1px; }
+  .sources li:focus, .sources li:focus-visible { outline: 2px solid Highlight; }
+  progress { forced-color-adjust: none; border: 1px solid CanvasText; background: Canvas; }
+  progress::-webkit-progress-bar { background: Canvas; }
+  progress::-webkit-progress-value { background: CanvasText; }
+  progress::-moz-progress-bar { background: CanvasText; }
+}
+
+/* ---------- tablet and zoomed desktop: the trust panel moves under the answer ---------- */
+@media (max-width: 1100px) {
+  .split { grid-template-columns: 1fr; }
+  .trust { position: static; }
+}
+
+/* ---------- phone ---------- */
+@media (max-width: 760px) {
+  body { grid-template-columns: 1fr; grid-template-rows: auto 1fr; }
+  .side {
+    position: static; height: auto; flex-direction: row; flex-wrap: wrap; align-items: center; align-content: flex-start;
+    gap: var(--s1) var(--s2); padding: var(--s2); border-right: 0; border-bottom: 1px solid var(--border);
+  }
+  .brand { flex: 1 1 auto; }
+  .status { flex-direction: row; flex-wrap: wrap; align-items: center; }
+  .status .chip { white-space: nowrap; }
+  #first-start { width: 100%; margin: 0; font-size: 12px; }
+  /* Six links fit one row at 390 px only without the gap and with tighter padding and type. */
+  .nav-list { flex-direction: row; flex-wrap: wrap; width: 100%; gap: 0; }
+  .nav-list li { flex: 1 1 auto; }
+  .nav-list a { display: flex; align-items: center; justify-content: center; min-height: 44px; padding: 6px 2px; font-size: 13px; }
+  .nav-desc { display: none; }
+  .nav-foot { width: 100%; margin: 0; font-size: 12px; }
+  .notice, #notice { padding: var(--s1) var(--s2); }
+  main { padding: var(--s2); }
+  .banner { padding: var(--s1) var(--s2); }
+  .trust { order: -1; }
+  .trust .explain { display: none; }
+  .sources li { grid-template-columns: 40px minmax(0, 1fr); }
+  .sources li .rel { grid-column: 2; }
+  .bars div { grid-template-columns: minmax(90px, 1fr) 1fr 48px; }
+}

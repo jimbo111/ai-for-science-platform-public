@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 380" width="840" height="380" role="img" aria-labelledby="ca-t ca-d">
+<title id="ca-t">How the corpus is assembled</title>
+<desc id="ca-d">Six paper sources feed a merge step that deduplicates by DOI, then arXiv id, then PMID, then normalized title, and writes 67,708 papers into seven files of at most 10,000.</desc>
+<style>
+svg{--ink:#e6edf3;--ink2:#9da7b3;--rule:#768390;--faint:#3d444d;--a:#5aa7d6;--b:#d98045;--a-tint:#17344a;--b-tint:#4a2a17}
+text{font:12px ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;fill:var(--ink)}
+.t{font:600 14px -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}
+.sn{font:12px -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;fill:var(--ink2)}
+.s{font-size:11.5px}.src{font-size:11px;fill:var(--ink2)}.i2{fill:var(--ink2)}.r{text-anchor:end}
+.bar{fill:var(--ink2)}
+.hair{fill:none;stroke:var(--rule);stroke-width:.75}.hairf{fill:none;stroke:var(--faint);stroke-width:.75}
+.box{fill:none;stroke:var(--rule);stroke-width:1}
+.tint{fill:var(--a-tint)}
+.fill{fill:none;stroke:var(--a);stroke-width:6}
+.tk{fill:var(--ink2)}.ta,.ka{fill:var(--a)}.tick{fill:none;stroke:var(--a);stroke-width:1.5}
+.kb{fill:none;stroke:var(--b);stroke-width:1.5}
+.an{animation-duration:12s;animation-delay:0s;animation-timing-function:linear;animation-iteration-count:infinite;animation-fill-mode:both}
+#tint{animation-name:tn}#mg{animation-name:mgk}#dn{animation-name:dnk}#on{animation-name:onk}#dh{animation-name:dh}#f0{animation-name:fl0}#f1{animation-name:fl1}#f2{animation-name:fl2}#f3{animation-name:fl3}#f4{animation-name:fl4}#f5{animation-name:fl5}#f6{animation-name:fl6}#k0{animation-name:k0}#k1{animation-name:k1}#k2{animation-name:k2}#k3{animation-name:k3}#k4{animation-name:k4}#k5{animation-name:k5}#k6{animation-name:k6}#k7{animation-name:k7}#k8{animation-name:k8}#ma{animation-name:ma}#mo{animation-name:mo}#dp{animation-name:dp}#x0{animation-name:x0}#x1{animation-name:x1}#x2{animation-name:x2}#x3{animation-name:x3}#x4{animation-name:x4}#x5{animation-name:x5}#x6{animation-name:x6}
+@keyframes k0{0%{opacity:0;transform:translate(0px,0px)}0%{opacity:0;transform:translate(0px,0px)}2.5%{opacity:1;transform:translate(0px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}9.17%{opacity:1;transform:translate(48px,0px)}11.67%{opacity:0;transform:translate(48px,0px)}100%{opacity:0;transform:translate(48px,0px)}}
+@keyframes k1{0%{opacity:0;transform:translate(0px,0px)}1.67%{opacity:0;transform:translate(0px,0px)}4.17%{opacity:1;transform:translate(0px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}10.83%{opacity:1;transform:translate(48px,0px)}13.33%{opacity:0;transform:translate(48px,0px)}100%{opacity:0;transform:translate(48px,0px)}}
+@keyframes k2{0%{opacity:0;transform:translate(0px,0px)}3.33%{opacity:0;transform:translate(0px,0px)}5.83%{opacity:1;transform:translate(0px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}12.5%{opacity:1;transform:translate(48px,0px)}15%{opacity:0;transform:translate(48px,0px)}100%{opacity:0;transform:translate(48px,0px)}}
+@keyframes k3{0%{opacity:0;transform:translate(0px,0px)}5%{opacity:0;transform:translate(0px,0px)}7.5%{opacity:1;transform:translate(0px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}14.17%{opacity:1;transform:translate(48px,0px)}16.67%{opacity:0;transform:translate(48px,0px)}100%{opacity:0;transform:translate(48px,0px)}}
+@keyframes k4{0%{opacity:0;transform:translate(0px,0px)}6.67%{opacity:0;transform:translate(0px,0px)}9.17%{opacity:1;transform:translate(0px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}15.83%{opacity:1;transform:translate(48px,0px)}18.33%{opacity:0;transform:translate(48px,0px)}100%{opacity:0;transform:translate(48px,0px)}}
+@keyframes k5{0%{opacity:0;transform:translate(0px,0px)}8.33%{opacity:0;transform:translate(0px,0px)}10.83%{opacity:1;transform:translate(0px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}17.5%{opacity:1;transform:translate(48px,0px)}20%{opacity:0;transform:translate(48px,0px)}100%{opacity:0;transform:translate(48px,0px)}}
+@keyframes k6{0%{opacity:0;transform:translate(0px,0px)}10%{opacity:0;transform:translate(0px,0px)}12.5%{opacity:1;transform:translate(0px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}19.17%{opacity:1;transform:translate(48px,0px)}21.67%{opacity:0;transform:translate(48px,0px)}100%{opacity:0;transform:translate(48px,0px)}}
+@keyframes k7{0%{opacity:0;transform:translate(0px,0px)}11.67%{opacity:0;transform:translate(0px,0px)}14.17%{opacity:1;transform:translate(0px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}20.83%{opacity:1;transform:translate(48px,0px)}23.33%{opacity:0;transform:translate(48px,0px)}100%{opacity:0;transform:translate(48px,0px)}}
+@keyframes k8{0%{opacity:0;transform:translate(0px,0px)}13.33%{opacity:0;transform:translate(0px,0px)}15.83%{opacity:1;transform:translate(0px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}22.5%{opacity:1;transform:translate(48px,0px)}25%{opacity:0;transform:translate(48px,0px)}100%{opacity:0;transform:translate(48px,0px)}}
+@keyframes ma{0%{opacity:0;transform:translate(0px,0px)}15.83%{opacity:0;transform:translate(0px,0px)}18.33%{opacity:1;transform:translate(0px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}25%{opacity:1;transform:translate(48px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}30.83%{opacity:1;transform:translate(65px,24px)}33.33%{opacity:1;transform:translate(65px,24px)}35.83%{opacity:0;transform:translate(65px,24px)}100%{opacity:0;transform:translate(65px,24px)}}
+@keyframes mo{0%{opacity:0;transform:translate(0px,0px)}15.83%{opacity:0;transform:translate(0px,0px)}18.33%{opacity:1;transform:translate(0px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}25%{opacity:1;transform:translate(48px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}30.83%{opacity:1;transform:translate(65px,-44px)}33.33%{opacity:1;transform:translate(65px,-44px)}35.83%{opacity:0;transform:translate(65px,-44px)}100%{opacity:0;transform:translate(65px,-44px)}}
+@keyframes mgk{0%{opacity:0;transform:translate(0px,-136px)}33.33%{opacity:0;transform:translate(0px,-136px)}35.83%{opacity:1;transform:translate(0px,-136px);animation-timing-function:cubic-bezier(.4,0,.2,1)}42.5%{opacity:1;transform:translate(0px,0px)}95.83%{opacity:1;transform:translate(0px,0px)}100%{opacity:0;transform:translate(0px,0px)}}
+@keyframes dp{0%{opacity:0;transform:translate(0px,0px)}20%{opacity:0;transform:translate(0px,0px)}22.5%{opacity:1;transform:translate(0px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}28.33%{opacity:1;transform:translate(40px,0px)}29.17%{opacity:1;transform:translate(40px,0px)}31.67%{opacity:0;transform:translate(40px,0px)}100%{opacity:0;transform:translate(40px,0px)}}
+@keyframes dh{0%{opacity:0}29.17%{opacity:0}31.67%{opacity:1}38.33%{opacity:1}40.83%{opacity:0}100%{opacity:0}}
+@keyframes tn{0%{opacity:0}25%{opacity:0}28.33%{opacity:1}95.83%{opacity:1}100%{opacity:0}}
+@keyframes dnk{0%{opacity:0}42.5%{opacity:0}45.83%{opacity:1}95.83%{opacity:1}100%{opacity:0}}
+@keyframes onk{0%{opacity:0}31.67%{opacity:0}35%{opacity:1}95.83%{opacity:1}100%{opacity:0}}
+@keyframes x0{0%{opacity:0;transform:translate(0px,0px)}45.83%{opacity:0;transform:translate(0px,0px)}48.33%{opacity:1;transform:translate(0px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}53.33%{opacity:1;transform:translate(0px,-84px)}55.83%{opacity:0;transform:translate(0px,-84px)}100%{opacity:0;transform:translate(0px,-84px)}}
+@keyframes x1{0%{opacity:0;transform:translate(0px,0px)}48.75%{opacity:0;transform:translate(0px,0px)}51.25%{opacity:1;transform:translate(0px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}56.25%{opacity:1;transform:translate(0px,-56px)}58.75%{opacity:0;transform:translate(0px,-56px)}100%{opacity:0;transform:translate(0px,-56px)}}
+@keyframes x2{0%{opacity:0;transform:translate(0px,0px)}51.67%{opacity:0;transform:translate(0px,0px)}54.17%{opacity:1;transform:translate(0px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}59.17%{opacity:1;transform:translate(0px,-28px)}61.67%{opacity:0;transform:translate(0px,-28px)}100%{opacity:0;transform:translate(0px,-28px)}}
+@keyframes x3{0%{opacity:0;transform:translate(0px,0px)}54.58%{opacity:0;transform:translate(0px,0px)}57.08%{opacity:1;transform:translate(0px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}62.08%{opacity:1;transform:translate(0px,0px)}64.58%{opacity:0;transform:translate(0px,0px)}100%{opacity:0;transform:translate(0px,0px)}}
+@keyframes x4{0%{opacity:0;transform:translate(0px,0px)}57.5%{opacity:0;transform:translate(0px,0px)}60%{opacity:1;transform:translate(0px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}65%{opacity:1;transform:translate(0px,28px)}67.5%{opacity:0;transform:translate(0px,28px)}100%{opacity:0;transform:translate(0px,28px)}}
+@keyframes x5{0%{opacity:0;transform:translate(0px,0px)}60.42%{opacity:0;transform:translate(0px,0px)}62.92%{opacity:1;transform:translate(0px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}67.92%{opacity:1;transform:translate(0px,56px)}70.42%{opacity:0;transform:translate(0px,56px)}100%{opacity:0;transform:translate(0px,56px)}}
+@keyframes x6{0%{opacity:0;transform:translate(0px,0px)}63.33%{opacity:0;transform:translate(0px,0px)}65.83%{opacity:1;transform:translate(0px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}70.83%{opacity:1;transform:translate(0px,84px)}73.33%{opacity:0;transform:translate(0px,84px)}100%{opacity:0;transform:translate(0px,84px)}}
+@keyframes fl0{0%{stroke-dashoffset:118;opacity:1}53.33%{stroke-dashoffset:118;opacity:1}56.25%{stroke-dashoffset:0;opacity:1}95.83%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes fl1{0%{stroke-dashoffset:118;opacity:1}56.25%{stroke-dashoffset:118;opacity:1}59.17%{stroke-dashoffset:0;opacity:1}95.83%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes fl2{0%{stroke-dashoffset:118;opacity:1}59.17%{stroke-dashoffset:118;opacity:1}62.08%{stroke-dashoffset:0;opacity:1}95.83%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes fl3{0%{stroke-dashoffset:118;opacity:1}62.08%{stroke-dashoffset:118;opacity:1}65%{stroke-dashoffset:0;opacity:1}95.83%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes fl4{0%{stroke-dashoffset:118;opacity:1}65%{stroke-dashoffset:118;opacity:1}67.92%{stroke-dashoffset:0;opacity:1}95.83%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes fl5{0%{stroke-dashoffset:118;opacity:1}67.92%{stroke-dashoffset:118;opacity:1}70.83%{stroke-dashoffset:0;opacity:1}95.83%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes fl6{0%{stroke-dashoffset:91;opacity:1}70.83%{stroke-dashoffset:91;opacity:1}73.75%{stroke-dashoffset:0;opacity:1}95.83%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@media (prefers-reduced-motion:reduce){.an{animation:none!important}}
+</style>
+<text class="t" x="24" y="30">How the corpus is assembled</text><text class="sn" x="24" y="48">Counts from the stored shards. A record keeps the source it was first stored under; later merges do not change it.</text><text x="24" y="72">stored records, by source</text>
+<text x="24" y="92">arXiv</text><text class="r" x="230" y="92">41,825</text><rect class="bar" x="24" y="98" width="150" height="4"/>
+<text x="24" y="126">PubMed</text><text class="r" x="230" y="126">13,470</text><rect class="bar" x="24" y="132" width="48.3" height="4"/>
+<text x="24" y="160">OpenAlex</text><text class="r" x="230" y="160">9,175</text><rect class="bar" x="24" y="166" width="32.9" height="4"/>
+<text x="24" y="194">bioRxiv</text><text class="r" x="230" y="194">2,402</text><rect class="bar" x="24" y="200" width="8.6" height="4"/>
+<text x="24" y="228">medRxiv</text><text class="r" x="230" y="228">791</text><rect class="bar" x="24" y="234" width="2.8" height="4"/>
+<text x="24" y="262">curated landmarks</text><text class="r" x="230" y="262">45</text><rect class="bar" x="24" y="268" width="1" height="4"/>
+<path class="hair" d="M236 88H290M236 122H290M236 156H290M236 190H290M236 224H290M236 258H290"/><path class="hair" d="M285 85.5L290 88L285 90.5M285 119.5L290 122L285 124.5M285 153.5L290 156L285 158.5M285 187.5L290 190L285 192.5M285 221.5L290 224L285 226.5M285 255.5L290 258L285 260.5"/>
+<rect id="tint" class="tint an" x="290.5" y="103" width="217" height="18"/>
+<rect class="box" x="290" y="62" width="218" height="220" rx="2"/>
+<path class="hairf" d="M290 92H508M290 230H508"/>
+<text x="302" y="81">merge(index, rec, category)</text>
+<text x="318" y="116"><tspan class="i2">1</tspan> doi</text>
+<text x="318" y="138"><tspan class="i2">2</tspan> arxiv_id</text>
+<text x="318" y="160"><tspan class="i2">3</tspan> pmid</text>
+<text x="318" y="182"><tspan class="i2">4</tspan> normalized title</text>
+<text class="sn" x="318" y="204">first key already in the</text><text class="sn" x="318" y="220">index wins</text>
+<g id="mg" class="an"><rect class="ka" x="301.5" y="245.5" width="5" height="5"/><path class="tick" d="M302.2 245.5v-4M305.8 245.5v-4"/></g>
+<g id="dn" class="an"><text class="sn" x="316" y="249">same DOI: one record,</text><text class="sn" x="316" y="266">two categories</text></g>
+<text class="sn" x="290" y="308">match: union categories, keep longer</text><text class="sn" x="290" y="325">abstract (id match), fill missing ids</text><text class="sn" x="290" y="346">no match: new record</text>
+<g id="on" class="an"><rect class="kb" x="25.5" y="301.5" width="5" height="5"/><text class="sn" x="38" y="308">on_topic() drops off-topic</text><text class="sn" x="38" y="325">OpenAlex results</text></g>
+<text x="532" y="72">write_corpus · 10,000 per file</text>
+<path class="hair" d="M508 172H520M520 88V256M520 88H526M520 116H526M520 144H526M520 172H526M520 200H526M520 228H526M520 256H526"/>
+<text class="s" x="532" y="92">papers-0001.json</text><text class="s r" x="816" y="92">10,000</text><rect class="box" x="648" y="84" width="120" height="8" rx="1"/><path id="f0" class="fill an" d="M649 88h118" stroke-dasharray="118"/>
+<text class="s" x="532" y="120">papers-0002.json</text><text class="s r" x="816" y="120">10,000</text><rect class="box" x="648" y="112" width="120" height="8" rx="1"/><path id="f1" class="fill an" d="M649 116h118" stroke-dasharray="118"/>
+<text class="s" x="532" y="148">papers-0003.json</text><text class="s r" x="816" y="148">10,000</text><rect class="box" x="648" y="140" width="120" height="8" rx="1"/><path id="f2" class="fill an" d="M649 144h118" stroke-dasharray="118"/>
+<text class="s" x="532" y="176">papers-0004.json</text><text class="s r" x="816" y="176">10,000</text><rect class="box" x="648" y="168" width="120" height="8" rx="1"/><path id="f3" class="fill an" d="M649 172h118" stroke-dasharray="118"/>
+<text class="s" x="532" y="204">papers-0005.json</text><text class="s r" x="816" y="204">10,000</text><rect class="box" x="648" y="196" width="120" height="8" rx="1"/><path id="f4" class="fill an" d="M649 200h118" stroke-dasharray="118"/>
+<text class="s" x="532" y="232">papers-0006.json</text><text class="s r" x="816" y="232">10,000</text><rect class="box" x="648" y="224" width="120" height="8" rx="1"/><path id="f5" class="fill an" d="M649 228h118" stroke-dasharray="118"/>
+<text class="s" x="532" y="260">papers-0007.json</text><text class="s r" x="816" y="260">7,708</text><rect class="box" x="648" y="252" width="120" height="8" rx="1"/><path id="f6" class="fill an" d="M649 256h91" stroke-dasharray="91"/>
+<text x="532" y="288">67,708 papers · 34 categories</text>
+<text class="src" x="24" y="366">collect_papers.py · run_phase, merge, write_corpus</text><text class="src r" x="816" y="366">counts: stored records by source field, after merge</text>
+<g transform="translate(239,88)"><rect id="k0" class="tk an" x="-2.5" y="-2.5" width="5" height="5" opacity="0"/></g>
+<g transform="translate(239,122)"><rect id="k1" class="tk an" x="-2.5" y="-2.5" width="5" height="5" opacity="0"/></g>
+<g transform="translate(239,156)"><rect id="k2" class="tk an" x="-2.5" y="-2.5" width="5" height="5" opacity="0"/></g>
+<g transform="translate(239,190)"><rect id="k3" class="tk an" x="-2.5" y="-2.5" width="5" height="5" opacity="0"/></g>
+<g transform="translate(239,224)"><rect id="k4" class="tk an" x="-2.5" y="-2.5" width="5" height="5" opacity="0"/></g>
+<g transform="translate(239,258)"><rect id="k5" class="tk an" x="-2.5" y="-2.5" width="5" height="5" opacity="0"/></g>
+<g transform="translate(239,88)"><rect id="k6" class="tk an" x="-2.5" y="-2.5" width="5" height="5" opacity="0"/></g>
+<g transform="translate(239,122)"><rect id="k7" class="tk an" x="-2.5" y="-2.5" width="5" height="5" opacity="0"/></g>
+<g transform="translate(239,156)"><rect id="k8" class="tk an" x="-2.5" y="-2.5" width="5" height="5" opacity="0"/></g>
+<g transform="translate(239,88)"><rect id="ma" class="tk an" x="-2.5" y="-2.5" width="5" height="5" opacity="0"/></g>
+<g transform="translate(239,156)"><rect id="mo" class="tk an" x="-2.5" y="-2.5" width="5" height="5" opacity="0"/></g>
+<g transform="translate(239,156)"><rect id="dp" class="tk an" x="-2.5" y="-2.5" width="5" height="5" opacity="0"/></g>
+<g transform="translate(520,172)"><rect id="x0" class="ta an" x="-2.5" y="-2.5" width="5" height="5" opacity="0"/></g>
+<g transform="translate(520,172)"><rect id="x1" class="ta an" x="-2.5" y="-2.5" width="5" height="5" opacity="0"/></g>
+<g transform="translate(520,172)"><rect id="x2" class="ta an" x="-2.5" y="-2.5" width="5" height="5" opacity="0"/></g>
+<g transform="translate(520,172)"><rect id="x3" class="ta an" x="-2.5" y="-2.5" width="5" height="5" opacity="0"/></g>
+<g transform="translate(520,172)"><rect id="x4" class="ta an" x="-2.5" y="-2.5" width="5" height="5" opacity="0"/></g>
+<g transform="translate(520,172)"><rect id="x5" class="ta an" x="-2.5" y="-2.5" width="5" height="5" opacity="0"/></g>
+<g transform="translate(520,172)"><rect id="x6" class="ta an" x="-2.5" y="-2.5" width="5" height="5" opacity="0"/></g>
+<rect id="dh" class="kb an" x="276.5" y="153.5" width="5" height="5" opacity="0"/>
+</svg>

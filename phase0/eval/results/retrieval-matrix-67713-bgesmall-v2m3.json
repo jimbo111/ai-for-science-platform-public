@@ -1,0 +1,2245 @@
+{
+ "label": "67713 bgesmall + v2m3",
+ "config": {
+  "embed": "sentence",
+  "rerank": "cross-encoder",
+  "llm": "stub",
+  "embed_model": "BAAI/bge-small-en-v1.5",
+  "embed_dim": 384,
+  "embed_max_seq_length": 512,
+  "rerank_model": "BAAI/bge-reranker-v2-m3",
+  "rerank_sanity_scores": [
+   0.9898,
+   0.0
+  ],
+  "sanity_pair_checked": true
+ },
+ "settings_summary": "llm=stub (offline) | embed=sentence | store=memory | verify=stub | sim=stub | corpus=papers/papers.json",
+ "corpus": {
+  "path": "papers/papers.json",
+  "papers": 67713,
+  "chunks": 190818
+ },
+ "k": 10,
+ "query_instruction": "",
+ "stages_requested": "dense,fused,fused+ce",
+ "landmarks_missing_from_corpus": [],
+ "index_seconds": 18.1,
+ "embedding": null,
+ "reranker_latency": {
+  "calls": 31,
+  "candidates_mean": 30.0,
+  "candidates_min": 30,
+  "candidates_max": 30,
+  "seconds_mean": 16.126,
+  "seconds_median": 16.684,
+  "seconds_max": 23.801,
+  "ms_per_candidate": 537.5
+ },
+ "reranker_latency_title_abstract": null,
+ "fused_candidate_stats": {
+  "base": {}
+ },
+ "replication_check": {
+  "queries": 31,
+  "identical_rankings": 31
+ },
+ "peak_rss_mb": 4919.0,
+ "threads": 4,
+ "torch": "2.15.0+cu132",
+ "stages": {
+  "dense": {
+   "probes": [
+    {
+     "query": "highly accurate protein structure prediction",
+     "expect": "10.1038/s41586-021-03819-2",
+     "difficulty": "easy",
+     "rank": 2,
+     "concept_rank": 1,
+     "in_corpus": true,
+     "top1": "1206.3509",
+     "top1_title": "A Novel Approach for Protein Structure Prediction",
+     "top": [
+      "1206.3509",
+      "10.1038/s41586-021-03819-2",
+      "10.1007/s10930-021-10003-y",
+      "2611.04287",
+      "10.1038/s10038-023-01215-4",
+      "10.1101/2024.02.02.578551",
+      "10.3390/ijms22115553",
+      "1911.05531",
+      "10.1146/annurev-genom-120622-020615",
+      "10.1098/rsif.2024.0886"
+     ]
+    },
+    {
+     "query": "equivariant message passing force fields molecular",
+     "expect": "2206.07697",
+     "difficulty": "easy",
+     "rank": 2,
+     "concept_rank": 2,
+     "in_corpus": true,
+     "top1": "2102.03150",
+     "top1_title": "Equivariant message passing for the prediction of tensorial properties and molecular spect",
+     "top": [
+      "2102.03150",
+      "2206.07697",
+      "2508.15108",
+      "2010.01196",
+      "2610.29111",
+      "2602.02671",
+      "2205.08306",
+      "2603.16770",
+      "1909.08565",
+      "2508.16086"
+     ]
+    },
+    {
+     "query": "fourier neural operator parametric partial differential equations",
+     "expect": "2010.08895",
+     "difficulty": "easy",
+     "rank": 1,
+     "concept_rank": 1,
+     "in_corpus": true,
+     "top1": "2010.08895",
+     "top1_title": "Fourier Neural Operator for Parametric Partial Differential Equations",
+     "top": [
+      "2010.08895",
+      "2407.08615",
+      "2201.11967",
+      "10.1109/ijcnn60899.2024.10650596",
+      "2306.05697",
+      "2406.01857",
+      "10.1016/j.camwa.2025.07.013",
+      "2205.02191",
+      "2602.01737",
+      "2607.23466"
+     ]
+    },
+    {
+     "query": "sparse identification nonlinear dynamical systems governing equations",
+     "expect": "1509.03580",
+     "difficulty": "easy",
+     "rank": 2,
+     "concept_rank": 1,
+     "in_corpus": true,
+     "top1": "2411.01719",
+     "top1_title": "LES-SINDy: Laplace-Enhanced Sparse Identification of Nonlinear Dynamical Systems",
+     "top": [
+      "2411.01719",
+      "1509.03580",
+      "ttl:6ff30fb4270a8fd2",
+      "2604.18889",
+      "2012.04556",
+      "2409.04463",
+      "2511.00579",
+      "2105.04869",
+      "2004.02322",
+      "2603.05201"
+     ]
+    },
+    {
+     "query": "automated open ended scientific discovery",
+     "expect": "2408.06292",
+     "difficulty": "easy",
+     "rank": 1,
+     "concept_rank": 1,
+     "in_corpus": true,
+     "top1": "2408.06292",
+     "top1_title": "The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery",
+     "top": [
+      "2408.06292",
+      "2503.22708",
+      "2604.05587",
+      "2305.02251",
+      "10.22541/au.175044376.61922933/v1",
+      "ttl:d2f7e54f36b71c42",
+      "2103.15551",
+      "2510.21935",
+      "2605.24043",
+      "10.17226/27457"
+     ]
+    },
+    {
+     "query": "retrieval augmented generative agent scientific research",
+     "expect": "2312.07559",
+     "difficulty": "easy",
+     "rank": 1,
+     "concept_rank": 1,
+     "in_corpus": true,
+     "top1": "2312.07559",
+     "top1_title": "PaperQA: Retrieval-Augmented Generative Agent for Scientific Research",
+     "top": [
+      "2312.07559",
+      "2603.07379",
+      "2501.09136",
+      "2607.23006",
+      "2511.05385",
+      "2402.19473",
+      "10.36227/techrxiv.175459457.79320013/v1",
+      "2503.14620",
+      "2610.29722",
+      "2501.02842"
+     ]
+    },
+    {
+     "query": "scientific inspiration machines optimized novelty",
+     "expect": "2305.14259",
+     "difficulty": "easy",
+     "rank": 1,
+     "concept_rank": 1,
+     "in_corpus": true,
+     "top1": "2305.14259",
+     "top1_title": "SciMON: Scientific Inspiration Machines Optimized for Novelty",
+     "top": [
+      "2305.14259",
+      "ttl:a1a475e955ee178e",
+      "cs/0510054",
+      "2510.15706",
+      "2606.12071",
+      "2504.20090",
+      "2508.20254",
+      "2103.15551",
+      "2604.15145",
+      "2409.14634"
+     ]
+    },
+    {
+     "query": "graduate level google proof question answering benchmark",
+     "expect": "2311.12022",
+     "difficulty": "easy",
+     "rank": 1,
+     "concept_rank": 1,
+     "in_corpus": true,
+     "top1": "2311.12022",
+     "top1_title": "GPQA: A Graduate-Level Google-Proof Q&A Benchmark",
+     "top": [
+      "2311.12022",
+      "2608.07370",
+      "10.48550/arxiv.2610.34490",
+      "2506.02404",
+      "2411.09834",
+      "2506.21621",
+      "2607.12310",
+      "2511.13043",
+      "2509.10744",
+      "2603.26567"
+     ]
+    },
+    {
+     "query": "reflexion language agents verbal reinforcement learning",
+     "expect": "2303.11366",
+     "difficulty": "easy",
+     "rank": 1,
+     "concept_rank": 1,
+     "in_corpus": true,
+     "top1": "2303.11366",
+     "top1_title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+     "top": [
+      "2303.11366",
+      "2406.18505",
+      "2603.22169",
+      "2007.09774",
+      "2510.18032",
+      "2603.00724",
+      "2610.04488",
+      "2506.13474",
+      "2508.19828",
+      "2308.02151"
+     ]
+    },
+    {
+     "query": "data driven discovery with large language models benchmark",
+     "expect": "2407.01725",
+     "difficulty": "easy",
+     "rank": 1,
+     "concept_rank": 1,
+     "in_corpus": true,
+     "top1": "2407.01725",
+     "top1_title": "DiscoveryBench: Towards Data-Driven Discovery with Large Language Models",
+     "top": [
+      "2407.01725",
+      "2607.06482",
+      "2512.15567",
+      "2508.15361",
+      "2602.14743",
+      "10.3390/bdcc8110146",
+      "10.1162/tacl.a.47",
+      "10.48550/arxiv.2402.17879",
+      "10.48550/arxiv.2309.15789",
+      "2406.10833"
+     ]
+    },
+    {
+     "query": "predict the 3D shape of a protein from its amino acid sequence",
+     "expect": "10.1038/s41586-021-03819-2",
+     "difficulty": "hard",
+     "rank": 0,
+     "concept_rank": 1,
+     "in_corpus": true,
+     "top1": "2503.05738",
+     "top1_title": "Learning conformational ensembles of proteins based on backbone geometry",
+     "top": [
+      "2503.05738",
+      "1911.05531",
+      "10.1038/s10038-023-01215-4",
+      "1512.00424",
+      "2611.04287",
+      "2206.04119",
+      "ttl:6dc07cee3eccba01",
+      "2510.18870",
+      "10.1038/s44320-025-00147-9",
+      "2610.36226"
+     ]
+    },
+    {
+     "query": "let a computer invent and run its own experiments to make discoveries",
+     "expect": "2408.06292",
+     "difficulty": "hard",
+     "rank": 0,
+     "concept_rank": 1,
+     "in_corpus": true,
+     "top1": "2610.23826",
+     "top1_title": "Self-Building Labs",
+     "top": [
+      "2610.23826",
+      "2405.13352",
+      "2605.04375",
+      "2212.14374",
+      "ttl:a1a475e955ee178e",
+      "2507.01013",
+      "10.1038/s41540-021-00189-3",
+      "10.1609/aimag.v37i1.2642",
+      "2504.03424",
+      "2611.21847"
+     ]
+    },
+    {
+     "query": "teach an AI agent to learn from its own mistakes across attempts",
+     "expect": "2303.11366",
+     "difficulty": "hard",
+     "rank": 0,
+     "concept_rank": 1,
+     "in_corpus": true,
+     "top1": "2507.17131",
+     "top1_title": "Enabling Self-Improving Agents to Learn at Test Time With Human-In-The-Loop Guidance",
+     "top": [
+      "2507.17131",
+      "2607.00911",
+      "2608.12851",
+      "2610.03984",
+      "2609.26457",
+      "2512.16301",
+      "2608.02345",
+      "2609.22104",
+      "2606.01314",
+      "2603.26142"
+     ]
+    },
+    {
+     "query": "automatically find the math equation behind a dataset",
+     "expect": "1509.03580",
+     "difficulty": "hard",
+     "rank": 0,
+     "concept_rank": 1,
+     "in_corpus": true,
+     "top1": "2012.06036",
+     "top1_title": "Data-based Discovery of Governing Equations",
+     "top": [
+      "2012.06036",
+      "1904.02107",
+      "10.5281/zenodo.22636446",
+      "10.1038/s43247-024-01760-6",
+      "2404.05778",
+      "2503.23617",
+      "2505.18798",
+      "ttl:7f6ec2f406bd3c35",
+      "2203.15586",
+      "2412.12161"
+     ]
+    },
+    {
+     "query": "answer research questions without making up fake references",
+     "expect": "2312.07559",
+     "difficulty": "hard",
+     "rank": 0,
+     "concept_rank": 1,
+     "in_corpus": true,
+     "top1": "2608.07370",
+     "top1_title": "LitTraceQA: A Benchmark for Multi-Stage Grounding and Verification in Scientific Question ",
+     "top": [
+      "2608.07370",
+      "2504.10861",
+      "2610.37358",
+      "10.48550/arxiv.2505.01980",
+      "2607.23006",
+      "2606.12071",
+      "2509.20859",
+      "2601.16478",
+      "2608.22228",
+      "2606.26449"
+     ]
+    }
+   ],
+   "domain": [
+    {
+     "query": "methods that improve protein-ligand binding affinity prediction",
+     "cat_rank": 1,
+     "n_hits": 10,
+     "top1": "2407.19073",
+     "top1_title": "On Machine Learning Approaches for Protein-Ligand Binding Affinity Prediction",
+     "top1_categories": [
+      "06_foundation-models-for-science",
+      "12_biology-genomics"
+     ],
+     "top": [
+      "2407.19073",
+      "10.1038/s41598-024-72784-3",
+      "10.1021/acs.jcim.6c00592",
+      "10.1093/bioinformatics/bty816",
+      "10.48550/arxiv.2410.00709",
+      "10.1101/2025.10.07.680851",
+      "10.1109/tcbb.2014.2351824",
+      "10.64898/2026.07.24.740495",
+      "1811.00761",
+      "10.1021/acs.jcim.4c00220"
+     ]
+    },
+    {
+     "query": "machine-learning interatomic potentials for molecular dynamics",
+     "cat_rank": 1,
+     "n_hits": 10,
+     "top1": "10.2172/2430609",
+     "top1_title": "Recent Developments in Machine Learning Interatomic Potentials for Molecular Dynamics",
+     "top1_categories": [
+      "04_simulation-testing-environments"
+     ],
+     "top": [
+      "10.2172/2430609",
+      "10.1021/acs.jpcc.8b09917",
+      "10.1002/9783527802265.ch9",
+      "2505.22397",
+      "10.2172/2002297",
+      "2611.22444",
+      "10.1145/3712285.3759844",
+      "2610.17226",
+      "2503.09814",
+      "2607.06969"
+     ]
+    },
+    {
+     "query": "Bayesian optimization of chemical reaction yield",
+     "cat_rank": 1,
+     "n_hits": 10,
+     "top1": "2502.18966",
+     "top1_title": "Bayesian Optimization for General Reaction Conditions",
+     "top1_categories": [
+      "03_experiment-design-automation",
+      "31_engineering-design-eda"
+     ],
+     "top": [
+      "2502.18966",
+      "2203.17241",
+      "2408.02551",
+      "2504.08874",
+      "2304.05341",
+      "1709.05501",
+      "1909.03861",
+      "10.1016/j.coche.2021.100728",
+      "2505.17393",
+      "2606.08611"
+     ]
+    },
+    {
+     "query": "retrieval augmented generation for scientific question answering",
+     "cat_rank": 1,
+     "n_hits": 10,
+     "top1": "2505.07917",
+     "top1_title": "Efficient and Reproducible Biomedical Question Answering using Retrieval Augmented Generat",
+     "top1_categories": [
+      "10_data-knowledge-infra"
+     ],
+     "top": [
+      "2505.07917",
+      "2505.19288",
+      "2411.09213",
+      "2411.13691",
+      "2510.15682",
+      "2602.13647",
+      "2410.22353",
+      "2412.12358",
+      "2607.06641",
+      "2505.04846"
+     ]
+    },
+    {
+     "query": "graph neural networks for molecular property prediction",
+     "cat_rank": 1,
+     "n_hits": 10,
+     "top1": "2008.12187",
+     "top1_title": "Graph Neural Network Architecture Search for Molecular Property Prediction",
+     "top1_categories": [
+      "08_domain-applications",
+      "13_chemistry-materials"
+     ],
+     "top": [
+      "2008.12187",
+      "2208.04852",
+      "2005.13607",
+      "2106.15529",
+      "2009.12710",
+      "2012.02089",
+      "2312.16855",
+      "2012.04444",
+      "2012.01981",
+      "2102.04283"
+     ]
+    },
+    {
+     "query": "quantum error correction with surface codes",
+     "cat_rank": 1,
+     "n_hits": 10,
+     "top1": "2110.10896",
+     "top1_title": "Efficient Decoding of Surface Code Syndromes for Error Correction in Quantum Computing",
+     "top1_categories": [
+      "19_quantum-computing-physics"
+     ],
+     "top": [
+      "2110.10896",
+      "2202.05741",
+      "2103.06994",
+      "1908.03579",
+      "2605.17156",
+      "1610.04013",
+      "2306.11621",
+      "2610.24077",
+      "1910.03672",
+      "2509.10164"
+     ]
+    },
+    {
+     "query": "post-quantum cryptography lattice-based schemes",
+     "cat_rank": 1,
+     "n_hits": 10,
+     "top1": "2101.01269",
+     "top1_title": "Post Quantum Cryptography: Readiness Challenges and the Approaching Storm",
+     "top1_categories": [
+      "19_quantum-computing-physics"
+     ],
+     "top": [
+      "2101.01269",
+      "2605.17116",
+      "2402.16002",
+      "2502.07284",
+      "2305.15772",
+      "2409.04637",
+      "2304.13413",
+      "2601.13399",
+      "1808.08591",
+      "2607.13722"
+     ]
+    },
+    {
+     "query": "diffusion models for de novo molecule generation",
+     "cat_rank": 1,
+     "n_hits": 10,
+     "top1": "2212.01385",
+     "top1_title": "Re-evaluating sample efficiency in de novo molecule generation",
+     "top1_categories": [
+      "13_chemistry-materials"
+     ],
+     "top": [
+      "2212.01385",
+      "2309.17296",
+      "10.26434/chemrxiv.15011727/v1",
+      "2507.08005",
+      "2209.00865",
+      "2411.05472",
+      "2209.05710",
+      "10.1186/s13321-025-01028-x",
+      "10.1021/acschemneuro.5c00861",
+      "2305.12347"
+     ]
+    },
+    {
+     "query": "active learning to reduce experimental cost in materials discovery",
+     "cat_rank": 1,
+     "n_hits": 10,
+     "top1": "10.59717/j.xinn-inform.2025.100013",
+     "top1_title": "Accelerating materials discovery through active learning: Methods, challenges and opportun",
+     "top1_categories": [
+      "03_experiment-design-automation"
+     ],
+     "top": [
+      "10.59717/j.xinn-inform.2025.100013",
+      "2601.06971",
+      "2204.05838",
+      "2603.12567",
+      "1911.03224",
+      "10.1038/s41467-021-22437-0",
+      "10.1016/j.matdes.2022.111092",
+      "2509.25538",
+      "2411.13689",
+      "2006.06141"
+     ]
+    },
+    {
+     "query": "foundation models for protein structure prediction",
+     "cat_rank": 3,
+     "n_hits": 10,
+     "top1": "10.1007/s11427-025-3147-2",
+     "top1_title": "Protein foundation models: a comprehensive survey",
+     "top1_categories": [
+      "11_overview-position",
+      "24_protein-design-structural-biology"
+     ],
+     "top": [
+      "10.1007/s11427-025-3147-2",
+      "10.1038/s10038-023-01215-4",
+      "1206.3509",
+      "2609.34654",
+      "2608.16094",
+      "2211.16742",
+      "1306.4420",
+      "10.52601/bpr.2024.240006",
+      "10.1007/s10930-021-10003-y",
+      "10.64898/2026.07.02.736085"
+     ]
+    },
+    {
+     "query": "uncertainty quantification in deep learning surrogates",
+     "cat_rank": 2,
+     "n_hits": 10,
+     "top1": "2011.06225",
+     "top1_title": "A Review of Uncertainty Quantification in Deep Learning: Techniques, Applications and Chal",
+     "top1_categories": [
+      "11_overview-position"
+     ],
+     "top": [
+      "2011.06225",
+      "1802.00850",
+      "2302.13425",
+      "2211.09954",
+      "1801.06879",
+      "2302.04019",
+      "10.1007/s10462-023-10562-9",
+      "1902.02476",
+      "10.1109/wsc68292.2025.11339010",
+      "2406.00332"
+     ]
+    },
+    {
+     "query": "automated hypothesis generation from scientific literature",
+     "cat_rank": 1,
+     "n_hits": 10,
+     "top1": "10.1145/2623330.2623667",
+     "top1_title": "Automated hypothesis generation based on mining scientific literature",
+     "top1_categories": [
+      "02_hypothesis-generation"
+     ],
+     "top": [
+      "10.1145/2623330.2623667",
+      "2601.16282",
+      "2505.04651",
+      "10.13140/rg.2.2.31515.02081",
+      "10.1016/j.knosys.2025.113280",
+      "10.3386/w31017",
+      "2411.02382",
+      "10.5281/zenodo.22315253",
+      "2504.12976",
+      "2504.05496"
+     ]
+    },
+    {
+     "query": "autonomous AI agents that run their own experiments",
+     "cat_rank": 1,
+     "n_hits": 10,
+     "top1": "2608.05179",
+     "top1_title": "Autonomous Research Agents: A Survey of AI Scientists and the Verification Gap",
+     "top1_categories": [
+      "01_autonomous-ai-scientists",
+      "09_evaluation-benchmarks",
+      "11_overview-position"
+     ],
+     "top": [
+      "2608.05179",
+      "2506.22598",
+      "2605.22662",
+      "10.22020/jol-45.2.2",
+      "10.48550/arxiv.2610.39620",
+      "10.22020/jol-45-2.4",
+      "10.1038/s41578-023-00588-4",
+      "10.1073/pnas.2610214123",
+      "2502.16069",
+      "2606.29315"
+     ]
+    },
+    {
+     "query": "large language model reasoning and planning for agents",
+     "cat_rank": 1,
+     "n_hits": 10,
+     "top1": "2601.12538",
+     "top1_title": "Agentic Reasoning for Large Language Models",
+     "top1_categories": [
+      "07_llm-reasoning-agents",
+      "11_overview-position",
+      "17_math-cs-theory",
+      "29_scientific-computing-hpc-software"
+     ],
+     "top": [
+      "2601.12538",
+      "2503.12434",
+      "2401.03428",
+      "2503.23037",
+      "2309.07864",
+      "10.48550/arxiv.2610.13455",
+      "2309.14365",
+      "2509.16330",
+      "2503.21460",
+      "2402.01680"
+     ]
+    },
+    {
+     "query": "machine learning emulation of climate models",
+     "cat_rank": 1,
+     "n_hits": 10,
+     "top1": "2603.22320",
+     "top1_title": "Bridging the Gap Between Climate Science and Machine Learning in Climate Model Emulation",
+     "top1_categories": [
+      "15_earth-climate"
+     ],
+     "top": [
+      "2603.22320",
+      "2211.16116",
+      "2210.04001",
+      "2404.13227",
+      "2408.09627",
+      "2407.14158",
+      "2307.01909",
+      "2212.03369",
+      "2606.14570",
+      "2008.10679"
+     ]
+    },
+    {
+     "query": "genomic sequence models for variant effect prediction",
+     "cat_rank": 1,
+     "n_hits": 10,
+     "top1": "10.52202/085713-4359",
+     "top1_title": "From Likelihood to Fitness: Improving Variant Effect Prediction in Protein and Genome Lang",
+     "top1_categories": [
+      "12_biology-genomics"
+     ],
+     "top": [
+      "10.52202/085713-4359",
+      "10.64898/2026.04.10.717844",
+      "10.1038/s41586-025-10014-0",
+      "10.1101/2023.10.10.561776",
+      "10.1101/2025.02.11.637758",
+      "10.64898/2026.05.06.723362",
+      "2411.11158",
+      "10.1093/bioinformatics/btad541",
+      "10.1177/11779322251358314",
+      "10.1093/bioinformatics/btag415"
+     ]
+    }
+   ],
+   "seconds": 2.52,
+   "summary": {
+    "easy": {
+     "n": 10,
+     "exact_hit1": 7,
+     "exact_hit5": 10,
+     "exact_hit10": 10,
+     "mrr": 0.85,
+     "concept_hit1": 9,
+     "concept_hit5": 10
+    },
+    "hard": {
+     "n": 5,
+     "exact_hit1": 0,
+     "exact_hit5": 0,
+     "exact_hit10": 0,
+     "mrr": 0.0,
+     "concept_hit1": 5,
+     "concept_hit5": 5
+    },
+    "ALL": {
+     "n": 15,
+     "exact_hit1": 7,
+     "exact_hit5": 10,
+     "exact_hit10": 10,
+     "mrr": 0.567,
+     "concept_hit1": 14,
+     "concept_hit5": 15
+    },
+    "domain": {
+     "n": 16,
+     "cat_hit1": 14,
+     "cat_hit5": 16
+    }
+   }
+  },
+  "fused": {
+   "probes": [
+    {
+     "query": "highly accurate protein structure prediction",
+     "expect": "10.1038/s41586-021-03819-2",
+     "difficulty": "easy",
+     "rank": 1,
+     "concept_rank": 1,
+     "in_corpus": true,
+     "top1": "10.1038/s41586-021-03819-2",
+     "top1_title": "Highly accurate protein structure prediction with AlphaFold",
+     "top": [
+      "10.1038/s41586-021-03819-2",
+      "10.1101/2024.02.02.578551",
+      "1911.05531",
+      "10.1002/prot.70030",
+      "1206.3509",
+      "10.1093/bioinformatics/btac421",
+      "10.1007/s10930-021-10003-y",
+      "10.1101/2025.06.09.658393",
+      "2611.04287",
+      "2212.12440"
+     ]
+    },
+    {
+     "query": "equivariant message passing force fields molecular",
+     "expect": "2206.07697",
+     "difficulty": "easy",
+     "rank": 1,
+     "concept_rank": 1,
+     "in_corpus": true,
+     "top1": "2206.07697",
+     "top1_title": "MACE: Higher Order Equivariant Message Passing Neural Networks for Fast and Accurate Force",
+     "top": [
+      "2206.07697",
+      "2102.03150",
+      "2610.29111",
+      "2602.02671",
+      "2508.15108",
+      "2508.16086",
+      "2510.03046",
+      "2509.10871",
+      "2010.01196",
+      "2402.10011"
+     ]
+    },
+    {
+     "query": "fourier neural operator parametric partial differential equations",
+     "expect": "2010.08895",
+     "difficulty": "easy",
+     "rank": 1,
+     "concept_rank": 1,
+     "in_corpus": true,
+     "top1": "2010.08895",
+     "top1_title": "Fourier Neural Operator for Parametric Partial Differential Equations",
+     "top": [
+      "2010.08895",
+      "2407.08615",
+      "2201.11967",
+      "10.1109/ijcnn60899.2024.10650596",
+      "2205.02191",
+      "10.1016/j.camwa.2025.07.013",
+      "10.1016/j.compfluid.2024.106239",
+      "2602.01737",
+      "2605.09523",
+      "2006.09535"
+     ]
+    },
+    {
+     "query": "sparse identification nonlinear dynamical systems governing equations",
+     "expect": "1509.03580",
+     "difficulty": "easy",
+     "rank": 1,
+     "concept_rank": 1,
+     "in_corpus": true,
+     "top1": "1509.03580",
+     "top1_title": "Discovering governing equations from data by sparse identification of nonlinear dynamical ",
+     "top": [
+      "1509.03580",
+      "ttl:6ff30fb4270a8fd2",
+      "2411.01719",
+      "2511.00579",
+      "2012.04556",
+      "2409.04463",
+      "2604.04829",
+      "10.52843/cassyni.dqpn5j",
+      "2206.00176",
+      "2107.10879"
+     ]
+    },
+    {
+     "query": "automated open ended scientific discovery",
+     "expect": "2408.06292",
+     "difficulty": "easy",
+     "rank": 1,
+     "concept_rank": 1,
+     "in_corpus": true,
+     "top1": "2408.06292",
+     "top1_title": "The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery",
+     "top": [
+      "2408.06292",
+      "2507.00310",
+      "2305.02251",
+      "2309.02726",
+      "2503.22708",
+      "2609.05079",
+      "2604.05587",
+      "2511.17735",
+      "10.22541/au.175044376.61922933/v1",
+      "ttl:d2f7e54f36b71c42"
+     ]
+    },
+    {
+     "query": "retrieval augmented generative agent scientific research",
+     "expect": "2312.07559",
+     "difficulty": "easy",
+     "rank": 1,
+     "concept_rank": 1,
+     "in_corpus": true,
+     "top1": "2312.07559",
+     "top1_title": "PaperQA: Retrieval-Augmented Generative Agent for Scientific Research",
+     "top": [
+      "2312.07559",
+      "10.36227/techrxiv.175459457.79320013/v1",
+      "2510.15682",
+      "2402.13625",
+      "2503.14620",
+      "2603.07379",
+      "2501.09136",
+      "2601.16478",
+      "2607.23006",
+      "2310.19998"
+     ]
+    },
+    {
+     "query": "scientific inspiration machines optimized novelty",
+     "expect": "2305.14259",
+     "difficulty": "easy",
+     "rank": 1,
+     "concept_rank": 1,
+     "in_corpus": true,
+     "top1": "2305.14259",
+     "top1_title": "SciMON: Scientific Inspiration Machines Optimized for Novelty",
+     "top": [
+      "2305.14259",
+      "2510.15706",
+      "2606.12071",
+      "2506.22026",
+      "2604.15145",
+      "2409.14634",
+      "2503.21248",
+      "2511.07448",
+      "ttl:a1a475e955ee178e",
+      "2603.26496"
+     ]
+    },
+    {
+     "query": "graduate level google proof question answering benchmark",
+     "expect": "2311.12022",
+     "difficulty": "easy",
+     "rank": 1,
+     "concept_rank": 1,
+     "in_corpus": true,
+     "top1": "2311.12022",
+     "top1_title": "GPQA: A Graduate-Level Google-Proof Q&A Benchmark",
+     "top": [
+      "2311.12022",
+      "2411.09834",
+      "2402.05138",
+      "2608.07370",
+      "2607.12310",
+      "2507.09155",
+      "2603.26567",
+      "2412.17032",
+      "10.48550/arxiv.2610.34490",
+      "10.48550/arxiv.2406.07496"
+     ]
+    },
+    {
+     "query": "reflexion language agents verbal reinforcement learning",
+     "expect": "2303.11366",
+     "difficulty": "easy",
+     "rank": 1,
+     "concept_rank": 1,
+     "in_corpus": true,
+     "top1": "2303.11366",
+     "top1_title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+     "top": [
+      "2303.11366",
+      "2603.22169",
+      "2406.18505",
+      "2510.18032",
+      "2506.13474",
+      "2508.19828",
+      "2308.02151",
+      "2007.09774",
+      "2609.17331",
+      "2603.00724"
+     ]
+    },
+    {
+     "query": "data driven discovery with large language models benchmark",
+     "expect": "2407.01725",
+     "difficulty": "easy",
+     "rank": 1,
+     "concept_rank": 1,
+     "in_corpus": true,
+     "top1": "2407.01725",
+     "top1_title": "DiscoveryBench: Towards Data-Driven Discovery with Large Language Models",
+     "top": [
+      "2407.01725",
+      "2603.03322",
+      "2607.06482",
+      "2603.20910",
+      "2512.15567",
+      "2508.11703",
+      "2508.15361",
+      "2603.20670",
+      "2602.14743",
+      "10.48550/arxiv.2402.13610"
+     ]
+    },
+    {
+     "query": "predict the 3D shape of a protein from its amino acid sequence",
+     "expect": "10.1038/s41586-021-03819-2",
+     "difficulty": "hard",
+     "rank": 0,
+     "concept_rank": 2,
+     "in_corpus": true,
+     "top1": "1911.05531",
+     "top1_title": "Accurate Protein Structure Prediction by Embeddings and Deep Learning Representations",
+     "top": [
+      "1911.05531",
+      "2610.36226",
+      "2503.05738",
+      "10.64898/2026.07.16.739020",
+      "10.1002/prot.26837",
+      "10.1038/s10038-023-01215-4",
+      "10.1016/j.cmpb.2025.108756",
+      "1512.00424",
+      "2506.06294",
+      "2611.04287"
+     ]
+    },
+    {
+     "query": "let a computer invent and run its own experiments to make discoveries",
+     "expect": "2408.06292",
+     "difficulty": "hard",
+     "rank": 0,
+     "concept_rank": 1,
+     "in_corpus": true,
+     "top1": "2212.14374",
+     "top1_title": "Learning One Abstract Bit at a Time Through Self-Invented Experiments Encoded as Neural Ne",
+     "top": [
+      "2212.14374",
+      "ttl:0ba59863320e3b41",
+      "2610.23826",
+      "1911.12593",
+      "2405.13352",
+      "2511.02824",
+      "2605.04375",
+      "1703.01200",
+      "2310.02635",
+      "2606.12733"
+     ]
+    },
+    {
+     "query": "teach an AI agent to learn from its own mistakes across attempts",
+     "expect": "2303.11366",
+     "difficulty": "hard",
+     "rank": 0,
+     "concept_rank": 1,
+     "in_corpus": true,
+     "top1": "2507.17131",
+     "top1_title": "Enabling Self-Improving Agents to Learn at Test Time With Human-In-The-Loop Guidance",
+     "top": [
+      "2507.17131",
+      "2310.02635",
+      "2607.00911",
+      "2606.18844",
+      "2608.12851",
+      "2609.26457",
+      "2610.03984",
+      "2407.18219",
+      "2604.24116",
+      "2512.16301"
+     ]
+    },
+    {
+     "query": "automatically find the math equation behind a dataset",
+     "expect": "1509.03580",
+     "difficulty": "hard",
+     "rank": 0,
+     "concept_rank": 1,
+     "in_corpus": true,
+     "top1": "2012.06036",
+     "top1_title": "Data-based Discovery of Governing Equations",
+     "top": [
+      "2012.06036",
+      "2503.02324",
+      "1904.02107",
+      "2409.02834",
+      "10.5281/zenodo.22636446",
+      "10.1038/s43247-024-01760-6",
+      "2402.17231",
+      "2404.05778",
+      "2307.02502",
+      "2503.23617"
+     ]
+    },
+    {
+     "query": "answer research questions without making up fake references",
+     "expect": "2312.07559",
+     "difficulty": "hard",
+     "rank": 0,
+     "concept_rank": 1,
+     "in_corpus": true,
+     "top1": "2610.09446",
+     "top1_title": "Arctic Questions, Missing Answers: A Dataset and Benchmark for LLM Abstention in Arctic Sc",
+     "top": [
+      "2610.09446",
+      "2402.04068",
+      "2608.07370",
+      "ttl:2d810204313e85e1",
+      "2504.10861",
+      "2609.15695",
+      "2610.37358",
+      "10.5281/zenodo.23578613",
+      "10.48550/arxiv.2505.01980",
+      "2108.12898"
+     ]
+    }
+   ],
+   "domain": [
+    {
+     "query": "methods that improve protein-ligand binding affinity prediction",
+     "cat_rank": 2,
+     "n_hits": 10,
+     "top1": "10.1038/s41598-024-72784-3",
+     "top1_title": "Ensembling methods for protein-ligand binding affinity prediction",
+     "top1_categories": [
+      "24_protein-design-structural-biology"
+     ],
+     "top": [
+      "10.1038/s41598-024-72784-3",
+      "2407.19073",
+      "10.1021/acs.jcim.6c00592",
+      "1811.00761",
+      "2306.04886",
+      "2005.07704",
+      "2504.16261",
+      "1712.07042",
+      "10.1093/bioinformatics/btaf429",
+      "10.1039/d1cp05558e"
+     ]
+    },
+    {
+     "query": "machine-learning interatomic potentials for molecular dynamics",
+     "cat_rank": 1,
+     "n_hits": 10,
+     "top1": "10.2172/2430609",
+     "top1_title": "Recent Developments in Machine Learning Interatomic Potentials for Molecular Dynamics",
+     "top1_categories": [
+      "04_simulation-testing-environments"
+     ],
+     "top": [
+      "10.2172/2430609",
+      "10.1021/acs.jpcc.8b09917",
+      "10.1002/9783527802265.ch9",
+      "10.2172/2002297",
+      "10.1016/j.eml.2018.08.002",
+      "2608.14899",
+      "2505.22397",
+      "10.5194/egusphere-2026-696-supplement",
+      "10.5194/acp-26-7631-2026",
+      "2312.01416"
+     ]
+    },
+    {
+     "query": "Bayesian optimization of chemical reaction yield",
+     "cat_rank": 2,
+     "n_hits": 10,
+     "top1": "2408.02551",
+     "top1_title": "Process-constrained batch Bayesian approaches for yield optimization in multi-reactor syst",
+     "top1_categories": [
+      "08_domain-applications"
+     ],
+     "top": [
+      "2408.02551",
+      "2502.18966",
+      "2504.08874",
+      "1709.05501",
+      "10.1016/j.coche.2021.100728",
+      "2606.08611",
+      "10.1039/c9sc04026a",
+      "2210.17213",
+      "2203.17241",
+      "10.1039/d2re00008c"
+     ]
+    },
+    {
+     "query": "retrieval augmented generation for scientific question answering",
+     "cat_rank": 2,
+     "n_hits": 10,
+     "top1": "2505.19288",
+     "top1_title": "Hypercube-Based Retrieval-Augmented Generation for Scientific Question-Answering",
+     "top1_categories": [
+      "29_scientific-computing-hpc-software"
+     ],
+     "top": [
+      "2505.19288",
+      "2510.15682",
+      "2602.13647",
+      "2607.06641",
+      "2505.07917",
+      "2407.15621",
+      "2604.02259",
+      "2410.22353",
+      "2411.09213",
+      "10.1016/j.ijnss.2025.10.005"
+     ]
+    },
+    {
+     "query": "graph neural networks for molecular property prediction",
+     "cat_rank": 1,
+     "n_hits": 10,
+     "top1": "2005.13607",
+     "top1_title": "Multi-View Graph Neural Networks for Molecular Property Prediction",
+     "top1_categories": [
+      "13_chemistry-materials"
+     ],
+     "top": [
+      "2005.13607",
+      "2012.02089",
+      "2208.04852",
+      "1909.00259",
+      "2410.11323",
+      "2008.12187",
+      "2012.04444",
+      "2107.04119",
+      "2012.01981",
+      "2102.04283"
+     ]
+    },
+    {
+     "query": "quantum error correction with surface codes",
+     "cat_rank": 1,
+     "n_hits": 10,
+     "top1": "2202.05741",
+     "top1_title": "Neural-Network Decoders for Quantum Error Correction using Surface Codes:A Space Explorati",
+     "top1_categories": [
+      "19_quantum-computing-physics"
+     ],
+     "top": [
+      "2202.05741",
+      "2103.06994",
+      "1908.03579",
+      "2110.10896",
+      "1908.00147",
+      "2605.17156",
+      "2607.05814",
+      "2310.05900",
+      "2110.05854",
+      "2307.09025"
+     ]
+    },
+    {
+     "query": "post-quantum cryptography lattice-based schemes",
+     "cat_rank": 1,
+     "n_hits": 10,
+     "top1": "2305.15772",
+     "top1_title": "Security Impact Analysis of Degree of Field Extension in Lattice Attacks on Ring-LWE Probl",
+     "top1_categories": [
+      "19_quantum-computing-physics",
+      "21_cryptography-security-ml"
+     ],
+     "top": [
+      "2305.15772",
+      "2402.16002",
+      "2101.01269",
+      "2409.04637",
+      "2304.13413",
+      "2607.13722",
+      "2601.13399",
+      "2502.07284",
+      "2109.09461",
+      "2207.04785"
+     ]
+    },
+    {
+     "query": "diffusion models for de novo molecule generation",
+     "cat_rank": 1,
+     "n_hits": 10,
+     "top1": "2309.17296",
+     "top1_title": "Navigating the Design Space of Equivariant Diffusion-Based Generative Models for De Novo 3",
+     "top1_categories": [
+      "08_domain-applications",
+      "12_biology-genomics"
+     ],
+     "top": [
+      "2309.17296",
+      "2212.01385",
+      "1804.02134",
+      "10.1186/s13321-025-01028-x",
+      "10.26434/chemrxiv.15011727/v1",
+      "10.1021/acs.jcim.6c02405",
+      "10.1021/acs.jcim.4c01107",
+      "2406.08511",
+      "10.1021/acs.jcim.6c00044",
+      "2507.08005"
+     ]
+    },
+    {
+     "query": "active learning to reduce experimental cost in materials discovery",
+     "cat_rank": 1,
+     "n_hits": 10,
+     "top1": "2204.05838",
+     "top1_title": "Benchmarking Active Learning Strategies for Materials Optimization and Discovery",
+     "top1_categories": [
+      "03_experiment-design-automation",
+      "18_ml-methods-for-science"
+     ],
+     "top": [
+      "2204.05838",
+      "2601.06971",
+      "10.59717/j.xinn-inform.2025.100013",
+      "10.1038/s41467-021-22437-0",
+      "2603.12567",
+      "2212.04804",
+      "2407.18731",
+      "1911.03224",
+      "2608.04651",
+      "2509.25538"
+     ]
+    },
+    {
+     "query": "foundation models for protein structure prediction",
+     "cat_rank": 1,
+     "n_hits": 10,
+     "top1": "10.64898/2026.07.02.736085",
+     "top1_title": "A Comprehensive Evaluation of Protein Structure Prediction Models for Short Peptides",
+     "top1_categories": [
+      "12_biology-genomics",
+      "24_protein-design-structural-biology"
+     ],
+     "top": [
+      "10.64898/2026.07.02.736085",
+      "2211.16742",
+      "10.1007/s11427-025-3147-2",
+      "10.1101/2025.07.21.665832",
+      "10.1038/s10038-023-01215-4",
+      "10.1016/j.sbi.2023.102529",
+      "1206.3509",
+      "10.1038/s41467-025-65090-7",
+      "2609.34654",
+      "2401.14819"
+     ]
+    },
+    {
+     "query": "uncertainty quantification in deep learning surrogates",
+     "cat_rank": 2,
+     "n_hits": 10,
+     "top1": "2011.06225",
+     "top1_title": "A Review of Uncertainty Quantification in Deep Learning: Techniques, Applications and Chal",
+     "top1_categories": [
+      "11_overview-position"
+     ],
+     "top": [
+      "2011.06225",
+      "1802.00850",
+      "2302.04019",
+      "2302.13425",
+      "2607.28248",
+      "2603.11052",
+      "10.1103/physrevaccelbeams.24.114601",
+      "1910.07096",
+      "2412.09369",
+      "2512.24205"
+     ]
+    },
+    {
+     "query": "automated hypothesis generation from scientific literature",
+     "cat_rank": 1,
+     "n_hits": 10,
+     "top1": "10.1145/2623330.2623667",
+     "top1_title": "Automated hypothesis generation based on mining scientific literature",
+     "top1_categories": [
+      "02_hypothesis-generation"
+     ],
+     "top": [
+      "10.1145/2623330.2623667",
+      "10.13140/rg.2.2.31515.02081",
+      "10.5281/zenodo.22315253",
+      "2301.11689",
+      "2603.23136",
+      "2601.16282",
+      "10.1145/3815423",
+      "2505.04651",
+      "2605.23917",
+      "10.1016/j.knosys.2025.113280"
+     ]
+    },
+    {
+     "query": "autonomous AI agents that run their own experiments",
+     "cat_rank": 3,
+     "n_hits": 10,
+     "top1": "2506.19724",
+     "top1_title": "From Reproduction to Replication: Evaluating Research Agents with Progressive Code Masking",
+     "top1_categories": [
+      "09_evaluation-benchmarks"
+     ],
+     "top": [
+      "2506.19724",
+      "2610.19810",
+      "2610.18449",
+      "2608.05179",
+      "2506.22598",
+      "2605.22662",
+      "2609.26457",
+      "10.22020/jol-45.2.2",
+      "2608.07542",
+      "10.48550/arxiv.2610.39620"
+     ]
+    },
+    {
+     "query": "large language model reasoning and planning for agents",
+     "cat_rank": 1,
+     "n_hits": 10,
+     "top1": "2512.03955",
+     "top1_title": "Benchmark for Planning and Control with Large Language Model Agents: Blocksworld with Mode",
+     "top1_categories": [
+      "07_llm-reasoning-agents",
+      "29_scientific-computing-hpc-software"
+     ],
+     "top": [
+      "2512.03955",
+      "2604.15951",
+      "2601.12538",
+      "2503.12434",
+      "2510.11754",
+      "2401.03428",
+      "2504.08694",
+      "2503.23037",
+      "10.18653/v1/2026.acl-long.1483",
+      "2309.07864"
+     ]
+    },
+    {
+     "query": "machine learning emulation of climate models",
+     "cat_rank": 1,
+     "n_hits": 10,
+     "top1": "2603.22320",
+     "top1_title": "Bridging the Gap Between Climate Science and Machine Learning in Climate Model Emulation",
+     "top1_categories": [
+      "15_earth-climate"
+     ],
+     "top": [
+      "2603.22320",
+      "2211.16116",
+      "2210.04001",
+      "2407.14158",
+      "2606.14570",
+      "2105.06386",
+      "2308.11854",
+      "2212.03369",
+      "2311.03721",
+      "2008.10679"
+     ]
+    },
+    {
+     "query": "genomic sequence models for variant effect prediction",
+     "cat_rank": 1,
+     "n_hits": 10,
+     "top1": "10.64898/2026.04.10.717844",
+     "top1_title": "Interpretable variant effect prediction from genomic foundation model embeddings",
+     "top1_categories": [
+      "12_biology-genomics",
+      "25_epidemiology-public-health"
+     ],
+     "top": [
+      "10.64898/2026.04.10.717844",
+      "2411.11158",
+      "10.64898/2025.12.09.693295",
+      "10.64898/2026.11.02.763699",
+      "10.52202/085713-4359",
+      "10.1038/s41586-025-10014-0",
+      "10.1101/2025.02.11.637758",
+      "10.1016/j.bpj.2026.05.013",
+      "10.64898/2026.03.24.714098",
+      "10.1101/2023.10.10.561776"
+     ]
+    }
+   ],
+   "seconds": 3.28,
+   "summary": {
+    "easy": {
+     "n": 10,
+     "exact_hit1": 10,
+     "exact_hit5": 10,
+     "exact_hit10": 10,
+     "mrr": 1.0,
+     "concept_hit1": 10,
+     "concept_hit5": 10
+    },
+    "hard": {
+     "n": 5,
+     "exact_hit1": 0,
+     "exact_hit5": 0,
+     "exact_hit10": 0,
+     "mrr": 0.0,
+     "concept_hit1": 4,
+     "concept_hit5": 5
+    },
+    "ALL": {
+     "n": 15,
+     "exact_hit1": 10,
+     "exact_hit5": 10,
+     "exact_hit10": 10,
+     "mrr": 0.667,
+     "concept_hit1": 14,
+     "concept_hit5": 15
+    },
+    "domain": {
+     "n": 16,
+     "cat_hit1": 11,
+     "cat_hit5": 16
+    }
+   }
+  },
+  "fused+ce": {
+   "probes": [
+    {
+     "query": "highly accurate protein structure prediction",
+     "expect": "10.1038/s41586-021-03819-2",
+     "difficulty": "easy",
+     "rank": 4,
+     "concept_rank": 3,
+     "in_corpus": true,
+     "top1": "10.1002/prot.70030",
+     "top1_title": "Accurate Biomolecular Structure Prediction in CASP16 With Optimized Inputs to State-Of-The",
+     "top": [
+      "10.1002/prot.70030",
+      "10.1093/bioinformatics/btac421",
+      "10.64898/2026.06.03.729879",
+      "10.1038/s41586-021-03819-2",
+      "10.1002/pro.4484",
+      "10.1101/2025.06.09.658393",
+      "10.1101/2024.02.02.578551",
+      "10.1007/s11030-026-11570-x",
+      "10.3390/ijms22115553",
+      "2212.12440"
+     ]
+    },
+    {
+     "query": "equivariant message passing force fields molecular",
+     "expect": "2206.07697",
+     "difficulty": "easy",
+     "rank": 2,
+     "concept_rank": 2,
+     "in_corpus": true,
+     "top1": "2310.02428",
+     "top1_title": "EGraFFBench: Evaluation of Equivariant Graph Neural Network Force Fields for Atomistic Sim",
+     "top": [
+      "2310.02428",
+      "2206.07697",
+      "2610.29111",
+      "2602.02671",
+      "2102.03150",
+      "2210.16518",
+      "2405.12868",
+      "2406.03145",
+      "2302.00485",
+      "2508.16086"
+     ]
+    },
+    {
+     "query": "fourier neural operator parametric partial differential equations",
+     "expect": "2010.08895",
+     "difficulty": "easy",
+     "rank": 1,
+     "concept_rank": 1,
+     "in_corpus": true,
+     "top1": "2010.08895",
+     "top1_title": "Fourier Neural Operator for Parametric Partial Differential Equations",
+     "top": [
+      "2010.08895",
+      "2407.08615",
+      "10.1109/ijcnn60899.2024.10650596",
+      "2306.16524",
+      "10.1016/j.compfluid.2024.106239",
+      "2201.11967",
+      "10.1016/j.cma.2022.115783",
+      "10.1016/j.camwa.2025.07.013",
+      "2306.05697",
+      "10.1016/j.jcp.2024.113266"
+     ]
+    },
+    {
+     "query": "sparse identification nonlinear dynamical systems governing equations",
+     "expect": "1509.03580",
+     "difficulty": "easy",
+     "rank": 7,
+     "concept_rank": 1,
+     "in_corpus": true,
+     "top1": "ttl:6ff30fb4270a8fd2",
+     "top1_title": "Discovering governing equations from data by sparse identification of nonlinear dynamics",
+     "top": [
+      "ttl:6ff30fb4270a8fd2",
+      "2411.01719",
+      "2604.04829",
+      "10.52843/cassyni.dqpn5j",
+      "1805.07411",
+      "2605.02602",
+      "1509.03580",
+      "2107.10879",
+      "2409.04463",
+      "2401.05449"
+     ]
+    },
+    {
+     "query": "automated open ended scientific discovery",
+     "expect": "2408.06292",
+     "difficulty": "easy",
+     "rank": 2,
+     "concept_rank": 1,
+     "in_corpus": true,
+     "top1": "2609.05079",
+     "top1_title": "TruthInsightBench: An Evidence-Grounded Benchmark for Automated Evaluation of Open-Ended S",
+     "top": [
+      "2609.05079",
+      "2408.06292",
+      "2507.00310",
+      "2604.05587",
+      "2511.17735",
+      "10.17226/27457",
+      "2309.02726",
+      "2510.21935",
+      "2603.20988",
+      "2605.06607"
+     ]
+    },
+    {
+     "query": "retrieval augmented generative agent scientific research",
+     "expect": "2312.07559",
+     "difficulty": "easy",
+     "rank": 2,
+     "concept_rank": 2,
+     "in_corpus": true,
+     "top1": "10.22020/jol-45.2.2",
+     "top1_title": "AGENTIC AI FOR AUTONOMOUS SCIENTIFIC RESEARCH: A MULTI-AGENT FRAMEWORK FOR HYPOTHESIS GENE",
+     "top": [
+      "10.22020/jol-45.2.2",
+      "2312.07559",
+      "10.22020/jol-45-2.4",
+      "2601.16478",
+      "2510.15682",
+      "2606.10381",
+      "2412.12358",
+      "2501.15067",
+      "2501.09136",
+      "2503.10677"
+     ]
+    },
+    {
+     "query": "scientific inspiration machines optimized novelty",
+     "expect": "2305.14259",
+     "difficulty": "easy",
+     "rank": 1,
+     "concept_rank": 1,
+     "in_corpus": true,
+     "top1": "2305.14259",
+     "top1_title": "SciMON: Scientific Inspiration Machines Optimized for Novelty",
+     "top": [
+      "2305.14259",
+      "2512.16969",
+      "2511.07448",
+      "2602.22215",
+      "2508.20254",
+      "2603.26496",
+      "2103.15551",
+      "2409.14634",
+      "2510.21935",
+      "2604.15145"
+     ]
+    },
+    {
+     "query": "graduate level google proof question answering benchmark",
+     "expect": "2311.12022",
+     "difficulty": "easy",
+     "rank": 1,
+     "concept_rank": 1,
+     "in_corpus": true,
+     "top1": "2311.12022",
+     "top1_title": "GPQA: A Graduate-Level Google-Proof Q&A Benchmark",
+     "top": [
+      "2311.12022",
+      "10.48550/arxiv.2406.07496",
+      "2606.10460",
+      "2606.01667",
+      "2604.01754",
+      "2603.26567",
+      "2411.09834",
+      "2607.12310",
+      "2604.28076",
+      "2605.28003"
+     ]
+    },
+    {
+     "query": "reflexion language agents verbal reinforcement learning",
+     "expect": "2303.11366",
+     "difficulty": "easy",
+     "rank": 1,
+     "concept_rank": 1,
+     "in_corpus": true,
+     "top1": "2303.11366",
+     "top1_title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+     "top": [
+      "2303.11366",
+      "2308.02151",
+      "2603.22169",
+      "2610.04488",
+      "2601.07152",
+      "2510.18032",
+      "2604.13733",
+      "2506.13474",
+      "2405.10292",
+      "2406.18505"
+     ]
+    },
+    {
+     "query": "data driven discovery with large language models benchmark",
+     "expect": "2407.01725",
+     "difficulty": "easy",
+     "rank": 1,
+     "concept_rank": 1,
+     "in_corpus": true,
+     "top1": "2407.01725",
+     "top1_title": "DiscoveryBench: Towards Data-Driven Discovery with Large Language Models",
+     "top": [
+      "2407.01725",
+      "2512.15567",
+      "2504.10415",
+      "2508.15361",
+      "10.17863/cam.131084",
+      "2508.11703",
+      "2504.10936",
+      "2603.20670",
+      "10.48550/arxiv.2402.13610",
+      "2603.20910"
+     ]
+    },
+    {
+     "query": "predict the 3D shape of a protein from its amino acid sequence",
+     "expect": "10.1038/s41586-021-03819-2",
+     "difficulty": "hard",
+     "rank": 0,
+     "concept_rank": 2,
+     "in_corpus": true,
+     "top1": "1911.05531",
+     "top1_title": "Accurate Protein Structure Prediction by Embeddings and Deep Learning Representations",
+     "top": [
+      "1911.05531",
+      "2203.06125",
+      "10.1002/prot.26837",
+      "10.1016/j.cels.2020.08.016",
+      "2506.06294",
+      "2010.08514",
+      "10.1093/nargab/lqae094",
+      "10.64898/2026.07.16.739020",
+      "2610.36226",
+      "2411.09054"
+     ]
+    },
+    {
+     "query": "let a computer invent and run its own experiments to make discoveries",
+     "expect": "2408.06292",
+     "difficulty": "hard",
+     "rank": 0,
+     "concept_rank": 1,
+     "in_corpus": true,
+     "top1": "2212.14374",
+     "top1_title": "Learning One Abstract Bit at a Time Through Self-Invented Experiments Encoded as Neural Ne",
+     "top": [
+      "2212.14374",
+      "2610.23826",
+      "ttl:0ba59863320e3b41",
+      "2308.01475",
+      "2405.13352",
+      "2608.14407",
+      "2507.01013",
+      "ttl:a1a475e955ee178e",
+      "2306.01495",
+      "2608.07542"
+     ]
+    },
+    {
+     "query": "teach an AI agent to learn from its own mistakes across attempts",
+     "expect": "2303.11366",
+     "difficulty": "hard",
+     "rank": 0,
+     "concept_rank": 5,
+     "in_corpus": true,
+     "top1": "2609.26457",
+     "top1_title": "Recursive self-improvement of AI research agents",
+     "top": [
+      "2609.26457",
+      "2310.02635",
+      "2604.24116",
+      "2407.18219",
+      "2611.09892",
+      "2603.26142",
+      "2610.03984",
+      "2501.09355",
+      "2507.17131",
+      "2603.23559"
+     ]
+    },
+    {
+     "query": "automatically find the math equation behind a dataset",
+     "expect": "1509.03580",
+     "difficulty": "hard",
+     "rank": 0,
+     "concept_rank": 1,
+     "in_corpus": true,
+     "top1": "10.5281/zenodo.22636446",
+     "top1_title": "Symbolic Regression with Evolutionary Strategies and Grammatical Inference",
+     "top": [
+      "10.5281/zenodo.22636446",
+      "2608.28660",
+      "2503.02324",
+      "2404.05778",
+      "2405.07761",
+      "2402.17231",
+      "2412.12161",
+      "ttl:81db6a0c478a4082",
+      "1904.02107",
+      "2203.15586"
+     ]
+    },
+    {
+     "query": "answer research questions without making up fake references",
+     "expect": "2312.07559",
+     "difficulty": "hard",
+     "rank": 0,
+     "concept_rank": 5,
+     "in_corpus": true,
+     "top1": "ttl:2d810204313e85e1",
+     "top1_title": "Regulating AI in Legal Academia: Ensuring Citation Integrity and Combating Fabricated Refe",
+     "top": [
+      "ttl:2d810204313e85e1",
+      "10.18653/2026.wasp-1.22",
+      "10.33263/briac164.101",
+      "10.5281/zenodo.23578613",
+      "2608.07370",
+      "2606.12071",
+      "2402.04068",
+      "2601.16478",
+      "2605.18490",
+      "2504.10861"
+     ]
+    }
+   ],
+   "domain": [
+    {
+     "query": "methods that improve protein-ligand binding affinity prediction",
+     "cat_rank": 2,
+     "n_hits": 10,
+     "top1": "10.1039/d1cp05558e",
+     "top1_title": "DLSSAffinity: protein-ligand binding affinity prediction via a deep learning model",
+     "top1_categories": [
+      "24_protein-design-structural-biology"
+     ],
+     "top": [
+      "10.1039/d1cp05558e",
+      "10.1145/3770855.3818966",
+      "2504.16261",
+      "10.1101/2025.10.07.680851",
+      "2310.03946",
+      "2504.18646",
+      "2109.01339",
+      "2005.07704",
+      "10.1038/s41598-024-72784-3",
+      "10.1093/bib/bbab072"
+     ]
+    },
+    {
+     "query": "machine-learning interatomic potentials for molecular dynamics",
+     "cat_rank": 1,
+     "n_hits": 10,
+     "top1": "10.1002/9783527802265.ch9",
+     "top1_title": "Machine Learning Interatomic Potentials for Global Optimization and Molecular Dynamics Sim",
+     "top1_categories": [
+      "04_simulation-testing-environments"
+     ],
+     "top": [
+      "10.1002/9783527802265.ch9",
+      "10.1021/acsaem.4c02627",
+      "2607.06969",
+      "10.1145/3712285.3759844",
+      "2505.22397",
+      "2510.05339",
+      "10.1016/j.commatsci.2025.114452",
+      "10.1088/1361-648x/ad9071",
+      "10.1002/chem.202401373",
+      "10.1088/1674-1056/aeb246"
+     ]
+    },
+    {
+     "query": "Bayesian optimization of chemical reaction yield",
+     "cat_rank": 1,
+     "n_hits": 10,
+     "top1": "2502.19976",
+     "top1_title": "Efficient Machine Learning Approach for Yield Prediction in Chemical Reactions",
+     "top1_categories": [
+      "13_chemistry-materials"
+     ],
+     "top": [
+      "2502.19976",
+      "2408.02551",
+      "2504.08874",
+      "2502.18966",
+      "2204.14062",
+      "10.52843/cassyni.f44xtg",
+      "10.1016/j.coche.2021.100728",
+      "2411.03320",
+      "2210.17213",
+      "2504.18340"
+     ]
+    },
+    {
+     "query": "retrieval augmented generation for scientific question answering",
+     "cat_rank": 1,
+     "n_hits": 10,
+     "top1": "2609.38473",
+     "top1_title": "Re-ranking and Late Interaction Drive Retrieval Quality: A Controlled Comparison of RAG St",
+     "top1_categories": [
+      "07_llm-reasoning-agents",
+      "10_data-knowledge-infra",
+      "29_scientific-computing-hpc-software"
+     ],
+     "top": [
+      "2609.38473",
+      "2505.19288",
+      "2510.15682",
+      "2601.16478",
+      "2608.03860",
+      "2412.12358",
+      "2604.22678",
+      "2411.13691",
+      "2602.13647",
+      "2505.04846"
+     ]
+    },
+    {
+     "query": "graph neural networks for molecular property prediction",
+     "cat_rank": 1,
+     "n_hits": 10,
+     "top1": "2209.05582",
+     "top1_title": "Graph Neural Networks for Molecules",
+     "top1_categories": [
+      "13_chemistry-materials",
+      "24_protein-design-structural-biology"
+     ],
+     "top": [
+      "2209.05582",
+      "2203.09456",
+      "2410.12156",
+      "2007.03196",
+      "2208.04852",
+      "2606.20906",
+      "2012.02089",
+      "2208.13994",
+      "2405.05205",
+      "2410.11323"
+     ]
+    },
+    {
+     "query": "quantum error correction with surface codes",
+     "cat_rank": 1,
+     "n_hits": 10,
+     "top1": "2110.05854",
+     "top1_title": "A scalable and fast artificial neural network syndrome decoder for surface codes",
+     "top1_categories": [
+      "19_quantum-computing-physics"
+     ],
+     "top": [
+      "2110.05854",
+      "1908.03579",
+      "2509.10164",
+      "2103.06309",
+      "2505.14775",
+      "2502.19971",
+      "2202.05741",
+      "2103.06994",
+      "2506.11552",
+      "2503.21374"
+     ]
+    },
+    {
+     "query": "post-quantum cryptography lattice-based schemes",
+     "cat_rank": 1,
+     "n_hits": 10,
+     "top1": "2502.07284",
+     "top1_title": "VLWE: Variety-based Learning with Errors for Vector Encryption through Algebraic Geometry",
+     "top1_categories": [
+      "19_quantum-computing-physics",
+      "21_cryptography-security-ml"
+     ],
+     "top": [
+      "2502.07284",
+      "2109.09461",
+      "2603.06969",
+      "2510.02162",
+      "10.1038/s41598-026-48527-x",
+      "2606.22843",
+      "2305.15772",
+      "2601.13399",
+      "2510.19303",
+      "2207.04785"
+     ]
+    },
+    {
+     "query": "diffusion models for de novo molecule generation",
+     "cat_rank": 1,
+     "n_hits": 10,
+     "top1": "10.1021/acs.jcim.6c02405",
+     "top1_title": "A Systematic Evaluation of Molecule Generation Models for De Novo Drug Design: From Benchm",
+     "top1_categories": [
+      "12_biology-genomics"
+     ],
+     "top": [
+      "10.1021/acs.jcim.6c02405",
+      "2309.17296",
+      "10.1038/s43588-023-00440-3",
+      "10.1021/acs.jcim.4c01107",
+      "10.1002/advs.202406305",
+      "2209.05710",
+      "10.26434/chemrxiv.15011727/v1",
+      "10.1021/acs.jcim.6c02911",
+      "10.1021/acs.jcim.6c00044",
+      "2406.08511"
+     ]
+    },
+    {
+     "query": "active learning to reduce experimental cost in materials discovery",
+     "cat_rank": 1,
+     "n_hits": 10,
+     "top1": "2603.12567",
+     "top1_title": "Foundation-Model Surrogates Enable Data-Efficient Active Learning for Materials Discovery",
+     "top1_categories": [
+      "06_foundation-models-for-science",
+      "13_chemistry-materials"
+     ],
+     "top": [
+      "2603.12567",
+      "10.1038/s41524-019-0153-8",
+      "2601.06971",
+      "2407.18731",
+      "10.1039/d0dt02028a",
+      "10.1038/s41467-021-22437-0",
+      "2204.05838",
+      "2503.21095",
+      "2212.04804",
+      "10.59717/j.xinn-inform.2025.100013"
+     ]
+    },
+    {
+     "query": "foundation models for protein structure prediction",
+     "cat_rank": 1,
+     "n_hits": 10,
+     "top1": "2508.04724",
+     "top1_title": "Understanding protein function with a multimodal retrieval-augmented foundation model",
+     "top1_categories": [
+      "06_foundation-models-for-science"
+     ],
+     "top": [
+      "2508.04724",
+      "10.1038/s41467-025-65090-7",
+      "2510.27040",
+      "10.1101/2025.07.21.665832",
+      "2401.14819",
+      "10.1038/s41598-025-17513-0",
+      "10.64898/2026.09.04.749352",
+      "10.3390/ijms22115553",
+      "10.1002/prot.70030",
+      "10.1016/j.sbi.2023.102529"
+     ]
+    },
+    {
+     "query": "uncertainty quantification in deep learning surrogates",
+     "cat_rank": 1,
+     "n_hits": 10,
+     "top1": "1802.00850",
+     "top1_title": "Deep UQ: Learning deep neural network surrogate models for high dimensional uncertainty qu",
+     "top1_categories": [
+      "04_simulation-testing-environments"
+     ],
+     "top": [
+      "1802.00850",
+      "1801.06879",
+      "2607.18294",
+      "2211.09954",
+      "10.1007/s10462-023-10562-9",
+      "2607.28248",
+      "2302.04019",
+      "2603.11052",
+      "10.1109/wsc68292.2025.11339010",
+      "2310.09335"
+     ]
+    },
+    {
+     "query": "automated hypothesis generation from scientific literature",
+     "cat_rank": 1,
+     "n_hits": 10,
+     "top1": "10.1145/2623330.2623667",
+     "top1_title": "Automated hypothesis generation based on mining scientific literature",
+     "top1_categories": [
+      "02_hypothesis-generation"
+     ],
+     "top": [
+      "10.1145/2623330.2623667",
+      "2601.16282",
+      "10.1145/3815423",
+      "10.1021/acsmaterialslett.6c00224",
+      "10.22541/au.175044376.61922933/v1",
+      "10.3386/w31017",
+      "10.17863/cam.40995",
+      "2603.00612",
+      "2608.25770",
+      "2603.23136"
+     ]
+    },
+    {
+     "query": "autonomous AI agents that run their own experiments",
+     "cat_rank": 3,
+     "n_hits": 10,
+     "top1": "2608.23691",
+     "top1_title": "Autonomous Mathematical Discovery in an Open-World Multi-Agent Environment",
+     "top1_categories": [
+      "08_domain-applications"
+     ],
+     "top": [
+      "2608.23691",
+      "2506.19724",
+      "10.1038/s41578-023-00588-4",
+      "2610.18449",
+      "2609.26457",
+      "10.22020/jol-45.2.2",
+      "2605.28655",
+      "10.48550/arxiv.2606.10402",
+      "2510.13081",
+      "2610.31326"
+     ]
+    },
+    {
+     "query": "large language model reasoning and planning for agents",
+     "cat_rank": 1,
+     "n_hits": 10,
+     "top1": "2601.12538",
+     "top1_title": "Agentic Reasoning for Large Language Models",
+     "top1_categories": [
+      "07_llm-reasoning-agents",
+      "11_overview-position",
+      "17_math-cs-theory",
+      "29_scientific-computing-hpc-software"
+     ],
+     "top": [
+      "2601.12538",
+      "10.18653/v1/2026.acl-long.1483",
+      "2405.16510",
+      "2608.24039",
+      "10.48550/arxiv.2610.13455",
+      "2510.14828",
+      "2502.13475",
+      "2610.32087",
+      "2408.00764",
+      "2503.23037"
+     ]
+    },
+    {
+     "query": "machine learning emulation of climate models",
+     "cat_rank": 2,
+     "n_hits": 10,
+     "top1": "2404.13227",
+     "top1_title": "Machine learning for climate physics and simulations",
+     "top1_categories": [
+      "08_domain-applications"
+     ],
+     "top": [
+      "2404.13227",
+      "2506.09891",
+      "2510.03305",
+      "2603.22320",
+      "2308.11854",
+      "2311.03721",
+      "2312.02858",
+      "2008.10679",
+      "2505.06269",
+      "2407.14158"
+     ]
+    },
+    {
+     "query": "genomic sequence models for variant effect prediction",
+     "cat_rank": 1,
+     "n_hits": 10,
+     "top1": "2411.11158",
+     "top1_title": "Leveraging genomic deep learning models for the prediction of non-coding variant effects",
+     "top1_categories": [
+      "02_hypothesis-generation",
+      "12_biology-genomics"
+     ],
+     "top": [
+      "2411.11158",
+      "10.1038/s41586-025-10014-0",
+      "10.64898/2025.12.09.693295",
+      "10.64898/2026.02.05.703637",
+      "10.64898/2026.05.22.727119",
+      "10.1073/pnas.2311219120",
+      "10.1101/2023.10.10.561776",
+      "10.1101/2025.02.11.637758",
+      "10.64898/2026.04.10.717844",
+      "10.21203/rs.3.rs-7579108/v1"
+     ]
+    }
+   ],
+   "seconds": 501.29,
+   "summary": {
+    "easy": {
+     "n": 10,
+     "exact_hit1": 5,
+     "exact_hit5": 9,
+     "exact_hit10": 10,
+     "mrr": 0.689,
+     "concept_hit1": 7,
+     "concept_hit5": 10
+    },
+    "hard": {
+     "n": 5,
+     "exact_hit1": 0,
+     "exact_hit5": 0,
+     "exact_hit10": 0,
+     "mrr": 0.0,
+     "concept_hit1": 2,
+     "concept_hit5": 5
+    },
+    "ALL": {
+     "n": 15,
+     "exact_hit1": 5,
+     "exact_hit5": 9,
+     "exact_hit10": 10,
+     "mrr": 0.46,
+     "concept_hit1": 9,
+     "concept_hit5": 15
+    },
+    "domain": {
+     "n": 16,
+     "cat_hit1": 13,
+     "cat_hit5": 16
+    }
+   }
+  }
+ }
+}

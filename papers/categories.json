@@ -1,0 +1,138 @@
+{
+  "01_autonomous-ai-scientists": {
+    "title": "End-to-End Research Agents",
+    "why": "Systems that run a research cycle end to end, from hypothesis through experiment to a reported finding."
+  },
+  "02_hypothesis-generation": {
+    "title": "Hypothesis Generation",
+    "why": "Methods that propose hypotheses or research ideas: language-model ideation, literature-based discovery, knowledge-graph link prediction."
+  },
+  "03_experiment-design-automation": {
+    "title": "Experiment Design & Automation (self-driving labs)",
+    "why": "Turning a hypothesis into an experiment: self-driving laboratories, active learning, Bayesian optimization, closed-loop control."
+  },
+  "04_simulation-testing-environments": {
+    "title": "Simulation & Testing Environments (in-silico)",
+    "why": "In-silico test environments: surrogate and differentiable simulation, neural operators, world models, machine-learned interatomic potentials."
+  },
+  "05_scientific-discovery-ml": {
+    "title": "Scientific Discovery with ML (laws, equations, causality)",
+    "why": "Extracting laws and relations from data: symbolic regression, governing-equation discovery, causal discovery."
+  },
+  "06_foundation-models-for-science": {
+    "title": "Foundation Models for Science",
+    "why": "Pretrained models for scientific data: domain foundation models and scientific, protein and molecule language models."
+  },
+  "07_llm-reasoning-agents": {
+    "title": "LLM Reasoning, Tools & Multi-Agent Frameworks",
+    "why": "Language-model reasoning, tool use, planning and multi-agent collaboration, as applied to research tasks."
+  },
+  "08_domain-applications": {
+    "title": "Domain Applications (bio, chem, materials, physics, math, climate)",
+    "why": "Machine-learning applications in biology, chemistry, materials, physics, mathematics and climate."
+  },
+  "09_evaluation-benchmarks": {
+    "title": "Evaluation & Benchmarks",
+    "why": "Benchmarks, reproducibility studies and evaluations of AI-driven scientific work."
+  },
+  "10_data-knowledge-infra": {
+    "title": "Data & Knowledge Infrastructure (RAG, extraction, KGs)",
+    "why": "Literature and data infrastructure: retrieval-augmented generation, information extraction, knowledge graphs, claim verification."
+  },
+  "11_overview-position": {
+    "title": "Overviews, Surveys & Position Papers (AI for Science)",
+    "why": "Surveys, reviews, perspectives and position papers on AI for science."
+  },
+  "12_biology-genomics": {
+    "title": "Biology, Genomics & Drug Discovery",
+    "why": "Omics, protein and RNA modeling, cell imaging, antibody design and drug discovery."
+  },
+  "13_chemistry-materials": {
+    "title": "Chemistry, Catalysis & Materials",
+    "why": "Catalysis, molecular and crystal design, reaction prediction, retrosynthesis and materials screening."
+  },
+  "14_physics-astronomy": {
+    "title": "Physics, Astronomy & Cosmology",
+    "why": "Particle physics, cosmology, gravitational waves, plasma and fusion control, turbulence and astronomical surveys."
+  },
+  "15_earth-climate": {
+    "title": "Earth System, Climate & Weather",
+    "why": "Weather forecasting, climate-model emulation and downscaling, and Earth-observation foundation models."
+  },
+  "16_health-neuroscience": {
+    "title": "Medicine, Health & Neuroscience",
+    "why": "Medical imaging, electronic health records, pathology, neuroscience and disease forecasting."
+  },
+  "17_math-cs-theory": {
+    "title": "Mathematics, Algorithms & Software",
+    "why": "Automated theorem proving, mathematical reasoning, algorithm discovery and program synthesis."
+  },
+  "18_ml-methods-for-science": {
+    "title": "Machine-Learning Methods Used Across Fields",
+    "why": "Methods used across scientific fields: diffusion models, equivariant networks, neural operators, simulation-based inference, causal inference, uncertainty quantification."
+  },
+  "19_quantum-computing-physics": {
+    "title": "Quantum Computing & Quantum Physics",
+    "why": "Machine learning for quantum computing and quantum physics: error-correction decoding, quantum control, variational circuits, state tomography, many-body and electronic-structure problems."
+  },
+  "20_energy-batteries-sustainability": {
+    "title": "Energy, Batteries, Catalysis & Sustainability",
+    "why": "Battery electrolytes and cathodes, electrocatalysts, carbon-capture frameworks, photovoltaics and grid storage."
+  },
+  "21_cryptography-security-ml": {
+    "title": "Cryptography, Security & ML (incl. post-quantum)",
+    "why": "Machine-learning attacks on lattice problems and ciphers, side channels, vulnerability and malware detection, and verification of cryptographic protocols. The platform's `AISCI_SIM=lwe` simulator (phase0/aiscience/discovery/lwe.py) works on this problem class."
+  },
+  "22_immunology-infectious-disease": {
+    "title": "Immunology, Infectious Disease & Vaccines",
+    "why": "Antibody, epitope and vaccine design, antimicrobial discovery, immune-repertoire models and viral-escape prediction."
+  },
+  "23_robotics-embodied-automation": {
+    "title": "Robotics, Embodied AI & Lab Automation",
+    "why": "Robot learning for laboratory automation, manipulation policies, language-model task planning and sim-to-real transfer."
+  },
+  "24_protein-design-structural-biology": {
+    "title": "Protein Design, Structure & Molecular Machines",
+    "why": "Protein structure prediction and design, inverse folding, enzyme design, cryo-EM analysis and conformational ensembles."
+  },
+  "25_epidemiology-public-health": {
+    "title": "Epidemiology, Clinical Trials & Public Health",
+    "why": "Epidemic forecasting, causal inference on observational health data, clinical-trial design, pharmacovigilance and evidence synthesis."
+  },
+  "26_agriculture-ecology-environment": {
+    "title": "Agriculture, Ecology & Environmental Science",
+    "why": "Crop yield, plant phenotyping, species distribution, environmental DNA, soil carbon, wildfire and water-quality monitoring."
+  },
+  "27_pharmacology-admet-drug-development": {
+    "title": "Pharmacology, ADMET & Translational Drug Development",
+    "why": "ADMET and pharmacokinetic prediction, toxicity, virtual screening, binding free energy, target identification and systems pharmacology."
+  },
+  "28_social-science-economics-behavior": {
+    "title": "Computational Social Science, Economics & Human Behavior",
+    "why": "Language models as simulated survey respondents and economic agents, agent-based social simulation, causal machine learning in economics, and behavior prediction."
+  },
+  "29_scientific-computing-hpc-software": {
+    "title": "Scientific Computing, HPC & Research Software",
+    "why": "Scientific code generation and translation, learned solvers and preconditioners, mesh generation, differentiable programming and performance autotuning."
+  },
+  "30_research-integrity-governance": {
+    "title": "Research Integrity, Governance & Safety of AI-Driven Science",
+    "why": "Documented failure modes of AI-generated science (fabricated citations, data leakage, post-hoc selection, unreliable automated review, dual-use risk) and governance of AI in research."
+  },
+  "31_engineering-design-eda": {
+    "title": "Engineering Design (Aerospace, Mechanical, Chip/EDA)",
+    "why": "Hardware-description code generation, chip placement, analog circuit sizing, design-space exploration, CAD generation and topology optimization."
+  },
+  "32_synthetic-biology-metabolic-engineering": {
+    "title": "Synthetic Biology & Metabolic Engineering",
+    "why": "Design-build-test-learn cycles in biofoundries: strain and pathway design, genetic circuits, promoters, metabolic models and enzyme kinetics."
+  },
+  "33_geoscience-subsurface-solid-earth": {
+    "title": "Geoscience, Subsurface & Solid Earth",
+    "why": "Earthquake detection, seismic imaging and inversion, mineral prospecting, subsurface flow and CO2 storage, geothermal and volcanic monitoring."
+  },
+  "34_scientific-instrumentation-facilities": {
+    "title": "Scientific Instrumentation & Experimental Facilities",
+    "why": "Machine learning for control of accelerators, beamlines, microscopes and telescopes, and for steering experiments at shared facilities."
+  }
+}

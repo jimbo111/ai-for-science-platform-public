@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 400" width="840" height="400" role="img" aria-labelledby="cv-t cv-d">
+<title id="cv-t">How each sentence of an answer is checked</title><desc id="cv-d">Four answer sentences are each compared with the passage they cite. One matches and is marked supported; one states a different percentage, one is negated by its passage, and one cites the wrong passage, and those three are marked unverified.</desc>
+<style>
+svg{--ink:#e6edf3;--ink2:#9da7b3;--rule:#768390;--faint:#3d444d;--a:#5aa7d6;--b:#d98045;--a-tint:#17344a;--b-tint:#4a2a17;--T:12s}
+text{font:12px ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;fill:var(--ink)}
+.t{font:600 14px -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}
+.c,.c2{font:12px -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;fill:var(--ink2)}.c2{fill:var(--ink)}
+.n{font:12px -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;fill:var(--ink2)}
+.m{font-family:ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace}
+.h{fill:var(--ink)}.d2,.src{fill:var(--ink2)}.src{font-size:11px}
+.bx,.tr{fill:none;stroke:var(--rule);stroke-width:1}.tr{stroke-width:.75}
+.th{fill:none;stroke:var(--b);stroke-width:2;stroke-dasharray:4 3}
+.cn{fill:none;stroke:var(--rule);stroke-width:.75}
+.ce{fill:none;stroke:var(--ink2);stroke-width:2}
+.dt{fill:none;stroke:var(--rule);stroke-width:.75;stroke-dasharray:1 3}
+.u{fill:none;stroke:var(--ink2);stroke-width:1}
+.ud{fill:none;stroke:var(--b);stroke-width:1;stroke-dasharray:4 3}
+.hl{fill:var(--b-tint);stroke:var(--b);stroke-width:1}
+.gf{fill:var(--a);transform-box:fill-box;transform-origin:0 50%}
+.ok{fill:var(--a)}.no{fill:none;stroke:var(--b);stroke-width:1.5}
+path{stroke-linecap:butt;stroke-linejoin:miter}
+.an{animation-duration:var(--T);animation-delay:0s;animation-iteration-count:infinite;animation-fill-mode:both;animation-timing-function:cubic-bezier(.4,0,.2,1)}
+.f{animation-timing-function:linear}
+#k2{animation-name:k2}#k3{animation-name:k3}#g1{animation-name:g1}#g2{animation-name:g2}#g3{animation-name:g3}#u1{animation-name:u1}#v1{animation-name:v1}#v1n{animation-name:v1n}#u2{animation-name:u2}#u3{animation-name:u3}#c0{animation-name:c0}#c1{animation-name:c1}#c2{animation-name:c2}#c3{animation-name:c3}#w0{animation-name:w0}#w1{animation-name:w1}#w2{animation-name:w2}#w3{animation-name:w3}#h4{animation-name:h4}#sm{animation-name:sm}
+@keyframes k2{0%,23.33%{opacity:0;animation-timing-function:linear}25.83%,95.83%{opacity:1;animation-timing-function:linear}100%{opacity:0}}
+@keyframes k3{0%,41.67%{opacity:0;animation-timing-function:linear}44.17%,95.83%{opacity:1;animation-timing-function:linear}100%{opacity:0}}
+@keyframes g1{0%,7.5%{transform:scaleX(0);opacity:1}12.5%,95.83%{transform:scaleX(1);opacity:1;animation-timing-function:linear}100%{transform:scaleX(1);opacity:0}}
+@keyframes g2{0%,25.83%{transform:scaleX(0);opacity:1}28.33%{transform:scaleX(1);opacity:1}30.83%,100%{transform:scaleX(0);opacity:1}}
+@keyframes g3{0%,44.17%{transform:scaleX(0);opacity:1}46.67%{transform:scaleX(1);opacity:1}49.17%,100%{transform:scaleX(0);opacity:1}}
+@keyframes u1{0%,3.33%{opacity:0;animation-timing-function:linear}5.83%,95.83%{opacity:1;animation-timing-function:linear}100%{opacity:0}}
+@keyframes v1{0%,3.33%{opacity:0;animation-timing-function:linear}5.83%,95.83%{opacity:1;animation-timing-function:linear}100%{opacity:0}}
+@keyframes v1n{0%,3.33%{opacity:0;animation-timing-function:linear}5.83%,15.83%{opacity:1;animation-timing-function:linear}18.33%,100%{opacity:0}}
+@keyframes u2{0%,21.67%{opacity:0;animation-timing-function:linear}24.17%,95.83%{opacity:1;animation-timing-function:linear}100%{opacity:0}}
+@keyframes u3{0%,40%{opacity:0;animation-timing-function:linear}42.5%,95.83%{opacity:1;animation-timing-function:linear}100%{opacity:0}}
+@keyframes c0{0%,0%{stroke-dashoffset:147;opacity:1}3.33%,15.83%{stroke-dashoffset:0;opacity:1;animation-timing-function:linear}18.33%,100%{stroke-dashoffset:0;opacity:0}}
+@keyframes c1{0%,18.33%{stroke-dashoffset:154;opacity:1}21.67%,34.17%{stroke-dashoffset:0;opacity:1;animation-timing-function:linear}36.67%,100%{stroke-dashoffset:0;opacity:0}}
+@keyframes c2{0%,36.67%{stroke-dashoffset:135;opacity:1}40%,52.5%{stroke-dashoffset:0;opacity:1;animation-timing-function:linear}55%,100%{stroke-dashoffset:0;opacity:0}}
+@keyframes c3{0%,55%{stroke-dashoffset:96;opacity:1}58.33%,70.83%{stroke-dashoffset:0;opacity:1;animation-timing-function:linear}73.33%,100%{stroke-dashoffset:0;opacity:0}}
+@keyframes w0{0%,12.5%{opacity:0;animation-timing-function:linear}15%,95.83%{opacity:1;animation-timing-function:linear}100%{opacity:0}}
+@keyframes w1{0%,30.83%{opacity:0;animation-timing-function:linear}33.33%,95.83%{opacity:1;animation-timing-function:linear}100%{opacity:0}}
+@keyframes w2{0%,49.17%{opacity:0;animation-timing-function:linear}51.67%,95.83%{opacity:1;animation-timing-function:linear}100%{opacity:0}}
+@keyframes w3{0%,67.5%{opacity:0;animation-timing-function:linear}70%,95.83%{opacity:1;animation-timing-function:linear}100%{opacity:0}}
+@keyframes h4{0%,70%{opacity:0;animation-timing-function:linear}72.5%,95.83%{opacity:1;animation-timing-function:linear}100%{opacity:0}}
+@keyframes sm{0%,72.5%{opacity:0;animation-timing-function:linear}75%,95.83%{opacity:1;animation-timing-function:linear}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.an{animation:none!important}}
+</style>
+<text class="t" x="24" y="30">How each sentence of an answer is checked</text>
+<text class="c" x="24" y="48">Scored by StubVerifier (default, no model): share of content words found in the cited passage, set to 0 by two guards</text>
+<text class="h" x="24" y="68">answer sentences</text>
+<text class="h" x="480" y="68">cited passages</text>
+<text class="d2" x="72" y="127">threshold 0.30</text>
+<g id="k2" class="an f" ><rect class="hl" x="274.5" y="144.5" width="17.4" height="16.5" rx="2"/><rect class="hl" x="598.5" y="134.5" width="24.6" height="16.5" rx="2"/><text class="n" x="648" y="146">figures differ</text></g>
+<g id="k3" class="an f"><rect class="hl" x="627.3" y="250.5" width="24.6" height="16.5" rx="2"/><path class="ud" d="M492 286.5h36M535.2 286.5h14.4M556.8 286.5h21.6M585.6 286.5h28.8"/><text class="n" x="648" y="282">passage negates it</text></g>
+<rect class="bx" x="480" y="84" width="312" height="74" rx="2"/>
+<text class="d2" x="492" y="104">P1</text>
+<text y="126"><tspan x="492">Active</tspan><tspan x="542.4">learning</tspan><tspan x="607.2">cut</tspan><tspan x="636">the</tspan><tspan x="664.8">number</tspan><tspan x="715.2">of</tspan></text>
+<text y="146"><tspan x="492">experiments</tspan><tspan x="578.4">by</tspan><tspan x="600">60%.</tspan></text>
+<rect class="bx" x="480" y="220" width="312" height="74" rx="2"/>
+<text class="d2" x="492" y="240">P2</text>
+<text y="262"><tspan x="492">The</tspan><tspan x="520.8">surrogate</tspan><tspan x="592.8">does</tspan><tspan x="628.8">not</tspan><tspan x="657.6">improve</tspan></text>
+<text y="282"><tspan x="492">yield</tspan><tspan x="535.2">at</tspan><tspan x="556.8">low</tspan><tspan x="585.6">data.</tspan></text>
+<text y="92"><tspan x="24">Active</tspan><tspan x="74.4">learning</tspan><tspan x="139.2">cut</tspan><tspan x="168">experiments</tspan><tspan x="254.4">by</tspan><tspan x="276">60%</tspan><tspan x="304.8">[P1].</tspan></text>
+<rect class="tr" x="24" y="103" width="160" height="6"/>
+<path class="th" d="M72 99v14"/>
+<path class="cn" d="M346.8 88L479.5 112M475.2 107.8L479.5 112L474 114.5"/>
+<text y="156"><tspan x="24">Active</tspan><tspan x="74.4">learning</tspan><tspan x="139.2">cut</tspan><tspan x="168">experiments</tspan><tspan x="254.4">by</tspan><tspan x="276">6%</tspan><tspan x="297.6">[P1].</tspan></text>
+<rect class="tr" x="24" y="167" width="160" height="6"/>
+<path class="th" d="M72 163v14"/>
+<path class="cn" d="M339.6 152L479.5 132M474.1 129.3L479.5 132L475.1 136.1"/>
+<text y="220"><tspan x="24">The</tspan><tspan x="52.8">surrogate</tspan><tspan x="124.8">improves</tspan><tspan x="189.6">yield</tspan><tspan x="232.8">at</tspan><tspan x="254.4">low</tspan><tspan x="283.2">data</tspan><tspan x="319.2">[P2].</tspan></text>
+<rect class="tr" x="24" y="231" width="160" height="6"/>
+<path class="th" d="M72 227v14"/>
+<path class="cn" d="M361.2 216L479.5 248M475.6 243.4L479.5 248L473.8 250"/>
+<text y="284"><tspan x="24">Active</tspan><tspan x="74.4">learning</tspan><tspan x="139.2">cut</tspan><tspan x="168">the</tspan><tspan x="196.8">number</tspan><tspan x="247.2">of</tspan><tspan x="268.8">experiments</tspan><tspan x="355.2">[P2].</tspan></text>
+<rect class="tr" x="24" y="295" width="160" height="6"/>
+<path class="th" d="M72 291v14"/>
+<path class="cn" d="M397.2 280L479.5 268M474.1 265.4L479.5 268L475.1 272.1"/>
+<rect id="g1" class="an gf" x="24" y="103" width="160" height="6"/>
+<rect id="g2" class="an gf" x="24" y="167" width="133.3" height="6" opacity="0"/>
+<rect id="g3" class="an gf" x="24" y="231" width="133.3" height="6" opacity="0"/>
+<g id="u1" class="an f"><path class="u" d="M24 96.5h43.2M74.4 96.5h57.6M139.2 96.5h21.6M168 96.5h79.2M254.4 96.5h14.4M276 96.5h14.4"/></g>
+<g id="v1" class="an f"><path class="u" d="M492 130.5h43.2M542.4 130.5h57.6M607.2 130.5h21.6"/><path class="u" d="M492 150.5h79.2M578.4 150.5h14.4"/></g>
+<g id="v1n" class="an f" opacity="0"><path class="u" d="M600 150.5h14.4"/></g>
+<g id="u2" class="an f"><path class="u" d="M24 160.5h43.2M74.4 160.5h57.6M139.2 160.5h21.6M168 160.5h79.2M254.4 160.5h14.4"/></g>
+<g id="u3" class="an f"><path class="u" d="M52.8 224.5h64.8M189.6 224.5h36M232.8 224.5h14.4M254.4 224.5h21.6M283.2 224.5h28.8"/><path class="u" d="M520.8 266.5h64.8"/></g>
+<path id="c0" class="an ce" d="M346.8 88L479.5 112M475.2 107.8L479.5 112L474 114.5" stroke-dasharray="147 147" opacity="0"/>
+<path id="c1" class="an ce" d="M339.6 152L479.5 132M474.1 129.3L479.5 132L475.1 136.1" stroke-dasharray="154 154" opacity="0"/>
+<path id="c2" class="an ce" d="M361.2 216L479.5 248M475.6 243.4L479.5 248L473.8 250" stroke-dasharray="135 135" opacity="0"/>
+<path id="c3" class="an ce" d="M397.2 280L479.5 268M474.1 265.4L479.5 268L475.1 272.1" stroke-dasharray="96 96" opacity="0"/>
+<g id="w0" class="an f"><text x="192" y="110">1.00</text><circle class="ok" cx="244" cy="106" r="3.5"/><text x="254" y="110">supported</text></g>
+<g id="w1" class="an f"><text x="192" y="174">0.00</text><circle class="no" cx="244" cy="170" r="3.5"/><text x="254" y="174">unverified</text></g>
+<g id="w2" class="an f"><text x="192" y="238">0.00</text><circle class="no" cx="244" cy="234" r="3.5"/><text x="254" y="238">unverified</text></g>
+<g id="w3" class="an f"><text x="192" y="302">0.00</text><circle class="no" cx="244" cy="298" r="3.5"/><text x="254" y="302">unverified</text></g>
+<g id="h4" class="an f"><text class="n" x="24" y="326">P1 supports this; only the llm and nli checkers re-cite</text><path class="dt" d="M408 322H808V121H792.5"/><path class="cn" d="M798 117.5L792.5 121L798 124.5"/></g>
+<text id="sm" class="an f c2" x="24" y="352">1 of 4 sentences supported by its cited passage · 3 listed in <tspan class="m">answer.unverified</tspan></text>
+<text class="src" x="24" y="386">citations.py · verify_answer</text>
+<text class="src" x="232" y="386">verifier.py · StubVerifier.entails</text>
+<text class="src" x="816" y="386" text-anchor="end">constructed sentences, real checker output</text>
+</svg>

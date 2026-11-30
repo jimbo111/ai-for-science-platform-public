@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 440" width="840" height="440" role="img" aria-labelledby="t d">
+<title id="t">What one run leaves for the next</title><desc id="d">Six tested chemistry claims from one run are written into a graph of candidates. Five promoted claims give their two candidates a score, the mean of their held-out scores; the refuted claim is stored without a score. The two scored candidates head the candidate list of the next run.</desc>
+<style>
+svg{--ink:#e6edf3;--ink2:#9da7b3;--rule:#768390;--faint:#3d444d;--a:#5aa7d6;--b:#d98045;--a-tint:#17344a;--b-tint:#4a2a17;--T:12s}
+text{font:12px ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;fill:var(--ink)}
+.t{font:600 14px -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}
+.c{font:12px -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;fill:var(--ink2)}
+.s{font-size:11.5px}.s2{fill:var(--ink2)}
+.src{font-size:11px;fill:var(--ink2)}.pv{font:11px -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;fill:var(--ink2)}
+.bx,.nd{fill:none;stroke:var(--rule);stroke-width:1}
+.nd2{fill:none;stroke:var(--rule);stroke-width:1.5}
+.sp,.bu{fill:none;stroke:var(--rule);stroke-width:.75}
+.tk{fill:none;stroke:var(--faint);stroke-width:.75}
+.ln{fill:none;stroke:var(--ink2);stroke-width:1.5}
+.ok,.bar{fill:var(--a)}
+.bar{transform-box:fill-box;transform-origin:0 50%}
+.x{fill:none;stroke:var(--b);stroke-width:1.5}
+path{stroke-linecap:butt;stroke-linejoin:miter}
+.an{animation-duration:var(--T);animation-delay:0s;animation-iteration-count:infinite;animation-fill-mode:both;animation-timing-function:cubic-bezier(.4,0,.2,1)}
+#m0{animation-name:m0}#m1{animation-name:m1}#m2{animation-name:m2}#m3{animation-name:m3}#m4{animation-name:m4}#mx{animation-name:mx}#s1{animation-name:s1}#s2{animation-name:s2}#rb{animation-name:rb}#bi{animation-name:bi}#bo{animation-name:bo}#bl{animation-name:bl}#nf{animation-name:nf}#sc{animation-name:sc}#c0{animation-name:c0}#c1{animation-name:c1}#cs{animation-name:cs}#br{animation-name:br}#rp{animation-name:rp}#nl{animation-name:nl}#nm{animation-name:nm}
+@keyframes m0{0%,1.67%{transform:translate(-359.8px,-60.3px);opacity:1}8.33%,95.83%{transform:translate(0,0);opacity:1;animation-timing-function:linear}100%{transform:translate(0,0);opacity:0}}
+@keyframes m1{0%,2.67%{transform:translate(-340px,-50px);opacity:1}9.33%,95.83%{transform:translate(0,0);opacity:1;animation-timing-function:linear}100%{transform:translate(0,0);opacity:0}}
+@keyframes m2{0%,3.67%{transform:translate(-323.8px,-39.7px);opacity:1}10.33%,95.83%{transform:translate(0,0);opacity:1;animation-timing-function:linear}100%{transform:translate(0,0);opacity:0}}
+@keyframes m3{0%,4.67%{transform:translate(-304.5px,-111.2px);opacity:1}11.33%,95.83%{transform:translate(0,0);opacity:1;animation-timing-function:linear}100%{transform:translate(0,0);opacity:0}}
+@keyframes m4{0%,5.67%{transform:translate(-286.5px,-100.8px);opacity:1}12.33%,95.83%{transform:translate(0,0);opacity:1;animation-timing-function:linear}100%{transform:translate(0,0);opacity:0}}
+@keyframes mx{0%,8.33%{transform:translate(-358px,-144px);opacity:1}15%,95.83%{transform:translate(0,0);opacity:1;animation-timing-function:linear}100%{transform:translate(0,0);opacity:0}}
+@keyframes s1{0%,13.33%{opacity:0;animation-timing-function:linear}16.25%,95.83%{opacity:1;animation-timing-function:linear}100%{opacity:0}}
+@keyframes s2{0%,16.67%{opacity:0;animation-timing-function:linear}19.58%,95.83%{opacity:1;animation-timing-function:linear}100%{opacity:0}}
+@keyframes rb{0%,22.5%{opacity:0;animation-timing-function:linear}25.42%,95.83%{opacity:1;animation-timing-function:linear}100%{opacity:0}}
+@keyframes bi{0%,25%{stroke-dashoffset:294;opacity:1}31.67%,95.83%{stroke-dashoffset:0;opacity:1;animation-timing-function:linear}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes bo{0%,25%{stroke-dashoffset:296;opacity:1}31.67%,95.83%{stroke-dashoffset:0;opacity:1;animation-timing-function:linear}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes bl{0%,30%{opacity:0;animation-timing-function:linear}32.92%,95.83%{opacity:1;animation-timing-function:linear}100%{opacity:0}}
+@keyframes nf{0%,31.67%{opacity:0;animation-timing-function:linear}34.58%,95.83%{opacity:1;animation-timing-function:linear}100%{opacity:0}}
+@keyframes sc{0%,33.75%{opacity:0;animation-timing-function:linear}36.67%,95.83%{opacity:1;animation-timing-function:linear}100%{opacity:0}}
+@keyframes c0{0%,36.67%{transform:translate(-64px,38px);opacity:0}38.33%{opacity:1}41.67%,95.83%{transform:translate(0,0);opacity:1;animation-timing-function:linear}100%{transform:translate(0,0);opacity:0}}
+@keyframes c1{0%,40%{transform:translate(-64px,72px);opacity:0}41.67%{opacity:1}45%,95.83%{transform:translate(0,0);opacity:1;animation-timing-function:linear}100%{transform:translate(0,0);opacity:0}}
+@keyframes cs{0%,57.5%{opacity:0;animation-timing-function:linear}60.42%,95.83%{opacity:1;animation-timing-function:linear}100%{opacity:0}}
+@keyframes br{0%,57.92%{transform:scaleX(0);opacity:1}63.33%,95.83%{transform:scaleX(1);opacity:1;animation-timing-function:linear}100%{transform:scaleX(1);opacity:0}}
+@keyframes rp{0%,62.5%{stroke-dashoffset:915;opacity:1}70%,95.83%{stroke-dashoffset:0;opacity:1;animation-timing-function:linear}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes nl{0%,69.58%{opacity:0;animation-timing-function:linear}72.5%,95.83%{opacity:1;animation-timing-function:linear}100%{opacity:0}}
+@keyframes nm{0%,71.67%{opacity:0;animation-timing-function:linear}74.58%,95.83%{opacity:1;animation-timing-function:linear}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.an{animation:none!important}}
+</style>
+<text class="t" x="24" y="30">What one run leaves for the next</text>
+<text class="c" x="24" y="48">Only promoted claims add a score; a refuted claim is stored, with a refuted node, but adds none</text>
+<text x="24" y="72">run N · chemistry claims</text>
+<text x="284" y="72">InMemoryKG</text>
+<text x="620" y="72">warm_start("chemistry",</text>
+<text x="699.2" y="88">"quality")</text>
+<circle class="ok" cx="32" cy="100" r="3.5"/>
+<circle class="ok" cx="50" cy="100" r="3.5"/>
+<circle class="ok" cx="68" cy="100" r="3.5"/>
+<circle class="ok" cx="86" cy="100" r="3.5"/>
+<circle class="ok" cx="104" cy="100" r="3.5"/>
+<path class="x" d="M28.5 114.5l7 7M35.5 114.5l-7 7"/>
+<text x="24" y="148">5 promoted · 1 refuted</text>
+<text class="s2" x="24" y="166">after held-out replication</text>
+<g id="rb" class="an"><rect class="bx" x="284" y="84" width="271.3" height="18" rx="2"/><text class="s" x="292" y="97">refuted · failed held-out replication</text></g>
+<path id="bi" class="an bu" d="M368 102V312H292V320" stroke-dasharray="294 294"/>
+<path id="bo" class="an bu" d="M374 102V312H452V320" stroke-dasharray="296 296"/>
+<circle class="nd" cx="292" cy="324" r="4"/><text x="302" y="328">domain:chemistry</text>
+<circle class="nd" cx="452" cy="324" r="4"/><text x="462" y="328">obj:quality</text>
+<g id="bl" class="an"><text class="s2" x="302" y="346">in_domain × 7</text><text class="s2" x="462" y="346">optimizes × 7</text></g>
+<text class="s2" x="284" y="366">kg.json: 16 nodes · 23 edges, all domains</text>
+<path id="s1" class="an sp" d="M412.5 152.7L395.1 159.1M412 150L393.5 150M412.5 147.3L395.1 140.9M412.1 207.4L393.9 210.6M412.1 204.6L393.9 201.4"/>
+<path id="s2" class="an sp" d="M412 262L395 262"/>
+<circle class="nd2" cx="420" cy="150" r="6"/>
+<circle class="nd2" cx="420" cy="206" r="6"/>
+<circle class="nd2" cx="420" cy="262" r="6"/>
+<g id="nf" class="an"><circle class="ok" cx="420" cy="150" r="6.8"/><circle class="ok" cx="420" cy="206" r="6.8"/></g>
+<text x="432" y="154">caffeine</text>
+<text x="432" y="210">naproxen</text>
+<text x="432" y="266">toluene</text>
+<g id="sc" class="an"><text x="508" y="154">0.827</text><text x="508" y="210">0.824</text><text class="s2" x="508" y="266">no score</text></g>
+<circle id="m0" class="an ok" cx="391.8" cy="160.3" r="2.5"/>
+<circle id="m1" class="an ok" cx="390" cy="150" r="2.5"/>
+<circle id="m2" class="an ok" cx="391.8" cy="139.7" r="2.5"/>
+<circle id="m3" class="an ok" cx="390.5" cy="211.2" r="2.5"/>
+<circle id="m4" class="an ok" cx="390.5" cy="200.8" r="2.5"/>
+<path id="mx" class="an x" d="M386.5 258.5l7 7M393.5 258.5l-7 7"/>
+<path class="tk" d="M744 112h60M744 134h60"/>
+<text id="c0" class="an" x="620" y="116">caffeine</text>
+<text id="c1" class="an" x="620" y="138">naproxen</text>
+<g id="cs" class="an"><text x="696" y="116">0.827</text><text x="696" y="138">0.824</text></g>
+<path id="br" class="an bar" d="M744 109h49.6v6h-49.6zM744 131h49.4v6h-49.4z"/>
+<text class="c" x="620" y="190">score: mean held-out score</text>
+<text class="c" x="620" y="206">over its promoted claims</text>
+<path id="rp" class="an ln" d="M624 216V384H30V240H39" stroke-dasharray="915 915"/>
+<text x="24" y="222">run N+1 · candidates</text>
+<g id="nl" class="an"><path class="ln" d="M34 235l5 5l-5 5"/><text x="48" y="244">caffeine</text><text x="48" y="264">naproxen</text></g>
+<text id="nm" class="an s2" x="48" y="284">… 14 more from the domain pool</text>
+<text class="src" x="24" y="408">knowledge_graph.py · add_claim, _recompute, warm_start   program.py · _write_back</text>
+<text class="pv" x="24" y="426">aiscience research, default domains; chemistry is scored by the stub placeholder oracle, not by chemistry</text>
+</svg>

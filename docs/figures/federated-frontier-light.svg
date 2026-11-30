@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 450" width="840" height="450" role="img" aria-labelledby="ff-t ff-d">
+<title id="ff-t">What leaves a site, and what the consortium does with it</title>
+<desc id="ff-d">Three sites each test their own candidates. Each sends one record across a trust boundary containing a hashed claim id, a p-value, a score and an accepted flag, while the candidate itself stays behind. The consortium ranks the three p-values against a false-discovery threshold; two pass and are listed for human review.</desc>
+<style>svg{--ink:#1f2328;--ink2:#57606a;--rule:#6e7781;--faint:#d0d7de;--a:#1f6f9c;--b:#b5541f;--a-tint:#ddebf3;--b-tint:#f6e3d6;--T:13s}text{font:11.5px ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;fill:var(--ink);white-space:pre}.ti{font:600 14px -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}.s{font:12px -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif;fill:var(--ink2)}.h{font-size:12px}.i2{fill:var(--ink2)}.src{font-size:11px;fill:var(--ink2)}.box{fill:none;stroke:var(--rule);stroke-width:1}.hair,.kl{fill:none;stroke:var(--rule);stroke-width:.75}.bd{fill:none;stroke:var(--b);stroke-width:2;stroke-dasharray:4 3}.chip{fill:none;stroke:var(--b);stroke-width:1}.ring{fill:none;stroke:var(--ink2);stroke-width:1.5}.fillm{fill:var(--ink2)}.dot{fill:var(--a)}.caret{fill:none;stroke:var(--a);stroke-width:1.5}.an{animation-duration:var(--T);animation-delay:0s;animation-iteration-count:infinite;animation-fill-mode:both;animation-timing-function:linear}@keyframes d0{0%{opacity:0}1.538%{opacity:0}3.846%{opacity:1}96.154%{opacity:1}100%{opacity:0}}.d0{animation-name:d0}@keyframes d1{0%{opacity:0}2.692%{opacity:0}5%{opacity:1}96.154%{opacity:1}100%{opacity:0}}.d1{animation-name:d1}@keyframes d2{0%{opacity:0}3.846%{opacity:0}6.154%{opacity:1}96.154%{opacity:1}100%{opacity:0}}.d2{animation-name:d2}@keyframes d3{0%{opacity:0}5%{opacity:0}7.308%{opacity:1}96.154%{opacity:1}100%{opacity:0}}.d3{animation-name:d3}@keyframes d4{0%{opacity:0}6.154%{opacity:0}8.462%{opacity:1}96.154%{opacity:1}100%{opacity:0}}.d4{animation-name:d4}@keyframes d5{0%{opacity:0}7.308%{opacity:0}9.615%{opacity:1}96.154%{opacity:1}100%{opacity:0}}.d5{animation-name:d5}@keyframes win{0%{opacity:0}11.538%{opacity:0}13.846%{opacity:1}96.154%{opacity:1}100%{opacity:0}}.win{animation-name:win}@keyframes b0{0%{opacity:0;transform:translate(0px,0px)}16.923%{opacity:0;transform:translate(0px,0px)}19.231%{opacity:1;transform:translate(0px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}25.385%{opacity:1;transform:translate(65px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}26.154%{opacity:1;transform:translate(65px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}32.308%{opacity:1;transform:translate(282px,0px)}40%{opacity:1;transform:translate(282px,0px)}42.308%{opacity:0;transform:translate(282px,0px)}100%{opacity:0;transform:translate(282px,0px)}}.b0{animation-name:b0}@keyframes w0{0%{opacity:0}26.154%{opacity:0}28.462%{opacity:1}100%{opacity:1}}.w0{animation-name:w0}@keyframes c0{0%{opacity:0;transform:translate(-3px,24.5px)}16.923%{opacity:0;transform:translate(-3px,24.5px)}19.231%{opacity:1;transform:translate(-3px,24.5px);animation-timing-function:cubic-bezier(.4,0,.2,1)}25.385%{opacity:1;transform:translate(62px,24.5px);animation-timing-function:cubic-bezier(.4,0,.2,1)}26.154%{opacity:1;transform:translate(62px,24.5px);animation-timing-function:cubic-bezier(.4,0,.2,1)}32.308%{opacity:1;transform:translate(0px,0px)}96.154%{opacity:1;transform:translate(0px,0px)}100%{opacity:0;transform:translate(0px,0px)}}.c0{animation-name:c0}@keyframes b1{0%{opacity:0;transform:translate(0px,0px)}19.231%{opacity:0;transform:translate(0px,0px)}21.538%{opacity:1;transform:translate(0px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}27.692%{opacity:1;transform:translate(65px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}28.462%{opacity:1;transform:translate(65px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}34.615%{opacity:1;transform:translate(282px,0px)}40%{opacity:1;transform:translate(282px,0px)}42.308%{opacity:0;transform:translate(282px,0px)}100%{opacity:0;transform:translate(282px,0px)}}.b1{animation-name:b1}@keyframes w1{0%{opacity:0}28.462%{opacity:0}30.769%{opacity:1}100%{opacity:1}}.w1{animation-name:w1}@keyframes c1{0%{opacity:0;transform:translate(-3px,24.5px)}19.231%{opacity:0;transform:translate(-3px,24.5px)}21.538%{opacity:1;transform:translate(-3px,24.5px);animation-timing-function:cubic-bezier(.4,0,.2,1)}27.692%{opacity:1;transform:translate(62px,24.5px);animation-timing-function:cubic-bezier(.4,0,.2,1)}28.462%{opacity:1;transform:translate(62px,24.5px);animation-timing-function:cubic-bezier(.4,0,.2,1)}34.615%{opacity:1;transform:translate(0px,0px)}96.154%{opacity:1;transform:translate(0px,0px)}100%{opacity:0;transform:translate(0px,0px)}}.c1{animation-name:c1}@keyframes b2{0%{opacity:0;transform:translate(0px,0px)}21.538%{opacity:0;transform:translate(0px,0px)}23.846%{opacity:1;transform:translate(0px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}30%{opacity:1;transform:translate(65px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}30.769%{opacity:1;transform:translate(65px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}36.923%{opacity:1;transform:translate(498px,0px)}40%{opacity:1;transform:translate(498px,0px)}42.308%{opacity:0;transform:translate(498px,0px)}100%{opacity:0;transform:translate(498px,0px)}}.b2{animation-name:b2}@keyframes w2{0%{opacity:0}30.769%{opacity:0}33.077%{opacity:1}100%{opacity:1}}.w2{animation-name:w2}@keyframes c2{0%{opacity:0;transform:translate(-3px,24.5px)}21.538%{opacity:0;transform:translate(-3px,24.5px)}23.846%{opacity:1;transform:translate(-3px,24.5px);animation-timing-function:cubic-bezier(.4,0,.2,1)}30%{opacity:1;transform:translate(62px,24.5px);animation-timing-function:cubic-bezier(.4,0,.2,1)}30.769%{opacity:1;transform:translate(62px,24.5px);animation-timing-function:cubic-bezier(.4,0,.2,1)}36.923%{opacity:1;transform:translate(0px,0px)}96.154%{opacity:1;transform:translate(0px,0px)}100%{opacity:0;transform:translate(0px,0px)}}.c2{animation-name:c2}@keyframes colh{0%{opacity:0}48.462%{opacity:0}50.769%{opacity:1}96.154%{opacity:1}100%{opacity:0}}.colh{animation-name:colh}@keyframes r0{0%{opacity:0;transform:translate(-20px,-61px)}40%{opacity:0;transform:translate(-20px,-61px)}42.308%{opacity:1;transform:translate(-20px,-61px);animation-timing-function:cubic-bezier(.4,0,.2,1)}48.462%{opacity:1;transform:translate(0px,0px)}96.154%{opacity:1;transform:translate(0px,0px)}100%{opacity:0;transform:translate(0px,0px)}}.r0{animation-name:r0}@keyframes r1{0%{opacity:0;transform:translate(-20px,35px)}40%{opacity:0;transform:translate(-20px,35px)}42.308%{opacity:1;transform:translate(-20px,35px);animation-timing-function:cubic-bezier(.4,0,.2,1)}48.462%{opacity:1;transform:translate(0px,0px)}96.154%{opacity:1;transform:translate(0px,0px)}100%{opacity:0;transform:translate(0px,0px)}}.r1{animation-name:r1}@keyframes r2{0%{opacity:0;transform:translate(196px,197px)}40%{opacity:0;transform:translate(196px,197px)}42.308%{opacity:1;transform:translate(196px,197px);animation-timing-function:cubic-bezier(.4,0,.2,1)}48.462%{opacity:1;transform:translate(196px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}49.231%{opacity:1;transform:translate(196px,0px);animation-timing-function:cubic-bezier(.4,0,.2,1)}54.615%{opacity:1;transform:translate(0px,0px)}96.154%{opacity:1;transform:translate(0px,0px)}100%{opacity:0;transform:translate(0px,0px)}}.r2{animation-name:r2}@keyframes rt{0%{opacity:0}54.615%{opacity:0}56.923%{opacity:1}96.154%{opacity:1}100%{opacity:0}}.rt{animation-name:rt}@keyframes k0{0%{opacity:0}59.231%{opacity:0}61.538%{opacity:1}96.154%{opacity:1}100%{opacity:0}}.k0{animation-name:k0}@keyframes k1{0%{opacity:0}60.385%{opacity:0}62.692%{opacity:1}96.154%{opacity:1}100%{opacity:0}}.k1{animation-name:k1}@keyframes k2{0%{opacity:0}61.538%{opacity:0}63.846%{opacity:1}96.154%{opacity:1}100%{opacity:0}}.k2{animation-name:k2}@keyframes note{0%{opacity:0}73.846%{opacity:0}76.154%{opacity:1}96.154%{opacity:1}100%{opacity:0}}.note{animation-name:note}@keyframes fb{0%{opacity:0}65.385%{opacity:0}67.692%{opacity:1}96.154%{opacity:1}100%{opacity:0}}.fb{animation-name:fb}@keyframes p0{0%{opacity:0;transform:translate(0px,-150px)}66.154%{opacity:0;transform:translate(0px,-150px);animation-timing-function:cubic-bezier(.4,0,.2,1)}71.538%{opacity:1;transform:translate(0px,0px)}96.154%{opacity:1;transform:translate(0px,0px)}100%{opacity:0;transform:translate(0px,0px)}}.p0{animation-name:p0}@keyframes p1{0%{opacity:0;transform:translate(0px,-150px)}66.154%{opacity:0;transform:translate(0px,-150px);animation-timing-function:cubic-bezier(.4,0,.2,1)}71.538%{opacity:1;transform:translate(0px,0px)}96.154%{opacity:1;transform:translate(0px,0px)}100%{opacity:0;transform:translate(0px,0px)}}.p1{animation-name:p1}@keyframes ws{0%{opacity:0}71.538%{opacity:0}73.846%{opacity:1}96.154%{opacity:1}100%{opacity:0}}.ws{animation-name:ws}@media (prefers-reduced-motion:reduce){.an{animation:none!important}}</style>
+<text x="24" y="30" class="ti">What leaves a site, and what the consortium does with it</text>
+<text x="24" y="48" class="s">Real run, private policy: each site exports one record per finding; raw candidates and measurements stay at the site</text>
+<path class="bd" d="M352 74V410"/>
+<text x="352" y="66" class="h" text-anchor="middle">trust boundary</text>
+<rect class="box" x="24" y="74" width="296" height="100" rx="2"/>
+<text x="36" y="91" class="h">site1 · 6 candidates</text>
+<text x="36" y="169" class="i2">own campaign · own knowledge graph</text>
+<circle class="ring" cx="44" cy="122" r="3.5"/>
+<circle class="ring" cx="59" cy="122" r="3.5"/>
+<circle class="ring" cx="74" cy="122" r="3.5"/>
+<circle class="ring" cx="89" cy="122" r="3.5"/>
+<circle class="ring" cx="104" cy="122" r="3.5"/>
+<circle class="ring" cx="119" cy="122" r="3.5"/>
+<rect class="box" x="24" y="192" width="296" height="100" rx="2"/>
+<text x="36" y="209" class="h">site2 · 5 candidates</text>
+<text x="36" y="287" class="i2">own campaign · own knowledge graph</text>
+<circle class="ring" cx="44" cy="240" r="3.5"/>
+<circle class="ring" cx="59" cy="240" r="3.5"/>
+<circle class="ring" cx="74" cy="240" r="3.5"/>
+<circle class="ring" cx="89" cy="240" r="3.5"/>
+<circle class="ring" cx="104" cy="240" r="3.5"/>
+<rect class="box" x="24" y="310" width="296" height="100" rx="2"/>
+<text x="36" y="327" class="h">site3 · 5 candidates</text>
+<text x="36" y="405" class="i2">own campaign · own knowledge graph</text>
+<circle class="ring" cx="44" cy="358" r="3.5"/>
+<circle class="ring" cx="59" cy="358" r="3.5"/>
+<circle class="ring" cx="74" cy="358" r="3.5"/>
+<circle class="ring" cx="89" cy="358" r="3.5"/>
+<circle class="ring" cx="104" cy="358" r="3.5"/>
+<g class="an d0 fillm"><circle cx="44" cy="122" r="3.5"/><circle cx="44" cy="240" r="3.5"/><circle cx="44" cy="358" r="3.5"/></g>
+<g class="an d1 fillm"><circle cx="59" cy="122" r="3.5"/><circle cx="59" cy="240" r="3.5"/><circle cx="59" cy="358" r="3.5"/></g>
+<g class="an d2 fillm"><circle cx="74" cy="122" r="3.5"/><circle cx="74" cy="240" r="3.5"/><circle cx="74" cy="358" r="3.5"/></g>
+<g class="an d3 fillm"><circle cx="89" cy="122" r="3.5"/><circle cx="89" cy="240" r="3.5"/><circle cx="89" cy="358" r="3.5"/></g>
+<g class="an d4 fillm"><circle cx="104" cy="122" r="3.5"/><circle cx="104" cy="240" r="3.5"/><circle cx="104" cy="358" r="3.5"/></g>
+<g class="an d5 fillm"><circle cx="119" cy="122" r="3.5"/></g>
+<g class="an win"><circle class="dot" cx="59" cy="122" r="3.5"/><path class="caret" d="M56 135L59 130L62 135"/><circle class="dot" cx="44" cy="240" r="3.5"/><path class="caret" d="M41 253L44 248L47 253"/><circle class="dot" cx="89" cy="358" r="3.5"/><path class="caret" d="M86 371L89 366L92 371"/></g>
+<g transform="translate(128,96)"><g class="an b0" opacity="0">
+<rect class="hair" x="0" y="0" width="190" height="62" rx="2"/>
+<text x="10" y="17">claim:1cf98f6f…</text>
+<text x="10" y="29.5">p 7.1e-08 · score 0.655</text>
+<text x="10" y="42">accepted: true</text>
+<g class="an w0" opacity="0">
+<text x="10" y="54.5">candidate: withheld</text>
+</g></g></g>
+<g class="an c0">
+<rect class="chip" x="136" y="115" width="148" height="14" rx="2"/>
+<text x="141" y="126">candidate · withheld</text>
+</g>
+<g transform="translate(128,214)"><g class="an b1" opacity="0">
+<rect class="hair" x="0" y="0" width="190" height="62" rx="2"/>
+<text x="10" y="17">claim:77b9957d…</text>
+<text x="10" y="29.5">p 1.0 · score 0.829</text>
+<text x="10" y="42">accepted: false</text>
+<g class="an w1" opacity="0">
+<text x="10" y="54.5">candidate: withheld</text>
+</g></g></g>
+<g class="an c1">
+<rect class="chip" x="136" y="233" width="148" height="14" rx="2"/>
+<text x="141" y="244">candidate · withheld</text>
+</g>
+<g transform="translate(128,332)"><g class="an b2" opacity="0">
+<rect class="hair" x="0" y="0" width="190" height="62" rx="2"/>
+<text x="10" y="17">claim:d6f36088…</text>
+<text x="10" y="29.5">p 2.4e-08 · score 0.878</text>
+<text x="10" y="42">accepted: true</text>
+<g class="an w2" opacity="0">
+<text x="10" y="54.5">candidate: withheld</text>
+</g></g></g>
+<g class="an c2">
+<rect class="chip" x="136" y="351" width="148" height="14" rx="2"/>
+<text x="141" y="362">candidate · withheld</text>
+</g>
+<text x="400" y="86" class="h">FederatedFrontier · cumulative ledger, q = 0.05</text>
+<g class="an colh">
+<text x="400" y="128" class="i2">rank</text>
+<text x="440" y="128" class="i2">claim</text>
+<text x="556" y="128" class="i2">p</text>
+<path class="kl" d="M400 135H816"/>
+</g>
+<g class="an r0">
+<text x="440" y="174">claim:1cf98f6f…</text>
+<text x="556" y="174">7.1e-08</text>
+</g>
+<g class="an r1">
+<text x="440" y="196">claim:77b9957d…</text>
+<text x="556" y="196">1.0</text>
+</g>
+<g class="an r2">
+<text x="440" y="152">claim:d6f36088…</text>
+<text x="556" y="152">2.4e-08</text>
+</g>
+<g class="an rt">
+<text x="616" y="128" class="i2">rank × q / m</text>
+<text x="712" y="128" class="i2">BH</text>
+<text x="748" y="128" class="i2">accepted</text>
+<text x="400" y="104" class="s">BH: Benjamini-Hochberg step-up; filled = significant</text>
+<text x="400" y="152">1</text>
+<text x="616" y="152">0.0167</text>
+<text x="748" y="152">true</text>
+<text x="400" y="174">2</text>
+<text x="616" y="174">0.0333</text>
+<text x="748" y="174">true</text>
+<text x="400" y="196">3</text>
+<text x="616" y="196">0.0500</text>
+<text x="748" y="196">false</text>
+</g>
+<circle class="an k0 dot" cx="719" cy="148" r="3.5"/>
+<circle class="an k1 dot" cx="719" cy="170" r="3.5"/>
+<circle class="an k2 ring" cx="719" cy="192" r="3.5"/>
+<g class="an note">
+<text x="440" y="218" class="s">site2's winner: p = 1.0, not significant</text>
+</g>
+<rect class="an fb box" x="400" y="238" width="416" height="96" rx="2"/>
+<g class="an p0">
+<circle class="dot" cx="428" cy="298" r="3.5"/>
+<text x="440" y="302">claim:d6f36088…</text>
+</g>
+<g class="an p1">
+<circle class="dot" cx="428" cy="320" r="3.5"/>
+<text x="440" y="324">claim:1cf98f6f…</text>
+</g>
+<g class="an ws">
+<text x="412" y="258" class="h">shared frontier · pending consortium human review</text>
+<text x="412" y="277" class="s">promoted: BH significant and accepted at the site</text>
+<text x="400" y="362">warm_start() → [ ]<tspan class="i2">   no structure was shared</tspan></text>
+</g>
+<text x="24" y="436" class="src">federated/campaign.py · FederatedCampaign.run   records.py · FederatedRecord.redacted   ledger.py · CumulativeFDRLedger</text>
+<text x="816" y="420" class="src" text-anchor="end">aiscience federated --private, 3 sites, stub oracle</text>
+</svg>

@@ -1,0 +1,39 @@
+# Keep the build context small. The image copies phase0/pyproject.toml, phase0/aiscience, the corpus
+# shards papers/papers-*.json and papers/categories.json (the API reads category titles from it beside
+# the corpus); see Dockerfile. Everything below is excluded from the context.
+# Docker anchors a pattern at the context root, so "**/" is needed to match at any depth.
+.git
+.github
+.claude
+**/__pycache__
+**/*.pyc
+**/.pytest_cache
+**/.aiscience
+**/.venv
+**/*.egg-info
+architecture
+docs
+discoveries
+tasks
+collect_papers.py
+papers/categories
+papers/collections
+papers/branch-queries*.json
+papers/*.csv
+papers/*.md
+phase0/tests
+phase0/eval
+phase0/README.md
+phase0/result*.json
+phase0/docker-compose.yml
+*.md
+# local environments, keys and secrets never go into the context
+.env
+.env.*
+phase0/.env
+phase0/.env.*
+!.env.example
+secrets
+**/*.key
+**/*.pem
+**/*.pkl

@@ -1,0 +1,2540 @@
+[
+ {
+  "category": "01_autonomous-ai-scientists",
+  "subtopic": "AlphaEvolve coding agent",
+  "query": "AlphaEvolve: A coding agent for scientific and algorithmic discovery",
+  "landmark": true
+ },
+ {
+  "category": "01_autonomous-ai-scientists",
+  "subtopic": "empirical software tree search",
+  "query": "An AI system to help scientists write expert-level empirical software",
+  "landmark": true
+ },
+ {
+  "category": "01_autonomous-ai-scientists",
+  "subtopic": "Kosmos AI scientist",
+  "query": "Kosmos: An AI Scientist for Autonomous Discovery",
+  "landmark": true
+ },
+ {
+  "category": "01_autonomous-ai-scientists",
+  "subtopic": "Robin multi-agent discovery",
+  "query": "Robin: A multi-agent system for automating scientific discovery",
+  "landmark": true
+ },
+ {
+  "category": "01_autonomous-ai-scientists",
+  "subtopic": "ShinkaEvolve program evolution",
+  "query": "ShinkaEvolve: Towards Open-Ended And Sample-Efficient Program Evolution",
+  "landmark": true
+ },
+ {
+  "category": "01_autonomous-ai-scientists",
+  "subtopic": "AI Scientist-v2",
+  "query": "The AI Scientist-v2: Workshop-Level Automated Scientific Discovery via Agentic Tree Search",
+  "landmark": true
+ },
+ {
+  "category": "01_autonomous-ai-scientists",
+  "subtopic": "Denario research assistant",
+  "query": "The Denario project: Deep knowledge AI agents for scientific discovery",
+  "landmark": true
+ },
+ {
+  "category": "01_autonomous-ai-scientists",
+  "subtopic": "Virtual Lab agents",
+  "query": "The Virtual Lab of AI agents designs new SARS-CoV-2 nanobodies",
+  "landmark": true
+ },
+ {
+  "category": "01_autonomous-ai-scientists",
+  "subtopic": "biomedical data analysis agents",
+  "query": "autonomous data analysis agent biomedical discovery",
+  "landmark": false
+ },
+ {
+  "category": "01_autonomous-ai-scientists",
+  "subtopic": "LLM evolutionary program search",
+  "query": "LLM-guided evolutionary program search algorithm discovery",
+  "landmark": false
+ },
+ {
+  "category": "01_autonomous-ai-scientists",
+  "subtopic": "self-evolving AI scientist memory",
+  "query": "multi-agent AI scientist persistent memory self-evolving",
+  "landmark": false
+ },
+ {
+  "category": "02_hypothesis-generation",
+  "subtopic": "Co-Scientist Nature version",
+  "query": "Accelerating scientific discovery with Co-Scientist",
+  "landmark": true
+ },
+ {
+  "category": "02_hypothesis-generation",
+  "subtopic": "AutoDiscovery Bayesian surprise",
+  "query": "AutoDiscovery: Open-ended Scientific Discovery via Bayesian Surprise",
+  "landmark": true
+ },
+ {
+  "category": "02_hypothesis-generation",
+  "subtopic": "HypoBench",
+  "query": "HypoBench: Towards Systematic and Principled Benchmarking for Hypothesis Generation",
+  "landmark": true
+ },
+ {
+  "category": "02_hypothesis-generation",
+  "subtopic": "ideation-execution gap",
+  "query": "The Ideation-Execution Gap: Execution Outcomes of LLM-Generated versus Human Research Ideas",
+  "landmark": true
+ },
+ {
+  "category": "02_hypothesis-generation",
+  "subtopic": "agentic falsification",
+  "query": "agentic sequential falsification automated hypothesis validation",
+  "landmark": false
+ },
+ {
+  "category": "02_hypothesis-generation",
+  "subtopic": "chemistry hypothesis inspiration",
+  "query": "chemistry hypothesis discovery inspiration retrieval LLM",
+  "landmark": false
+ },
+ {
+  "category": "02_hypothesis-generation",
+  "subtopic": "data-driven hypothesis generation",
+  "query": "data-driven hypothesis generation from datasets LLM agent",
+  "landmark": false
+ },
+ {
+  "category": "02_hypothesis-generation",
+  "subtopic": "hypothesis rediscovery benchmarks",
+  "query": "hypothesis generation benchmark rediscovery temporal cutoff",
+  "landmark": false
+ },
+ {
+  "category": "02_hypothesis-generation",
+  "subtopic": "idea diversity homogenization",
+  "query": "LLM research ideation diversity homogenization duplicate ideas",
+  "landmark": false
+ },
+ {
+  "category": "03_experiment-design-automation",
+  "subtopic": "robotic AI chemist",
+  "query": "A multi-agent-driven robotic AI chemist enabling autonomous chemical research on demand",
+  "landmark": true
+ },
+ {
+  "category": "03_experiment-design-automation",
+  "subtopic": "LLM vs classical BO",
+  "query": "LLMs for Bayesian Optimization in Scientific Domains: Are We There Yet?",
+  "landmark": true
+ },
+ {
+  "category": "03_experiment-design-automation",
+  "subtopic": "multi-stage BO in SDLs",
+  "query": "Multi-stage Bayesian optimisation for dynamic decision-making in self-driving labs",
+  "landmark": true
+ },
+ {
+  "category": "03_experiment-design-automation",
+  "subtopic": "SDL 2.0 review",
+  "query": "Toward self-driving laboratory 2.0 for chemistry and materials discovery",
+  "landmark": true
+ },
+ {
+  "category": "03_experiment-design-automation",
+  "subtopic": "amortized experimental design",
+  "query": "amortized Bayesian experimental design deep adaptive policy",
+  "landmark": false
+ },
+ {
+  "category": "03_experiment-design-automation",
+  "subtopic": "protocol generation",
+  "query": "biological protocol generation LLM wet-lab experiment planning",
+  "landmark": false
+ },
+ {
+  "category": "03_experiment-design-automation",
+  "subtopic": "cost-aware multi-fidelity AL",
+  "query": "cost-aware multi-fidelity active learning expensive oracle budget",
+  "landmark": false
+ },
+ {
+  "category": "03_experiment-design-automation",
+  "subtopic": "LLM-BO hybrids",
+  "query": "LLM prior hybrid Gaussian process Bayesian optimization",
+  "landmark": false
+ },
+ {
+  "category": "03_experiment-design-automation",
+  "subtopic": "natural language to robot protocol",
+  "query": "natural language executable protocol liquid handler agent",
+  "landmark": false
+ },
+ {
+  "category": "03_experiment-design-automation",
+  "subtopic": "PFN surrogates for BO",
+  "query": "prior-fitted network transformer surrogate Bayesian optimization",
+  "landmark": false
+ },
+ {
+  "category": "04_simulation-testing-environments",
+  "subtopic": "Aviary agent gym",
+  "query": "Aviary: training language agents on challenging scientific tasks",
+  "landmark": true
+ },
+ {
+  "category": "04_simulation-testing-environments",
+  "subtopic": "ChemGraph",
+  "query": "ChemGraph: An Agentic Framework for Computational Chemistry Workflows",
+  "landmark": true
+ },
+ {
+  "category": "04_simulation-testing-environments",
+  "subtopic": "DiscoveryWorld",
+  "query": "DiscoveryWorld: A Virtual Environment for Developing and Evaluating Automated Scientific Discovery Agents",
+  "landmark": true
+ },
+ {
+  "category": "04_simulation-testing-environments",
+  "subtopic": "MDCrow",
+  "query": "MDCrow: Automating Molecular Dynamics Workflows with Large Language Models",
+  "landmark": true
+ },
+ {
+  "category": "04_simulation-testing-environments",
+  "subtopic": "PDE foundation model",
+  "query": "Towards a Foundation Model for Partial Differential Equations Across Physics Domains",
+  "landmark": true
+ },
+ {
+  "category": "04_simulation-testing-environments",
+  "subtopic": "generative PDE emulators",
+  "query": "flow matching diffusion generative PDE emulator turbulence",
+  "landmark": false
+ },
+ {
+  "category": "04_simulation-testing-environments",
+  "subtopic": "agentic CFD automation",
+  "query": "LLM multi-agent OpenFOAM CFD simulation automation",
+  "landmark": false
+ },
+ {
+  "category": "04_simulation-testing-environments",
+  "subtopic": "agentic DFT automation",
+  "query": "multi-agent LLM autonomous DFT calculation workflow",
+  "landmark": false
+ },
+ {
+  "category": "04_simulation-testing-environments",
+  "subtopic": "physics FM generalization",
+  "query": "physics foundation model generalization distribution shift benchmark",
+  "landmark": false
+ },
+ {
+  "category": "05_scientific-discovery-ml",
+  "subtopic": "KAN 2.0",
+  "query": "KAN 2.0: Kolmogorov-Arnold Networks Meet Science",
+  "landmark": true
+ },
+ {
+  "category": "05_scientific-discovery-ml",
+  "subtopic": "LLM causal discovery survey",
+  "query": "Large Language Models for Causal Discovery: Current Landscape and Future Directions",
+  "landmark": true
+ },
+ {
+  "category": "05_scientific-discovery-ml",
+  "subtopic": "LLM-SRBench",
+  "query": "LLM-SRBench: A New Benchmark for Scientific Equation Discovery with Large Language Models",
+  "landmark": true
+ },
+ {
+  "category": "05_scientific-discovery-ml",
+  "subtopic": "LLM-SR",
+  "query": "Scientific Equation Discovery via Programming with Large Language Models",
+  "landmark": true
+ },
+ {
+  "category": "05_scientific-discovery-ml",
+  "subtopic": "interventional causal discovery",
+  "query": "active causal discovery interventional experimental design",
+  "landmark": false
+ },
+ {
+  "category": "05_scientific-discovery-ml",
+  "subtopic": "law rediscovery from raw data",
+  "query": "AI rediscovery physical laws experimental data",
+  "landmark": false
+ },
+ {
+  "category": "05_scientific-discovery-ml",
+  "subtopic": "causal discovery foundation models",
+  "query": "causal discovery foundation model pretrained transformer amortized",
+  "landmark": false
+ },
+ {
+  "category": "05_scientific-discovery-ml",
+  "subtopic": "causal representation learning",
+  "query": "causal representation learning identifiability latent variables",
+  "landmark": false
+ },
+ {
+  "category": "05_scientific-discovery-ml",
+  "subtopic": "LLM-guided equation discovery",
+  "query": "LLM-guided symbolic regression equation search feedback",
+  "landmark": false
+ },
+ {
+  "category": "05_scientific-discovery-ml",
+  "subtopic": "interpretability for discovery",
+  "query": "sparse autoencoder interpretability scientific foundation model",
+  "landmark": false
+ },
+ {
+  "category": "06_foundation-models-for-science",
+  "subtopic": "TabPFN v2",
+  "query": "Accurate predictions on small data with a tabular foundation model",
+  "landmark": true
+ },
+ {
+  "category": "06_foundation-models-for-science",
+  "subtopic": "Boltz-2 binding affinity",
+  "query": "Boltz-2: Towards Accurate and Efficient Binding Affinity Prediction",
+  "landmark": true
+ },
+ {
+  "category": "06_foundation-models-for-science",
+  "subtopic": "perturbation linear baselines",
+  "query": "Deep-learning-based gene perturbation effect prediction does not yet outperform simple linear baselines",
+  "landmark": true
+ },
+ {
+  "category": "06_foundation-models-for-science",
+  "subtopic": "Evo 2",
+  "query": "Genome modeling and design across all domains of life with Evo 2",
+  "landmark": true
+ },
+ {
+  "category": "06_foundation-models-for-science",
+  "subtopic": "Intern-S1 science model",
+  "query": "Intern-S1: A Scientific Multimodal Foundation Model",
+  "landmark": true
+ },
+ {
+  "category": "06_foundation-models-for-science",
+  "subtopic": "UMA atoms",
+  "query": "UMA: A Family of Universal Models for Atoms",
+  "landmark": true
+ },
+ {
+  "category": "06_foundation-models-for-science",
+  "subtopic": "PDE foundation models",
+  "query": "PDE foundation model multiple physics pretraining continuum dynamics",
+  "landmark": false
+ },
+ {
+  "category": "06_foundation-models-for-science",
+  "subtopic": "science multimodal LLM",
+  "query": "scientific multimodal large language model molecules proteins text",
+  "landmark": false
+ },
+ {
+  "category": "06_foundation-models-for-science",
+  "subtopic": "tabular foundation models",
+  "query": "tabular foundation model in-context learning prior-data fitted networks",
+  "landmark": false
+ },
+ {
+  "category": "06_foundation-models-for-science",
+  "subtopic": "time-series foundation models",
+  "query": "time series foundation model zero-shot forecasting pretrained",
+  "landmark": false
+ },
+ {
+  "category": "06_foundation-models-for-science",
+  "subtopic": "virtual cell models",
+  "query": "virtual cell model genetic perturbation response prediction",
+  "landmark": false
+ },
+ {
+  "category": "07_llm-reasoning-agents",
+  "subtopic": "DeepSeek-R1 reasoning model",
+  "query": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+  "landmark": true
+ },
+ {
+  "category": "07_llm-reasoning-agents",
+  "subtopic": "JSONSchemaBench structured output",
+  "query": "Generating Structured Outputs from Language Models: Benchmark and Studies",
+  "landmark": true
+ },
+ {
+  "category": "07_llm-reasoning-agents",
+  "subtopic": "debate critique",
+  "query": "If Multi-Agent Debate is the Answer, What is the Question?",
+  "landmark": true
+ },
+ {
+  "category": "07_llm-reasoning-agents",
+  "subtopic": "MCP-Bench tool use",
+  "query": "MCP-Bench: Benchmarking Tool-Using LLM Agents with Complex Real-World Tasks via MCP Servers",
+  "landmark": true
+ },
+ {
+  "category": "07_llm-reasoning-agents",
+  "subtopic": "agent memory survey",
+  "query": "Memory in the Age of AI Agents",
+  "landmark": true
+ },
+ {
+  "category": "07_llm-reasoning-agents",
+  "subtopic": "MAST failure taxonomy",
+  "query": "Why Do Multi-Agent LLM Systems Fail?",
+  "landmark": true
+ },
+ {
+  "category": "07_llm-reasoning-agents",
+  "subtopic": "agent evaluation rigor",
+  "query": "AI agent evaluation reliability cost reproducibility benchmark pitfalls",
+  "landmark": false
+ },
+ {
+  "category": "07_llm-reasoning-agents",
+  "subtopic": "structured output",
+  "query": "constrained decoding structured output JSON schema grammar",
+  "landmark": false
+ },
+ {
+  "category": "07_llm-reasoning-agents",
+  "subtopic": "tournament idea ranking",
+  "query": "Elo tournament pairwise ranking LLM-generated research ideas",
+  "landmark": false
+ },
+ {
+  "category": "07_llm-reasoning-agents",
+  "subtopic": "verifier critic agents",
+  "query": "generator verifier critic agents language model answer verification",
+  "landmark": false
+ },
+ {
+  "category": "07_llm-reasoning-agents",
+  "subtopic": "reasoning distillation",
+  "query": "knowledge distillation reasoning traces small language model",
+  "landmark": false
+ },
+ {
+  "category": "07_llm-reasoning-agents",
+  "subtopic": "long-context evaluation",
+  "query": "long-context language model evaluation lost in the middle",
+  "landmark": false
+ },
+ {
+  "category": "07_llm-reasoning-agents",
+  "subtopic": "agent memory systems",
+  "query": "long-term memory consolidation retrieval LLM agents benchmark",
+  "landmark": false
+ },
+ {
+  "category": "07_llm-reasoning-agents",
+  "subtopic": "MCP tool use",
+  "query": "Model Context Protocol tool-using agents benchmark",
+  "landmark": false
+ },
+ {
+  "category": "07_llm-reasoning-agents",
+  "subtopic": "debate failure modes",
+  "query": "multi-agent debate failure modes majority vote baseline",
+  "landmark": false
+ },
+ {
+  "category": "07_llm-reasoning-agents",
+  "subtopic": "open reasoning models",
+  "query": "open-weight reasoning model reinforcement learning thinking tokens",
+  "landmark": false
+ },
+ {
+  "category": "07_llm-reasoning-agents",
+  "subtopic": "LLM quantization",
+  "query": "post-training quantization large language models low-bit accuracy",
+  "landmark": false
+ },
+ {
+  "category": "07_llm-reasoning-agents",
+  "subtopic": "self-preference bias",
+  "query": "self-preference bias language model evaluators own outputs",
+  "landmark": false
+ },
+ {
+  "category": "07_llm-reasoning-agents",
+  "subtopic": "small language models",
+  "query": "small language models survey efficient on-device deployment",
+  "landmark": false
+ },
+ {
+  "category": "08_domain-applications",
+  "subtopic": "AI scientist systems",
+  "query": "The Virtual Lab: AI Agents Design New SARS-CoV-2 Nanobodies with Experimental Validation",
+  "landmark": true
+ },
+ {
+  "category": "08_domain-applications",
+  "subtopic": "AI scientist systems",
+  "query": "Towards an AI co-scientist",
+  "landmark": true
+ },
+ {
+  "category": "08_domain-applications",
+  "subtopic": "microbiome",
+  "query": "deep learning human microbiome host phenotype prediction",
+  "landmark": false
+ },
+ {
+  "category": "08_domain-applications",
+  "subtopic": "hydrology",
+  "query": "deep learning hydrology streamflow flood forecasting",
+  "landmark": false
+ },
+ {
+  "category": "08_domain-applications",
+  "subtopic": "nanotechnology",
+  "query": "deep learning inverse design nanophotonics metasurface",
+  "landmark": false
+ },
+ {
+  "category": "08_domain-applications",
+  "subtopic": "analytical chemistry",
+  "query": "deep learning mass spectrometry metabolomics structure elucidation",
+  "landmark": false
+ },
+ {
+  "category": "08_domain-applications",
+  "subtopic": "proteomics",
+  "query": "deep learning proteomics de novo peptide sequencing",
+  "landmark": false
+ },
+ {
+  "category": "08_domain-applications",
+  "subtopic": "domain agents",
+  "query": "large language model agent bioinformatics analysis automation",
+  "landmark": false
+ },
+ {
+  "category": "08_domain-applications",
+  "subtopic": "domain agents",
+  "query": "LLM agent chemistry tools synthesis planning",
+  "landmark": false
+ },
+ {
+  "category": "08_domain-applications",
+  "subtopic": "program search discovery",
+  "query": "LLM evolutionary program search mathematical discovery",
+  "landmark": false
+ },
+ {
+  "category": "08_domain-applications",
+  "subtopic": "manufacturing",
+  "query": "machine learning additive manufacturing process defect prediction",
+  "landmark": false
+ },
+ {
+  "category": "08_domain-applications",
+  "subtopic": "chemical engineering",
+  "query": "machine learning chemical process optimization reactor control",
+  "landmark": false
+ },
+ {
+  "category": "08_domain-applications",
+  "subtopic": "nanotechnology",
+  "query": "machine learning lipid nanoparticle design mRNA delivery",
+  "landmark": false
+ },
+ {
+  "category": "08_domain-applications",
+  "subtopic": "analytical chemistry",
+  "query": "machine learning NMR infrared spectra structure elucidation",
+  "landmark": false
+ },
+ {
+  "category": "08_domain-applications",
+  "subtopic": "quantum materials",
+  "query": "machine learning superconductor critical temperature discovery",
+  "landmark": false
+ },
+ {
+  "category": "08_domain-applications",
+  "subtopic": "wearables medical devices",
+  "query": "wearable sensor foundation model physiological signals",
+  "landmark": false
+ },
+ {
+  "category": "09_evaluation-benchmarks",
+  "subtopic": "BioProBench",
+  "query": "BioProBench: Comprehensive Dataset and Benchmark in Biological Protocol Understanding and Reasoning",
+  "landmark": true
+ },
+ {
+  "category": "09_evaluation-benchmarks",
+  "subtopic": "BixBench",
+  "query": "BixBench: a Comprehensive Benchmark for LLM-based Agents in Computational Biology",
+  "landmark": true
+ },
+ {
+  "category": "09_evaluation-benchmarks",
+  "subtopic": "DeepScholar-Bench",
+  "query": "DeepScholar-Bench: A Live Benchmark and Automated Evaluation for Generative Research Synthesis",
+  "landmark": true
+ },
+ {
+  "category": "09_evaluation-benchmarks",
+  "subtopic": "FrontierScience",
+  "query": "FrontierScience: Evaluating AI's Ability to Perform Expert-Level Scientific Tasks",
+  "landmark": true
+ },
+ {
+  "category": "09_evaluation-benchmarks",
+  "subtopic": "MLR-Bench",
+  "query": "MLR-Bench: Evaluating AI Agents on Open-Ended Machine Learning Research",
+  "landmark": true
+ },
+ {
+  "category": "09_evaluation-benchmarks",
+  "subtopic": "ResearchGym",
+  "query": "ResearchGym: Evaluating Language Model Agents on Real-World AI Research",
+  "landmark": true
+ },
+ {
+  "category": "09_evaluation-benchmarks",
+  "subtopic": "AI scientist pitfalls",
+  "query": "The More You Automate, the Less You See: Hidden Pitfalls of AI Scientist Systems",
+  "landmark": true
+ },
+ {
+  "category": "09_evaluation-benchmarks",
+  "subtopic": "AI peer review quality",
+  "query": "AI-generated peer review quality evaluation LLM reviewer",
+  "landmark": false
+ },
+ {
+  "category": "09_evaluation-benchmarks",
+  "subtopic": "paper replication benchmarks",
+  "query": "benchmark agents replicating machine learning research papers",
+  "landmark": false
+ },
+ {
+  "category": "09_evaluation-benchmarks",
+  "subtopic": "computational reproducibility agents",
+  "query": "computational reproducibility benchmark agent paper results",
+  "landmark": false
+ },
+ {
+  "category": "09_evaluation-benchmarks",
+  "subtopic": "statistical validity of agent findings",
+  "query": "false discovery multiple testing automated discovery agents",
+  "landmark": false
+ },
+ {
+  "category": "09_evaluation-benchmarks",
+  "subtopic": "experiment outcome prediction",
+  "query": "LLM predicting experimental outcomes benchmark human experts",
+  "landmark": false
+ },
+ {
+  "category": "09_evaluation-benchmarks",
+  "subtopic": "ML engineering agent benchmarks",
+  "query": "machine learning engineering agent benchmark Kaggle competitions",
+  "landmark": false
+ },
+ {
+  "category": "09_evaluation-benchmarks",
+  "subtopic": "scientific figure understanding",
+  "query": "multimodal scientific figure chart understanding benchmark",
+  "landmark": false
+ },
+ {
+  "category": "09_evaluation-benchmarks",
+  "subtopic": "scientific code generation",
+  "query": "research-level scientific code generation benchmark",
+  "landmark": false
+ },
+ {
+  "category": "10_data-knowledge-infra",
+  "subtopic": "BRIGHT benchmark",
+  "query": "BRIGHT: A Realistic and Challenging Benchmark for Reasoning-Intensive Retrieval",
+  "landmark": true
+ },
+ {
+  "category": "10_data-knowledge-infra",
+  "subtopic": "CiteAudit benchmark",
+  "query": "CiteAudit: You Cited It, But Did You Read It? A Benchmark for Verifying Scientific References in the LLM Era",
+  "landmark": true
+ },
+ {
+  "category": "10_data-knowledge-infra",
+  "subtopic": "MCP servers for science",
+  "query": "Experiences with Model Context Protocol Servers for Science and High Performance Computing",
+  "landmark": true
+ },
+ {
+  "category": "10_data-knowledge-infra",
+  "subtopic": "PaperQA2",
+  "query": "Language agents achieve superhuman synthesis of scientific knowledge",
+  "landmark": true
+ },
+ {
+  "category": "10_data-knowledge-infra",
+  "subtopic": "LettuceDetect hallucination detector",
+  "query": "LettuceDetect: A Hallucination Detection Framework for RAG Applications",
+  "landmark": true
+ },
+ {
+  "category": "10_data-knowledge-infra",
+  "subtopic": "MiniCheck fact-checker",
+  "query": "MiniCheck: Efficient Fact-Checking of LLMs on Grounding Documents",
+  "landmark": true
+ },
+ {
+  "category": "10_data-knowledge-infra",
+  "subtopic": "OmniDocBench",
+  "query": "OmniDocBench: Benchmarking Diverse PDF Document Parsing with Comprehensive Annotations",
+  "landmark": true
+ },
+ {
+  "category": "10_data-knowledge-infra",
+  "subtopic": "OpenScholar literature synthesis",
+  "query": "OpenScholar: Synthesizing Scientific Literature with Retrieval-augmented LMs",
+  "landmark": true
+ },
+ {
+  "category": "10_data-knowledge-infra",
+  "subtopic": "Rank1 reranker",
+  "query": "Rank1: Test-Time Compute for Reranking in Information Retrieval",
+  "landmark": true
+ },
+ {
+  "category": "10_data-knowledge-infra",
+  "subtopic": "ReasonIR retriever",
+  "query": "ReasonIR: Training Retrievers for Reasoning Tasks",
+  "landmark": true
+ },
+ {
+  "category": "10_data-knowledge-infra",
+  "subtopic": "claim decomposition",
+  "query": "atomic claim decomposition factuality evaluation long-form generation",
+  "landmark": false
+ },
+ {
+  "category": "10_data-knowledge-infra",
+  "subtopic": "contextual chunking",
+  "query": "contextual chunk embeddings late chunking long documents",
+  "landmark": false
+ },
+ {
+  "category": "10_data-knowledge-infra",
+  "subtopic": "listwise LLM reranking",
+  "query": "cross-encoder LLM listwise reranking passage retrieval",
+  "landmark": false
+ },
+ {
+  "category": "10_data-knowledge-infra",
+  "subtopic": "cross-encoder reranking",
+  "query": "cross-encoder passage reranking distillation efficient",
+  "landmark": false
+ },
+ {
+  "category": "10_data-knowledge-infra",
+  "subtopic": "deep research report synthesis",
+  "query": "deep research agent literature synthesis report",
+  "landmark": false
+ },
+ {
+  "category": "10_data-knowledge-infra",
+  "subtopic": "fabricated references",
+  "query": "fabricated citations hallucinated references language model scientific writing",
+  "landmark": false
+ },
+ {
+  "category": "10_data-knowledge-infra",
+  "subtopic": "RAG hallucination detection",
+  "query": "hallucination detection retrieval-augmented generation token-level classifier",
+  "landmark": false
+ },
+ {
+  "category": "10_data-knowledge-infra",
+  "subtopic": "contextual summarization",
+  "query": "hierarchical summarization tree retrieval long document question answering",
+  "landmark": false
+ },
+ {
+  "category": "10_data-knowledge-infra",
+  "subtopic": "late-interaction retrieval",
+  "query": "late interaction multi-vector retrieval ColBERT",
+  "landmark": false
+ },
+ {
+  "category": "10_data-knowledge-infra",
+  "subtopic": "LLM listwise reranking",
+  "query": "listwise passage reranking large language model zero-shot",
+  "landmark": false
+ },
+ {
+  "category": "10_data-knowledge-infra",
+  "subtopic": "LLM structured extraction",
+  "query": "LLM structured data extraction materials literature database",
+  "landmark": false
+ },
+ {
+  "category": "10_data-knowledge-infra",
+  "subtopic": "multimodal scientific RAG",
+  "query": "multimodal retrieval augmented generation scientific figures tables",
+  "landmark": false
+ },
+ {
+  "category": "10_data-knowledge-infra",
+  "subtopic": "NLI claim verification",
+  "query": "natural language inference factual consistency entailment detection",
+  "landmark": false
+ },
+ {
+  "category": "10_data-knowledge-infra",
+  "subtopic": "query rewriting",
+  "query": "query rewriting expansion hypothetical document embeddings retrieval",
+  "landmark": false
+ },
+ {
+  "category": "10_data-knowledge-infra",
+  "subtopic": "reasoning-intensive retrieval",
+  "query": "reasoning-intensive retrieval benchmark query reasoning",
+  "landmark": false
+ },
+ {
+  "category": "10_data-knowledge-infra",
+  "subtopic": "RAG evaluation",
+  "query": "retrieval-augmented generation evaluation benchmark faithfulness answer relevance",
+  "landmark": false
+ },
+ {
+  "category": "10_data-knowledge-infra",
+  "subtopic": "scientific tool ecosystems",
+  "query": "scientific tool library LLM agent tool learning",
+  "landmark": false
+ },
+ {
+  "category": "10_data-knowledge-infra",
+  "subtopic": "adaptive corrective RAG",
+  "query": "self-reflective corrective retrieval-augmented generation adaptive retrieval",
+  "landmark": false
+ },
+ {
+  "category": "10_data-knowledge-infra",
+  "subtopic": "VLM document parsing",
+  "query": "vision language model document parsing OCR",
+  "landmark": false
+ },
+ {
+  "category": "11_overview-position",
+  "subtopic": "agentic AI discovery survey",
+  "query": "Agentic AI for Scientific Discovery: A Survey of Progress, Challenges, and Future Directions",
+  "landmark": true
+ },
+ {
+  "category": "11_overview-position",
+  "subtopic": "AI narrows science focus",
+  "query": "Artificial Intelligence Tools Expand Scientists' Impact but Contract Science's Focus",
+  "landmark": true
+ },
+ {
+  "category": "11_overview-position",
+  "subtopic": "agentic science survey",
+  "query": "From AI for Science to Agentic Science: A Survey on Autonomous Scientific Discovery",
+  "landmark": true
+ },
+ {
+  "category": "11_overview-position",
+  "subtopic": "limits of LLM scientists",
+  "query": "Why LLMs Aren't Scientists Yet",
+  "landmark": true
+ },
+ {
+  "category": "11_overview-position",
+  "subtopic": "dual-use governance",
+  "query": "AI for science dual-use biosecurity risk governance",
+  "landmark": false
+ },
+ {
+  "category": "11_overview-position",
+  "subtopic": "epistemics of AI-driven science",
+  "query": "scientific understanding epistemic risks AI-driven research illusion",
+  "landmark": false
+ },
+ {
+  "category": "11_overview-position",
+  "subtopic": "AI scientist capability levels",
+  "query": "survey AI scientist capability levels autonomy taxonomy",
+  "landmark": false
+ },
+ {
+  "category": "12_biology-genomics",
+  "subtopic": "genomic foundation model",
+  "query": "GENERator: A Long-Context Generative Genomic Foundation Model",
+  "landmark": true
+ },
+ {
+  "category": "12_biology-genomics",
+  "subtopic": "DNA variant effect",
+  "query": "GPN-MSA alignment-based DNA language model genome-wide variant effect prediction",
+  "landmark": true
+ },
+ {
+  "category": "12_biology-genomics",
+  "subtopic": "perturbation benchmark",
+  "query": "PertEval-scFM: Benchmarking Single-Cell Foundation Models for Perturbation Effect Prediction",
+  "landmark": true
+ },
+ {
+  "category": "12_biology-genomics",
+  "subtopic": "spatial foundation model",
+  "query": "SAGE-FM lightweight interpretable spatial transcriptomics foundation model",
+  "landmark": true
+ },
+ {
+  "category": "12_biology-genomics",
+  "subtopic": "GRN foundation model",
+  "query": "Towards Universal Gene Regulatory Network Inference single-cell foundation models",
+  "landmark": true
+ },
+ {
+  "category": "12_biology-genomics",
+  "subtopic": "base editor design",
+  "query": "base editing prime editing guide design machine learning efficiency prediction",
+  "landmark": false
+ },
+ {
+  "category": "12_biology-genomics",
+  "subtopic": "in-the-wild perturbation",
+  "query": "benchmarking virtual cell models in-the-wild perturbation response generalization",
+  "landmark": false
+ },
+ {
+  "category": "12_biology-genomics",
+  "subtopic": "cell type annotation",
+  "query": "cell type annotation transfer learning single cell foundation model zero-shot",
+  "landmark": false
+ },
+ {
+  "category": "12_biology-genomics",
+  "subtopic": "CRISPR Perturb-seq",
+  "query": "CRISPRi Perturb-seq deep learning gene knockout transcriptome prediction",
+  "landmark": false
+ },
+ {
+  "category": "12_biology-genomics",
+  "subtopic": "gLM mutation limits",
+  "query": "genomic language model mutation effect benchmark predictive accuracy limitations",
+  "landmark": false
+ },
+ {
+  "category": "12_biology-genomics",
+  "subtopic": "long-context genome",
+  "query": "long context genomic language model million base pair DNA transformer",
+  "landmark": false
+ },
+ {
+  "category": "12_biology-genomics",
+  "subtopic": "noncoding variant",
+  "query": "noncoding regulatory variant effect prediction deep learning chromatin accessibility",
+  "landmark": false
+ },
+ {
+  "category": "12_biology-genomics",
+  "subtopic": "RNA splicing model",
+  "query": "RNA splicing prediction deep learning language model mutation",
+  "landmark": false
+ },
+ {
+  "category": "12_biology-genomics",
+  "subtopic": "single-cell multiomics",
+  "query": "single cell multiomics integration foundation model ATAC RNA joint embedding",
+  "landmark": false
+ },
+ {
+  "category": "12_biology-genomics",
+  "subtopic": "perturbation transport",
+  "query": "single cell perturbation prediction optimal transport control perturbed populations",
+  "landmark": false
+ },
+ {
+  "category": "12_biology-genomics",
+  "subtopic": "SNP-aware DNA model",
+  "query": "SNP-aware DNA foundation model variant effect pretraining",
+  "landmark": false
+ },
+ {
+  "category": "12_biology-genomics",
+  "subtopic": "spatial graph model",
+  "query": "spatial transcriptomics graph foundation model hierarchical transformer cell neighborhood",
+  "landmark": false
+ },
+ {
+  "category": "12_biology-genomics",
+  "subtopic": "virtual cell model",
+  "query": "virtual cell model transcriptome generation deep learning perturbation",
+  "landmark": false
+ },
+ {
+  "category": "13_chemistry-materials",
+  "subtopic": "MatterGen crystal generation",
+  "query": "A generative model for inorganic materials design",
+  "landmark": true
+ },
+ {
+  "category": "13_chemistry-materials",
+  "subtopic": "ML density functional Skala",
+  "query": "Accurate and scalable exchange-correlation with deep learning",
+  "landmark": true
+ },
+ {
+  "category": "13_chemistry-materials",
+  "subtopic": "Orb-v3 potential",
+  "query": "Orb-v3: atomistic simulation at scale",
+  "landmark": true
+ },
+ {
+  "category": "13_chemistry-materials",
+  "subtopic": "OMol25 dataset",
+  "query": "The Open Molecules 2025 (OMol25) Dataset, Evaluations, and Models",
+  "landmark": true
+ },
+ {
+  "category": "13_chemistry-materials",
+  "subtopic": "chemistry reasoning LLM",
+  "query": "Training a Scientific Reasoning Model for Chemistry",
+  "landmark": true
+ },
+ {
+  "category": "13_chemistry-materials",
+  "subtopic": "LLM crystal generation",
+  "query": "large language model crystal structure generation text",
+  "landmark": false
+ },
+ {
+  "category": "13_chemistry-materials",
+  "subtopic": "learned exchange-correlation functionals",
+  "query": "machine learned exchange correlation functional density functional theory",
+  "landmark": false
+ },
+ {
+  "category": "13_chemistry-materials",
+  "subtopic": "synthesizability and recipes",
+  "query": "machine learning inorganic synthesizability synthesis recipe prediction",
+  "landmark": false
+ },
+ {
+  "category": "13_chemistry-materials",
+  "subtopic": "semiconductor defects",
+  "query": "machine learning point defect dopant semiconductor prediction",
+  "landmark": false
+ },
+ {
+  "category": "14_physics-astronomy",
+  "subtopic": "astronomy foundation model",
+  "query": "AION-1: Omnimodal Foundation Model for Astronomical Sciences",
+  "landmark": true
+ },
+ {
+  "category": "14_physics-astronomy",
+  "subtopic": "stellarator dataset",
+  "query": "ConStellaration: A dataset of QI-like stellarator plasma boundaries and optimization benchmarks",
+  "landmark": true
+ },
+ {
+  "category": "14_physics-astronomy",
+  "subtopic": "gyrokinetic surrogate",
+  "query": "GyroSwin: 5D Surrogates for Gyrokinetic Plasma Turbulence Simulations",
+  "landmark": true
+ },
+ {
+  "category": "14_physics-astronomy",
+  "subtopic": "jet foundation model",
+  "query": "OmniLearned: A Foundation Model Framework for All Tasks Involving Jet Physics",
+  "landmark": true
+ },
+ {
+  "category": "14_physics-astronomy",
+  "subtopic": "Poseidon PDE model",
+  "query": "Poseidon: Efficient Foundation Models for PDEs",
+  "landmark": true
+ },
+ {
+  "category": "14_physics-astronomy",
+  "subtopic": "heliophysics foundation model",
+  "query": "Surya: Foundation Model for Heliophysics",
+  "landmark": true
+ },
+ {
+  "category": "14_physics-astronomy",
+  "subtopic": "neural PDE solver stability",
+  "query": "autoregressive neural PDE solver long rollout stability",
+  "landmark": false
+ },
+ {
+  "category": "14_physics-astronomy",
+  "subtopic": "space weather forecasting",
+  "query": "deep learning solar flare space weather forecasting",
+  "landmark": false
+ },
+ {
+  "category": "14_physics-astronomy",
+  "subtopic": "time-domain transients",
+  "query": "deep learning transient classification time-domain Rubin LSST",
+  "landmark": false
+ },
+ {
+  "category": "14_physics-astronomy",
+  "subtopic": "learned turbulence closure",
+  "query": "differentiable solver learned turbulence closure large eddy simulation",
+  "landmark": false
+ },
+ {
+  "category": "14_physics-astronomy",
+  "subtopic": "generative turbulence",
+  "query": "diffusion model turbulent flow generation super-resolution",
+  "landmark": false
+ },
+ {
+  "category": "14_physics-astronomy",
+  "subtopic": "field-level cosmology",
+  "query": "field-level cosmological inference diffusion model galaxy clustering",
+  "landmark": false
+ },
+ {
+  "category": "14_physics-astronomy",
+  "subtopic": "PDE foundation models",
+  "query": "foundation model partial differential equations pretraining multiphysics",
+  "landmark": false
+ },
+ {
+  "category": "14_physics-astronomy",
+  "subtopic": "HEP foundation models",
+  "query": "foundation model particle physics self-supervised pretraining jets",
+  "landmark": false
+ },
+ {
+  "category": "14_physics-astronomy",
+  "subtopic": "fast calorimeter simulation",
+  "query": "generative model fast calorimeter shower simulation",
+  "landmark": false
+ },
+ {
+  "category": "14_physics-astronomy",
+  "subtopic": "hydrodynamical sim emulators",
+  "query": "machine learning emulator hydrodynamical simulation baryonic feedback",
+  "landmark": false
+ },
+ {
+  "category": "14_physics-astronomy",
+  "subtopic": "exoplanet detection and retrieval",
+  "query": "machine learning exoplanet detection atmospheric retrieval",
+  "landmark": false
+ },
+ {
+  "category": "14_physics-astronomy",
+  "subtopic": "plasma transport surrogates",
+  "query": "neural network surrogate turbulent transport tokamak plasma",
+  "landmark": false
+ },
+ {
+  "category": "14_physics-astronomy",
+  "subtopic": "GW detector control",
+  "query": "reinforcement learning gravitational wave interferometer control noise",
+  "landmark": false
+ },
+ {
+  "category": "15_earth-climate",
+  "subtopic": "Aurora Earth-system model",
+  "query": "A foundation model for the Earth system",
+  "landmark": true
+ },
+ {
+  "category": "15_earth-climate",
+  "subtopic": "end-to-end weather",
+  "query": "Aardvark weather: end-to-end data-driven weather forecasting",
+  "landmark": true
+ },
+ {
+  "category": "15_earth-climate",
+  "subtopic": "AIFL global streamflow",
+  "query": "AIFL: a global daily streamflow forecasting model using deterministic LSTM pre-trained on ERA5-Land and fine-tuned on IFS",
+  "landmark": true
+ },
+ {
+  "category": "15_earth-climate",
+  "subtopic": "AlphaEarth embeddings",
+  "query": "AlphaEarth Foundations: An embedding field model for accurate and efficient global mapping from sparse label data",
+  "landmark": true
+ },
+ {
+  "category": "15_earth-climate",
+  "subtopic": "wildfire benchmark",
+  "query": "BCWildfire: A Long-term Multi-factor Dataset and Deep Learning Benchmark for Boreal Wildfire Risk Prediction",
+  "landmark": true
+ },
+ {
+  "category": "15_earth-climate",
+  "subtopic": "FuXi-Ocean forecasting",
+  "query": "FuXi-Ocean: A Global Ocean Forecasting System with Sub-Daily Resolution",
+  "landmark": true
+ },
+ {
+  "category": "15_earth-climate",
+  "subtopic": "forecasting from observations",
+  "query": "GraphDOP: Towards skilful data-driven medium-range weather forecasts learnt and initialised directly from observations",
+  "landmark": true
+ },
+ {
+  "category": "15_earth-climate",
+  "subtopic": "Prithvi-EO-2.0 model",
+  "query": "Prithvi-EO-2.0: A Versatile Multi-Temporal Foundation Model for Earth Observation Applications",
+  "landmark": true
+ },
+ {
+  "category": "15_earth-climate",
+  "subtopic": "coupled climate emulator",
+  "query": "SamudrACE: Fast and Accurate Coupled Climate Modeling with 3D Ocean and Atmosphere Emulators",
+  "landmark": true
+ },
+ {
+  "category": "15_earth-climate",
+  "subtopic": "seismic foundation model",
+  "query": "SeisMoLLM: Advancing Seismic Monitoring via Cross-modal Transfer with Pre-trained Large Language Model",
+  "landmark": true
+ },
+ {
+  "category": "15_earth-climate",
+  "subtopic": "FGN probabilistic forecasting",
+  "query": "Skillful joint probabilistic weather forecasting from marginals",
+  "landmark": true
+ },
+ {
+  "category": "15_earth-climate",
+  "subtopic": "air quality",
+  "query": "deep learning air quality forecasting atmospheric chemistry",
+  "landmark": false
+ },
+ {
+  "category": "15_earth-climate",
+  "subtopic": "AI global ocean forecasting",
+  "query": "deep learning global ocean forecasting data-driven model",
+  "landmark": false
+ },
+ {
+  "category": "15_earth-climate",
+  "subtopic": "sea ice and ENSO",
+  "query": "deep learning sea ice ENSO prediction",
+  "landmark": false
+ },
+ {
+  "category": "15_earth-climate",
+  "subtopic": "seismic phase picking",
+  "query": "deep learning seismic phase picking earthquake detection",
+  "landmark": false
+ },
+ {
+  "category": "15_earth-climate",
+  "subtopic": "streamflow and floods",
+  "query": "deep learning streamflow flood forecasting ungauged basins LSTM",
+  "landmark": false
+ },
+ {
+  "category": "15_earth-climate",
+  "subtopic": "subseasonal forecasting",
+  "query": "deep learning subseasonal to seasonal forecasting",
+  "landmark": false
+ },
+ {
+  "category": "15_earth-climate",
+  "subtopic": "tropical cyclones",
+  "query": "deep learning tropical cyclone track intensity forecasting",
+  "landmark": false
+ },
+ {
+  "category": "15_earth-climate",
+  "subtopic": "wildfire spread",
+  "query": "deep learning wildfire spread prediction satellite time series",
+  "landmark": false
+ },
+ {
+  "category": "15_earth-climate",
+  "subtopic": "generative km-scale downscaling",
+  "query": "generative diffusion downscaling kilometer-scale regional climate",
+  "landmark": false
+ },
+ {
+  "category": "15_earth-climate",
+  "subtopic": "geospatial FM benchmarks",
+  "query": "geospatial foundation model benchmark multispectral multimodal pretraining",
+  "landmark": false
+ },
+ {
+  "category": "15_earth-climate",
+  "subtopic": "hybrid differentiable GCM",
+  "query": "hybrid differentiable general circulation model learned physics",
+  "landmark": false
+ },
+ {
+  "category": "15_earth-climate",
+  "subtopic": "ML data assimilation",
+  "query": "machine learning data assimilation observations weather initial state",
+  "landmark": false
+ },
+ {
+  "category": "15_earth-climate",
+  "subtopic": "earthquake forecasting",
+  "query": "machine learning earthquake forecasting ground motion prediction",
+  "landmark": false
+ },
+ {
+  "category": "15_earth-climate",
+  "subtopic": "ensemble diffusion forecasting",
+  "query": "probabilistic ensemble weather forecasting diffusion model",
+  "landmark": false
+ },
+ {
+  "category": "16_health-neuroscience",
+  "subtopic": "EHR foundation benchmark",
+  "query": "Benchmarking Foundation Models with Multimodal Public Electronic Health Records",
+  "landmark": true
+ },
+ {
+  "category": "16_health-neuroscience",
+  "subtopic": "clinical multimodal data",
+  "query": "CLIMB: Data Foundations for Large Scale Multimodal Clinical Foundation Models",
+  "landmark": true
+ },
+ {
+  "category": "16_health-neuroscience",
+  "subtopic": "multimodal imaging FM",
+  "query": "Multimodal Multi-Disease Medical Imaging Foundation Model MerMED-FM",
+  "landmark": true
+ },
+ {
+  "category": "16_health-neuroscience",
+  "subtopic": "brain decoding LLM",
+  "query": "One Brain Omni Modalities Unified Non-Invasive Brain Decoding Large Language Models",
+  "landmark": true
+ },
+ {
+  "category": "16_health-neuroscience",
+  "subtopic": "CT volumetric FM",
+  "query": "3D CT volumetric medical imaging foundation model self-supervised segmentation",
+  "landmark": false
+ },
+ {
+  "category": "16_health-neuroscience",
+  "subtopic": "EEG MEG model",
+  "query": "brain foundation model EEG MEG unified self-supervised representation",
+  "landmark": false
+ },
+ {
+  "category": "16_health-neuroscience",
+  "subtopic": "clinical reasoning LLM",
+  "query": "clinical reasoning large language model diagnosis benchmark evaluation",
+  "landmark": false
+ },
+ {
+  "category": "16_health-neuroscience",
+  "subtopic": "connectomics ML",
+  "query": "connectomics deep learning neuron segmentation synapse electron microscopy",
+  "landmark": false
+ },
+ {
+  "category": "16_health-neuroscience",
+  "subtopic": "EEG foundation model",
+  "query": "EEG foundation model self-supervised brain computer interface electrophysiology pretraining",
+  "landmark": false
+ },
+ {
+  "category": "16_health-neuroscience",
+  "subtopic": "generalist medical MLLM",
+  "query": "generalist medical multimodal large language model benchmark MedEvalKit",
+  "landmark": false
+ },
+ {
+  "category": "16_health-neuroscience",
+  "subtopic": "CLIP medical distillation",
+  "query": "medical vision language model CLIP knowledge distillation multiple modalities",
+  "landmark": false
+ },
+ {
+  "category": "16_health-neuroscience",
+  "subtopic": "calcium imaging model",
+  "query": "neural population calcium imaging foundation model self-supervised decoding",
+  "landmark": false
+ },
+ {
+  "category": "16_health-neuroscience",
+  "subtopic": "retinal fundus FM",
+  "query": "retinal fundus OCT foundation model self-supervised disease detection",
+  "landmark": false
+ },
+ {
+  "category": "16_health-neuroscience",
+  "subtopic": "spatiotemporal fMRI",
+  "query": "spatiotemporal pretrained foundation model fMRI neural decoding",
+  "landmark": false
+ },
+ {
+  "category": "16_health-neuroscience",
+  "subtopic": "speech neuroprosthesis",
+  "query": "speech neuroprosthesis brain signal decoding deep learning real-time",
+  "landmark": false
+ },
+ {
+  "category": "16_health-neuroscience",
+  "subtopic": "surgical video FM",
+  "query": "surgical video foundation model computer vision phase recognition",
+  "landmark": false
+ },
+ {
+  "category": "17_math-cs-theory",
+  "subtopic": "AlphaEvolve mathematics",
+  "query": "Mathematical exploration and discovery at scale",
+  "landmark": true
+ },
+ {
+  "category": "17_math-cs-theory",
+  "subtopic": "AlphaProof formal reasoning",
+  "query": "Olympiad-level formal mathematical reasoning with reinforcement learning",
+  "landmark": true
+ },
+ {
+  "category": "17_math-cs-theory",
+  "subtopic": "Seed-Prover Lean prover",
+  "query": "Seed-Prover: Deep and Broad Reasoning for Automated Theorem Proving",
+  "landmark": true
+ },
+ {
+  "category": "17_math-cs-theory",
+  "subtopic": "Aletheia math agent",
+  "query": "Towards Autonomous Mathematics Research",
+  "landmark": true
+ },
+ {
+  "category": "17_math-cs-theory",
+  "subtopic": "LLM heuristic design",
+  "query": "language model automatic heuristic design combinatorial optimization",
+  "landmark": false
+ },
+ {
+  "category": "17_math-cs-theory",
+  "subtopic": "open problems by AI",
+  "query": "language model resolves open Erdős problems autonomously",
+  "landmark": false
+ },
+ {
+  "category": "17_math-cs-theory",
+  "subtopic": "LLM program evolution",
+  "query": "LLM-guided evolutionary program search mathematical constructions",
+  "landmark": false
+ },
+ {
+  "category": "17_math-cs-theory",
+  "subtopic": "long-horizon autoformalization",
+  "query": "long-horizon Lean 4 autoformalization agent research papers",
+  "landmark": false
+ },
+ {
+  "category": "17_math-cs-theory",
+  "subtopic": "research-level math benchmark",
+  "query": "research-level mathematics benchmark language models unpublished problems",
+  "landmark": false
+ },
+ {
+  "category": "18_ml-methods-for-science",
+  "subtopic": "federated LLM survey",
+  "query": "A Survey on Federated Fine-tuning of Large Language Models",
+  "landmark": true
+ },
+ {
+  "category": "18_ml-methods-for-science",
+  "subtopic": "POPPER falsification",
+  "query": "Automated Hypothesis Validation with Agentic Sequential Falsifications",
+  "landmark": true
+ },
+ {
+  "category": "18_ml-methods-for-science",
+  "subtopic": "e-scores for LLM outputs",
+  "query": "E-Scores for (In)Correctness Assessment of Generative Model Outputs",
+  "landmark": true
+ },
+ {
+  "category": "18_ml-methods-for-science",
+  "subtopic": "online conformal testing",
+  "query": "Feedback-Enhanced Online Multiple Testing with Applications to Conformal Selection",
+  "landmark": true
+ },
+ {
+  "category": "18_ml-methods-for-science",
+  "subtopic": "LLM-prior acquisition",
+  "query": "Informing Acquisition Functions via Foundation Models for Molecular Discovery",
+  "landmark": true
+ },
+ {
+  "category": "18_ml-methods-for-science",
+  "subtopic": "conformal factuality",
+  "query": "Language Models with Conformal Factuality Guarantees",
+  "landmark": true
+ },
+ {
+  "category": "18_ml-methods-for-science",
+  "subtopic": "LLAMBO LLM-enhanced BO",
+  "query": "Large Language Models to Enhance Bayesian Optimization",
+  "landmark": true
+ },
+ {
+  "category": "18_ml-methods-for-science",
+  "subtopic": "preference-guided LLM BO",
+  "query": "Unleashing LLMs in Bayesian Optimization: Preference-Guided Framework for Scientific Discovery",
+  "landmark": true
+ },
+ {
+  "category": "18_ml-methods-for-science",
+  "subtopic": "vanilla high-dim BO",
+  "query": "Vanilla Bayesian Optimization Performs Great in High Dimensions",
+  "landmark": true
+ },
+ {
+  "category": "18_ml-methods-for-science",
+  "subtopic": "anytime-valid inference",
+  "query": "anytime-valid inference e-processes sequential hypothesis testing",
+  "landmark": false
+ },
+ {
+  "category": "18_ml-methods-for-science",
+  "subtopic": "batch parallel BO",
+  "query": "batch Bayesian optimization parallel acquisition Thompson sampling",
+  "landmark": false
+ },
+ {
+  "category": "18_ml-methods-for-science",
+  "subtopic": "Bayesian experimental design",
+  "query": "Bayesian experimental design expected information gain amortized",
+  "landmark": false
+ },
+ {
+  "category": "18_ml-methods-for-science",
+  "subtopic": "conformal under shift",
+  "query": "conformal prediction covariate shift non-exchangeable data",
+  "landmark": false
+ },
+ {
+  "category": "18_ml-methods-for-science",
+  "subtopic": "conformal selection",
+  "query": "conformal selection false discovery rate control drug discovery",
+  "landmark": false
+ },
+ {
+  "category": "18_ml-methods-for-science",
+  "subtopic": "ML reproducibility",
+  "query": "data leakage pitfalls machine-learning-based scientific research",
+  "landmark": false
+ },
+ {
+  "category": "18_ml-methods-for-science",
+  "subtopic": "ensemble surrogates",
+  "query": "deep ensembles epistemic uncertainty surrogate model optimization",
+  "landmark": false
+ },
+ {
+  "category": "18_ml-methods-for-science",
+  "subtopic": "deep kernel surrogates",
+  "query": "deep kernel learning neural network Gaussian process surrogate",
+  "landmark": false
+ },
+ {
+  "category": "18_ml-methods-for-science",
+  "subtopic": "DP-SGD accounting",
+  "query": "differentially private stochastic gradient descent privacy accounting",
+  "landmark": false
+ },
+ {
+  "category": "18_ml-methods-for-science",
+  "subtopic": "FDR under dependence",
+  "query": "false discovery rate control arbitrary dependence e-BH",
+  "landmark": false
+ },
+ {
+  "category": "18_ml-methods-for-science",
+  "subtopic": "federated DP secure aggregation",
+  "query": "federated learning differential privacy secure aggregation",
+  "landmark": false
+ },
+ {
+  "category": "18_ml-methods-for-science",
+  "subtopic": "federated drug discovery",
+  "query": "federated learning drug discovery pharmaceutical consortium privacy",
+  "landmark": false
+ },
+ {
+  "category": "18_ml-methods-for-science",
+  "subtopic": "foundation-model priors BO",
+  "query": "foundation model priors Bayesian optimization molecular discovery",
+  "landmark": false
+ },
+ {
+  "category": "18_ml-methods-for-science",
+  "subtopic": "GP surrogate acquisition",
+  "query": "Gaussian process surrogate acquisition function expected improvement",
+  "landmark": false
+ },
+ {
+  "category": "18_ml-methods-for-science",
+  "subtopic": "high-dimensional BO",
+  "query": "high-dimensional Bayesian optimization trust region lengthscale prior",
+  "landmark": false
+ },
+ {
+  "category": "18_ml-methods-for-science",
+  "subtopic": "multi-fidelity BO",
+  "query": "multi-fidelity cost-aware Bayesian optimization",
+  "landmark": false
+ },
+ {
+  "category": "18_ml-methods-for-science",
+  "subtopic": "online FDR",
+  "query": "online false discovery rate control alpha-investing",
+  "landmark": false
+ },
+ {
+  "category": "18_ml-methods-for-science",
+  "subtopic": "batch active learning",
+  "query": "pool-based batch active learning uncertainty diversity acquisition",
+  "landmark": false
+ },
+ {
+  "category": "18_ml-methods-for-science",
+  "subtopic": "prediction-powered inference",
+  "query": "prediction-powered inference valid statistical inference machine learning predictions",
+  "landmark": false
+ },
+ {
+  "category": "18_ml-methods-for-science",
+  "subtopic": "selective inference",
+  "query": "selective inference post-selection winner's curse correction",
+  "landmark": false
+ },
+ {
+  "category": "19_quantum-computing-physics",
+  "subtopic": "AlphaQubit 2 decoder",
+  "query": "A scalable and real-time neural decoder for topological quantum codes",
+  "landmark": true
+ },
+ {
+  "category": "19_quantum-computing-physics",
+  "subtopic": "T-count optimization",
+  "query": "Quantum Circuit Optimization with AlphaTensor",
+  "landmark": true
+ },
+ {
+  "category": "19_quantum-computing-physics",
+  "subtopic": "generative quantum eigensolver",
+  "query": "The generative quantum eigensolver (GQE) and its application for ground state search",
+  "landmark": true
+ },
+ {
+  "category": "19_quantum-computing-physics",
+  "subtopic": "readout and device tuning",
+  "query": "machine learning qubit readout quantum dot automatic tuning",
+  "landmark": false
+ },
+ {
+  "category": "19_quantum-computing-physics",
+  "subtopic": "circuit compilation and routing",
+  "query": "reinforcement learning quantum circuit compilation qubit routing synthesis",
+  "landmark": false
+ },
+ {
+  "category": "19_quantum-computing-physics",
+  "subtopic": "processor calibration",
+  "query": "reinforcement learning qubit calibration superconducting quantum processor",
+  "landmark": false
+ },
+ {
+  "category": "19_quantum-computing-physics",
+  "subtopic": "sample-based diagonalization",
+  "query": "sample-based quantum diagonalization neural network chemistry",
+  "landmark": false
+ },
+ {
+  "category": "20_energy-batteries-sustainability",
+  "subtopic": "agentic SDL solid electrolytes",
+  "query": "Agentic LLM Reasoning in a Self-Driving Laboratory for Air-Sensitive Lithium Halide Spinel Conductors",
+  "landmark": true
+ },
+ {
+  "category": "20_energy-batteries-sustainability",
+  "subtopic": "spin-aware catalyst potentials",
+  "query": "AQCat25: Unlocking spin-aware, high-fidelity machine learning potentials for heterogeneous catalysis",
+  "landmark": true
+ },
+ {
+  "category": "20_energy-batteries-sustainability",
+  "subtopic": "battery life benchmark",
+  "query": "BatteryLife: A Comprehensive Dataset and Benchmark for Battery Life Prediction",
+  "landmark": true
+ },
+ {
+  "category": "20_energy-batteries-sustainability",
+  "subtopic": "clean energy forecasting review",
+  "query": "Foundation Models for Clean Energy Forecasting: A Comprehensive Review",
+  "landmark": true
+ },
+ {
+  "category": "20_energy-batteries-sustainability",
+  "subtopic": "battery degradation foundation model",
+  "query": "Foundation Models Knowledge Distillation For Battery Capacity Degradation Forecast",
+  "landmark": true
+ },
+ {
+  "category": "20_energy-batteries-sustainability",
+  "subtopic": "perovskite inverse design",
+  "query": "Inverse design workflow discovers hole-transport materials tailored for perovskite solar cells",
+  "landmark": true
+ },
+ {
+  "category": "20_energy-batteries-sustainability",
+  "subtopic": "grid foundation model",
+  "query": "LUMINA: A Grid Foundation Model for Benchmarking AC Optimal Power Flow Surrogate Learning",
+  "landmark": true
+ },
+ {
+  "category": "20_energy-batteries-sustainability",
+  "subtopic": "catalyst experiments dataset",
+  "query": "Open Catalyst Experiments 2024 (OCx24): Bridging Experiments and Computational Models",
+  "landmark": true
+ },
+ {
+  "category": "20_energy-batteries-sustainability",
+  "subtopic": "grid operations foundation models",
+  "query": "Optimal Power Grid Operations with Foundation Models",
+  "landmark": true
+ },
+ {
+  "category": "20_energy-batteries-sustainability",
+  "subtopic": "direct air capture dataset",
+  "query": "The Open DAC 2025 Dataset for Sorbent Discovery in Direct Air Capture",
+  "landmark": true
+ },
+ {
+  "category": "20_energy-batteries-sustainability",
+  "subtopic": "generative solvent design",
+  "query": "Unlocking the Chemical Space for Rechargeable Batteries with a Generative Solvent Design System",
+  "landmark": true
+ },
+ {
+  "category": "20_energy-batteries-sustainability",
+  "subtopic": "autonomous photovoltaics optimization",
+  "query": "autonomous laboratory perovskite thin film optimization machine learning",
+  "landmark": false
+ },
+ {
+  "category": "20_energy-batteries-sustainability",
+  "subtopic": "remaining useful life",
+  "query": "deep learning battery remaining useful life prediction",
+  "landmark": false
+ },
+ {
+  "category": "20_energy-batteries-sustainability",
+  "subtopic": "geological CO2 storage",
+  "query": "deep learning surrogate geological carbon storage reservoir simulation",
+  "landmark": false
+ },
+ {
+  "category": "20_energy-batteries-sustainability",
+  "subtopic": "wind and solar forecasting",
+  "query": "deep learning wind solar power generation forecasting",
+  "landmark": false
+ },
+ {
+  "category": "20_energy-batteries-sustainability",
+  "subtopic": "load forecasting",
+  "query": "electricity load forecasting time series foundation model",
+  "landmark": false
+ },
+ {
+  "category": "20_energy-batteries-sustainability",
+  "subtopic": "impedance diagnostics",
+  "query": "electrochemical impedance spectroscopy machine learning battery diagnosis",
+  "landmark": false
+ },
+ {
+  "category": "20_energy-batteries-sustainability",
+  "subtopic": "electrolyte formulation",
+  "query": "generative model liquid electrolyte formulation optimization lithium metal",
+  "landmark": false
+ },
+ {
+  "category": "20_energy-batteries-sustainability",
+  "subtopic": "optimal power flow",
+  "query": "graph neural network AC optimal power flow surrogate",
+  "landmark": false
+ },
+ {
+  "category": "20_energy-batteries-sustainability",
+  "subtopic": "fast charging optimization",
+  "query": "machine learning battery fast charging protocol optimization",
+  "landmark": false
+ },
+ {
+  "category": "20_energy-batteries-sustainability",
+  "subtopic": "state of health estimation",
+  "query": "machine learning battery state of health estimation",
+  "landmark": false
+ },
+ {
+  "category": "20_energy-batteries-sustainability",
+  "subtopic": "thermal runaway safety",
+  "query": "machine learning battery thermal runaway safety prediction",
+  "landmark": false
+ },
+ {
+  "category": "20_energy-batteries-sustainability",
+  "subtopic": "capture solvents and process",
+  "query": "machine learning carbon capture amine solvent process optimization",
+  "landmark": false
+ },
+ {
+  "category": "20_energy-batteries-sustainability",
+  "subtopic": "CO2 electroreduction",
+  "query": "machine learning CO2 electroreduction catalyst design",
+  "landmark": false
+ },
+ {
+  "category": "20_energy-batteries-sustainability",
+  "subtopic": "hydrogen evolution catalysts",
+  "query": "machine learning hydrogen evolution reaction catalyst screening",
+  "landmark": false
+ },
+ {
+  "category": "20_energy-batteries-sustainability",
+  "subtopic": "electrolyzers and fuel cells",
+  "query": "machine learning proton exchange membrane electrolyzer fuel cell",
+  "landmark": false
+ },
+ {
+  "category": "20_energy-batteries-sustainability",
+  "subtopic": "solid-liquid interface catalysis",
+  "query": "Open Catalyst solid-liquid interface dataset machine learning potential",
+  "landmark": false
+ },
+ {
+  "category": "20_energy-batteries-sustainability",
+  "subtopic": "physics-informed degradation",
+  "query": "physics-informed neural network battery degradation modeling",
+  "landmark": false
+ },
+ {
+  "category": "20_energy-batteries-sustainability",
+  "subtopic": "building energy control",
+  "query": "reinforcement learning building energy HVAC control",
+  "landmark": false
+ },
+ {
+  "category": "20_energy-batteries-sustainability",
+  "subtopic": "grid control RL",
+  "query": "reinforcement learning power grid topology control unit commitment",
+  "landmark": false
+ },
+ {
+  "category": "21_cryptography-security-ml",
+  "subtopic": "prompt injection",
+  "query": "AgentDojo: A Dynamic Environment to Evaluate Prompt Injection Attacks and Defenses for LLM Agents",
+  "landmark": true
+ },
+ {
+  "category": "21_cryptography-security-ml",
+  "subtopic": "agent safety evaluation",
+  "query": "CTRL-ALT-DECEIT: Sabotage Evaluations for Automated AI R&D",
+  "landmark": true
+ },
+ {
+  "category": "21_cryptography-security-ml",
+  "subtopic": "cyber capability evaluation",
+  "query": "Cybench: A Framework for Evaluating Cybersecurity Capabilities and Risks of Language Models",
+  "landmark": true
+ },
+ {
+  "category": "21_cryptography-security-ml",
+  "subtopic": "AI vulnerability discovery",
+  "query": "CyberGym: Evaluating AI Agents' Real-World Cybersecurity Capabilities at Scale",
+  "landmark": true
+ },
+ {
+  "category": "21_cryptography-security-ml",
+  "subtopic": "prompt injection",
+  "query": "Defeating Prompt Injections by Design",
+  "landmark": true
+ },
+ {
+  "category": "21_cryptography-security-ml",
+  "subtopic": "ML attacks on LWE",
+  "query": "Improving ML Attacks on LWE with Data Repetition and Stepwise Regression",
+  "landmark": true
+ },
+ {
+  "category": "21_cryptography-security-ml",
+  "subtopic": "ML attacks on LWE",
+  "query": "Salsa Fresca: Angular Embeddings and Pre-Training for ML Attacks on Learning With Errors",
+  "landmark": true
+ },
+ {
+  "category": "21_cryptography-security-ml",
+  "subtopic": "ML attacks on LWE",
+  "query": "The cool and the cruel: separating hard parts of LWE secrets",
+  "landmark": true
+ },
+ {
+  "category": "21_cryptography-security-ml",
+  "subtopic": "adversarial robustness",
+  "query": "adversarial examples certified robustness neural network",
+  "landmark": false
+ },
+ {
+  "category": "21_cryptography-security-ml",
+  "subtopic": "agent safety evaluation",
+  "query": "AI agent sandbagging sabotage safety evaluation monitoring",
+  "landmark": false
+ },
+ {
+  "category": "21_cryptography-security-ml",
+  "subtopic": "poisoning backdoors",
+  "query": "backdoor data poisoning attack foundation model",
+  "landmark": false
+ },
+ {
+  "category": "21_cryptography-security-ml",
+  "subtopic": "side-channel PQC",
+  "query": "deep learning side-channel analysis masked Kyber ML-KEM",
+  "landmark": false
+ },
+ {
+  "category": "21_cryptography-security-ml",
+  "subtopic": "privacy attacks",
+  "query": "gradient leakage attack federated learning differential privacy",
+  "landmark": false
+ },
+ {
+  "category": "21_cryptography-security-ml",
+  "subtopic": "prompt injection",
+  "query": "indirect prompt injection attack defense LLM agents",
+  "landmark": false
+ },
+ {
+  "category": "21_cryptography-security-ml",
+  "subtopic": "AI vulnerability discovery",
+  "query": "LLM agent zero-day vulnerability discovery fuzzing",
+  "landmark": false
+ },
+ {
+  "category": "21_cryptography-security-ml",
+  "subtopic": "AI vulnerability discovery",
+  "query": "LLM automated vulnerability repair patch generation",
+  "landmark": false
+ },
+ {
+  "category": "21_cryptography-security-ml",
+  "subtopic": "jailbreaks red teaming",
+  "query": "LLM jailbreak attack automated red teaming",
+  "landmark": false
+ },
+ {
+  "category": "21_cryptography-security-ml",
+  "subtopic": "privacy attacks",
+  "query": "membership inference training data extraction language model",
+  "landmark": false
+ },
+ {
+  "category": "21_cryptography-security-ml",
+  "subtopic": "neural cryptanalysis",
+  "query": "neural distinguisher reduced-round Speck Simon cipher",
+  "landmark": false
+ },
+ {
+  "category": "21_cryptography-security-ml",
+  "subtopic": "side-channel PQC",
+  "query": "non-profiled deep learning power analysis Dilithium ML-DSA",
+  "landmark": false
+ },
+ {
+  "category": "21_cryptography-security-ml",
+  "subtopic": "ML attacks on LWE",
+  "query": "transformer sparse binary secret recovery LWE",
+  "landmark": false
+ },
+ {
+  "category": "22_immunology-infectious-disease",
+  "subtopic": "cross-reactive antigen",
+  "query": "Design of cross-reactive antigens with machine learning high-throughput experimental evaluation",
+  "landmark": true
+ },
+ {
+  "category": "22_immunology-infectious-disease",
+  "subtopic": "antibody nanobody generative",
+  "query": "IgGM: A Generative Model for Functional Antibody and Nanobody Design",
+  "landmark": true
+ },
+ {
+  "category": "22_immunology-infectious-disease",
+  "subtopic": "antibody affinity maturation",
+  "query": "antibody affinity optimization machine learning binding improvement generative",
+  "landmark": false
+ },
+ {
+  "category": "22_immunology-infectious-disease",
+  "subtopic": "antibody developability",
+  "query": "antibody developability prediction machine learning aggregation immunogenicity",
+  "landmark": false
+ },
+ {
+  "category": "22_immunology-infectious-disease",
+  "subtopic": "antibody structure codesign",
+  "query": "antibody sequence structure codesign equivariant diffusion antigen conditioned",
+  "landmark": false
+ },
+ {
+  "category": "22_immunology-infectious-disease",
+  "subtopic": "antimicrobial peptide generation",
+  "query": "antimicrobial peptide generative model diffusion activity prediction design",
+  "landmark": false
+ },
+ {
+  "category": "22_immunology-infectious-disease",
+  "subtopic": "BCR antibody repertoire",
+  "query": "B cell receptor antibody repertoire language model immune representation",
+  "landmark": false
+ },
+ {
+  "category": "22_immunology-infectious-disease",
+  "subtopic": "phage therapy ML",
+  "query": "bacteriophage host prediction machine learning phage therapy genomics",
+  "landmark": false
+ },
+ {
+  "category": "22_immunology-infectious-disease",
+  "subtopic": "CAR-T design ML",
+  "query": "CAR-T cell therapy design machine learning target selection optimization",
+  "landmark": false
+ },
+ {
+  "category": "22_immunology-infectious-disease",
+  "subtopic": "de novo epitope antibody",
+  "query": "de novo antibody design novel epitope generative scoring model",
+  "landmark": false
+ },
+ {
+  "category": "22_immunology-infectious-disease",
+  "subtopic": "influenza strain selection",
+  "query": "influenza vaccine strain selection AI evolutionary antigenicity model",
+  "landmark": false
+ },
+ {
+  "category": "22_immunology-infectious-disease",
+  "subtopic": "MHC peptide presentation",
+  "query": "MHC peptide presentation immunopeptidomics neoantigen prediction deep learning",
+  "landmark": false
+ },
+ {
+  "category": "22_immunology-infectious-disease",
+  "subtopic": "mRNA vaccine design",
+  "query": "mRNA vaccine sequence design optimization deep learning stability translation",
+  "landmark": false
+ },
+ {
+  "category": "22_immunology-infectious-disease",
+  "subtopic": "antibody design RFdiffusion",
+  "query": "RFantibody de novo antibody design RFdiffusion antigen binding region",
+  "landmark": false
+ },
+ {
+  "category": "22_immunology-infectious-disease",
+  "subtopic": "single-cell immune atlas",
+  "query": "single cell immune profiling foundation model T cell transcriptome representation",
+  "landmark": false
+ },
+ {
+  "category": "22_immunology-infectious-disease",
+  "subtopic": "single-domain antibody",
+  "query": "single domain antibody nanobody generator ranker diffusion scarce data",
+  "landmark": false
+ },
+ {
+  "category": "22_immunology-infectious-disease",
+  "subtopic": "TCR pMHC binding",
+  "query": "T cell receptor peptide MHC binding prediction deep learning language model",
+  "landmark": false
+ },
+ {
+  "category": "22_immunology-infectious-disease",
+  "subtopic": "vaccine target discovery",
+  "query": "vaccine target discovery protein language model geometric deep learning antigen ranking",
+  "landmark": false
+ },
+ {
+  "category": "22_immunology-infectious-disease",
+  "subtopic": "antigen immunogenicity model",
+  "query": "VenusVaccine protein language model antigen protective immunogenicity prediction",
+  "landmark": false
+ },
+ {
+  "category": "22_immunology-infectious-disease",
+  "subtopic": "viral escape prediction",
+  "query": "viral antigenic escape mutation prediction protein language model SARS-CoV-2",
+  "landmark": false
+ },
+ {
+  "category": "23_robotics-embodied-automation",
+  "subtopic": "liquid handling",
+  "query": "AutoLabs: Cognitive Multi-Agent Systems with Self-Correction for Autonomous Chemical Experimentation",
+  "landmark": true
+ },
+ {
+  "category": "23_robotics-embodied-automation",
+  "subtopic": "robot chemists",
+  "query": "Autonomous mobile robots for exploratory synthetic chemistry",
+  "landmark": true
+ },
+ {
+  "category": "23_robotics-embodied-automation",
+  "subtopic": "VLA foundation models",
+  "query": "Gemini Robotics: Bringing AI into the Physical World",
+  "landmark": true
+ },
+ {
+  "category": "23_robotics-embodied-automation",
+  "subtopic": "VLA foundation models",
+  "query": "GR00T N1: An Open Foundation Model for Generalist Humanoid Robots",
+  "landmark": true
+ },
+ {
+  "category": "23_robotics-embodied-automation",
+  "subtopic": "lab orchestration software",
+  "query": "IvoryOS: an interoperable web interface for orchestrating Python-based self-driving laboratories",
+  "landmark": true
+ },
+ {
+  "category": "23_robotics-embodied-automation",
+  "subtopic": "VLA foundation models",
+  "query": "OpenVLA: An Open-Source Vision-Language-Action Model",
+  "landmark": true
+ },
+ {
+  "category": "23_robotics-embodied-automation",
+  "subtopic": "VLA foundation models",
+  "query": "pi0: A Vision-Language-Action Flow Model for General Robot Control",
+  "landmark": true
+ },
+ {
+  "category": "23_robotics-embodied-automation",
+  "subtopic": "lab orchestration software",
+  "query": "UniLabOS: An AI-Native Operating System for Autonomous Laboratories",
+  "landmark": true
+ },
+ {
+  "category": "23_robotics-embodied-automation",
+  "subtopic": "biology lab automation",
+  "query": "automated cell culture robot machine learning",
+  "landmark": false
+ },
+ {
+  "category": "23_robotics-embodied-automation",
+  "subtopic": "VLA foundation models",
+  "query": "cross-embodiment robot learning dataset generalist policy",
+  "landmark": false
+ },
+ {
+  "category": "23_robotics-embodied-automation",
+  "subtopic": "dexterous manipulation",
+  "query": "dexterous manipulation tactile sensing robot learning",
+  "landmark": false
+ },
+ {
+  "category": "23_robotics-embodied-automation",
+  "subtopic": "liquid handling",
+  "query": "LLM liquid handling robot protocol generation",
+  "landmark": false
+ },
+ {
+  "category": "23_robotics-embodied-automation",
+  "subtopic": "lab robot safety",
+  "query": "LLM robot planning safety constraints chemistry laboratory",
+  "landmark": false
+ },
+ {
+  "category": "23_robotics-embodied-automation",
+  "subtopic": "lab orchestration software",
+  "query": "model context protocol agent laboratory instrument control",
+  "landmark": false
+ },
+ {
+  "category": "23_robotics-embodied-automation",
+  "subtopic": "liquid handling",
+  "query": "natural language protocol translation executable robot laboratory",
+  "landmark": false
+ },
+ {
+  "category": "23_robotics-embodied-automation",
+  "subtopic": "robot chemists",
+  "query": "robotic powder dispensing solid handling automated chemistry",
+  "landmark": false
+ },
+ {
+  "category": "23_robotics-embodied-automation",
+  "subtopic": "lab orchestration software",
+  "query": "self-driving laboratory orchestration software workflow scheduling",
+  "landmark": false
+ },
+ {
+  "category": "23_robotics-embodied-automation",
+  "subtopic": "lab robot benchmarks",
+  "query": "simulation benchmark laboratory robot manipulation chemistry tasks",
+  "landmark": false
+ },
+ {
+  "category": "23_robotics-embodied-automation",
+  "subtopic": "lab perception",
+  "query": "transparent labware glassware perception robot manipulation",
+  "landmark": false
+ },
+ {
+  "category": "23_robotics-embodied-automation",
+  "subtopic": "robot world models",
+  "query": "video world model robot policy learning",
+  "landmark": false
+ },
+ {
+  "category": "24_protein-design-structural-biology",
+  "subtopic": "AlphaFold3 complex",
+  "query": "AlphaFold3 all-atom diffusion complex structure prediction nucleic acid ligand",
+  "landmark": false
+ },
+ {
+  "category": "24_protein-design-structural-biology",
+  "subtopic": "antibody structure prediction",
+  "query": "antibody structure prediction deep learning CDR loop modeling accuracy",
+  "landmark": false
+ },
+ {
+  "category": "24_protein-design-structural-biology",
+  "subtopic": "affinity prediction module",
+  "query": "Boltz-2 binding affinity prediction module pose regression protein ligand",
+  "landmark": false
+ },
+ {
+  "category": "24_protein-design-structural-biology",
+  "subtopic": "open complex predictor",
+  "query": "Boltz-2 Chai-1 open source biomolecular complex structure affinity prediction",
+  "landmark": false
+ },
+ {
+  "category": "24_protein-design-structural-biology",
+  "subtopic": "unified binder diffusion",
+  "query": "BoltzGen all-atom diffusion de novo binder design diverse targets",
+  "landmark": false
+ },
+ {
+  "category": "24_protein-design-structural-biology",
+  "subtopic": "cryo-EM map modeling",
+  "query": "cryo-EM density map atomic model building deep learning automated",
+  "landmark": false
+ },
+ {
+  "category": "24_protein-design-structural-biology",
+  "subtopic": "peptide binder design",
+  "query": "de novo peptide binder design diffusion target conditioned generative",
+  "landmark": false
+ },
+ {
+  "category": "24_protein-design-structural-biology",
+  "subtopic": "protein ligand docking",
+  "query": "DiffDock generative molecular docking deep learning blind pose prediction",
+  "landmark": false
+ },
+ {
+  "category": "24_protein-design-structural-biology",
+  "subtopic": "enzyme active site design",
+  "query": "enzyme active site design generative model catalysis deep learning de novo",
+  "landmark": false
+ },
+ {
+  "category": "24_protein-design-structural-biology",
+  "subtopic": "ESM3 generative",
+  "query": "ESM3 generative protein language model multimodal sequence structure function",
+  "landmark": false
+ },
+ {
+  "category": "24_protein-design-structural-biology",
+  "subtopic": "motif scaffolding",
+  "query": "functional motif scaffolding protein design diffusion model binding site",
+  "landmark": false
+ },
+ {
+  "category": "24_protein-design-structural-biology",
+  "subtopic": "protein MD ML",
+  "query": "machine learning molecular dynamics neural network potential protein folding simulation",
+  "landmark": false
+ },
+ {
+  "category": "24_protein-design-structural-biology",
+  "subtopic": "membrane protein structure",
+  "query": "membrane protein structure prediction deep learning complex assembly",
+  "landmark": false
+ },
+ {
+  "category": "24_protein-design-structural-biology",
+  "subtopic": "metalloprotein design",
+  "query": "metalloprotein cofactor binding design deep learning generative",
+  "landmark": false
+ },
+ {
+  "category": "24_protein-design-structural-biology",
+  "subtopic": "conformational ensemble",
+  "query": "protein conformational ensemble generative deep learning dynamics boltzmann",
+  "landmark": false
+ },
+ {
+  "category": "24_protein-design-structural-biology",
+  "subtopic": "protein function annotation",
+  "query": "protein function prediction language model gene ontology structure deep learning",
+  "landmark": false
+ },
+ {
+  "category": "24_protein-design-structural-biology",
+  "subtopic": "inverse folding model",
+  "query": "protein inverse folding sequence design ProteinMPNN successor diffusion",
+  "landmark": false
+ },
+ {
+  "category": "24_protein-design-structural-biology",
+  "subtopic": "protein stability prediction",
+  "query": "protein stability mutation effect prediction deep learning thermostability design",
+  "landmark": false
+ },
+ {
+  "category": "24_protein-design-structural-biology",
+  "subtopic": "RFdiffusion3 generation",
+  "query": "RFdiffusion3 backbone side chain joint generation protein design",
+  "landmark": false
+ },
+ {
+  "category": "24_protein-design-structural-biology",
+  "subtopic": "RNA structure prediction",
+  "query": "RNA 3D structure prediction deep learning AlphaFold nucleic acid model",
+  "landmark": false
+ },
+ {
+  "category": "25_epidemiology-public-health",
+  "subtopic": "biomedical AI agent",
+  "query": "Biomni: A General-Purpose Biomedical AI Agent",
+  "landmark": true
+ },
+ {
+  "category": "25_epidemiology-public-health",
+  "subtopic": "AI co-scientist bioRxiv",
+  "query": "AI co-scientist biomedical hypothesis generation literature agent autonomous",
+  "landmark": false
+ },
+ {
+  "category": "25_epidemiology-public-health",
+  "subtopic": "antibiotic resistance genotype",
+  "query": "antibiotic resistance phenotype prediction bacterial genome deep learning",
+  "landmark": false
+ },
+ {
+  "category": "25_epidemiology-public-health",
+  "subtopic": "AMR forecasting",
+  "query": "antimicrobial resistance gene abundance forecasting machine learning surveillance longitudinal",
+  "landmark": false
+ },
+ {
+  "category": "25_epidemiology-public-health",
+  "subtopic": "health equity causal ML",
+  "query": "causal machine learning treatment effect heterogeneity public health observational",
+  "landmark": false
+ },
+ {
+  "category": "25_epidemiology-public-health",
+  "subtopic": "clinical trial outcome LLM",
+  "query": "clinical trial outcome prediction large language model phase recall HINT",
+  "landmark": false
+ },
+ {
+  "category": "25_epidemiology-public-health",
+  "subtopic": "clinical trial patient matching",
+  "query": "clinical trial patient recruitment matching large language model eligibility",
+  "landmark": false
+ },
+ {
+  "category": "25_epidemiology-public-health",
+  "subtopic": "deep epidemic forecasting",
+  "query": "deep learning epidemic forecasting spatiotemporal graph neural network influenza",
+  "landmark": false
+ },
+ {
+  "category": "25_epidemiology-public-health",
+  "subtopic": "LLM repositioning negatives",
+  "query": "drug repositioning large language model negative data labeling screening",
+  "landmark": false
+ },
+ {
+  "category": "25_epidemiology-public-health",
+  "subtopic": "drug repurposing GNN",
+  "query": "drug repurposing graph neural network link prediction multi-omic disease",
+  "landmark": false
+ },
+ {
+  "category": "25_epidemiology-public-health",
+  "subtopic": "genomic outbreak detection",
+  "query": "genomic outbreak detection phylodynamics machine learning transmission cluster",
+  "landmark": false
+ },
+ {
+  "category": "25_epidemiology-public-health",
+  "subtopic": "in-silico clinical trial",
+  "query": "in silico clinical trial digital twin simulation machine learning patient",
+  "landmark": false
+ },
+ {
+  "category": "25_epidemiology-public-health",
+  "subtopic": "LLM pandemic modeling",
+  "query": "large language model agent epidemic simulation pandemic policy decision",
+  "landmark": false
+ },
+ {
+  "category": "25_epidemiology-public-health",
+  "subtopic": "pathogen genomics AI",
+  "query": "pathogen genomics artificial intelligence surveillance stewardship resistance prediction",
+  "landmark": false
+ },
+ {
+  "category": "25_epidemiology-public-health",
+  "subtopic": "adverse event signal ML",
+  "query": "pharmacovigilance adverse event signal detection large language model real world",
+  "landmark": false
+ },
+ {
+  "category": "25_epidemiology-public-health",
+  "subtopic": "wastewater surveillance ML",
+  "query": "wastewater surveillance machine learning antimicrobial resistance pathogen monitoring",
+  "landmark": false
+ },
+ {
+  "category": "26_agriculture-ecology-environment",
+  "subtopic": "biodiversity foundation model",
+  "query": "BioAnalyst: A Foundation Model for Biodiversity",
+  "landmark": true
+ },
+ {
+  "category": "26_agriculture-ecology-environment",
+  "subtopic": "FMs for plant breeding",
+  "query": "Evaluating Foundation Models in Support of Climate-Resilient Plant Breeding",
+  "landmark": true
+ },
+ {
+  "category": "26_agriculture-ecology-environment",
+  "subtopic": "tabular FMs for yield",
+  "query": "From Rows to Yields: How Foundation Models for Tabular Data Simplify Crop Yield Prediction",
+  "landmark": true
+ },
+ {
+  "category": "26_agriculture-ecology-environment",
+  "subtopic": "AlphaEarth for agriculture",
+  "query": "Harvesting AlphaEarth: Benchmarking the Geospatial Foundation Model for Agricultural Downstream Tasks",
+  "landmark": true
+ },
+ {
+  "category": "26_agriculture-ecology-environment",
+  "subtopic": "bioacoustics audio-language model",
+  "query": "NatureLM-audio: an Audio-Language Foundation Model for Bioacoustics",
+  "landmark": true
+ },
+ {
+  "category": "26_agriculture-ecology-environment",
+  "subtopic": "Perch 2.0",
+  "query": "Perch 2.0: The Bittern Lesson for Bioacoustics",
+  "landmark": true
+ },
+ {
+  "category": "26_agriculture-ecology-environment",
+  "subtopic": "passive acoustic monitoring",
+  "query": "deep learning bioacoustics passive acoustic monitoring species identification",
+  "landmark": false
+ },
+ {
+  "category": "26_agriculture-ecology-environment",
+  "subtopic": "camera traps",
+  "query": "deep learning camera trap wildlife species recognition",
+  "landmark": false
+ },
+ {
+  "category": "26_agriculture-ecology-environment",
+  "subtopic": "crop type mapping",
+  "query": "deep learning crop type mapping satellite time series",
+  "landmark": false
+ },
+ {
+  "category": "26_agriculture-ecology-environment",
+  "subtopic": "deforestation monitoring",
+  "query": "deep learning deforestation detection satellite monitoring",
+  "landmark": false
+ },
+ {
+  "category": "26_agriculture-ecology-environment",
+  "subtopic": "canopy height and biomass",
+  "query": "deep learning forest canopy height biomass mapping",
+  "landmark": false
+ },
+ {
+  "category": "26_agriculture-ecology-environment",
+  "subtopic": "genomic selection",
+  "query": "deep learning genomic prediction crop breeding selection",
+  "landmark": false
+ },
+ {
+  "category": "26_agriculture-ecology-environment",
+  "subtopic": "insect and pest monitoring",
+  "query": "deep learning insect pest monitoring automated identification",
+  "landmark": false
+ },
+ {
+  "category": "26_agriculture-ecology-environment",
+  "subtopic": "plant disease detection",
+  "query": "deep learning plant disease detection leaf images",
+  "landmark": false
+ },
+ {
+  "category": "26_agriculture-ecology-environment",
+  "subtopic": "deep species distribution models",
+  "query": "deep species distribution model satellite imagery citizen science",
+  "landmark": false
+ },
+ {
+  "category": "26_agriculture-ecology-environment",
+  "subtopic": "ecosystem carbon fluxes",
+  "query": "machine learning ecosystem carbon flux upscaling eddy covariance",
+  "landmark": false
+ },
+ {
+  "category": "26_agriculture-ecology-environment",
+  "subtopic": "fertilizer and farm emissions",
+  "query": "machine learning nitrogen fertilizer optimization greenhouse gas emissions",
+  "landmark": false
+ },
+ {
+  "category": "26_agriculture-ecology-environment",
+  "subtopic": "tree-of-life vision models",
+  "query": "vision foundation model tree of life species classification",
+  "landmark": false
+ }
+]

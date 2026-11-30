@@ -1,0 +1,114 @@
+# Phase-0 self-hosted stack: the app plus five services (qdrant, postgres, minio, langfuse,
+# ollama). The app itself runs without any of them (stub providers + in-memory store); bring them
+# up and set the AISCI_* variables below to switch to the self-hosted stack. No external API keys:
+# the app reaches ollama and qdrant by service name, and AISCI_LOCAL_HOSTS marks those names as
+# local. Only the app, qdrant and ollama are used by the code today; postgres, minio and langfuse
+# are placeholders for planned durable-state, audit-storage and tracing backends.
+#
+# The passwords and secrets in this file ('aiscience', 'aiscience123', 'change-me') are
+# placeholders for local development. Replace them before exposing any port beyond localhost.
+#
+#   docker compose up -d                 # starts every service below, the app included (:8080)
+#   docker compose up -d qdrant ollama   # infrastructure only, for an app run on the host
+#
+# Configuration: the app container gets AISCI_* variables only from the app service's
+# `environment:` block below, or from an `env_file:` entry you add to the app service (or
+# `docker run --env-file` for a bare container). `docker compose --env-file` and a project-level
+# .env only feed ${VAR} interpolation in this compose file, which the app's environment block does
+# not use, so they do not configure the container. Compose does not copy a .env file into the
+# container either: the app reads a .env (aiscience.config.load_env_file) only when one is present
+# in its own working directory (/app in the image). For an app run on the host,
+# `cp .env.example .env` in the directory you start it from and uncomment the variables.
+services:
+
+  app:                          # the Phase-0 copilot (FastAPI) — the service users hit
+    # listens on 8080 inside the container (uvicorn, see Dockerfile CMD), published on host :8080
+    build:
+      context: ..               # repo root, so the corpus (papers/) is in the build context
+      dockerfile: Dockerfile
+    image: aiscience:phase0
+    ports: ["8080:8080"]
+    environment:
+      AISCI_DATA_DIR: /app/.aiscience
+      # Keyless by default (stub providers + in-memory store + bundled corpus). Uncomment the block
+      # below, INCLUDING AISCI_LOCAL_HOSTS, to switch to the self-hosted stack (no rebuild, no keys).
+      # Without AISCI_LOCAL_HOSTS the service names count as EXTERNAL hosts: build_llm then demands
+      # AISCI_LLM_API_KEY and the app fails at its first request.
+      # AISCI_LOCAL_HOSTS: ollama,qdrant
+      # AISCI_STORE: qdrant
+      # AISCI_QDRANT_URL: http://qdrant:6333
+      # AISCI_EMBED: api
+      # AISCI_EMBED_BASE_URL: http://ollama:11434/v1
+      # AISCI_EMBED_MODEL: nomic-embed-text
+      # AISCI_LLM: custom
+      # AISCI_LLM_BASE_URL: http://ollama:11434/v1
+      # qwen2.5:3b-instruct is distributed under the Qwen Research License (non-commercial);
+      # choose a differently licensed model for commercial use.
+      # AISCI_LLM_MODEL: qwen2.5:3b-instruct
+      # AISCI_VERIFY: llm
+    depends_on: [qdrant]
+    restart: unless-stopped
+
+  qdrant:                       # vector store (Knowledge plane)
+    image: qdrant/qdrant:latest
+    ports: ["6333:6333"]
+    volumes: ["qdrant:/qdrant/storage"]
+
+  postgres:                     # app state / durable execution backend
+    image: postgres:16
+    environment:
+      POSTGRES_PASSWORD: aiscience
+      POSTGRES_DB: aiscience
+    ports: ["5432:5432"]
+    volumes: ["pg:/var/lib/postgresql/data"]
+
+  minio:                        # object store + Object-Lock audit (Governance)
+    # MinIO is licensed AGPL-3.0. Its public Docker image is reported to have stopped receiving
+    # updates in 2025 and may no longer be available; any S3-compatible store can take its place.
+    image: minio/minio:latest
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: aiscience
+      MINIO_ROOT_PASSWORD: aiscience123
+    ports: ["9000:9000", "9001:9001"]
+    volumes: ["minio:/data"]
+
+  langfuse:                     # observability / tracing
+    image: langfuse/langfuse:latest
+    depends_on: [postgres]
+    environment:
+      DATABASE_URL: postgresql://postgres:aiscience@postgres:5432/aiscience
+      NEXTAUTH_SECRET: change-me
+      SALT: change-me
+    ports: ["3000:3000"]
+
+  # vLLM (Inference plane) — requires a GPU host; uncomment on a GPU box.
+  # Pair with LiteLLM as the single OpenAI-compatible gateway.
+  # vllm:
+  #   image: vllm/vllm-openai:latest
+  #   command: ["--model", "Qwen/Qwen3-32B"]
+  #   ports: ["8000:8000"]
+  #   deploy:
+  #     resources:
+  #       reservations:
+  #         devices: [{driver: nvidia, count: 1, capabilities: [gpu]}]
+
+  # litellm:                    # one OpenAI-compatible surface over the model(s)
+  #   image: ghcr.io/berriai/litellm:main-latest
+  #   ports: ["8001:4000"]
+
+  ollama:                       # self-hosted models (Inference plane) — CPU-capable + keyless.
+    # after `up`: docker compose exec ollama ollama pull nomic-embed-text
+    #             docker compose exec ollama ollama pull qwen2.5:3b-instruct
+    # (qwen2.5:3b-instruct: Qwen Research License, non-commercial; see the note in the app service)
+    image: ollama/ollama:latest
+    ports: ["11434:11434"]      # then uncomment the app's AISCI_EMBED/AISCI_LLM env above.
+    volumes: ["ollama:/root/.ollama"]
+    restart: unless-stopped
+    # GPU is optional (much faster) — on an nvidia host add the same deploy.resources block as vllm.
+
+volumes:
+  qdrant: {}
+  pg: {}
+  minio: {}
+  ollama: {}

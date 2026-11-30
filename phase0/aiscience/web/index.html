@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'self'">
+  <title>AI for Science</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/styles.css">
+  <!-- Every module app.js loads on first paint, fetched in parallel instead of one import level at a
+       time (tests/test_web_static.py keeps this list equal to app.js plus web/js/*.js). -->
+  <link rel="modulepreload" href="/static/app.js">
+  <link rel="modulepreload" href="/static/js/about.js">
+  <link rel="modulepreload" href="/static/js/anim.js">
+  <link rel="modulepreload" href="/static/js/api.js">
+  <link rel="modulepreload" href="/static/js/ask.js">
+  <link rel="modulepreload" href="/static/js/claims.js">
+  <link rel="modulepreload" href="/static/js/dom.js">
+  <link rel="modulepreload" href="/static/js/forms.js">
+  <link rel="modulepreload" href="/static/js/health.js">
+  <link rel="modulepreload" href="/static/js/hypothesize.js">
+  <link rel="modulepreload" href="/static/js/jobs.js">
+  <link rel="modulepreload" href="/static/js/knowledge.js">
+  <link rel="modulepreload" href="/static/js/ledger.js">
+  <link rel="modulepreload" href="/static/js/library.js">
+  <link rel="modulepreload" href="/static/js/research.js">
+  <link rel="modulepreload" href="/static/js/results.js">
+  <link rel="modulepreload" href="/static/js/reviews.js">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <nav class="side" aria-label="Primary">
+    <div class="brand">
+      <a class="brand-name" href="#ask">AI for Science</a>
+      <span class="brand-sub">Research answers with citations</span>
+    </div>
+    <div class="status">
+      <a id="status-chip" class="chip chip-muted" href="#about" aria-live="polite">connecting</a>
+      <span id="corpus-size" class="status-corpus"></span>
+    </div>
+    <ul class="nav-list">
+      <li><a href="#ask" data-route="ask"><span>Ask</span> <span class="nav-desc">Cited answers from the papers</span></a></li>
+      <li><a href="#hypothesize" data-route="hypothesize"><span>Hypothesize</span> <span class="nav-desc">Ranked hypotheses with supporting papers</span></a></li>
+      <li><a href="#research" data-route="research"><span>Research</span> <span class="nav-desc">Test ideas with false-discovery control</span></a></li>
+      <li><a href="#library" data-route="library"><span>Library</span> <span class="nav-desc">Search and browse the corpus</span></a></li>
+      <li><a href="#knowledge" data-route="knowledge"><span>Knowledge</span> <span class="nav-desc">What has been tested so far</span></a></li>
+      <li><a href="#about" data-route="about"><span>About</span> <span class="nav-desc">Models, data and recent activity</span></a></li>
+    </ul>
+    <p id="nav-foot" class="nav-foot">Whether data leaves this machine depends on the models the server uses. The status above shows this once the server answers. This page loads nothing from the internet.</p>
+  </nav>
+  <div class="content">
+    <div id="auth" class="notice" role="region" aria-label="API token" hidden></div>
+    <div id="banner" class="banner" role="alert" hidden>
+      Cannot reach the server. Checking again every 5 seconds. Your text is kept; send it again when the server is back.
+    </div>
+    <div id="notice" role="status" hidden></div>
+    <main id="main" tabindex="-1"></main>
+    <noscript><p class="notice">This interface needs JavaScript. Use the CLI instead: <code>python -m aiscience.cli ask "..."</code></p></noscript>
+  </div>
+  <script type="module" src="/static/app.js"></script>
+</body>
+</html>

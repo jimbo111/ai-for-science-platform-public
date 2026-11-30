@@ -1,0 +1,182 @@
+name: CI
+
+# Keyless, offline gate for the Phase-0 app: unit tests + the integrity/robustness
+# eval batteries. Everything runs with the stub providers (no API keys, no network
+# models), so CI is deterministic and self-contained. Real-model / GPU paths
+# (sentence-transformers, torch, a live Ollama/Qdrant server) are intentionally out
+# of scope here — they're deployment concerns, not correctness gates.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+# One in-flight run per ref; a new push cancels the previous run.
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+# Least privilege: CI only needs to read the checkout.
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: tests + gates (py${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    # The suite takes about 3 minutes locally; without a limit a hung job would hold a runner for
+    # GitHub's default of 6 hours.
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        # requires-python is >=3.11; 3.11 matches the Dockerfile, 3.12 is the current stable.
+        python-version: ['3.11', '3.12']
+    defaults:
+      run:
+        working-directory: phase0
+    env:
+      PYTHONPATH: .
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+          cache-dependency-path: phase0/pyproject.toml
+
+      # node runs the UI syntax check below and the DOM-level UI tests (tests/webui.py drives
+      # tests/web_harness.js; tests/test_web_static.py parses every module). No npm package is
+      # installed, so every browser check that requests the node_env fixture skips: the
+      # Playwright scripts in tests/test_ui_playwright.py and the About-page browser check in
+      # tests/test_web_about.py.
+      - name: Set up node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install keyless test dependencies
+        # Core is just numpy; dev=pytest, serve=httpx, store=qdrant-client (:memory:),
+        # chem=rdkit+selfies, api=fastapi+uvicorn. With these every importorskip'd test runs.
+        # The heavy embed extra (sentence-transformers/torch) is not needed — the NLI tests mock it.
+        # Expected skips: 12 (checked after the test step) —
+        #   1  tests/test_estimator_proxy.py::test_real_estimator_bits_are_sane needs conda, a
+        #      pqc-sage env and lattice-estimator, so it always skips here;
+        #   10 tests/test_ui_playwright.py::test_ui_script[*], one per tests/ui/check_*.js, skip
+        #      because the playwright node package is not installed globally;
+        #   1  tests/test_web_about.py::test_about_route_chip_link_and_refresh_in_a_browser skips
+        #      for the same reason (it reuses the node_env fixture from test_ui_playwright).
+        run: |
+          python -m pip install --upgrade pip
+          pip install ".[dev,serve,store,chem,api]"
+
+      - name: Byte-compile the package, evals, tests and collector
+        # A literal path that does not exist fails the step instead of compiling nothing.
+        run: |
+          python - <<'EOF'
+          import glob, os, py_compile
+          files = []
+          for pattern in ("aiscience/**/*.py", "eval/*.py", "tests/*.py",
+                          "../collect_papers.py", "../tools/export_public_corpus.py"):
+              found = glob.glob(pattern, recursive=True)
+              assert found, f"nothing matches {pattern}"
+              files += found
+          for f in files:
+              py_compile.compile(f, doraise=True)
+          print(f"compiled {len(files)} files")
+          EOF
+
+      - name: UI module syntax check
+        # The same invocation as tests/test_web_static.py: `node --check file.js` may treat a file
+        # as CommonJS, so each module is read from stdin with --input-type=module.
+        run: |
+          for f in aiscience/web/app.js aiscience/web/js/*.js; do
+            node --input-type=module --check < "$f" || { echo "::error file=phase0/$f::not a valid ES module"; exit 1; }
+          done
+
+      - name: Unit tests
+        run: python -m pytest tests -q -rs --junitxml="$RUNNER_TEMP/junit.xml"
+
+      - name: Skip count is the expected 12
+        # A missing extra turns whole test modules into silent skips (module-level importorskip),
+        # so the count and the skipped tests are both checked. Update EXPECTED (and the list in the
+        # install step) when a test that legitimately skips in CI is added or removed. Every test
+        # that requests the node_env fixture skips here (grep -l node_env tests/*.py), not only
+        # the tests/ui/check_*.js scripts; a new one in another module also needs an ALLOWED_IDS
+        # entry. Only the one browser test of tests/test_web_about.py is allowed by exact id, so a
+        # skip of its node-harness tests still fails this step.
+        run: |
+          python - <<'EOF'
+          import os, xml.etree.ElementTree as ET
+          EXPECTED = 12
+          ALLOWED = ("tests.test_estimator_proxy", "tests.test_ui_playwright")
+          ALLOWED_IDS = {
+              "tests.test_web_about::test_about_route_chip_link_and_refresh_in_a_browser"}
+          root = ET.parse(os.path.join(os.environ["RUNNER_TEMP"], "junit.xml")).getroot()
+          skipped = [(tc.get("classname", ""), tc.get("name", ""), s.get("message", ""))
+                     for tc in root.iter("testcase") for s in tc.findall("skipped")]
+          for cls, name, msg in skipped:
+              print(f"skipped: {cls}::{name}: {msg}")
+          bad = [f"{c}::{n}" for c, n, _ in skipped
+                 if not c.startswith(ALLOWED) and f"{c}::{n}" not in ALLOWED_IDS]
+          assert not bad, f"unexpected skips: {bad}"
+          assert len(skipped) == EXPECTED, f"{len(skipped)} tests skipped, expected {EXPECTED}"
+          print(f"OK: {len(skipped)} skipped, as expected")
+          EOF
+
+      - name: Integrity gate (16/16) + stub relevance floor
+        # Exit 1 unless all 16 answers pass integrity, every adversarial claim and degenerate
+        # input passes, and (stub writer, no reranker: the CI configuration) the relevance floor
+        # holds: mean top-1 relevance, cat-hit@1 and the final-sort lead check. The first output
+        # line names the corpus mode. The public copy of the corpus (titles and metadata only, see
+        # papers/DATA-NOTICE.md) is recognised by papers/PUBLIC_EXPORT.json together with no
+        # paper having an abstract; there the relevance floor is a title-only floor measured on
+        # that copy (mean top-1 relevance >= 7.9, cat-hit@1 >= 13/16), and every other check is
+        # gated as on the corpus with abstracts, which keeps its own floor (8.7, 15/16). The
+        # changed_number adversarial case uses a fixed passage, so it does not depend on the
+        # corpus. In the robustness battery on the public copy, a real query must yield no
+        # hypothesis (titles give the generator no finding to test) and the hypothesis
+        # well-formedness check runs on a four-paper fixture corpus with abstracts.
+        run: python eval/run_grounding_check.py
+
+      - name: Robustness battery
+        run: python eval/robustness_battery.py
+
+      - name: Config-matrix battery
+        run: python eval/config_matrix.py
+
+      - name: Research-program null arm (FDR)
+        # 200 all-null runs; exits 1 when the share of runs with a promotion exceeds q.
+        run: python eval/benchmark_program.py --null-only
+
+      - name: Attribution demo (smoke)
+        # Always exits 0 when it runs to the end; this only catches a crash.
+        run: python eval/attribution_demo.py
+
+      - name: CLI smoke (info)
+        run: python -m aiscience.cli info
+
+      - name: Installed package ships the web UI and imports
+        # Runs outside the checkout with PYTHONPATH empty, so this imports what pip installed from
+        # the built wheel; api.py answers 503 when aiscience/web is missing from the package.
+        working-directory: ${{ runner.temp }}
+        env:
+          PYTHONPATH: ''
+        run: |
+          python - <<'EOF'
+          import pathlib
+          import aiscience
+          pkg = pathlib.Path(aiscience.__file__).resolve().parent
+          assert "site-packages" in pkg.parts, f"aiscience imported from {pkg}, not the installed wheel"
+          need = ["web/index.html", "web/app.js", "web/styles.css", "web/js/dom.js",
+                  "web/vendor/lottie_light.min.js", "web/vendor/LICENSE.lottie-web",
+                  "web/anim/scan-rows.json"]
+          missing = [n for n in need if not (pkg / n).is_file()]
+          assert not missing, f"missing from the installed package: {missing}"
+          import aiscience.api, aiscience.cli   # noqa: F401,E401
+          print(f"OK: {pkg}")
+          EOF
