@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "AI-for-Science Platform"
+abstract: >-
+  A research tool that runs on your own computer. It searches a local collection
+  of scientific papers, answers questions with citations, checks each sentence of
+  an answer against the paper it cites, generates hypotheses tied to passages, and
+  runs simulated screening loops whose winners must pass a statistical test.
+authors:
+  - alias: jimbo111
+version: 0.0.1
+date-released: 2026-11-30
+license: Apache-2.0
+repository-code: "https://github.com/jimbo111/ai-for-science-platform-public"
+keywords:
+  - ai-for-science
+  - retrieval-augmented-generation
+  - scientific-literature
+  - citation-verification
+  - hypothesis-generation
+  - bayesian-optimization
+  - active-learning
+  - research-tools

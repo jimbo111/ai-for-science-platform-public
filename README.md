@@ -6,6 +6,10 @@ it cites. It is for researchers and engineers who want to try literature search 
 screening (ranking candidates, such as molecules, by a computed score) without sending data to an
 outside service.
 
+In technical terms, it is an open-source retrieval-augmented generation (RAG) system over a local
+corpus of about 67,700 papers, with a citation check on every sentence. It also includes Bayesian
+optimization loops whose results must pass a statistical test before they are reported.
+
 ## What you can do
 
 - Ask a question and get an answer in which every sentence cites a passage from a paper.
