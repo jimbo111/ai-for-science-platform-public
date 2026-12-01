@@ -122,10 +122,11 @@ PRE_SPLIT_OPENAPI = {'components': {'schemas': {'AskReq': {'properties': {'k': {
                                                        'description': 'Validation Error'}},
                                  'summary': 'Ask'}},
                '/corpus/search': {'get': {'operationId': 'corpus_search_corpus_search_get',
+                                          # q optional: an empty q browses a category or years
                                           'parameters': [{'in': 'query',
                                                           'name': 'q',
-                                                          'required': True,
-                                                          'schema': {'minLength': 1,
+                                                          'required': False,
+                                                          'schema': {'default': '',
                                                                      'title': 'Q',
                                                                      'type': 'string'}},
                                                          {'in': 'query',
@@ -160,7 +161,15 @@ PRE_SPLIT_OPENAPI = {'components': {'schemas': {'AskReq': {'properties': {'k': {
                                                                                 'minimum': 0,
                                                                                 'type': 'integer'},
                                                                                {'type': 'null'}],
-                                                                     'title': 'Year To'}}],
+                                                                     'title': 'Year To'}},
+                                                         # Browse paging
+                                                         {'in': 'query',
+                                                          'name': 'offset',
+                                                          'required': False,
+                                                          'schema': {'default': 0,
+                                                                     'minimum': 0,
+                                                                     'title': 'Offset',
+                                                                     'type': 'integer'}}],
                                           'responses': {'200': {'content': {'application/json': {'schema': {'additionalProperties': True,
                                                                                                             'title': 'Response '
                                                                                                                      'Corpus '

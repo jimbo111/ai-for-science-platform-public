@@ -2,7 +2,12 @@
    nothing the API returns can inject markup. Imports nothing. */
 
 export const $ = (sel, root = document) => root.querySelector(sel);
-export const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* prefers-reduced-motion: reducedMotion is the setting when this module loaded (kept for the
+   importers that read it once); prefersReducedMotion() reads it live, so a change of the setting
+   applies without a reload. */
+const motionMq = window.matchMedia('(prefers-reduced-motion: reduce)');
+export const reducedMotion = motionMq.matches;
+export const prefersReducedMotion = () => motionMq.matches;
 // ---------- DOM helper: el(tag, attrs, ...children) builds nodes with textContent only ----------
 // Corpus URLs are data from the network: only an absolute http(s) URL becomes a link. Nothing is
 // resolved against the page, so an empty or relative url ('' or 'papers/x.pdf') is not a link to
@@ -70,13 +75,14 @@ export function plainTitle(t) {
   return s.replace(/\$([^$]*)\$/g, '$1').replace(/\\([a-zA-Z]+)/g, '$1').replace(/\s+/g, ' ').trim();
 }
 // ---------- shared pieces ----------
-export const errorBox = (msg) => el('div', { class: 'error', role: 'alert' }, 'Error: ', msg);
+/* An error box: a bold 'Error:' lead (the notice title, in the danger colour) and the message. */
+export const errorBox = (msg) => el('div', { class: 'error', role: 'alert' }, el('b', { text: 'Error:' }), ' ', msg);
 /* An empty-state box. With `anim`, a function that mounts an animation into the host it is given
-   (e.g. results.js animOnce), the box starts with a 96 px animation host (animHosts) and the
+   (e.g. results.js animOnce), the box starts with a 48 px animation host (animHosts) and the
    message goes in a span beside it; without one the box is just the message, as it always was. */
 export function emptyBox(msg, anim) {
   if (typeof anim !== 'function') return el('div', { class: 'empty' }, msg);
-  const [host] = animHosts(1, 96);
+  const [host] = animHosts(1, 48);
   const box = el('div', { class: 'empty' }, host, el('span', {}, msg));
   anim(host);
   return box;
@@ -97,14 +103,30 @@ export const STATUS_LABELS = {
 export const statusLabel = (status) => (Object.hasOwn(STATUS_LABELS, status) ? STATUS_LABELS[status] : status);
 export const badge = (status) => el('span', { class: `chip st-${status}` }, statusLabel(status));
 export const chip = (text, kind = '') => el('span', { class: `chip ${kind}` }, text);
-/* The oracle that scored a claim, as a chip: a warn chip 'placeholder oracle' for the placeholder
-   (pseudo-random) oracle, a plain chip with the oracle's name otherwise, null without an oracle
-   object. The oracle's label, when the payload has one, is the chip's title. */
+/* The oracle that scored a claim, as the one oracle label used on every screen: a round pill
+   (class 'chip oracle', plus 'chip-warn' for the placeholder, pseudo-random oracle) whose text is a
+   short name for the oracle's kind (ORACLE_SHORT, kept in step with surface.ORACLE_LABELS on the
+   server), else the oracle's name, else its kind, else 'unknown oracle'. The full label, when the
+   payload has one, is the pill's title and its aria-description, so assistive technology reads it
+   without the tooltip. Null without an oracle object. */
+export const ORACLE_SHORT = {
+  placeholder: 'placeholder oracle',
+  benchmark: 'benchmark function',
+  heuristic: 'sequence heuristic',
+  cheminformatics: 'computed descriptors',
+  physics: 'structure-based score',
+};
+export function oracleText(oracle) {
+  if (!oracle || typeof oracle !== 'object') return '';
+  const kind = typeof oracle.kind === 'string' ? oracle.kind : '';
+  if (kind && Object.hasOwn(ORACLE_SHORT, kind)) return ORACLE_SHORT[kind];
+  return String(oracle.name || (kind && kind !== 'unknown' ? kind : '') || 'unknown oracle');
+}
 export function oracleChip(oracle) {
   if (!oracle || typeof oracle !== 'object') return null;
   const title = oracle.label ? String(oracle.label) : null;
-  if (oracle.kind === 'placeholder') return el('span', { class: 'chip chip-warn', title }, 'placeholder oracle');
-  return el('span', { class: 'chip', title }, String(oracle.name || oracle.kind || 'unknown oracle'));
+  const cls = oracle.kind === 'placeholder' ? 'chip oracle chip-warn' : 'chip oracle';
+  return el('span', { class: cls, title, 'aria-description': title }, oracleText(oracle));
 }
 /* The `writer` the server reports for an answer or hypothesis set quoted from the passages, not
    written by a model (ask.js and hypothesize.js re-export it). */
@@ -113,9 +135,12 @@ export const EXTRACTIVE_STUB = 'extractive-stub';
    (/health privacy.llm is 'stub'); null otherwise, and null once dismissed in this browser tab.
    `screen` is 'ask' or 'hypothesize' (the second sentence names what that screen produces).
    With `titlesOnly` (/health corpus.titles_only: the corpus has no abstracts, as in the public
-   copy) a sentence says what that means on the screen. The dismissal lives in sessionStorage;
+   copy) a sentence says what that means on the screen. It is a neutral standing note (class
+   'warning note'): amber is kept for what changes how a result on screen should be read. One
+   dismissal hides it on every screen for the rest of the tab session: it lives in sessionStorage;
    storage that is blocked or full only means the notice comes back on the next render. Dismiss
-   moves focus to the screen's h1, so focus does not fall to the page body. */
+   moves focus to the screen's h1, so focus does not fall to the page body. The last sentence
+   (DEMO_CONNECT) is a span of its own, span.demo-connect, which phones hide. */
 export const DEMO_NOTICE_KEY = 'aisci.demoNoticeDismissed';
 export const DEMO_LEAD = 'Demo mode: no language model is connected.';
 export const DEMO_WHAT = {
@@ -134,7 +159,7 @@ export const DEMO_NOTICE = demoNoticeText('ask');
 export function demoModeNotice(privacy, { screen = 'ask', titlesOnly = false } = {}) {
   if (!privacy || privacy.llm !== 'stub') return null;
   try { if (sessionStorage.getItem(DEMO_NOTICE_KEY)) return null; } catch { /* storage blocked: show it */ }
-  const box = el('div', { class: 'warning warn demo-notice', role: 'note' });
+  const box = el('div', { class: 'warning note demo-notice', role: 'note' });
   const dismiss = el('button', { type: 'button', class: 'link', text: 'Dismiss' });
   dismiss.addEventListener('click', () => {
     try { sessionStorage.setItem(DEMO_NOTICE_KEY, '1'); } catch { /* not remembered; still hide it */ }
@@ -143,13 +168,15 @@ export function demoModeNotice(privacy, { screen = 'ask', titlesOnly = false } =
     box.remove();
     if (h1) h1.focus({ preventScroll: true });
   });
-  box.append(el('span', { text: demoNoticeText(screen, titlesOnly) }), ' ', dismiss);
+  // The connect-a-model sentence is its own span: phones hide it (styles.css; About says the same).
+  const lead = demoNoticeText(screen, titlesOnly).slice(0, -DEMO_CONNECT.length).trimEnd();
+  box.append(el('span', { text: lead }), ' ', el('span', { class: 'demo-connect', text: DEMO_CONNECT }), ' ', dismiss);
   return box;
 }
 
 // ---------- hosts for the decorative animations (js/anim.js mounts into them) ----------
-/* `count` hosts for a mountAnim call each: aria-hidden spans of class 'lx lx-<size>' (20, 24 or 96,
-   sized in styles.css). They stay hidden until an animation has drawn into one of them, and hosts
+/* `count` hosts for a mountAnim call each: aria-hidden spans of class 'lx lx-<size>' (20, 24, 48 or
+   96, sized in styles.css). They stay hidden until an animation has drawn into one of them, and hosts
    made together are shown together (a counts strip keeps its empty boxes in line with the drawn
    ones), so a page whose player or animation file did not load looks as it did without
    animations. Every meaning stays in the text beside a host. */
@@ -232,7 +259,10 @@ export function numberInput(name, value, extra = {}) {
    the column labels do. It is focusable (tabindex 0) so a keyboard user can scroll a wide table,
    but only while it is wider than its box (scrollableTabStop): a table that fits adds no tab
    stop. Header cells carry scope="col". A column's `cls` is added to its cells (e.g. 'nowrap',
-   'wide' in styles.css). */
+   'wide' in styles.css). Every body cell carries data-label (its column's label, '' for a
+   column without one). options.stack adds the class 'table-stack' to the wrapper: at 760 px and
+   below each row is then a block of labelled lines (the label from data-label), so a phone never
+   scrolls the table sideways. */
 export function scrollableTabStop(wrap) {
   if (typeof ResizeObserver !== 'function') return wrap;
   const sync = () => {
@@ -243,14 +273,15 @@ export function scrollableTabStop(wrap) {
   new ResizeObserver(sync).observe(wrap);
   return wrap;
 }
-export function table(columns, rows, label) {
+export function table(columns, rows, label, options = {}) {
   const cellClass = (c) => [c.num ? 'num' : '', c.cls || ''].filter(Boolean).join(' ') || null;
   const head = el('tr', {}, columns.map((c) => el('th', { class: c.num ? 'num' : null, scope: 'col', text: c.label })));
   const body = rows.map((r) => el('tr', { class: r.onclick ? 'clickable' : null, onclick: r.onclick, tabindex: r.onclick ? 0 : null,
     onkeydown: r.onclick ? (e) => { if (e.key === 'Enter') r.onclick(); } : null },
-    columns.map((c) => el('td', { class: cellClass(c) }, c.render(r.data)))));
+    columns.map((c) => el('td', { class: cellClass(c), 'data-label': c.label == null ? '' : String(c.label) }, c.render(r.data)))));
   const name = label || `Table: ${columns.map((c) => c.label).filter(Boolean).join(', ')}`;
-  return scrollableTabStop(el('div', { class: 'table-wrap', role: 'region', 'aria-label': name, tabindex: 0 },
+  const wrapClass = options && options.stack ? 'table-wrap table-stack' : 'table-wrap';
+  return scrollableTabStop(el('div', { class: wrapClass, role: 'region', 'aria-label': name, tabindex: 0 },
     el('table', {}, el('thead', {}, head), el('tbody', {}, body))));
 }
 /* True when every row has the same value for key: the column carries no information. */

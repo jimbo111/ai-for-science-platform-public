@@ -231,7 +231,7 @@ def _sum_hypothesize(e: dict) -> str:
     goal = e.get("goal")
     head = f'"{_short(goal) if isinstance(goal, str) else ""}"'
     if isinstance(n, int) and not isinstance(n, bool):   # leave the count out when it is unknown
-        return f"{head} ({n} hypotheses)"
+        return f"{head} ({n} {'hypothesis' if n == 1 else 'hypotheses'})"
     return head
 
 
@@ -245,23 +245,67 @@ def _sum_discover(e: dict) -> str:
     return _pairs(e, ("best", "evaluations", "stat_gate_pass"))
 
 
+def _int(v: Any) -> bool:
+    return isinstance(v, int) and not isinstance(v, bool)
+
+
+def _sum_review(e: dict) -> str:
+    # routes/reviews.py and `aiscience review`: entry_id, decision ('approved' / 'rejected'),
+    # reviewer (may be empty), note (left out)
+    decision, entry = e.get("decision"), e.get("entry_id")
+    if decision not in ("approved", "rejected") or not isinstance(entry, str) or not entry.strip():
+        return _fallback(e)
+    who = e.get("reviewer")
+    tail = f" by {_short(who, 40)}" if isinstance(who, str) and who.strip() else ""
+    return f"{decision.capitalize()} {_short(entry, 40)}{tail}"
+
+
+def _sum_design(e: dict) -> str:
+    # 'design' (discovery/designer.py: hash, plan, seed0) and 'preregister' (discovery/loop.py:
+    # hash, plan): the plan's content hash; the seed is left out
+    h = e.get("hash")
+    if not isinstance(h, str) or not h.strip():
+        return _fallback(e)
+    return f"Pre-registered design {_short(h, 40)}"
+
+
+def _sum_program_round(e: dict) -> str:
+    # platform/program.py: goal, round, the ledger's status counts, evaluations (and halted).
+    # `round` is the ledger's round tag, counted from 0 across runs; people count from 1.
+    r, n = e.get("round"), e.get("proposed")
+    if not _int(r):
+        return _fallback(e)
+    head = f"Round {r + 1}" + (f": {n} proposed" if _int(n) else "")
+    goal = e.get("goal")
+    return f'{head}, "{_short(goal)}"' if isinstance(goal, str) and goal.strip() else head
+
+
 _SUMMARISERS = {
     "index": _sum_index,
     "ask": _sum_ask,
     "hypothesize": _sum_hypothesize,
     "program": _sum_program,
     "discover": _sum_discover,
+    "review": _sum_review,
+    "design": _sum_design,
+    "preregister": _sum_design,
+    "program_round": _sum_program_round,
 }
 
 
 def summarise_event(event: dict) -> str:
     """A short, single-line summary of one run-log event (a dict as RunLog.tail returns it), never
     the full payload: index -> papers/chunks; ask -> the question (first 80 chars) and its
-    grounding; hypothesize -> goal and count; program -> tested/promoted/stopped; discover ->
-    best/evaluations/gate. Any other event (including 'review'), a record whose 'event' is not a
-    string, or one a summariser cannot read shows its first three scalar keys as k=v. A missing
-    or non-string question or goal reads as empty and an unknown hypothesis count is left out
-    (never printed as 'None'). Strings are whitespace-collapsed and cut to 80 characters."""
+    grounding; hypothesize -> goal and count ('1 hypothesis', '3 hypotheses'); program ->
+    tested/promoted/stopped; discover -> best/evaluations/gate; review -> 'Approved <entry id>
+    by <reviewer>' or 'Rejected <entry id>' (no ' by' without a reviewer, the note left out);
+    design and preregister -> 'Pre-registered design <hash>' (the seed left out); program_round
+    -> 'Round 2: 0 proposed, "<goal>"' (the 0-based round tag plus one). Any other event, a
+    record whose 'event' is not a string, or one a summariser cannot read (a review without an
+    entry id or with another decision, a design without a hash, a round without a number) shows
+    its first three scalar keys as k=v. A missing or non-string question or goal reads as empty
+    and an unknown hypothesis count is left out (never printed as 'None'). Strings are
+    whitespace-collapsed and cut to 80 characters (entry ids, reviewers and hashes to 40)."""
     if not isinstance(event, dict):
         return _short(event)
     kind = event.get("event")

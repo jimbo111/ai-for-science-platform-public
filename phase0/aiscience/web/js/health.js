@@ -1,6 +1,10 @@
 /* Header status: the privacy chip, the sidebar footer (#nav-foot) and the corpus size from
    GET /health, plus what the page does while the server is not there.
 
+   #corpus-size holds '<papers> papers', a separator ' · ' and '<passages> passages' as three
+   spans (corpusParts), so styles.css can stack the counts on two lines in the sidebar and join
+   them on one line on the top bar; its text reads as corpusSize() either way.
+
    loadHealth() fills the header. After each load it raises the document event 'health:update'
    (detail: the /health payload, or null when the server is not ready or the call failed);
    lastHealth() returns the same value. It also tells forms.js whether the server is ready
@@ -12,7 +16,8 @@
      alone while it has no count) and the line FIRST_START at the foot of the sidebar, just above
      #nav-foot (so the links do not move); the load repeats every 3 s.
    - 401 (the server needs an API token and none was accepted): chip 'API token needed', no
-     notice; the token form (api.js) is the way forward, and an accepted token reloads.
+     notice; the token form (api.js) is the way forward, and an accepted token reloads. The chip
+     says the same as soon as the form opens ('api:token-needed').
    - another error status (a failed build, a bad setting): chip 'server error', and the server's
      message in the chip title and in the notice line (#notice) until a later load succeeds; the
      load repeats every PROBE_MS.
@@ -26,7 +31,8 @@
 
    Outage and restart (api.js raises 'api:unreachable' / 'api:reachable'; app.js shows and hides
    the banner from the same events):
-   - while the server is unreachable, GET /livez is probed every 5 s;
+   - while the server is unreachable, GET /livez is probed every 5 s; the banner's 'Try now'
+     button (#banner-retry) probes at once;
    - when any call reaches the server again (a probe or a request of the user's), the notice
      'Reconnected to the server' shows for 3 s, the header reloads, and 'app:refresh' (detail: the
      visible screen's key) asks the router to refresh the screen showing, without a reload;
@@ -59,6 +65,8 @@ export const RESTARTED_NOTICE = 'The server restarted; settings and corpus shown
 export const FIRST_START = 'The first start builds the search index and takes about a minute. Later starts reuse it.';
 export const UNREACHABLE_CHIP = 'server unreachable';
 export const UNREACHABLE_FOOT = 'The server is not answering. This page loads nothing from the internet.';
+export const TOKEN_CHIP = 'API token needed';
+export const TOKEN_CHIP_TITLE = 'This server needs an API token. Enter it in the form at the top of the page.';
 export const lastHealth = () => last;
 /* True while the last /health load was refused with 401 (no API token accepted). */
 export const needsToken = () => tokenNeeded;
@@ -193,7 +201,7 @@ export async function loadHealth() {
     chipNode.textContent = v.text;
     chipNode.title = v.title;
     if (footNode) footNode.textContent = `${v.foot} ${FOOT_TAIL}`;
-    corpusNode.textContent = corpusSize(h);
+    corpusNode.replaceChildren(...corpusParts(h).map((t, i) => el('span', { class: i === 1 ? 'sep' : null, text: t })));
   } catch (err) {
     last = null;
     tokenNeeded = err.status === 401;
@@ -214,8 +222,8 @@ export async function loadHealth() {
       setServerState(true);
       firstStartLine(false);
       chipNode.className = 'chip chip-warn';
-      chipNode.textContent = 'API token needed';
-      chipNode.title = 'This server needs an API token. Reload the page to enter it.';
+      chipNode.textContent = TOKEN_CHIP;
+      chipNode.title = TOKEN_CHIP_TITLE;
     } else if (err.status) {                  // the server answered with an error (e.g. a bad setting)
       stopScan();
       setServerState(true);                   // not building: a request runs (and may retry the build)
@@ -245,13 +253,15 @@ export async function loadHealth() {
 }
 
 /* '<papers> papers · <passages> passages' for a ready /health body; the second count is left out
-   when it equals the first (one passage per paper, as in a titles-and-abstracts corpus). */
-export function corpusSize(h) {
+   when it equals the first (one passage per paper, as in a titles-and-abstracts corpus).
+   corpusParts gives the pieces: [papers], [passages] or [papers, ' · ', passages]. */
+export function corpusParts(h) {
   const papers = h && h.corpus && h.corpus.papers;
   const chunks = (h && h.corpus && h.corpus.chunks) != null ? h.corpus.chunks : h && h.chunks;
-  if (papers != null && (chunks == null || chunks === papers)) return `${int(papers)} papers`;
-  return (papers != null ? `${int(papers)} papers · ` : '') + `${int(chunks)} passages`;
+  if (papers != null && (chunks == null || chunks === papers)) return [`${int(papers)} papers`];
+  return papers != null ? [`${int(papers)} papers`, ' · ', `${int(chunks)} passages`] : [`${int(chunks)} passages`];
 }
+export const corpusSize = (h) => corpusParts(h).join('');
 function showUnreachable() {
   const chipNode = $('#status-chip');
   const footNode = $('#nav-foot');
@@ -302,6 +312,23 @@ document.addEventListener('api:reachable', (e) => {
 });
 document.addEventListener('visibilitychange', () => {
   if (document.visibilityState === 'visible') probeServer();
+});
+/* The banner's 'Try now': one probe at once instead of waiting for the next 5 s tick. The
+   button is disabled while the probe runs. */
+const retryButton = $('#banner-retry');
+if (retryButton) {
+  retryButton.addEventListener('click', () => {
+    retryButton.disabled = true;
+    probeServer().finally(() => { retryButton.disabled = false; });
+  });
+}
+/* api.js opened the token form: say so in the chip at once. */
+document.addEventListener('api:token-needed', () => {
+  const chipNode = $('#status-chip');
+  if (!chipNode) return;
+  chipNode.className = 'chip chip-warn';
+  chipNode.textContent = TOKEN_CHIP;
+  chipNode.title = TOKEN_CHIP_TITLE;
 });
 document.addEventListener('api:authorized', () => {
   if (!inflight) loadHealth();

@@ -319,9 +319,17 @@ class HypothesisGenerator:
         """`context` = the research program's meta-review lessons (what was supported /
         refuted so far). It is prepended to the LLM prompt — the co-scientist pattern of
         feeding recurring critique back into generation. The extractive path ignores it."""
+        return self.generate_with_relevance(goal, n=n, belief=belief, context=context)[0]
+
+    def generate_with_relevance(self, goal: str, *, n: int = 5, belief: Belief | None = None,
+                                context: str | None = None) -> tuple[list[Hypothesis], float | None]:
+        """`generate`, plus the highest relevance among the retrieved passages (0..10, the number
+        the relevance floor judges; None when nothing was retrieved or no passage has a relevance
+        score). It is returned with the hypotheses rather than kept on the generator, so concurrent
+        calls cannot read each other's value."""
         n = max(0, int(n))                                   # a negative n produced garbage/partial output
         if n == 0:
-            return []
+            return [], None
         # The pool does not shrink with n (at least _POOL papers), so for n <= _POOL / 2 the
         # hypotheses ranked first do not depend on how many were asked for (a pool of max(2n, 8)
         # let n=1 miss a better-scoring paper that n=5 saw).
@@ -333,7 +341,7 @@ class HypothesisGenerator:
         _rels = [h.relevance for h in hits if h.relevance is not None]
         top_rel = max(_rels) if _rels else None
         if not hits or (top_rel is not None and top_rel < RELEVANCE_FLOOR):
-            return []
+            return [], top_rel
         # drop marginally-relevant passages (keep None = RCS degraded, don't over-filter)
         relevant = [h for h in hits if h.relevance is None or h.relevance >= RELEVANCE_FLOOR]
         hits = relevant or hits
@@ -505,7 +513,7 @@ class HypothesisGenerator:
             for hyp in ranked:
                 # prior mean from score; prior uncertainty high (nothing tested yet)
                 belief.register(hyp.statement, prior_mean=hyp.score, prior_std=0.5)
-        return ranked
+        return ranked, top_rel
 
     @staticmethod
     def _corroborators(src: Hit, hits: list[Hit], goal_words: set[str]) -> list[str]:

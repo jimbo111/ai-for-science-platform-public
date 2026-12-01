@@ -7,6 +7,9 @@
      the page was not reloaded (a marker on window survives and the typed goal is kept).
    - With X-Server-Started changed on /livez and /health, a visibilitychange shows the restart
      notice.
+   - A second outage: the banner sticks to the top of the viewport while the page scrolls; its
+     'Try now' button probes at once (the banner stays while the server is still away, and the
+     button is usable again), and once the server is back a click hides the banner within 1.5 s.
    Fails (exit 1) on any of these or on an uncaught page error. Base URL: AISCI_UI_URL. Needs the
    `playwright` package on NODE_PATH. */
 'use strict';
@@ -64,6 +67,9 @@ async function main() {
     await page.locator('[data-screen="ask"] h1').waitFor();
     await page.evaluate(() => { location.hash = '#research'; });
     await scr.locator('.error').first().waitFor();
+    // The past-jobs list and the domains fail separately, in either order: wait for the domains.
+    await page.waitForFunction(() => !document.querySelector('[data-screen="research"] input[name=domains]'), null, { timeout: 5000 })
+      .catch(() => {});
     check(await scr.locator('input[name=domains]').count() === 0, 'domains still listed while the server is unreachable');
 
     // 2. Recovery with no user action: the 5 s probe hides the banner within 7 s.
@@ -93,6 +99,28 @@ async function main() {
     await page.waitForFunction(() => /The server restarted/.test(document.querySelector('#notice').textContent), null, { timeout: 5000 })
       .catch(() => problems.push('no restart notice after X-Server-Started changed'));
     check(await banner.isHidden(), 'banner shown after a restart with no outage');
+    restartedAs = '';
+
+    // 4. Try now, and the banner stays in view.
+    offline = true;
+    await visibility();
+    await banner.waitFor({ state: 'visible' });
+    check(/Cannot reach the server/.test(await banner.textContent()), `banner text: ${await banner.textContent()}`);
+    await page.evaluate(() => window.scrollTo(0, 400));
+    const top = await page.evaluate(() => Math.round(document.getElementById('banner').getBoundingClientRect().top));
+    check(top === 0, `the banner is not stuck to the top while the page scrolls (top ${top})`);
+    const retry = page.locator('#banner-retry');
+    seen.length = 0;
+    await retry.click();
+    await page.waitForFunction(() => !document.getElementById('banner-retry').disabled, null, { timeout: 3000 })
+      .catch(() => problems.push('Try now stayed disabled after a failed probe'));
+    check(await banner.isVisible(), 'the banner went away while the server is still unreachable');
+    offline = false;
+    const t1 = Date.now();
+    await retry.click();
+    await banner.waitFor({ state: 'hidden', timeout: 1500 }).catch(() => {});
+    check(await banner.isHidden(), `Try now did not hide the banner (${Date.now() - t1} ms)`);
+    check(seen.includes('/livez'), `Try now sent no probe: ${seen.join(', ')}`);
   } finally {
     await browser.close();
   }

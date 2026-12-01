@@ -7,7 +7,10 @@
    and the boot sequence. Modules never import it: they reach it through document events
    ('app:refresh' with a screen key as detail re-fetches that screen; without one, the screen
    showing), and the API banner follows the 'api:unreachable' /
-   'api:reachable' events that js/api.js raises. */
+   'api:reachable' events that js/api.js raises. It also keeps the nav strip of the top bar
+   (960 px and below, where the nav list scrolls sideways) in step: the current link is scrolled
+   into view and data-overflow on the list names the edge(s) with more links ('start', 'end',
+   'both'; absent when everything fits), which styles.css fades. */
 import { $, el, focusIfVisible, showNotice } from './js/dom.js';
 import { setUnreachable } from './js/api.js';
 import { loadHealth } from './js/health.js';
@@ -61,12 +64,36 @@ function route() {
   if (name && typed !== name) history.replaceState(null, '', '#' + name + location.hash.replace(/^#\/?[^/]*/, ''));
   show(name || 'ask', arg, initial);
 }
+// ---------- nav strip (top bar): overflow marks and the current link in view ----------
+const strip = $('.nav-list');
+const scrollable = () => Boolean(strip) && strip.scrollWidth > strip.clientWidth + 1;
+function syncStrip() {
+  if (!strip) return;
+  if (!scrollable()) { delete strip.dataset.overflow; return; }
+  const start = strip.scrollLeft > 1;
+  const end = strip.scrollLeft + strip.clientWidth < strip.scrollWidth - 1;
+  if (start && end) strip.dataset.overflow = 'both';
+  else if (start || end) strip.dataset.overflow = start ? 'start' : 'end';
+  else delete strip.dataset.overflow;
+}
+function currentLinkInView() {
+  const a = strip && strip.querySelector('a[aria-current="page"]');
+  if (a && scrollable()) a.scrollIntoView({ inline: 'nearest', block: 'nearest' });
+  syncStrip();
+}
+if (strip) {
+  strip.addEventListener('scroll', syncStrip, { passive: true });
+  if (typeof ResizeObserver === 'function') new ResizeObserver(syncStrip).observe(strip);
+}
+
 function show(key, arg, initial) {
   current = key;
   currentHash = location.hash || '#ask';
   for (const a of document.querySelectorAll('.nav-list a[data-route]')) {
     if (a.dataset.route === key) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
   }
+  // styles.css widens #main for Knowledge. Not data-screen: that names the screen nodes inside #main.
+  $('#main').dataset.view = key;
   document.title = `${titles[key]} · AI for Science`;
   if (!mounted.has(key)) {
     const node = el('div', { class: 'screen', 'data-screen': key });
@@ -81,6 +108,7 @@ function show(key, arg, initial) {
   else if (arg) { history.replaceState(null, '', '#' + key); currentHash = '#' + key; }   // the screen takes no argument
   refreshScreen(key);
   window.scrollTo(0, 0);
+  currentLinkInView();
   if (!initial) { const h = visibleHeading(); if (h) h.focus({ preventScroll: true }); }
   else if (key === 'ask' && m.focus) focusIfVisible(m.focus);
 }

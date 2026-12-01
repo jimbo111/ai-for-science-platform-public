@@ -150,7 +150,8 @@ def test_a_slow_answer_shows_scan_rows_and_ask_grounding_then_removes_both():
       const at350 = { log: [...log], hosts: hosts() };
       await sleep(100);
       const at450 = { log: [...log], hosts: hosts(),
-        groundingInOut: Boolean(main.querySelector('div.section > span.lx.lx-96')) };
+        groundingInOut: Boolean(main.querySelector('div.section > div.ask-placeholder span.lx.lx-48')),
+        caption: (main.querySelector('div.ask-placeholder p') || {}).textContent };
       await sleep(2000);
       return { at350, at450, log, alive: alive(), hosts: hosts(), heading: main.querySelector('h2.result-head') != null };
     """, ASK, {"POST /ask": answer()})
@@ -160,6 +161,7 @@ def test_a_slow_answer_shows_scan_rows_and_ask_grounding_then_removes_both():
     assert scan["cls"] == "lx lx-20" and scan["aria"] == "true" and scan["drawn"] and not scan["inLive"]
     assert v["at450"]["log"][-2:] == ["ask-grounding load loop=true", "ask-grounding play"]
     assert v["at450"]["groundingInOut"]
+    assert v["at450"]["caption"] == "Finding passages and checking each sentence against its source"
     assert all(h["aria"] == "true" and not h["inLive"] for h in v["at450"]["hosts"])
     assert sorted(x for x in v["log"] if x.endswith("destroy")) == ["ask-grounding destroy", "scan-rows destroy"]
     assert v["alive"] == [] and v["hosts"] == [] and v["heading"]
@@ -175,7 +177,7 @@ def test_the_scan_host_sits_before_the_live_status_slot():
       const slot = main.querySelector('.form-actions [role=status]');
       return { next: host.nextSibling === slot, parent: host.parentNode.getAttribute('class') };
     """, ASK, {"POST /ask": answer()}, advance_ms=5000)
-    assert out["value"] == {"next": True, "parent": "form-actions"}
+    assert out["value"] == {"next": True, "parent": "ask-status"}          # inside the action row's status cell
 
 
 def test_a_kept_answer_gets_no_large_animation():
@@ -315,7 +317,7 @@ def test_job_lifecycle_drives_research_loop_and_plays_the_promoted_glyph_once():
       s.later = log.splice(0);
       s.alive = alive();
       s.hosts = hosts();
-      s.tiles = [...main.querySelectorAll('.counts > div')].map((t) => [t.querySelector('.l').textContent, Boolean(t.querySelector('span.lx') && t.querySelector('span.lx').firstChild)]);
+      s.tiles = [...main.querySelectorAll('.ledger-totals .stat')].map((t) => [t.querySelector('.l').textContent, Boolean(t.querySelector('span.lx') && t.querySelector('span.lx').firstChild)]);
       v.destroy();
       s.destroyed = log.splice(0).sort();
       s.after = alive();
@@ -324,7 +326,7 @@ def test_job_lifecycle_drives_research_loop_and_plays_the_promoted_glyph_once():
     s = out["value"]
     assert s["queued"] == [] and s["queuedLoaded"] == ["research-loop load loop=true", "research-loop stop 0"]
     [h] = s["queuedHost"]
-    assert h["cls"] == "lx lx-96" and h["aria"] == "true" and not h["inLive"] and h["state"] == "queued"
+    assert h["cls"] == "lx lx-48" and h["aria"] == "true" and not h["inLive"] and h["state"] == "queued"
     assert s["running"] == ["research-loop play"]
     assert s["poll"] == []
     assert s["lost"] == ["research-loop stop 0"] and s["lostHost"][0]["state"] == "retrying"
@@ -337,8 +339,8 @@ def test_job_lifecycle_drives_research_loop_and_plays_the_promoted_glyph_once():
                                               "outcome-refuted load loop=false", "outcome-refuted stop 23"])
     assert s["later"] == ["outcome-promoted play"]
     assert s["alive"] == ["outcome-promoted", "outcome-refuted"]
-    # every tile has a 24 px host (so the numbers line up); only outcome tiles with a count above 0 draw
-    assert set(h["cls"] for h in s["hosts"]) == {"lx lx-24"} and len(s["hosts"]) >= 3
+    # only outcome cells with a count above 0 get a 24 px host, inline before the number
+    assert [h["cls"] for h in s["hosts"]] == ["lx lx-24", "lx lx-24"]
     drawn = [label for label, d in s["tiles"] if d]
     assert drawn == ["refuted (did not replicate)", "promoted"]     # unsupported (0) and total draw nothing
     assert s["destroyed"] == ["outcome-promoted destroy", "outcome-refuted destroy"] and s["after"] == []
@@ -426,7 +428,7 @@ def test_the_empty_ledger_plays_once_per_session_then_stands_on_its_last_frame()
     """, {"L": "js/ledger.js", "D": "js/dom.js"})
     v = out["value"]
     assert v["first"] == ["empty-ledger load loop=false", "empty-ledger play"]
-    assert v["shape"] == {"host": "lx lx-96", "text": "The hypothesis ledger is empty. Start a research run to populate it."}
+    assert v["shape"] == {"host": "lx lx-48", "text": "The hypothesis ledger is empty. Start a research run to populate it."}
     assert v["second"] == ["empty-ledger destroy", "empty-ledger load loop=false", "empty-ledger stop 47"]
     assert v["alive"] == ["empty-ledger"]
 
@@ -438,7 +440,7 @@ def test_a_filter_with_no_match_gets_no_animation():
       await settle();
       return {{ log, text: main.querySelector('.empty').textContent }};
     """, {"L": "js/ledger.js"})
-    assert out["value"] == {"log": [], "text": "No entries match."}
+    assert out["value"] == {"log": [], "text": "No refuted entries. Clear filters"}
 
 
 RESEARCH = {"R": "js/research.js"}
@@ -456,7 +458,8 @@ def test_past_jobs_first_run_text_carries_the_animation_and_a_refresh_drops_it()
     """, RESEARCH, {"/domains": DOMAINS, "/ledger": {"status": 200, "body": {"entries": [], "counts": {"total": 0}}},
                     "/jobs": [{"status": 200, "body": []}, {"status": 200, "body": [job("done")]}]})
     v = out["value"]
-    assert v["first"] == {"log": ["empty-ledger load loop=false", "empty-ledger play"], "text": "No research jobs yet."}
+    assert v["first"] == {"log": ["empty-ledger load loop=false", "empty-ledger play"],
+                          "text": "No research jobs yet. Fill in a goal above and start a run."}
     assert v["second"] == ["empty-ledger destroy"] and v["alive"] == [] and v["hosts"] == []
 
 
@@ -531,7 +534,7 @@ def test_mounts_and_destroys_balance_across_submit_error_job_and_refresh():
     # Everything still loaded is the glyphs of the card on screen (job j2), nothing else.
     assert v["alive"] == ["outcome-promoted", "outcome-refuted"]
     assert sorted(loads) == sorted(destroys + v["alive"])
-    assert len(v["hosts"]) == 9                      # j2's nine tiles, one host each
+    assert len(v["hosts"]) == 2                      # j2's two non-zero outcome cells, one host each
 
 
 # ---------------------------------------------------------------- the frames the code names

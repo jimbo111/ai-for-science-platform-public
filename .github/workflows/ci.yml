@@ -101,7 +101,7 @@ jobs:
       - name: Unit tests
         run: python -m pytest tests -q -rs --junitxml="$RUNNER_TEMP/junit.xml"
 
-      - name: Skip count is the expected 12
+      - name: Skip count is the expected 15
         # A missing extra turns whole test modules into silent skips (module-level importorskip),
         # so the count and the skipped tests are both checked. Update EXPECTED (and the list in the
         # install step) when a test that legitimately skips in CI is added or removed. Every test
@@ -112,7 +112,7 @@ jobs:
         run: |
           python - <<'EOF'
           import os, xml.etree.ElementTree as ET
-          EXPECTED = 12
+          EXPECTED = 15
           ALLOWED = ("tests.test_estimator_proxy", "tests.test_ui_playwright")
           ALLOWED_IDS = {
               "tests.test_web_about::test_about_route_chip_link_and_refresh_in_a_browser"}

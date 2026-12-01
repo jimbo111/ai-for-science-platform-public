@@ -126,3 +126,73 @@ def test_paper_lookup_is_cached_per_copilot_and_rebuilt_on_reindex(real_api):
     assert first["2001.00001"].title == "Bayesian optimization for catalyst yield"
     cop.papers = list(cop.papers)            # a re-index replaces the paper list
     assert paper_lookup(cop) is not first
+
+
+# ---- browse: no query, a category or year filter -------------------------------------------
+
+def _browse_corpus(client):
+    """Rewrite the fixture corpus with five papers in one category: two years tie (ordered by
+    title), one paper has no year (last)."""
+    recs = [dict(r) for r in API_CORPUS]
+    cat = "12_biology-genomics"
+    recs += [
+        {"title": "beta sheets in membranes", "year": 2024, "arxiv_id": "2401.00003", "categories": [cat]},
+        {"title": "Alpha helices revisited", "year": 2024, "arxiv_id": "2401.00004", "categories": [cat]},
+        {"title": "An undated protein note", "arxiv_id": "9999.00005", "categories": [cat]},
+        {"title": "Old genome survey", "year": 1999, "doi": "10.1/old", "categories": [cat]},
+    ]
+    client.corpus.write_text(json.dumps(recs), encoding="utf-8")
+
+
+def test_browse_lists_a_category_newest_first_then_by_title(real_api):
+    _browse_corpus(real_api)
+    body = _search(real_api, category="12_biology-genomics")
+    assert body["browse"] is True and body["query"] == ""
+    assert body["total"] == 5
+    assert body["no_match"] is False and body["filter_exhausted"] is False
+    assert [h["title"] for h in body["hits"]] == [
+        "Protein structure prediction with deep learning", "Alpha helices revisited",
+        "beta sheets in membranes", "Old genome survey", "An undated protein note"]
+    for h in body["hits"]:
+        assert h["score"] is None and h["relevance"] is None
+        assert h["matched"] is True and h["exact"] is False
+    first = body["hits"][0]
+    assert first["snippet"].startswith("A deep learning model")      # the abstract
+    assert body["hits"][1]["snippet"] == "Alpha helices revisited"     # no abstract: the title
+
+
+def test_browse_pages_by_offset_and_total_stays(real_api):
+    _browse_corpus(real_api)
+    pages = [_search(real_api, category="12_biology-genomics", k=2, offset=o) for o in (0, 2, 4, 6)]
+    assert [p["total"] for p in pages] == [5, 5, 5, 5]
+    keys = [h["key"] for p in pages for h in p["hits"]]
+    assert [len(p["hits"]) for p in pages] == [2, 2, 1, 0]
+    assert len(set(keys)) == 5
+    whole = [h["key"] for h in _search(real_api, category="12_biology-genomics")["hits"]]
+    assert keys == whole
+
+
+def test_browse_by_year_and_blank_query(real_api):
+    body = _search(real_api, q="   ", year_from=2023)
+    assert body["browse"] is True and body["total"] == 2
+    assert [h["year"] for h in body["hits"]] == [2025, 2023]
+
+
+def test_browse_needs_a_filter_and_a_known_category(real_api):
+    from aiscience.routes.library import BROWSE_NEEDS_FILTER
+
+    for params in ({}, {"q": ""}, {"q": "  "}, {"k": 5}):
+        r = real_api.get("/corpus/search", params=params)
+        assert r.status_code == 422 and r.json()["detail"] == BROWSE_NEEDS_FILTER
+    assert real_api.get("/corpus/search", params={"category": "99_nope"}).status_code == 422
+    assert real_api.get("/corpus/search", params={"category": "12_biology-genomics",
+                                                  "offset": -1}).status_code == 422
+    assert real_api.get("/corpus/search", params={"category": "12_biology-genomics",
+                                                  "k": 31}).status_code == 422
+
+
+def test_search_mode_says_so_and_refuses_an_offset(real_api):
+    body = _search(real_api, q="catalyst")
+    assert body["browse"] is False and "total" not in body
+    assert real_api.get("/corpus/search", params={"q": "catalyst", "offset": 10}).status_code == 422
+    assert _search(real_api, q="catalyst", offset=0)["browse"] is False

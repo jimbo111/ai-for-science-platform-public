@@ -1,6 +1,7 @@
 /* Smoke check of the web UI in a real browser (run by tests/test_ui_playwright.py).
 
-   Loads '/', visits all five screens through the nav links and checks each screen's h1, then runs
+   Loads '/', visits all five screens through the nav links and checks each screen's h1 (and that
+   #main names the screen in data-view, and the two nav group labels are not links), then runs
    one Ask and one Library search against the runner's 3-paper fixture corpus. Fails (exit 1) on
    any console error, uncaught page error, Content-Security-Policy violation, or request to another
    origin. Base URL: AISCI_UI_URL. Needs the `playwright` package on NODE_PATH. */
@@ -39,6 +40,8 @@ async function main() {
     check(await page.textContent('#status-chip') === 'demo mode (no model)', `status chip: ${await page.textContent('#status-chip')}`);
     check(/3 papers/.test(await page.textContent('#corpus-size')), `corpus size: ${await page.textContent('#corpus-size')}`);
     check(await page.locator('#banner').isHidden(), 'the API-unreachable banner is showing');
+    const groups = await page.evaluate(() => [...document.querySelectorAll('.nav-list .nav-group')].map((g) => [g.textContent, g.querySelector('a') === null]));
+    check(JSON.stringify(groups) === JSON.stringify([['Workspace', true], ['Reference', true]]), `nav group labels: ${JSON.stringify(groups)}`);
 
     for (const [route, title] of SCREENS) {
       await page.click(`.nav-list a[data-route="${route}"]`);
@@ -48,6 +51,7 @@ async function main() {
       check(await page.title() === `${title} · AI for Science`, `#${route}: title is "${await page.title()}"`);
       check(await page.locator('.screen:not([hidden])').count() === 1, `#${route}: more than one screen visible`);
       check(await page.getAttribute(`.nav-list a[data-route="${route}"]`, 'aria-current') === 'page', `#${route}: nav link not current`);
+      check(await page.getAttribute('#main', 'data-view') === route, `#${route}: #main data-view is ${await page.getAttribute('#main', 'data-view')}`);
     }
     // Screens that fetch on show have settled (domains, jobs, ledger, kg, corpus stats).
     await page.locator('[data-screen="research"] .checks input[name=domains]').first().waitFor({ state: 'attached' });
@@ -67,8 +71,8 @@ async function main() {
     // One Library search.
     await page.click('.nav-list a[data-route="library"]');
     const lib = page.locator('[data-screen="library"]');
-    await lib.locator('.tiles').waitFor();
-    check(await lib.locator('.tiles .tile .n').first().textContent() === '3', 'Library: papers tile is not 3');
+    await lib.locator('.corpus-summary b').first().waitFor();
+    check(await lib.locator('.corpus-summary b').first().textContent() === '3', 'Library: the summary line does not start with 3 papers');
     await lib.locator('input[name=q]').fill('protein structure');
     await lib.locator('button[type=submit]').click();
     await lib.locator('.hit, .empty, .error').first().waitFor();

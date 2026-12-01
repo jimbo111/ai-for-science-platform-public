@@ -578,11 +578,16 @@ class Copilot:
                 self._save_kg()
 
     def hypothesize(self, goal: str, *, n: int = 5) -> list[Hypothesis]:
+        return self.hypothesize_with_relevance(goal, n=n)[0]
+
+    def hypothesize_with_relevance(self, goal: str, *, n: int = 5) -> tuple[list[Hypothesis], float | None]:
+        """`hypothesize`, plus the highest relevance among the passages retrieved for the goal
+        (HypothesisGenerator.generate_with_relevance), for the API's off-topic caution."""
         n = _check_count("n", n)
         if not self._indexed:
             self.index()
         t0 = time.time()
-        hyps = self.hypotheses.generate(goal, n=n, belief=self.belief)
+        hyps, top_rel = self.hypotheses.generate_with_relevance(goal, n=n, belief=self.belief)
         self.log.record("hypothesize", {
             "goal": goal, "n": n,
             "hypotheses": [{"statement": h.statement, "novelty": h.novelty,
@@ -592,4 +597,4 @@ class Copilot:
             "generator": hyps[0].generator if hyps else "",
             "ms": round((time.time() - t0) * 1000),
         })
-        return hyps
+        return hyps, top_rel

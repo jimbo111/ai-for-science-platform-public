@@ -66,7 +66,7 @@ def test_log_prints_one_readable_line_per_event(capsys):
         assert "{'" not in ln and "{\"" not in ln
     assert "  ask  " in lines[0] and '"what slows dendrites?" (grounding 0.80)' in lines[0]
     assert "  discover  " in lines[1] and "best=Cc1ccccc1" in lines[1]
-    assert "  review  " in lines[2] and "decision=approved" in lines[2]
+    assert "  review  " in lines[2] and lines[2].endswith("  review  Approved h1")
 
 
 def test_log_json_prints_one_parseable_event_per_line(capsys):

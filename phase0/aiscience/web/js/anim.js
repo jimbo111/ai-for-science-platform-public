@@ -1,5 +1,5 @@
 // ---------- Lottie animations: lazy player, cached animation files, reduced motion ----------
-// mountAnim(host, slug, opts) fills an aria-hidden host span (class "lx lx-20|24|96") with one of
+// mountAnim(host, slug, opts) fills an aria-hidden host span (class "lx lx-20|24|48|96") with one of
 // the animations in /static/anim/. It returns a handle at once; nothing is awaited by the caller.
 //
 // The player (vendor/lottie_light.min.js: lottie-web 5.13.0, light build, SVG renderer only, no

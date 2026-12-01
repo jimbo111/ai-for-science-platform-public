@@ -12,9 +12,13 @@
    index.html's #auth box (requests that get a 401 meanwhile wait for the same answer), stores it
    and retries the request; a token the server refuses is forgotten and the form asks again ('The
    API token was not accepted'), for as long as the user keeps entering one. Cancelling the form
-   throws the 401 as an ApiError. When a token is accepted after the form was shown, api() raises
-   'api:authorized' (health.js reloads the header and the screen showing). The form gives focus
-   back to the element that had it before.
+   throws the 401 as an ApiError and leaves a way back without a reload: the #notice line says a
+   token is needed, with an 'Enter token' button that runs reopenToken() (the form again; a token
+   entered there is tried on GET /health). When a token is accepted after the form was shown,
+   api() raises 'api:authorized' (health.js reloads the header and the screen showing). Opening
+   the form raises 'api:token-needed' (health.js sets the chip to 'API token needed'). The
+   sentence before the field is the field's label. The form gives focus back to the element that
+   had it before.
 
    api(path, body, { signal }) passes an AbortSignal to fetch. An aborted request rejects with
    fetch's own AbortError and raises neither event: stopping is not the server being unreachable.
@@ -25,7 +29,7 @@
    by the status line); for an HTML body (a proxy or gateway error page) the page's <title> text
    instead of its markup; and for 401, 413, 429, 502, 503 and 504 one sentence on what to do next
    (for 429 only when the server sent no detail of its own). A failed fetch is UNREACHABLE. */
-import { $, el } from './dom.js';
+import { $, el, showNotice } from './dom.js';
 
 // ---------- API ----------
 export class ApiError extends Error {
@@ -35,7 +39,7 @@ export class ApiError extends Error {
 export const UNREACHABLE = 'Could not reach the server, so this request was not answered. '
   + 'Check that the server is running, then send it again.';
 const NEXT_STEP = {
-  401: 'The server needs an API token. Reload the page to enter it.',
+  401: 'The server needs an API token. Select Enter token at the top of the page to enter it.',
   413: 'The request is too large for the server; shorten it and try again.',
   429: 'The server is busy with other requests; wait a moment and try again.',
   502: 'A proxy in front of the server got no answer from it; check that the server is running, then try again.',
@@ -107,6 +111,9 @@ function storeToken(token) {
   try { if (token) sessionStorage.setItem(TOKEN_KEY, token); else sessionStorage.removeItem(TOKEN_KEY); } catch { /* memToken holds it */ }
 }
 let asking = null;            // the pending token question, shared by every request that got a 401
+export const TOKEN_PROMPT = 'This server needs an API token (AISCI_API_TOKEN):';
+export const TOKEN_REFUSED = 'The API token was not accepted. Enter it again:';
+export const TOKEN_CANCELLED = 'This server needs an API token; requests are refused without one.';
 /* Shows the token form in #auth and resolves with the entered token ('' when cancelled or when the
    page has no #auth box). */
 function askToken(refused) {
@@ -120,17 +127,21 @@ function askToken(refused) {
       box.replaceChildren(); box.hidden = true; asking = null;
       if (hadFocus) {
         // back to where focus was, else to the visible screen's heading (never <body>)
+        const screen = [...document.querySelectorAll('.screen')].find((n) => !n.hidden);
         const back = before && before !== document.body && before.isConnected ? before
-          : document.querySelector('.screen:not([hidden]) h1') || $('#main');
+          : (screen && screen.querySelector('h1')) || $('#main');
         if (back && typeof back.focus === 'function') back.focus({ preventScroll: true });
       }
       resolve(token);
     };
-    const input = el('input', { type: 'password', name: 'token', autocomplete: 'off', required: true, 'aria-label': 'API token' });
+    const input = el('input', { type: 'password', name: 'token', id: 'auth-token', autocomplete: 'off', required: true });
     const form = el('form', { class: 'row' },
-      el('span', { text: refused ? 'The API token was not accepted. Enter it again:' : 'This server needs an API token (AISCI_API_TOKEN):' }),
+      el('label', { for: 'auth-token', class: refused ? 'auth-refused' : null, text: refused ? TOKEN_REFUSED : TOKEN_PROMPT }),
       input, el('button', { type: 'submit', class: 'primary', text: 'Use token' }),
-      el('button', { type: 'button', class: 'link', text: 'Cancel', onclick: () => done('') }));
+      el('button', { type: 'button', class: 'link', text: 'Cancel', onclick: () => {
+        done('');
+        showNotice(TOKEN_CANCELLED, { action: { label: 'Enter token', onclick: reopenToken } });
+      } }));
     form.addEventListener('submit', (e) => {
       e.preventDefault();
       const token = input.value.trim();
@@ -138,9 +149,19 @@ function askToken(refused) {
     });
     box.replaceChildren(form);
     box.hidden = false;
+    document.dispatchEvent(new CustomEvent('api:token-needed'));
     input.focus();
   });
   return asking;
+}
+/* The token form again after a Cancel: a token entered is stored and tried on GET /health, which
+   raises 'api:authorized' when the server accepts it (and asks again when it does not). */
+export function reopenToken() {
+  return askToken(false).then((token) => {
+    if (!token) return null;
+    storeToken(token);
+    return request('/health', undefined, null, true).catch(() => null);
+  });
 }
 
 async function request(path, body, signal, asked) {

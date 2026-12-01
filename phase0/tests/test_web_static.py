@@ -200,3 +200,59 @@ def test_module_parses_as_an_es_module(path):
     r = subprocess.run(["node", "--input-type=module", "--check"], input=path.read_text(encoding="utf-8"),
                        capture_output=True, text=True, timeout=60)
     assert r.returncode == 0, f"{_rel(path)}:\n{r.stderr}"
+
+
+# ---------------------------------------------------------------- styles.css structure
+_CSS = WEB / "styles.css"
+PAGE_BLOCKS = ("ask-hypothesize", "research", "knowledge", "library-about")
+
+
+def _css() -> str:
+    return _CSS.read_text(encoding="utf-8")
+
+
+def test_stylesheet_ends_with_the_four_page_blocks():
+    # Each page package owns one block (and the legacy section of the same key above it). The
+    # blocks close the file in this order; a package's rules sit between its two markers.
+    css = _css()
+    assert css.endswith(f"/* == end: {PAGE_BLOCKS[-1]} == */\n")
+    at = -1
+    for k in PAGE_BLOCKS:
+        assert css.count(f"/* == page: {k} == */") == 1 and css.count(f"/* == end: {k} == */") == 1
+        opened, closed = css.index(f"/* == page: {k} == */"), css.index(f"/* == end: {k} == */")
+        assert at < opened < closed
+        at = closed
+        heading = (f"/* ---------- legacy: {k} (owned by that page package; it may move rules from here into its block)"
+                   " ---------- */")
+        assert _css().count(heading) == 1, k
+        # the legacy sections sit after every shared rule, just before the blocks
+        assert _css().index(heading) > _css().index("/* ---------- phone (760 px and below)")
+
+
+def _block(css: str, opener: str) -> dict[str, str]:
+    start = css.index(opener) + len(opener)
+    depth, i = 1, start
+    while depth:
+        depth += {"{": 1, "}": -1}.get(css[i], 0)
+        i += 1
+    body = css[start:i - 1]
+    return dict(re.findall(r"(--[\w-]+)\s*:\s*([^;]+);", body))
+
+
+def test_dark_tokens_are_the_same_for_the_media_query_and_the_pinned_theme():
+    css = _css()
+    media = _block(css, ':root:not([data-theme="light"]) {')
+    pinned = _block(css, ':root[data-theme="dark"] {')
+    assert media and media == pinned
+    light = _block(css, ":root {")
+    assert set(media) <= set(light), set(media) - set(light)
+
+
+def test_shell_breakpoint_and_tokens():
+    css = _css()
+    assert "@media (max-width: 960px)" in css
+    light = _block(css, ":root {")
+    for name, value in {"--bg": "#f3f3ef", "--border": "#d2d2ca", "--accent-hover": "#0b574a", "--fs-base": "15px",
+                        "--measure": "68ch", "--form-w": "760px", "--content-w": "1120px", "--content-wide": "1440px",
+                        "--control-h": "36px", "--radius": "6px"}.items():
+        assert light.get(name) == value, (name, light.get(name))

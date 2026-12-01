@@ -3,6 +3,10 @@
 for the life of the Copilot while /health reads store.size live, so the two can disagree
 after a re-index.
 
+/corpus/search has two modes: a search (a non-empty `q`, ranked by the retriever) and a browse
+(no `q`, a category or year filter required: that selection's papers, newest first, paged by
+`offset`). See `corpus_search`.
+
 `paper_lookup(cop)` is the identifier dict (lower-cased DOI, arXiv id with and without its
 version suffix, cite key -> Paper) that /corpus/search uses for an exact identifier hit and
 /hypothesize uses to give each supporting key a title and a link."""
@@ -182,16 +186,49 @@ def _keep(p, category: Optional[str], year_from: Optional[int], year_to: Optiona
 
 # Candidate-pool multipliers for a filtered search (see corpus_search).
 FILTER_POOLS = (1, 8, 64, 512)
+BROWSE_NEEDS_FILTER = "Enter a query, or choose a category or a year range to list its papers."
+
+
+def _newest_first(cop) -> list:
+    """The corpus papers by year, newest first (a paper without a year last), then by title
+    (case-folded). Cached per Copilot and rebuilt when its paper list is replaced (a re-index)."""
+    papers = _corpus_papers(cop)
+    cached = getattr(cop, "_newest_first", None)
+    if cached is not None and cached[0] is papers:
+        return cached[1]
+    order = sorted(papers, key=lambda p: (p.year is None, -(p.year or 0), (p.title or "").casefold()))
+    cop._newest_first = (papers, order)
+    return order
+
+
+def _browse(cop, *, k: int, offset: int, category, year_from, year_to, labels: dict) -> dict:
+    kept = [p for p in _newest_first(cop) if _keep(p, category, year_from, year_to)]
+    rows = [_hit_row(p, snippet=p.abstract or p.title, score=None, relevance=None, labels=labels,
+                     matched=True) for p in kept[offset:offset + k]]
+    return {"query": "", "browse": True, "total": len(kept), "no_match": False,
+            "filter_exhausted": False, "hits": rows}
 
 
 @router.get("/corpus/search")
-def corpus_search(q: str = Query(min_length=1), k: int = Query(default=10, ge=1, le=30),
+def corpus_search(q: str = Query(default=""), k: int = Query(default=10, ge=1, le=30),
                   category: Optional[str] = Query(default=None, min_length=1, max_length=200),
                   year_from: Optional[int] = Query(default=None, ge=0, le=9999),
-                  year_to: Optional[int] = Query(default=None, ge=0, le=9999)) -> dict:
-    # A browse screen: fused (and reranked, when configured) order with no LLM relevance scoring
-    # or summaries, so `relevance` is null. k is capped at 30 because the candidate pool holds
-    # about 2 * k_first (30) passages before dedup to papers.
+                  year_to: Optional[int] = Query(default=None, ge=0, le=9999),
+                  offset: int = Query(default=0, ge=0)) -> dict:
+    # Two modes. Every response carries `browse` (which mode answered), `no_match`,
+    # `filter_exhausted` and `hits`; `query` echoes q ('' when browsing).
+    #
+    # Browse (q empty after strip): needs `category` or a year filter (else 422,
+    # BROWSE_NEEDS_FILTER). The hits are that selection's papers, newest first (a paper without a
+    # year last), then by title; `offset` (browse only) skips that many and k (at most 30) are
+    # returned. `total` is the number of papers the filters keep. Each row has score and
+    # relevance null, matched true, exact false and as snippet the abstract, else the title;
+    # no_match and filter_exhausted are false.
+    #
+    # Search (a non-empty q): fused (and reranked, when configured) order with no LLM relevance
+    # scoring or summaries, so `relevance` is null. k is capped at 30 because the candidate pool
+    # holds about 2 * k_first (30) passages before dedup to papers. A non-zero `offset` is a 422
+    # (the ranked list is not paged; ask for a larger k).
     #
     # - A query that names a corpus paper by identifier (see `find_paper`) puts that paper first
     #   with `exact: true` (score null); the filters do not hide it.
@@ -218,6 +255,13 @@ def corpus_search(q: str = Query(min_length=1), k: int = Query(default=10, ge=1,
     labels = {c["id"]: c["label"] for c in _corpus_stats(cop)["categories"]}
     if category and category not in labels:
         raise HTTPException(422, f"unknown category {category!r}: not a category of this corpus")
+    if not q.strip():
+        if not category and year_from is None and year_to is None:
+            raise HTTPException(422, BROWSE_NEEDS_FILTER)
+        return _browse(cop, k=k, offset=offset, category=category, year_from=year_from,
+                       year_to=year_to, labels=labels)
+    if offset:
+        raise HTTPException(422, "offset applies only to browsing (no query); ask for a larger k instead")
     tokens = content_tokens(q)
 
     def _matches(h) -> bool:
@@ -255,4 +299,4 @@ def corpus_search(q: str = Query(min_length=1), k: int = Query(default=10, ge=1,
         rows.append(_hit_row(h.paper, snippet=h.chunk.text, score=h.score, relevance=h.relevance,
                              labels=labels, matched=_matches(h)))
     no_match = bool(tokens) and exact is None and not any_retrieved_match
-    return {"query": q, "no_match": no_match, "filter_exhausted": exhausted, "hits": rows}
+    return {"query": q, "browse": False, "no_match": no_match, "filter_exhausted": exhausted, "hits": rows}

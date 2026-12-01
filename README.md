@@ -470,7 +470,7 @@ scratch directory to keep them apart.
 
 | Check | Command | Result |
 |---|---|---|
-| Test suite | `python3 -m pytest tests -q -p no:cacheprovider` | 2,867 passed, 1 skipped, 2 min 35 s on 4 CPU cores (extras `dev,serve,store,chem,api`, with node and Playwright installed) |
+| Test suite | `python3 -m pytest tests -q -p no:cacheprovider` | 2,984 passed, 1 skipped, 4 min 15 s on 4 CPU cores (extras `dev,serve,store,chem,api`, with node and Playwright installed) |
 | Answer integrity | `python3 eval/run_grounding_check.py` | 16/16 answers cite their sources, are logged and pass the claim check. 5/5 adversarial cases are handled (no shared words, negated copy, changed number, wrong citation, added words). 2/2 degenerate inputs are handled. |
 | Topical relevance | same command | The top result is in the expected category for 15/16 questions (16/16 within the top 5). Mean relevance of the top result: 9.02 of 10. |
 | Landmark retrieval | `python3 eval/run_probes.py` | The exact landmark paper is at rank 1 for 10/10 queries made of its title words and for 0/5 paraphrased queries. A paper on the right concept is at rank 1 for 12/15 queries and in the top 5 for 15/15. |

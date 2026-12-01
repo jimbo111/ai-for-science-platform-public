@@ -1,10 +1,11 @@
 """The screens on the titles-only public copy of the corpus, and the wording and keyboard fixes
 around them, under the node DOM harness.
 
-Ask: a quoted answer whose passages are only titles is a list of titles, without 'Show cited
-passage'; a marker keeps the full stop after it; a refusal drops passages that share no word with
-the question; the demo notice says the copy has titles only. Hypothesize: 'Ask about this' asks a
-question and offers Undo for a replaced draft. Library: an exact identifier hit stands alone, a
+Ask: a quoted answer whose passages are only titles is one list of the matching papers, without
+'Show cited passage'; a marker keeps the full stop after it; a refusal drops passages that share no
+word with the question; the demo notice says the copy has titles only. Hypothesize: the screen says
+it is not available on this copy; 'Ask about this' asks a question and offers Undo for a replaced
+draft. Library: an exact identifier hit stands alone, a
 title is not printed twice, a titles-only corpus is explained instead of '0 with an abstract',
 the status names the category, source ids read as names, and removing the category filter keeps
 focus on the form. Research: a goal of spaces is not sent; a run the safety screen stopped is
@@ -47,12 +48,61 @@ def ask(body, value="Q"):
 
 # ---------------------------------------------------------------- Ask
 def test_a_titles_only_answer_is_a_list_of_titles_without_cited_passages():
+    # One ordered list whose items are the sources: P-number, the title, a muted meta line; no
+    # trailing full stop after the marker and no separate 'Cited in the answer' list.
     r = ask(titles_answer())
     mount = r["args"][0]
-    items = find_all(find(mount, "ul", cls="title-list"), "li")
-    assert [text_of(li) for li in items] == [f"{T1} P1.", f"{T2} P2."]
-    assert text_of(find(mount, "h2", cls="result-head")).startswith("Matching paper titles (no model synthesis) for:")
+    answer = find(mount, cls="answer-titles")
+    assert text_of(find(answer, "h3")) == "Papers whose titles match"
+    items = find_all(find(answer, "ol", cls="title-matches"), "li")
+    assert [li["attrs"]["id"] for li in items] == ["src-P1", "src-P2"]
+    assert all(li["attrs"]["tabindex"] == "-1" for li in items)
+    assert [text_of(find(li, "code", cls="pnum")) for li in items] == ["P1", "P2"]
+    assert [text_of(find(li, cls="src-title")) for li in items] == [T1, T2]
+    assert [text_of(find(li, cls="tm-meta")) for li in items] == ["word overlap 10.0/10", "word overlap 8.0/10"]
+    assert find_all(mount, "button", cls="marker") == [] and "P1." not in text_of(mount)
+    assert find_all(mount, "ol", cls="sources") == [] and "Cited in the answer" not in text_of(mount)
+    head = find(mount, "h2", cls="result-head")
+    assert text_of(find(head, cls="eyebrow")) == "Matching titles" and text_of(find(head, cls="echo")) == "“Q”"
+    assert "no model synthesis" not in text_of(head)
     assert "Show cited passage" not in text_of(mount)
+    # a source retrieved but not cited is still listed, under its own heading
+    extra = {"marker": "P3", "citation": "Other, 2020 [2001.00003]", "title": "Other", "passage": "Other",
+             "relevance": 2.0, "cited": False, "url": "", "year": 2020}
+    r = ask(titles_answer(sources=titles_answer()["sources"] + [extra]))
+    groups = [text_of(find(g, "h3")) for g in find_all(r["args"][0], cls="source-group")]
+    assert groups == ["Also retrieved (not cited)"]
+    assert text_of(find(find(r["args"][0], "li", id="src-P3"), cls="src-meta")) == "2020 · 2001.00003"
+
+
+def test_a_list_of_titles_has_nothing_to_check_and_counts_titles():
+    # The trust panel leads with the best title match, says there is nothing to check (no
+    # automatic-grounding line, no copied-text notes) and the status line counts matching titles.
+    r = ask(titles_answer())
+    mount = r["args"][0]
+    trust = find(mount, "aside", cls="trust")
+    assert text_of(find(trust, cls="big-label")) == "Best title match: share of question words found"
+    assert text_of(find(trust, cls="nothing-to-check")) == "Nothing to check: this is a list of titles, not an answer."
+    assert "Grounding" not in text_of(trust) and "Copied text" not in text_of(trust)
+    assert text_of(find(r["body"], "span", role="status")) == "2 matching titles, best match 10.0/10"
+    assert text_of(find(mount, cls="trust-line")) == "Best title match 10.0/10 · 0 warnings"
+    weak = run_case("js/ask.js", "askSummary", [titles_answer(relevance_weak=True)])["value"]
+    assert weak == "2 matching titles, best match 10.0/10, 1 warning"
+    # with abstracts the panel and the status line are as before
+    quoted = titles_answer(sources=[dict(x, passage=x["title"] + ". A finding.") for x in titles_answer()["sources"]])
+    assert run_case("js/ask.js", "askSummary", [quoted])["value"].startswith("Answer ready: 2 sources, best match 10.0/10")
+
+
+def test_the_page_description_says_ask_lists_titles_on_a_titles_only_copy():
+    health = {"do": "event", "target": "document", "type": "health:update",
+              "detail": {"privacy": {"llm": "stub"}, "corpus": {"titles_only": True}}}
+    r = run_case("js/ask.js", "renderAsk", [EL], actions=[health])
+    assert text_of(find(find(r["args"][0], cls="screen-head"), "p")) == (
+        "Finds papers whose titles match your question. This copy has titles only, so there are no passages "
+        "to quote or check.")
+    back = dict(health, detail={"privacy": {"llm": "stub"}, "corpus": {"titles_only": False}})
+    r = run_case("js/ask.js", "renderAsk", [EL], actions=[health, back])
+    assert text_of(find(find(r["args"][0], cls="screen-head"), "p")).startswith("A cited answer from the papers")
 
 
 def test_a_marker_keeps_the_punctuation_after_it_on_its_line():
@@ -87,11 +137,16 @@ def test_the_demo_notice_on_a_titles_only_corpus_says_so():
                  actions=[{"do": "event", "target": "document", "type": "health:update", "detail": health}])
     text = text_of(find(r["args"][0], cls="demo-notice"))
     assert "This copy of the corpus has titles only (no abstracts), so answers list matching paper titles." in text
+    # the connect-a-model sentence is its own span, which phones hide
+    assert text_of(find(find(r["args"][0], cls="demo-notice"), "span", cls="demo-connect")) == (
+        'To connect a model, see "Connect a local model (Ollama)" in phase0/README.md.')
+    # Hypothesize cannot work on this copy: a calm panel says so in the form's place instead.
     r = run_case("js/hypothesize.js", "renderHypothesize", [EL],
                  actions=[{"do": "event", "target": "document", "type": "health:update", "detail": health}])
-    text = text_of(find(r["args"][0], cls="demo-notice"))
-    assert "Hypotheses are built from sentences copied from the papers." in text
-    assert "no passages to build hypotheses from" in text
+    assert find_all(r["args"][0], cls="demo-notice") == []
+    panel = find(r["args"][0], cls="unavailable")
+    assert text_of(find(panel, "h2")) == "Not available on this copy"
+    assert "This copy has titles only." in text_of(panel)
 
 
 def test_dismissing_the_demo_notice_moves_focus_to_the_screen_heading():
@@ -146,7 +201,14 @@ def test_ask_about_this_offers_undo_for_a_replaced_draft():
 
 
 def test_the_card_heading_is_the_statement_once():
+    # An extractive statement: the finding is the heading and the full statement is printed once,
+    # under Rationale. A model's statement is the heading itself, once.
     stmt = 'Test whether the finding "Covalent inhibitors improve selectivity" [2001.00001] can advance: G'
+    r = run_case("js/hypothesize.js", "hypothesisCard", [{"statement": stmt, "supporting": []}, {"$set": []}])
+    assert text_of(find(r["tree"], "h3")) == "Covalent inhibitors improve selectivity"
+    assert text_of(r["tree"]).count(stmt) == 1
+    assert text_of(find(find(r["tree"], "details", cls="rationale"), "p", cls="statement")) == stmt
+    stmt = "Covalent inhibitors improve selectivity of kinase X"
     r = run_case("js/hypothesize.js", "hypothesisCard", [{"statement": stmt, "supporting": []}, {"$set": []}])
     assert text_of(find(r["tree"], "h3")) == stmt and text_of(r["tree"]).count(stmt) == 1
 
@@ -182,14 +244,29 @@ export async function lib() {{ const m = document.createElement('div'); document
 """), "lib", [], fetch={"/corpus/stats": {"body": STATS}})
     text = text_of(r["tree"])
     assert "with an abstract" not in text
-    assert "This copy of the corpus has titles and metadata only; abstracts are not included" in text
-    assert "published 2025 or later" in text and "passages indexed" in text
+    # one summary line, the titles-only copy said in its second item (the harness year is 2026)
+    line = find(r["tree"], "p", cls="corpus-summary")
+    assert text_of(line) == ("3 papers"
+                             "titles and metadata only (abstracts not included in this copy)"
+                             "0 from 2025 or later3 passages indexed")      # counted from the years (2024 only)
+    assert [text_of(b) for b in find_all(line, "b")] == ["3", "0", "3"]
+    assert find_all(r["tree"], cls="tiles") == []
     assert "arXiv" in text and "PubMed" in text and "arxiv" not in text.replace("arXiv", "")
+    # with abstracts, the second item counts them; the recent count comes from the years
+    stats = {**STATS, "with_abstract": 2, "years": [{"year": 2023, "count": 1}, {"year": 2025, "count": 2}]}
+    r = run_case(inline(f"""
+import {{ renderLibrary }} from '{(WEB / "js" / "library.js").as_uri()}';
+export async function lib() {{ const m = document.createElement('div'); document.body.append(m); await renderLibrary(m).refresh(); return m; }}
+"""), "lib", [], fetch={"/corpus/stats": {"body": stats}})
+    line = find(r["tree"], "p", cls="corpus-summary")
+    assert text_of(line) == "3 papers2 with an abstract2 from 2025 or later3 passages indexed"
 
 
 def test_the_status_names_the_category_and_an_empty_filtered_list_says_why():
     v = run_case("js/library.js", "searchSummary", [10, False, "battery", "Energy"])["value"]
-    assert v == "10 papers found in Energy"
+    assert v == "Showing the 10 closest papers in Energy"
+    v = run_case("js/library.js", "searchSummary", [3, False, "2510.22085", "", True])["value"]
+    assert v == "Found the paper with this identifier"
     r = run_case("js/library.js", "searchResults", [{"query": "q", "hits": []}, "q", {"id": "03_exp", "label": "Experiment design"}])
     assert "None of the papers that match this query best are in this category." in r["text"]
 
@@ -214,7 +291,12 @@ export async function lib() {{
 def test_a_query_of_spaces_is_not_sent():
     r = library([{"query": "x", "hits": []}], [{"do": "input", "target": "input[name=q]", "value": "   "}, SUBMIT])
     assert [f for f in r["fetches"] if "/corpus/search" in f["path"]] == []
-    assert "Enter a search query." in text_of(find(r["body"], "div", cls="error"))
+    # the message sits under the field (aria-invalid), not in an error box
+    msg = find(r["body"], "p", cls="field-error")
+    assert text_of(msg) == "Enter a search query."
+    q = find(r["body"], "input", name="q")
+    assert q["attrs"]["aria-invalid"] == "true" and msg["attrs"]["id"] in q["attrs"]["aria-describedby"].split()
+    assert find_all(r["body"], "div", cls="error") == []
 
 
 # ---------------------------------------------------------------- Research
@@ -223,7 +305,7 @@ def test_a_goal_of_spaces_is_not_sent():
                                                                   "/ledger": {"body": {"entries": []}}},
                  actions=[{"do": "input", "target": "textarea[name=goal]", "value": "   "}, SUBMIT])
     assert [f for f in r["fetches"] if f["path"] == "/research"] == []
-    assert "Enter a research goal." in text_of(find(r["body"], "div", cls="error"))
+    assert text_of(find(r["body"], "p", cls="field-error", id="research-goal-error")) == "Enter a research goal."
 
 
 def test_a_safety_stop_is_blocked_not_done():
@@ -286,7 +368,10 @@ def test_the_review_note_is_printed_once_and_row_buttons_name_their_claim():
     sort = find_all(r["tree"], "button", data_sort="p")[0]
     assert sort["attrs"]["aria-label"] == "Sort by p-value"
     heads = [text_of(th) for th in find_all(r["tree"], "th")]
-    assert heads[:3] == ["status", "claim", "details"] and "ledger round" in " ".join(heads)
+    assert heads[:3] == ["Status", "Claim", "Details"] and heads[-1] == "Review"
+    # the ledger round moved to Details; it stays reachable as a sort
+    options = [text_of(o) for o in find_all(find(r["tree"], "select", name="ledger-sort"), "option")]
+    assert "Ledger round, newest first" in options
 
 
 # ---------------------------------------------------------------- dom.js

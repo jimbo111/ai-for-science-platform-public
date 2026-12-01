@@ -37,6 +37,18 @@ def test_after_an_ask_the_newest_event_is_that_ask(real_api):
     assert "citations" not in newest["summary"] and "config" not in rows[0]["summary"]
 
 
+def test_review_round_and_design_read_as_sentences(real_api):
+    log = RunLog(real_api.data_dir)
+    log.record("review", {"entry_id": "h:646b5ae0c115", "decision": "approved", "reviewer": "R. Tester",
+                          "note": "n"})
+    log.record("preregister", {"hash": "preg:cf4ede28d87e8999", "plan": {"seed0": 1}})
+    log.record("program_round", {"goal": "stable binders", "round": 1, "proposed": 0, "tested": 4})
+    rows = real_api.get("/log").json()
+    assert [r["summary"] for r in rows] == ["Approved h:646b5ae0c115 by R. Tester",
+                                            "Pre-registered design preg:cf4ede28d87e8999",
+                                            'Round 2: 0 proposed, "stable binders"']
+
+
 def test_n_limits_the_rows_to_the_newest(real_api):
     log = RunLog(real_api.data_dir)
     for i in range(30):

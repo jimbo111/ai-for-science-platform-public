@@ -80,7 +80,13 @@ def test_status_slot_is_a_live_region_and_announces_the_answer():
 
 def test_declined_answer_is_not_announced_as_ready():
     r = ask([TYPE_Q1, SUBMIT], {"POST /ask": answer(claims=0, n_sources=1)})
-    assert text_of(status_node(r["body"])) == "Declined to answer: 1 source retrieved, 0 warnings"
+    assert text_of(status_node(r["body"])) == "Declined to answer: 1 source shown"
+    near = answer(claims=0, n_sources=2)
+    for src in near["body"]["sources"]:
+        src["cited"] = False
+    near["body"]["sources"][1]["relevance"] = 0.0          # shares no word: not listed, not counted
+    r = ask([TYPE_Q1, SUBMIT], {"POST /ask": near})
+    assert text_of(status_node(r["body"])) == "Declined to answer: 1 near match shown"
 
 
 def test_hypothesize_announces_the_count_and_names_the_goal():
@@ -89,9 +95,10 @@ def test_hypothesize_announces_the_count_and_names_the_goal():
                  fetch={"POST /hypothesize": {"body": {"goal": "G1", "hypotheses": hyps}}},
                  actions=[{"do": "input", "target": "textarea", "value": "G1"}, SUBMIT])
     st = status_node(r["body"])
-    assert st["attrs"]["aria-live"] == "polite" and text_of(st) == "2 hypotheses ready"
+    # two of the five asked for: the 'Weak match' notice is counted as a warning
+    assert st["attrs"]["aria-live"] == "polite" and text_of(st) == "2 hypotheses ready, 1 warning"
     h2 = find(r["body"], "h2", cls="result-head")
-    assert text_of(h2) == "Hypotheses for:“G1”"
+    assert text_of(h2) == "Hypotheses“G1”"                  # the eyebrow, then the goal in quotes
     assert r["fetches"][0]["body"] == {"goal": "G1", "n": 5}
 
 
@@ -109,7 +116,7 @@ def test_heading_names_the_question_the_server_answered():
     # The field was edited after submitting; the heading follows the server's echo of Q1.
     r = ask([TYPE_Q1, SUBMIT, {"do": "input", "target": "textarea", "value": "Q2"}],
             {"POST /ask": answer("Q1")})
-    assert text_of(find(r["body"], "h2", cls="result-head")) == "Answer to:“Q1”"
+    assert text_of(find(r["body"], "h2", cls="result-head")) == "Answer“Q1”"
 
 
 def test_elapsed_time_and_slow_line_while_waiting():
@@ -150,17 +157,96 @@ def test_the_progress_text_comes_back_after_the_busy_message():
 
 
 def test_a_question_of_spaces_or_over_the_limit_is_not_sent():
+    # The message is shown under the field, once: no error box repeats it.
     r = ask([{"do": "input", "target": "textarea", "value": "   "}, SUBMIT], {"POST /ask": answer()})
     assert r["fetches"] == []
-    assert "Enter a question." in text_of(find(r["body"], "div", cls="error"))
+    assert text_of(find(r["body"], "p", cls="field-error")) == "Enter a question."
+    assert not by_class(r["body"], "error")
     r = ask([{"do": "input", "target": "textarea", "value": "x" * 4001}, SUBMIT], {"POST /ask": answer()})
     assert r["fetches"] == []
-    assert ("The question is 4,001 characters long; the limit is 4,000. Shorten it and try again."
-            in text_of(find(r["body"], "div", cls="error")))
+    assert (text_of(find(r["body"], "p", cls="field-error"))
+            == "The question is 4,001 characters long; the limit is 4,000. Shorten it and try again.")
     assert text_of(find(r["body"], cls="char-count")) == "4,001 / 4,000 characters"
     r = run_case("js/hypothesize.js", "renderHypothesize", [EL], fetch={"POST /hypothesize": {"body": {}}},
                  actions=[{"do": "input", "target": "textarea", "value": "  "}, SUBMIT])
-    assert r["fetches"] == [] and "Enter a research goal." in text_of(find(r["body"], "div", cls="error"))
+    assert r["fetches"] == [] and text_of(find(r["body"], "p", cls="field-error")) == "Enter a research goal."
+    assert not by_class(r["body"], "error")
+
+
+def test_a_question_of_spaces_gets_an_inline_message_under_the_field():
+    # requiredText with the field: the message goes under it (aria-invalid, aria-describedby), the
+    # field takes focus, and the next edit clears all three. The browser bubble is not used.
+    r = ask([{"do": "input", "target": "textarea", "value": "   "}, SUBMIT], {"POST /ask": answer()})
+    ta = find(r["body"], "textarea")
+    msg = find(r["body"], "p", cls="field-error")
+    assert text_of(msg) == "Enter a question."
+    assert ta["attrs"]["aria-invalid"] == "true"
+    assert msg["attrs"]["id"] in ta["attrs"]["aria-describedby"].split()
+    assert r["active"] and r["active"].get("tag") == "textarea"
+    r = ask([{"do": "input", "target": "textarea", "value": "   "}, SUBMIT, {"do": "input", "target": "textarea", "value": "Q1"}],
+            {"POST /ask": answer()})
+    ta = find(r["body"], "textarea")
+    assert find_all(r["body"], "p", cls="field-error") == []
+    assert "aria-invalid" not in ta["attrs"]
+    assert "-error" not in ta["attrs"].get("aria-describedby", "")
+
+
+_FIELD = """
+import { setFieldError, clearFieldErrors, wholeNumber } from '%s';
+const form = () => {
+  const f = document.createElement('form');
+  const label = document.createElement('label'); label.className = 'field';
+  const input = document.createElement('input'); input.setAttribute('name', 'rounds'); input.setAttribute('aria-describedby', 'rounds-help');
+  label.append(input); f.append(label); document.body.append(f);
+  return [f, input];
+};
+export function twice() {
+  const [f, input] = form();
+  setFieldError(input, 'first');
+  setFieldError(input, 'second');
+  return { described: input.getAttribute('aria-describedby') };
+}
+export function cleared() {
+  const [f, input] = form();
+  setFieldError(input, 'bad');
+  clearFieldErrors(f);
+  return { described: input.getAttribute('aria-describedby'), invalid: input.getAttribute('aria-invalid') };
+}
+export function number() {
+  const [f, input] = form();
+  const fd = new FormData(); fd.set('rounds', '0');
+  let message = '';
+  try { wholeNumber(fd, 'rounds', 'Rounds', 1, 20, input); } catch (e) { message = e.message; }
+  return { message, invalid: input.getAttribute('aria-invalid') };
+}
+"""
+
+
+def _forms_url() -> str:
+    return (Path(__file__).resolve().parents[1] / "aiscience" / "web" / "js" / "forms.js").as_uri()
+
+
+def test_set_field_error_replaces_its_message_and_keeps_other_descriptions():
+    mod = "data:text/javascript," + urllib.parse.quote(_FIELD % _forms_url())
+    r = run_case(mod, "twice")
+    v = r["value"]
+    msgs = find_all(r["body"], "p", cls="field-error")
+    assert [text_of(m) for m in msgs] == ["second"]
+    assert v["described"] == "rounds-help rounds-error"
+    # the message sits right after the field's wrapper (the label), not inside it
+    form = find(r["body"], "form")
+    assert [c.get("tag") for c in form["children"]] == ["label", "p"]
+
+
+def test_clear_field_errors_and_whole_number_on_a_field():
+    mod = "data:text/javascript," + urllib.parse.quote(_FIELD % _forms_url())
+    r = run_case(mod, "cleared")
+    v = r["value"]
+    assert find_all(r["body"], "p", cls="field-error") == [] and v["described"] == "rounds-help" and v["invalid"] is None
+    r = run_case(mod, "number")
+    v = r["value"]
+    assert v["message"] == "Rounds: enter a whole number from 1 to 20."
+    assert v["invalid"] == "true" and text_of(find(r["body"], "p", cls="field-error")) == v["message"]
 
 
 def test_a_long_request_is_cut_in_the_result_heading():
@@ -215,7 +301,7 @@ def test_a_failed_request_keeps_the_previous_answer_under_the_error():
     assert "The result below is from your previous request." in text_of(body)
     assert "Q1" in text_of(find(body, "h2", cls="result-head"))        # the first answer is still there
     flat = json.dumps(body)
-    assert flat.index("model endpoint down") < flat.index("Answer to:"), "the error box sits above the result"
+    assert flat.index("model endpoint down") < flat.index("result-head"), "the error box sits above the result"
     assert not by_class(body, "stale")
     assert text_of(status_node(body)) == ""
 
@@ -262,12 +348,17 @@ def test_hypothesize_has_the_same_timeout():
 def test_labels_and_follow_up_hint():
     r = run_case("js/ask.js", "renderAsk", [EL])
     text = text_of(r["body"])
-    assert "Passages to draw on" in text and "Passages (k)" not in text
-    assert ("Press Enter to send. Press Shift+Enter for a new line. Earlier questions are not remembered, "
-            "so a follow-up question must repeat any context it needs.") in text
+    assert text_of(find(find(r["body"], "label", cls="field-inline"), "span")) == "Passages" and "Passages (k)" not in text
+    assert "Press Enter to send. Press Shift+Enter for a new line." in text
+    # the follow-up sentence is said once, under the result heading, not in the form
+    assert "Earlier questions are not remembered" not in text
+    r = ask([TYPE_Q1, SUBMIT], {"POST /ask": answer()})
+    assert ("Earlier questions are not remembered, so a follow-up question must repeat any context it needs."
+            in text_of(find(r["body"], "p", cls="follow-up")))
     r = run_case("js/hypothesize.js", "renderHypothesize", [EL])
     text = text_of(r["body"])
-    assert "Number of hypotheses (1-20)" in text and "Hypotheses (n)" not in text
+    assert text_of(find(find(r["body"], "label", cls="field-inline"), "span")) == "Hypotheses" and "Hypotheses (n)" not in text
+    assert "From 1 to 20." in text
     assert "Press Enter to send. Press Shift+Enter for a new line." in text
 
 
@@ -275,7 +366,7 @@ def test_labels_and_follow_up_hint():
 def test_empty_k_is_a_validation_error_not_a_default():
     r = ask([TYPE_Q1, {"do": "input", "target": "input[name=k]", "value": ""}, SUBMIT], {"POST /ask": answer()})
     assert r["fetches"] == []
-    assert "Passages to draw on: enter a whole number from 1 to 50." in text_of(find(r["body"], "div", cls="error"))
+    assert text_of(find(r["body"], "p", cls="field-error")) == "Passages: enter a whole number from 1 to 50."
     assert "required" in find(r["body"], "input", name="k")["attrs"]
 
 
@@ -289,7 +380,7 @@ def test_empty_n_is_a_validation_error_not_a_default():
                  actions=[{"do": "input", "target": "textarea", "value": "G"},
                           {"do": "input", "target": "input[name=n]", "value": ""}, SUBMIT])
     assert r["fetches"] == []
-    assert "Number of hypotheses: enter a whole number from 1 to 20." in text_of(find(r["body"], "div", cls="error"))
+    assert text_of(find(r["body"], "p", cls="field-error")) == "Hypotheses: enter a whole number from 1 to 20."
     assert "required" in find(r["body"], "input", name="n")["attrs"]
 
 
@@ -318,6 +409,14 @@ def test_next_step_sentence_for_429_and_none_for_422():
     r = run_case("js/api.js", "api", ["/x"], fetch={"/x": {"status": 422, "body": {"detail": "k must be positive"}}},
                  allow_error=True)
     assert r["error"]["message"] == "k must be positive"
+
+
+def test_next_step_for_401_points_at_the_enter_token_button_not_a_reload():
+    r = run_case("js/api.js", "api", ["/x"], fetch={"/x": {"status": 401, "body": {"detail": "missing or invalid API token"}}},
+                 allow_error=True)
+    msg = r["error"]["message"]
+    assert msg.endswith("The server needs an API token. Select Enter token at the top of the page to enter it.")
+    assert "Reload" not in msg
 
 
 def test_plain_text_error_is_unchanged():

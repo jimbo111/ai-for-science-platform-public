@@ -333,6 +333,79 @@ def test_about_says_a_token_is_needed_after_a_refused_health_load():
                  fetch={"/health": {"status": 401, "body": {"detail": "missing or invalid API token"}},
                         "/log?n=20": {"status": 401, "body": {"detail": "missing or invalid API token"}}})
     main = find(r["body"], "main", id="main")
-    assert ("This server needs an API token before it reports its settings. Reload the page to enter it."
-            in text_of(main))
+    assert "This server needs an API token before it reports its settings." in text_of(main)
+    assert "Reload" not in text_of(main)
+    # both pending slots say so, each with a way to open the token form again
+    buttons = [b for b in find_all(main, "button") if text_of(b) == "Enter token"]
+    assert len(buttons) >= 2
     assert "may be starting or unreachable" not in text_of(main)
+
+
+# ---------------------------------------------------------------- corpus counts, banner retry, token form
+def test_corpus_counts_are_spans_the_stylesheet_can_stack():
+    r = run_case("js/health.js", "loadHealth", [], page=HEADER, fetch={"/health": {"body": OK}})
+    size = header(r)[1]
+    parts = [c for c in size["children"] if isinstance(c, dict)]
+    assert [text_of(c) for c in parts] == ["3 papers", " · ", "7 passages"]
+    assert [c["attrs"].get("class") for c in parts] == [None, "sep", None]
+    assert run_case("js/health.js", "corpusParts", [OK])["value"] == ["3 papers", " · ", "7 passages"]
+    same = {**OK, "chunks": 3, "corpus": {"papers": 3, "chunks": 3}}
+    assert run_case("js/health.js", "corpusParts", [same])["value"] == ["3 papers"]
+
+
+def test_the_banner_try_now_button_probes_at_once():
+    page = HEADER + [["div", {"id": "banner", "hidden": ""}], ["button", {"id": "banner-retry", "type": "button"}]]
+    r = run_case("js/health.js", "loadHealth", [], page=page, fetch={"/health": {"body": OK}, "/livez": {"body": {"ok": True}}},
+                 actions=[{"do": "click", "target": "#banner-retry"}])
+    assert paths(r).count("/livez") == 1
+    assert "disabled" not in find(r["body"], id="banner-retry")["attrs"]   # released once the probe settled
+
+
+AUTH_PAGE = HEADER + [["div", {"id": "auth", "hidden": ""}]]
+_TOKEN = """
+import {{ api }} from '{api}';
+import '{health}';
+export function go() {{ api('/ledger').catch(() => {{}}); return 'started'; }}
+"""
+
+
+def _token_case(actions, fetch):
+    code = _TOKEN.format(api=module_url("js/api.js"), health=module_url("js/health.js"))
+    return run_case(inline(code), "go", [], page=AUTH_PAGE, fetch=fetch, actions=actions)
+
+
+UNAUTHORIZED = {"status": 401, "body": {"detail": "missing or invalid API token"}}
+
+
+def test_the_token_form_labels_its_field_and_sets_the_chip_at_once():
+    r = _token_case([], {"/ledger": UNAUTHORIZED})
+    auth = find(r["body"], id="auth")
+    assert "hidden" not in auth["attrs"]
+    label, field = find(auth, "label"), find(auth, "input")
+    assert label["attrs"]["for"] == field["attrs"]["id"] == "auth-token"
+    assert text_of(label) == "This server needs an API token (AISCI_API_TOKEN):"
+    chip = header(r)[0]
+    assert text_of(chip) == "API token needed" and "chip-warn" in chip["attrs"]["class"]
+
+
+def test_a_refused_token_is_said_in_the_danger_colour():
+    r = _token_case([{"do": "input", "target": "#auth input", "value": "bad"}, {"do": "submit", "target": "#auth form"}],
+                    {"/ledger": UNAUTHORIZED})
+    label = find(find(r["body"], id="auth"), "label")
+    assert text_of(label) == "The API token was not accepted. Enter it again:" and label["attrs"]["class"] == "auth-refused"
+
+
+def test_cancel_leaves_a_way_back_to_the_token_form_without_a_reload():
+    cancel = {"do": "click", "target": "#auth button[type=button]"}
+    r = _token_case([cancel], {"/ledger": UNAUTHORIZED})
+    assert "hidden" in find(r["body"], id="auth")["attrs"]
+    assert notice_text(r).startswith("This server needs an API token; requests are refused without one.")
+    assert "Enter token" in notice_text(r)
+    # Enter token opens the form again; a token entered there is tried on /health
+    r = _token_case([cancel, {"do": "click", "target": "#notice button"},
+                     {"do": "input", "target": "#auth input", "value": "good"}, {"do": "submit", "target": "#auth form"}],
+                    {"/ledger": UNAUTHORIZED, "/health": {"body": OK}})
+    assert "hidden" in find(r["body"], id="auth")["attrs"]
+    assert "/health" in paths(r)
+    assert "api:authorized" in [e["type"] for e in r["events"]]
+    assert r["storage"]["session"].get("aiscience-api-token") == "good"

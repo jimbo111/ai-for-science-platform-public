@@ -8,7 +8,9 @@
    - a 500 on that request leaves the first answer in the DOM under the error box;
    - 'Stop waiting' re-enables the button, gives it focus and says the server may still finish;
    - after a click on Ask, focus is on the button again when the answer arrives;
-   - a question of spaces only is not sent and the error says 'Enter a question.'
+   - a question of spaces only is not sent and 'Enter a question.' sits under the field
+     (aria-invalid, aria-describedby) with no error box repeating it, the field has focus, and the
+     next edit clears the inline message.
    Fails (exit 1) on any of these or on an uncaught page error; exits 0 as soon as all pass.
    Base URL: AISCI_UI_URL. Needs the `playwright` package on NODE_PATH. */
 'use strict';
@@ -78,7 +80,7 @@ async function main() {
     await scr.locator('h2.result-head').waitFor();
     check(posts === 1, `${posts} requests sent for one question`);
     check((await scr.locator('h2.result-head').textContent()).includes(Q1), `heading: ${await scr.locator('h2.result-head').textContent()}`);
-    check(/^Answer ready: \d+ sources?, grounding/.test(await status.textContent()), `status after answer: ${await status.textContent()}`);
+    check(/^Answer ready: \d+ sources?, (best match \d+\.\d\/10|grounding \d+%)/.test(await status.textContent()), `status after answer: ${await status.textContent()}`);
     check(!(await unloadBlocked()), 'beforeunload still guarded after the answer');
 
     // 2. Second request: the first answer is kept, stale and busy, then a 500 puts the error above it.
@@ -122,9 +124,21 @@ async function main() {
     const before = posts;
     await question.fill('   ');
     await submit.click();
-    await scr.locator('.error').waitFor();
+    await scr.locator('.field-error').waitFor();
     check(posts === before, 'a question of spaces was sent');
-    check(/Enter a question\./.test(await scr.locator('.error').textContent()), `spaces-only message: ${await scr.locator('.error').textContent()}`);
+    check(await scr.locator('.error').count() === 0, 'spaces-only: an error box repeats the inline message');
+    const inline = await page.evaluate(() => {
+      const ta = document.querySelector('[data-screen="ask"] textarea[name=question]');
+      const msg = document.querySelector('[data-screen="ask"] .field-error');
+      return { invalid: ta.getAttribute('aria-invalid'), described: ta.getAttribute('aria-describedby') || '', id: msg && msg.id,
+        text: msg && msg.textContent, focused: document.activeElement === ta, color: msg && getComputedStyle(msg).color };
+    });
+    check(inline.invalid === 'true' && inline.text === 'Enter a question.' && inline.described.split(' ').includes(inline.id),
+      `spaces-only: no inline message under the field ${JSON.stringify(inline)}`);
+    check(inline.focused, 'spaces-only: the question field does not have focus');
+    await question.type('x');
+    check(await scr.locator('.field-error').count() === 0 && await question.getAttribute('aria-invalid') === null,
+      'the inline message stayed after an edit');
   } finally {
     await browser.close();
   }

@@ -3,7 +3,7 @@
 The first group checks the harness itself (module loading, fetch stub, timers, actions, argument
 markers, and the ways a case fails: a pending export, a throwing listener, an unhandled rejection,
 markup APIs); the second holds baseline cases on rendering code: el(), the pval/elapsed formatters,
-answerBlock, trustPanel, yearChart, hitCard and claimCell; the third holds the cases of the
+answerBlock, trustPanel, yearChart, hitCard (a row of the divided hit list) and claimCell; the third holds the cases of the
 app-surface changes (privacy chip and footer, research results, refusals, structured claims,
 robustness to odd payloads), several of them fed with payloads from the real API through
 the `real_api` fixture (tests/conftest.py). Every test skips when node is absent, and the
@@ -84,7 +84,8 @@ def test_timers_are_virtual_and_function_markers_record_calls():
 def test_set_marker_and_element_marker():
     h = {"statement": "Short claim", "score": 0.5, "novelty": 0.25, "feasibility": 0.75, "supporting": []}
     r = run_case("js/hypothesize.js", "hypothesisCard", [h, js_set(["score"])])
-    assert "score" not in r["text"] and "novelty 0.25" in r["text"]
+    labels = [text_of(n) for n in find_all(r["tree"], cls="metric-l")]
+    assert labels == ["novelty", "feasibility"] and "0.25" in r["text"]
     r = run_case("js/dom.js", "el", ["p", {"text": "x"}])
     assert r["body"]["children"] == []                 # a returned node is not mounted
     r = run_case("js/claims.js", "claimCell", ["free text"], imports=["js/dom.js"])
@@ -98,7 +99,7 @@ def test_element_marker_is_a_mounted_element_the_export_renders_into():
     form = find(mount, "form")
     assert find(form, "textarea", name="question")["on"] == ["input", "keydown"]   # length counter, Enter
     assert find(form, "input", name="k")["value"] == "6"
-    assert form["on"] == ["apierror", "submit"]
+    assert form["on"] == ["apierror", "invalid", "submit"]          # 'invalid' clears a stale error box
     assert r["body"]["children"] == [mount]            # the mount is the element appended to body
     assert r["tree"]["tag"] == "textarea"              # renderAsk returns the question box
 
@@ -268,7 +269,7 @@ def test_year_chart_sorts_years_and_scales_bars():
     cols = t["children"]                                 # 2021 is filled with a zero bar (linear axis)
     assert [c["attrs"]["title"] for c in cols] == ["2020: 5 papers", "2021: 0 papers", "2022: 10 papers"]
     assert [find(c, "i")["attrs"]["style"] for c in cols] == ["height: 50%;", "height: 0%;", "height: 100%;"]
-    assert [text_of(find(c, "span")) for c in cols] == ["2020", "2021", "2022"]
+    assert [text_of(find(c, "span", cls="year-label")) for c in cols] == ["2020", "2021", "2022"]
 
 
 def test_year_chart_without_data():
@@ -282,18 +283,18 @@ def test_hit_card_with_link_categories_and_relevance():
          "categories": ["03_experiment-design-automation", "10_data-knowledge-infra"]}
     r = run_case("js/library.js", "hitCard", [h])
     t = r["tree"]
-    assert t["tag"] == "article" and t["attrs"]["class"] == "card hit"
+    assert t["tag"] == "li" and t["attrs"]["class"] == "hit"
     a = find(find(t, "h3"), "a")
     assert a["attrs"] == {"href": "https://arxiv.org/abs/2001.00001", "target": "_blank",
                           "rel": "noopener noreferrer"}
     assert text_of(a) == h["title"] + " (opens in new tab)"     # the suffix is .sr-only
     meta = find(t, cls="meta")
-    # The card shows no relevance figure (the score is the retrieval order, not a rating)
-    assert [text_of(c) for c in meta["children"]] == ["2020", "ICML"]
+    # The hit shows no relevance figure (the score is the retrieval order, not a rating)
+    assert text_of(meta) == "2020 · ICML"
     assert "relevance" not in r["text"]
     assert text_of(find(t, "p", cls="snippet")) == "We use Bayesian optimization."
-    assert [text_of(c) for c in find(t, cls="chips")["children"]] == ["Experiment design automation",
-                                                                      "Data knowledge infra"]
+    assert [text_of(c) for c in find(t, cls="hit-tags")["children"]] == ["Experiment design automation",
+                                                                         "Data knowledge infra"]
 
 
 def test_hit_card_with_a_non_web_url_and_no_title():
@@ -303,7 +304,7 @@ def test_hit_card_with_a_non_web_url_and_no_title():
     h3 = find(t, "h3")
     assert find_all(h3, "a") == [] and text_of(h3) == "arxiv:1"
     assert "relevance" not in r["text"]
-    assert find_all(t, cls="chips") == [] and find_all(t, cls="snippet") == []
+    assert find_all(t, cls="hit-tags") == [] and find_all(t, cls="snippet") == []
     assert text_of(find(run_case("js/library.js", "hitCard", [{"url": "https://x.org/"}])["tree"], "h3")) == "Untitled (opens in new tab)"
 
 
@@ -315,9 +316,9 @@ def test_claim_cell_on_a_structured_statement():
     assert t["tag"] == "span" and t["attrs"]["class"] == "claim"
     assert [text_of(c) for c in find_all(t, "code")] == ["CCO", "c1ccccc1"]
     assert text_of(find(t, cls="gt")) == ">"
-    chip = find(t, cls="chip")
-    # The objective chip carries its direction (higher is better)
-    assert text_of(chip) == "qed ↑" and "chip-muted" in chip["attrs"]["class"]
+    tag = find(t, cls="objective")
+    # The objective tag carries its direction (higher is better), spelled out for screen readers
+    assert text_of(tag) == "qed ↑ (higher is better)" and "tag" in tag["attrs"]["class"]
     free = run_case("js/claims.js", "claimCell", ["not a comparison"])["tree"]
     assert free == {"tag": "span", "attrs": {}, "children": ["not a comparison"]}
 
@@ -449,12 +450,12 @@ def test_indexing_retries_until_ready():
     assert len([f for f in r["fetches"] if not f["path"].startswith("/static/")]) == 3 and text_of(header(r)[0]) == "demo mode (no model)"
 
 
-# A refusal shows no percentage, no calm "every claim matched" and no evidence
+# A refusal shows no percentage, no calm "every claim matched", no 'n/a' card and no evidence
 def test_trust_panel_on_a_refusal_says_no_checkable_claims():
     r = run_case("js/ask.js", "trustPanel", [{"claims": 0, "grounding": 0, "unverified": [], "verifier": "llm"}])
-    assert "Every claim matched" not in r["text"] and "0%" not in r["text"]
-    assert text_of(find(r["tree"], cls="big")) == "n/a"
-    assert "No checkable claims: the system declined to answer." in r["text"]
+    assert "Every claim matched" not in r["text"] and "0%" not in r["text"] and "n/a" not in r["text"]
+    assert "refusal" in r["tree"]["attrs"]["class"] and find_all(r["tree"], cls="big") == []
+    assert "No checkable claims. Verifier: llm" in r["text"]
     assert find_all(r["tree"], cls="bar") == []
 
 
@@ -576,9 +577,10 @@ def test_a_real_second_run_banner_counts_only_its_own_claims(real_api):
     text = r["text"]
     assert (f"{n} new claim{'s' if n != 1 else ''} passed the statistical gate this run "
             f"({total} promoted in the ledger so far)") in text
-    assert f"{res['tested']} tested this run" in text and "Ledger totals" in text
+    first = find(find(r["tree"], cls="run-summary"), cls="stat")             # this run's summary strip
+    assert text_of(first) == f"{res['tested']}tested this run" and "Ledger totals" in text
     assert text_of(find(r["tree"], cls="gate")) == "pending human review"
-    rows = find_all(find(r["tree"], "tbody"), "tr")
+    rows = find_all(find(find(r["tree"], cls="promoted-table"), "tbody"), "tr")
     assert len(rows) == n                                     # this run's promotions only
 
 

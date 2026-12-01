@@ -95,3 +95,57 @@ def test_top_hypothesis_is_the_same_for_n_1_and_n_5():
     tops = {n: gen.generate("catalyst yield", n=n)[0] for n in (1, 5, 10)}
     assert tops[1].supporting[0] == "99"
     assert tops[1].statement == tops[5].statement == tops[10].statement
+
+
+# ---- the off-topic caution, computed as /ask computes it ----
+
+def test_an_on_topic_goal_reports_its_relevance_and_is_not_weak(real_api):
+    body = _post(real_api, goal="Bayesian optimization catalyst yield", n=2)
+    assert body["hypotheses"]
+    assert body["relevance_method"] == "word-overlap"
+    assert body["top_relevance"] == pytest.approx(10.0)
+    assert body["relevance_weak"] is False
+
+
+def test_a_goal_the_best_passage_only_partly_covers_is_weak(real_api):
+    # 'catalyst' and 'yield' are in the best passage, the cake words in none: below 70% overlap
+    body = _post(real_api, goal="Catalyst yield for baking chocolate cake", n=5)
+    assert body["hypotheses"], body
+    assert body["relevance_method"] == "word-overlap"
+    assert 0 < body["top_relevance"] < 7
+    assert body["relevance_weak"] is True
+
+
+def test_the_relevance_fields_are_present_without_hypotheses(real_api):
+    body = _post(real_api, goal="zzzz qqqq wwww", n=3)
+    assert body["hypotheses"] == []
+    assert body["top_relevance"] is None and body["relevance_weak"] is False
+    assert body["relevance_method"] == "word-overlap"
+
+
+def test_a_copilot_without_the_relevance_method_reports_none(monkeypatch):
+    pytest.importorskip("fastapi")
+    from aiscience import api
+
+    class FakeCop:
+        llm = None
+        papers = []
+
+        def hypothesize(self, goal, n=5):
+            return [Hypothesis(statement="s", rationale="r", supporting=["k"], generator="extractive")]
+
+    monkeypatch.setattr(api, "_cop", lambda: FakeCop())
+    body = api.hypothesize(api.HypReq(goal="g", n=1))
+    assert body["top_relevance"] is None and body["relevance_weak"] is False
+    assert body["relevance_method"] == "word-overlap"
+
+
+def test_generate_with_relevance_returns_the_max_relevance_and_generate_the_list():
+    papers = _many_papers()
+    store = InMemoryVectorStore(StubEmbedder(dim=64))
+    store.index(papers, build_chunks(papers))
+    r = Retriever(store, StubLLM())
+    gen = HypothesisGenerator(r, r.llm)
+    hyps, top = gen.generate_with_relevance("catalyst yield", n=3)
+    assert isinstance(top, float) and top == pytest.approx(10.0)
+    assert [h.statement for h in gen.generate("catalyst yield", n=3)] == [h.statement for h in hyps]

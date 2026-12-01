@@ -1,12 +1,17 @@
 """Claims and research results under the node harness (js/claims.js, js/results.js and the
 Research form's labels in js/research.js).
 
-One status vocabulary in the counts strip ('designed (awaiting test)', 'refuted (did not
-replicate)') with the caption that it is the whole ledger. The oracle column and the
-PLACEHOLDER band. The goal line says what the goal is used for, one line per coverage row,
-the untestable-literature line, the domain column whenever the run selected several domains, and
-the Goal / Rounds help texts. The objective arrow, column headers that name the test and
-the effect's units, a signed effect, the FDR caption and the 'opposite direction observed' chip.
+The result in reading order (goal, this run's summary strip, the notice, by domain, promoted with
+the next step under it, ledger totals). The ledger totals in pipeline order, one word per tile
+with the status vocabulary ('designed (awaiting test)', 'refuted (did not replicate)') in the
+tile's title and in the caption, which also says it is the whole ledger; a glyph after its
+number. The
+oracle column (or one caption when every row shares the oracle), the stacked promoted table and
+the PLACEHOLDER band. The goal line says what the goal is used for, one table row per coverage
+row with the 'a later run tests them' remark once, the untestable-literature line, the domain
+column whenever the run selected several domains, and the Goal / Rounds help texts. The
+objective arrow, column headers that name the test and the effect's units, a signed effect, the
+FDR caption and the 'opposite direction observed' chip.
 Chemistry candidates show their library name with the SMILES after it. The
 time-budget label, the 'A run can take minutes' head line and the stop copy for a cancelled run.
 The real-payload case also needs fastapi (the `real_api` fixture)."""
@@ -80,10 +85,25 @@ def test_an_unnamed_candidate_renders_as_before_and_a_partial_name_list_names_on
     assert [text_of(x) for x in find_all(r["tree"], "code")] == ["1,2", "3,4"]
 
 
-def test_the_objective_chip_carries_an_up_arrow():
+def test_the_objective_tag_carries_an_up_arrow_spelled_out_for_screen_readers():
     r = run_case("js/claims.js", "claimCell", ["s", claim(objective="quality")])
-    chip = find(r["tree"], cls="chip")
-    assert text_of(chip) == "quality ↑" and chip["attrs"]["title"] == "higher is better"
+    tag = find(r["tree"], cls="objective")
+    assert "tag" in tag["attrs"]["class"] and "title" not in tag["attrs"]
+    arrow = find(tag, "span", aria_hidden="true")
+    assert text_of(arrow) == "↑"
+    assert text_of(find(tag, "span", cls="sr-only")) == " (higher is better)"
+    assert text_of(tag) == "quality ↑ (higher is better)"
+    # the '>' token leads the controls, so a wrapped claim keeps it with them
+    rhs = find(r["tree"], "span", cls="claim-rhs")
+    assert text_of(find(rhs, "span", cls="gt")) == ">" and find(rhs, cls="claim-side")
+
+
+def test_claim_names_and_claim_text_follow_the_cell():
+    c = claim(arm_labels=["naproxen"], control_labels=[None])
+    assert run_case("js/claims.js", "claimNames", [c])["value"] == [NAPROXEN, "naproxen", PARACETAMOL]
+    assert run_case("js/claims.js", "claimText", ["s", c])["value"].startswith(f"naproxen > {PARACETAMOL}")
+    assert run_case("js/claims.js", "claimNames", [None])["value"] == []
+    assert run_case("js/claims.js", "claimText", ["free text", None])["value"] == "free text"
 
 
 @pytest.mark.parametrize("x, shown", [(0.162, "+0.16"), (-0.8, "-0.80"), (0, "0.00"), (-0.001, "0.00"),
@@ -96,9 +116,16 @@ def test_signed_effect(x, shown):
 def test_column_headers_say_what_the_statistics_mean():
     r = run_case("js/results.js", "promotedTable", [[row(oracle=HEURISTIC), row(oracle=HEURISTIC)]])
     hs = headers(r["tree"])
-    assert "p" in hs and "held-out p" in hs
-    assert "effect (Δ score, 0-1)" in hs
+    assert hs == ["Claim", "p", "Held-out p", "Effect (Δ score, 0-1)", "Run round"]
     assert "+0.16" in r["text"]
+    # stacked into labelled rows on a phone
+    wrap = find(r["tree"], cls="table-wrap")
+    assert "table-stack" in wrap["attrs"]["class"] and "promoted-table" in wrap["attrs"]["class"]
+    tds = find_all(find_all(wrap, "tr")[1], "td")
+    assert [td["attrs"]["data-label"] for td in tds] == hs
+    # stacked: p, held-out p and the effect on one row, the round on the small meta line
+    kinds = [("stat-cell" in td["attrs"]["class"].split(), "meta-cell" in td["attrs"]["class"].split()) for td in tds]
+    assert kinds == [(False, False), (True, False), (True, False), (True, False), (False, True)]
 
 
 def test_opposite_direction_chip_on_a_negative_effect_with_p_near_one():
@@ -108,33 +135,44 @@ def test_opposite_direction_chip_on_a_negative_effect_with_p_near_one():
     assert "-0.80" in r["text"]
 
 
-def test_the_oracle_column_shows_for_placeholder_and_hides_when_constant():
+def test_one_oracle_is_named_once_and_mixed_oracles_get_a_column():
     r = run_case("js/results.js", "promotedTable", [[row(), row()]])
-    assert "oracle" in headers(r["tree"])
-    assert "placeholder oracle" in [text_of(c) for c in find_all(r["tree"], cls="chip-warn")]
-    r = run_case("js/results.js", "promotedTable", [[row(oracle=HEURISTIC), row(oracle=HEURISTIC)]])
-    assert "oracle" not in headers(r["tree"])
+    assert "Oracle" not in headers(r["tree"])
+    cap = find(r["tree"], cls="oracle-caption")
+    assert text_of(cap) == "Every row was scored by the same oracle: placeholder oracle"
+    assert "chip-warn" in find(cap, cls="chip")["attrs"]["class"]
+    r = run_case("js/results.js", "promotedTable", [[row(oracle=HEURISTIC)]])          # one row: a caption too
+    assert "Oracle" not in headers(r["tree"]) and "sequence heuristic" in text_of(find(r["tree"], cls="oracle-caption"))
     r = run_case("js/results.js", "promotedTable", [[row(oracle=HEURISTIC), row("optimization",
                                                     oracle={"name": "benchmark", "kind": "benchmark"})]])
-    assert "oracle" in headers(r["tree"])
+    assert "Oracle" in headers(r["tree"]) and find_all(r["tree"], cls="oracle-caption") == []
 
 
 def test_the_domain_column_follows_the_runs_selection():
     rows = [row(oracle=HEURISTIC), row(oracle=HEURISTIC)]
     r = run_case("js/results.js", "promotedTable", [rows, {"multiDomain": True}])
-    assert "domain" in headers(r["tree"])
+    assert "Domain" in headers(r["tree"])
     r = run_case("js/results.js", "promotedTable", [rows])
-    assert "domain" not in headers(r["tree"])
+    assert "Domain" not in headers(r["tree"])
 
 
 # ---------------------------------------------------------------- the result
 def test_the_placeholder_band_switches_on_a_placeholder_row_only():
-    t = run_case("js/results.js", "researchResult", [result([row(), row()])])["text"]
+    r = run_case("js/results.js", "researchResult", [result([row(), row()])])
+    t = r["text"]
     assert "2 claims passed the statistical gate on a PLACEHOLDER oracle (random scores)." in t
-    assert "Set AISCI_SIM=rdkit for computed chemistry scores." in t
-    t = run_case("js/results.js", "researchResult", [result([row(oracle=HEURISTIC)])])["text"]
+    band = find(r["tree"], cls="band")
+    assert "warn" in band["attrs"]["class"].split()
+    # only the lead clause is bold; the variable sits on a help line of its own, in code
+    assert text_of(find(band, "b")) == "2 claims passed the statistical gate on a PLACEHOLDER oracle (random scores)."
+    hint = find(band, "p", cls="help")
+    assert text_of(hint) == "Set AISCI_SIM=rdkit for computed chemistry scores." and text_of(find(hint, "code")) == "AISCI_SIM=rdkit"
+    assert "None is a discovery until a human reviews it." in t
+    r = run_case("js/results.js", "researchResult", [result([row(oracle=HEURISTIC)])])
+    t = r["text"]
     assert "PLACEHOLDER" not in t
     assert "1 new claim passed the statistical gate this run (6 promoted in the ledger so far)" in t
+    assert find(r["tree"], cls="band")["attrs"]["class"] == "band"          # a neutral notice
     t = run_case("js/results.js", "researchResult", [result([row(), row(oracle=HEURISTIC)])])["text"]
     assert "1 claim passed the statistical gate on a PLACEHOLDER oracle" in t and "1 other new claim passed on another oracle." in t
 
@@ -144,19 +182,38 @@ def test_the_goal_line_says_what_the_goal_is_used_for():
     assert "Goal (used for the safety screen and for literature proposals): find peptides with high helix propensity" in t
 
 
+def test_the_result_reads_goal_summary_notice_domains_promoted_totals():
+    params = {"rounds": 3, "q": 0.1, "domains": None, "literature": True, "budget_evaluations": 2000}
+    cov = [{"domain": "chemistry", "objective": "quality", "tested": 8, "promoted": 6, "waiting": 0}]
+    r = run_case("js/results.js", "researchResult", [result([row()], coverage=cov), {"params": params}])
+    top = [c["attrs"].get("class", "") for c in r["tree"]["children"]]
+    assert top[:6] == ["result-goal", "stats run-summary", "band warn placeholder", "coverage", "promoted-block", "ledger-totals"]
+    goal = find(r["tree"], cls="result-goal")
+    assert text_of(find(goal, cls="goal-text")) == "find peptides with high helix propensity"
+    assert text_of(find(goal, cls="run-meta")) == "Stopped after 1 round · q 0.1 · all domains · literature"
+    cells = [[text_of(find(s, cls="n")), text_of(find(s, cls="l"))] for s in find_all(find(r["tree"], cls="run-summary"), cls="stat")]
+    assert cells == [["8", "tested this run"], ["1", "promoted this run"], ["1 of 3", "rounds run"],
+                     ["64 of 2,000", "oracle evaluations"]]
+
+
 def test_coverage_lines_literature_line_and_domain_column_for_a_multi_domain_job():
     cov = [{"domain": "chemistry", "objective": "quality", "oracle_kind": "placeholder", "tested": 8, "promoted": 6, "waiting": 0},
            {"domain": "biology", "objective": "hydrophobicity", "oracle_kind": "heuristic", "tested": 0, "promoted": 0, "waiting": 8}]
     res = result([row(), row()], coverage=cov, literature={"proposed": 3, "untestable": 2})
     r = run_case("js/results.js", "researchResult", [res])
-    lines = [text_of(li) for li in find_all(find(r["tree"], cls="coverage"), "li")]
-    assert lines == ["chemistry / quality: 8 tested, 6 promoted",
-                     "biology / hydrophobicity: 0 tested, 8 designed, not tested yet (a later run tests them)"]
+    covered = find(r["tree"], cls="coverage")
+    assert headers(covered) == ["Domain", "Tested", "Promoted", "Still designed"]
+    lines = [[text_of(td) for td in find_all(tr, "td")] for tr in find_all(covered, "tr")[1:]]
+    assert lines == [["chemistryquality", "8", "6", "0"], ["biologyhydrophobicity", "0", "0", "8"]]
+    assert text_of(find(find(covered, "td"), cls="tag")) == "quality"
+    # the 'a later run tests them' remark is said once, under the table
+    assert text_of(covered).count("a later run tests them") == 1
     assert "2 literature proposals could not be turned into an oracle test and stay untestable." in r["text"]
-    assert "domain" in headers(find(r["tree"], "table"))   # both promoted rows are chemistry
+    assert "Domain" in headers(find(r["tree"], cls="promoted-table"))   # both promoted rows are chemistry
     one = result([row(), row()], coverage=cov[:1], literature={"proposed": 0, "untestable": 0})
     r = run_case("js/results.js", "researchResult", [one])
-    assert "domain" not in headers(find(r["tree"], "table")) and "could not be turned" not in r["text"]
+    assert "Domain" not in headers(find(r["tree"], cls="promoted-table")) and "could not be turned" not in r["text"]
+    assert "a later run tests them" not in r["text"]
 
 
 
@@ -176,14 +233,47 @@ def test_the_fdr_caption_names_q_the_family_and_alpha():
 
 def test_counts_strip_uses_the_status_vocabulary_and_says_it_is_the_whole_ledger():
     r = run_case("js/results.js", "countsStrip", [result([])])
-    labels = [text_of(x) for x in find_all(r["tree"], cls="l")]
-    assert "designed (awaiting test)" in labels and "refuted (did not replicate)" in labels
-    assert "designed" not in labels and "proposed" not in labels
+    shown = lambda x: "".join(c if isinstance(c, str) else "" for c in x["children"])   # without the hidden rest
+    labels = [shown(x) for x in find_all(r["tree"], cls="l")]
+    # pipeline order; proposed, duplicate and untestable only while above zero; one word each on
+    # screen, the whole status label for assistive technology
+    assert labels == ["total", "designed", "tested", "unsupported", "supported", "refuted", "promoted"]
+    assert [text_of(x) for x in find_all(r["tree"], cls="l")] == [
+        "total", "designed (awaiting test)", "tested", "unsupported", "supported (awaiting replication)",
+        "refuted (did not replicate)", "promoted"]
+    titles = [s["attrs"].get("title") for s in find_all(r["tree"], cls="stat")]
+    assert titles == [None, "designed (awaiting test)", None, None, "supported (awaiting replication)",
+                      "refuted (did not replicate)", None]
     assert "Whole ledger, all runs in this data directory" in r["text"]
+    assert "designed = awaiting test; supported = awaiting replication; refuted = did not replicate" in r["text"]
+    # the number first, the glyph after it, so every number starts at the same x
+    refuted = [s for s in find_all(r["tree"], cls="stat") if shown(find(s, cls="l")) == "refuted"][0]
+    assert "v" in find(refuted, cls="n")["children"][0]["attrs"]["class"].split()
+    link = find(r["tree"], "a")
+    assert text_of(link) == "See the whole ledger in Knowledge" and link["attrs"]["href"] == "#knowledge"
     res = result([])
-    res["ledger"]["counts"]["proposed"] = 2
-    labels = [text_of(x) for x in find_all(run_case("js/results.js", "countsStrip", [res])["tree"], cls="l")]
-    assert "proposed" in labels
+    res["ledger"]["counts"].update(proposed=2, duplicate=1, untestable=0)
+    labels = [shown(x) for x in find_all(run_case("js/results.js", "countsStrip", [res])["tree"], cls="l")]
+    assert labels[:3] == ["total", "proposed", "designed"] and labels[-1] == "duplicate"
+    assert "untestable" not in labels
+
+
+def test_the_next_step_under_the_promoted_table():
+    r = run_case("js/results.js", "researchResult", [result([row(), row()])])
+    block = find(r["tree"], cls="promoted-block")
+    link = find(find(block, cls="next-step"), "a")
+    assert "btn" in link["attrs"]["class"].split()
+    assert text_of(link) == "Review these 2 claims" and link["attrs"]["href"] == "#knowledge/promoted"
+    one = find(find(run_case("js/results.js", "researchResult", [result([row()])])["tree"], cls="next-step"), "a")
+    assert text_of(one) == "Review this claim"
+    r = run_case("js/results.js", "researchResult", [result([])])
+    block = find(r["tree"], cls="promoted-block")
+    assert text_of(find(block, cls="empty")) == ("Nothing was promoted this run. Unsupported means not significant on this "
+                                                 "budget; refuted means it failed held-out replication. Re-run with more "
+                                                 "rounds, or see what was tested in the ledger.")
+    link = find(find(block, cls="next-step"), "a")
+    assert text_of(link) == "See what was tested" and link["attrs"]["href"] == "#knowledge/all"
+    assert run_case("js/results.js", "ledgerHref", [result([])])["value"] == "#knowledge/all"
 
 
 def test_a_cancelled_run_says_it_was_stopped_by_you():
@@ -201,8 +291,12 @@ def test_research_form_labels_and_help():
     assert "Time budget (seconds; checked between oracle batches)" in text
     assert "A run can take minutes with a real oracle." in text_of(find(mount, cls="screen-head"))
     goal_help = find(mount, "p", id="research-goal-help")
-    assert text_of(goal_help).startswith("The oracle tests candidates from the ticked domains")
-    assert find(mount, "textarea", name="goal")["attrs"]["aria-describedby"] == "research-goal-help"
+    assert text_of(goal_help) == ("Used for the safety screen and to pick papers for literature proposals. "
+                                  "It does not choose what is tested; the ticked domains do.")
+    assert "research-goal-help" in find(mount, "textarea", name="goal")["attrs"]["aria-describedby"].split()
+    assert text_of(find(mount, "p", id="research-domains-help")) == \
+        "The oracle tests each ticked domain's candidates on its fixed objective."
+    assert "Rounds (1 to 20)" in text and "False discovery rate q (0.001 to 0.5)" in text
     assert text_of(find(mount, "p", id="research-rounds-help")) == "Each round tests up to 8 hypotheses across all ticked domains."
     assert find(mount, "input", name="rounds")["attrs"]["aria-describedby"] == "research-rounds-help"
 
@@ -227,11 +321,11 @@ def test_a_real_default_chemistry_run_renders_the_placeholder_band_and_names(rea
     r = run_case("js/results.js", "researchResult", [res])
     ph = [p for p in res["promoted"] if p["oracle"] and p["oracle"]["kind"] == "placeholder"]
     assert ("PLACEHOLDER oracle" in r["text"]) == bool(ph)
-    lines = [text_of(li) for li in find_all(find(r["tree"], cls="coverage"), "li")]
-    assert len(lines) == len(res["coverage"]) and lines[0].startswith("chemistry / ")
+    lines = [[text_of(td) for td in find_all(tr, "td")] for tr in find_all(find(r["tree"], cls="coverage"), "tr")[1:]]
+    assert len(lines) == len(res["coverage"]) and lines[0][0].startswith("chemistry")
     named = [p for p in res["promoted"] if p["claim"] and any(p["claim"]["arm_labels"] or [])]
     if named:
         assert named[0]["claim"]["arm_labels"][0] in r["text"]
     if res["promoted"]:
-        assert "domain" in headers(find(r["tree"], "table"))
+        assert "Domain" in headers(find(r["tree"], cls="promoted-table"))
         assert f"over all {res['fdr']['family_size']} tests" in r["text"]

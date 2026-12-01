@@ -36,8 +36,9 @@
    Helpers for the screens: resultHeading (an h2 naming the request answered), showFormError (an
    error box above a kept result), wholeNumber (a required numeric field, never a silent default),
    requiredText (a text field that must hold something besides spaces, within a length limit),
-   lengthCounter, revealResult and submitOnEnter. */
-import { el, elapsed, errorBox, animHosts, reducedMotion } from './dom.js';
+   setFieldError / clearFieldErrors (an inline message under a field), lengthCounter,
+   revealResult and submitOnEnter. */
+import { el, elapsed, animHosts, prefersReducedMotion } from './dom.js';
 import { mountAnim } from './anim.js';
 
 export const SLOW_AFTER_MS = 15000;
@@ -198,33 +199,98 @@ export function clipText(text, max) {
 export function resultHeading(label, request) {
   return el('h2', { class: 'result-head', tabindex: -1 }, label, el('br'), el('span', { class: 'muted', text: `“${clipText(request, ECHO_MAX)}”` }));
 }
-/* Scrolls a new result's heading into view when it starts below the visible part of the page
-   (on a phone the result can start below the fold); focus is left where it is. */
+/* Scrolls a new result's heading to the top of the view when it starts in the lower part of the
+   visible page (below REVEAL_BELOW of the viewport height) or below it: on a phone the result can
+   start low on the screen or below the fold, and the page may have been scrolled to the footer
+   while the request ran. Focus is left where it is. The check and the scroll wait for the next
+   frame: the handler calls this before wireForm writes the summary and hides the progress row
+   (taller on a coarse pointer, with its 44 px Stop waiting target), and a smooth scroll started
+   before that row shrinks would overshoot and leave the heading under the sticky nav strip. */
+export const REVEAL_BELOW = 0.6;
 export function revealResult(node) {
   if (!node || typeof node.getBoundingClientRect !== 'function') return;
-  if (node.getBoundingClientRect().top >= window.innerHeight) {
-    node.scrollIntoView({ block: 'start', behavior: reducedMotion ? 'auto' : 'smooth' });
-  }
+  const reveal = () => {
+    if (!node.isConnected) return;
+    if (node.getBoundingClientRect().top > window.innerHeight * REVEAL_BELOW) {
+      node.scrollIntoView({ block: 'start', behavior: prefersReducedMotion() ? 'auto' : 'smooth' });
+    }
+  };
+  if (typeof requestAnimationFrame === 'function') requestAnimationFrame(reveal); else reveal();
 }
-/* An error box above a kept result says which request the result below belongs to. */
+/* An error box above a kept result says which request the result below belongs to. The box reads
+   as errorBox does ('Error: <message>'), with 'Error:' as its bold lead. */
 export function showFormError(slot, result, message) {
-  const box = errorBox(message);
+  const box = el('div', { class: 'error', role: 'alert' }, el('b', { text: 'Error:' }), ' ', message);
   if (result.childNodes.length) slot.replaceChildren(box, el('p', { class: 'muted', text: 'The result below is from your previous request.' }));
   else slot.replaceChildren(box);
 }
+/* Inline field errors. setFieldError(input, message) marks the field (aria-invalid="true"), puts
+   the message in a <p class="field-error" id="<input id or name>-error"> right after the field's
+   wrapper (the .field or label holding it, else the input itself) and adds that id to the
+   input's aria-describedby; the next 'input' or 'change' event on the field removes all three.
+   A second call for the same field replaces the message. clearFieldErrors(form) removes every
+   such message in the form at once. Returns the message node. */
+let fieldErrorSeq = 0;
+function dropFieldError(input) {
+  const id = input.dataset ? input.dataset.errorId : '';
+  if (!id) return;
+  const msg = document.getElementById(id);
+  if (msg) msg.remove();
+  input.removeAttribute('aria-invalid');
+  const rest = String(input.getAttribute('aria-describedby') || '').split(/\s+/).filter((t) => t && t !== id);
+  if (rest.length) input.setAttribute('aria-describedby', rest.join(' ')); else input.removeAttribute('aria-describedby');
+  delete input.dataset.errorId;
+}
+export function setFieldError(input, message) {
+  if (!input) return null;
+  dropFieldError(input);
+  const base = input.id || input.getAttribute('name') || `field-${++fieldErrorSeq}`;
+  const id = `${base}-error`;
+  const msg = el('p', { class: 'field-error', id, text: message });
+  const wrap = (input.closest && (input.closest('.field') || input.closest('label'))) || input;
+  wrap.after(msg);
+  input.setAttribute('aria-invalid', 'true');
+  const ids = String(input.getAttribute('aria-describedby') || '').split(/\s+/).filter(Boolean);
+  input.setAttribute('aria-describedby', [...ids, id].join(' '));
+  input.dataset.errorId = id;
+  const clear = () => {
+    input.removeEventListener('input', clear);
+    input.removeEventListener('change', clear);
+    if (input.dataset.errorId === id) dropFieldError(input);
+  };
+  input.addEventListener('input', clear);
+  input.addEventListener('change', clear);
+  return msg;
+}
+export function clearFieldErrors(form) {
+  if (!form || typeof form.querySelectorAll !== 'function') return;
+  for (const input of form.querySelectorAll('[aria-invalid="true"]')) dropFieldError(input);
+  for (const msg of form.querySelectorAll('.field-error')) msg.remove();
+}
+/* Puts an error on a field passed in (inline message, focus), for requiredText and wholeNumber. */
+function flagField(input, msg) {
+  if (!input || typeof input.setAttribute !== 'function') return;
+  setFieldError(input, msg);
+  if (typeof input.focus === 'function') input.focus();
+}
 /* A whole number in [min, max] from a form field, or an Error naming the field: an empty or
    out-of-range field is not replaced by a default (the browser's own validation normally stops
-   the submit first; this covers the paths that skip it). */
-export function wholeNumber(fd, name, label, min, max) {
+   the submit first; this covers the paths that skip it). With `input` (the field) the message is
+   also shown under it (setFieldError) and the field takes focus. */
+export function wholeNumber(fd, name, label, min, max, input = null) {
   const raw = String(fd.get(name) ?? '').trim();
   const v = Number(raw);
-  if (raw === '' || !Number.isInteger(v) || v < min || v > max) throw new Error(`${label}: enter a whole number from ${min} to ${max}.`);
+  if (raw === '' || !Number.isInteger(v) || v < min || v > max) {
+    const msg = `${label}: enter a whole number from ${min} to ${max}.`;
+    flagField(input, msg);
+    throw new Error(msg);
+  }
   return v;
 }
 /* The trimmed text of a required text field, or an Error that says what to do: `empty` when the
    field holds nothing but spaces (the browser's own required check lets spaces through), and the
-   length and the limit when it is longer than `max`. The message is also put on the field
-   (setCustomValidity, cleared by the next edit) so the browser shows it there. */
+   length and the limit when it is longer than `max`. With `input` (the field) the message is also
+   shown under it (setFieldError, cleared by the next edit) and the field takes focus. */
 export function requiredText(fd, name, { empty, max, noun }, input = null) {
   const text = String(fd.get(name) ?? '').trim();
   let msg = '';
@@ -233,11 +299,7 @@ export function requiredText(fd, name, { empty, max, noun }, input = null) {
     msg = `The ${noun} is ${text.length.toLocaleString('en-US')} characters long; the limit is ${max.toLocaleString('en-US')}. Shorten it and try again.`;
   }
   if (!msg) return text;
-  if (input && typeof input.setCustomValidity === 'function') {
-    input.setCustomValidity(msg);
-    input.addEventListener('input', () => input.setCustomValidity(''), { once: true });
-    if (typeof input.reportValidity === 'function') input.reportValidity();
-  }
+  flagField(input, msg);
   throw new Error(msg);
 }
 /* A muted 'N / max characters' line for a textarea, shown once the text is longer than

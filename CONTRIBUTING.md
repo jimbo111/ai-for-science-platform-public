@@ -131,15 +131,15 @@ resolved against the current directory, so from `phase0/` write `AISCI_CORPUS=..
 cd phase0 && PYTHONPATH=. python3 -m pytest tests -q -p no:cacheprovider
 ```
 
-With the extras above plus node and Playwright, this gives 2,867 passed and 1 skipped in about 2 minutes 35
-seconds (2026-11-30). The one skip, `tests/test_estimator_proxy.py::test_real_estimator_bits_are_sane`, needs
+With the extras above plus node and Playwright, this gives 2,984 passed and 1 skipped in about 4 minutes 15
+seconds (2026-12-01). The one skip, `tests/test_estimator_proxy.py::test_real_estimator_bits_are_sane`, needs
 a separate lattice-estimator environment.
 
 CI (`.github/workflows/ci.yml`) runs on pushes to `main`, on pull requests and on manual dispatch, with
 Python 3.11 and 3.12. It installs the package with `pip install ".[dev,serve,store,chem,api]"` and sets up
 node, but it does not install Playwright, so every browser test skips. The run fails unless the number of
-skips equals `EXPECTED` in the workflow. Twelve tests skip there: the estimator test, one test for each of
-the ten `tests/ui/check_*.js` scripts, and the About-page browser check in `tests/test_web_about.py`.
+skips equals `EXPECTED` in the workflow. Fifteen tests skip there: the estimator test, one test for each
+of the thirteen `tests/ui/check_*.js` scripts, and the About-page browser check in `tests/test_web_about.py`.
 Update `EXPECTED` when a script is added or removed. After pytest, CI runs, in order:
 `eval/run_grounding_check.py`, `eval/robustness_battery.py`, `eval/config_matrix.py`,
 `eval/benchmark_program.py --null-only`, `eval/attribution_demo.py` and `python -m aiscience.cli info`,

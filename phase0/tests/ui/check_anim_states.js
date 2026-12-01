@@ -12,8 +12,8 @@
       animation is registered, once the answer shows. An answer that comes at once mounts nothing.
    3. Research, with the job staged through page.route (POST /research, GET /jobs and
       GET /jobs/<id>), so the server's ledger stays as it was for the scripts that run later: a
-      submitted job that is running shows research-loop playing in the card body; once it is
-      done the loop is gone and, since the card was open and the run promoted a claim, the
+      submitted job that is running shows research-loop (48 px) playing beside the progress text;
+      once it is done the loop is gone and, since the card was open and the run promoted a claim, the
       promoted glyph plays once and stops on its last frame, the refuted glyph stands on its
       last frame and the zero unsupported count has no glyph. A fresh page on the finished job
       shows the glyphs on their last frame with no motion.
@@ -83,7 +83,7 @@ async function open(browser, hash, opts = {}) {
 const anims = (page) => page.evaluate(() => {
   if (!window.lottie) return [];
   const slugOf = (h) => {
-    if (h.closest('.counts')) return 'outcome:' + h.parentNode.querySelector('.l').textContent;
+    if (h.closest('.ledger-totals')) return 'outcome:' + h.closest('.stat').querySelector('.l').textContent;
     if (h.closest('.empty')) return 'empty-ledger';
     if (h.closest('.card')) return 'research-loop';
     if (h.classList.contains('lx-20')) return 'scan-rows';
@@ -141,7 +141,7 @@ async function stageJob(page, state) {
     ? json(route, state.posted ? [stagedJob(state.status)] : []) : route.fallback()));
   await page.route(new RegExp(`/jobs/${JOB_ID}$`), (route) => json(route, stagedJob(state.status)));
 }
-const glyphCount = (page) => page.evaluate(() => document.querySelectorAll('[data-screen="research"] .counts .lx svg').length);
+const glyphCount = (page) => page.evaluate(() => document.querySelectorAll('[data-screen="research"] .ledger-totals .lx svg').length);
 
 async function main() {
   if (!BASE) throw new Error('AISCI_UI_URL is not set');
@@ -155,7 +155,7 @@ async function main() {
       const { page, close } = await open(browser, '#knowledge', { label: 'empty ledger' });
       await page.locator('[data-screen="knowledge"] .empty .lx svg').waitFor();
       const k = bySlug(await anims(page), 'empty-ledger');
-      check(k.length === 1 && k[0].w === 96, `knowledge: empty-ledger ${JSON.stringify(k)}`);
+      check(k.length === 1 && k[0].w === 48, `knowledge: empty-ledger ${JSON.stringify(k)}`);
       await showScreen(page, 'research');
       await page.locator('[data-screen="research"] .empty .lx svg').waitFor();
       const [r0, r1] = await twice(page);
@@ -230,7 +230,13 @@ async function main() {
       check(await scr.locator('.form-actions .lx').count() === 0, `${label}: scan-rows mounted before 300 ms`);
       await scr.locator('.form-actions .lx svg').waitFor();
       check(Date.now() - t0 >= 300, `${label}: scan-rows drawn after ${Date.now() - t0} ms`);
-      await scr.locator('div.section > .lx-96 svg').waitFor();
+      await scr.locator('div.section > .ask-placeholder .lx-48 svg').waitFor();
+      const ph = await page.evaluate(() => {
+        const p = document.querySelector('[data-screen="ask"] .ask-placeholder');
+        return { h: p.getBoundingClientRect().height, caption: p.querySelector('p').textContent };
+      });
+      check(ph.h >= 240 && ph.caption === 'Finding passages and checking each sentence against its source',
+        `${label}: the waiting placeholder ${JSON.stringify(ph)}`);
       const host = await page.evaluate(() => {
         const h = document.querySelector('[data-screen="ask"] .form-actions .lx');
         return { aria: h.getAttribute('aria-hidden'), slot: h.nextElementSibling.getAttribute('role'), w: h.getBoundingClientRect().width };
@@ -277,15 +283,15 @@ async function main() {
       await scr.locator('.checks input[name=domains]').first().waitFor({ state: 'attached' });
       await form.locator('textarea[name=goal]').fill('Find candidates with high predicted drug-likeness');
       await form.locator('button[type=submit]').click();
-      await scr.locator('.card .lx-96 svg').waitFor();
+      await scr.locator('.card .lx-48 svg').waitFor();
       const [r0, r1] = await twice(page);
       const [x] = bySlug(r0, 'research-loop');
       const [y] = bySlug(r1, 'research-loop');
-      check(x && y && !y.paused && y.frame !== x.frame && y.w === 96, `research: research-loop does not play while running ${JSON.stringify([x, y])}`);
+      check(x && y && !y.paused && y.frame !== x.frame && y.w === 48, `research: research-loop does not play while running ${JSON.stringify([x, y])}`);
       const inLive = await page.evaluate(() => Boolean(document.querySelector('[data-screen="research"] .card .lx').closest('[aria-live]')));
       check(!inLive, 'research: the research-loop host is inside a live region');
       state.status = 'done';
-      await scr.locator('.card .counts').waitFor();
+      await scr.locator('.card .ledger-totals').waitFor();
       // Samples every 50 ms for 1.6 s: the promoted glyph moves once (150 ms delay, 24 frames at 24 fps) and stops.
       const samples = [];
       for (let i = 0; i < 32; i++) { samples.push(await anims(page)); await sleep(50); }
@@ -294,7 +300,7 @@ async function main() {
       check(promoted.some((a) => a.frame > 0 && a.frame < 23 && !a.paused), `research: the promoted glyph never played ${JSON.stringify(promoted.slice(0, 6))}`);
       check(last && last.paused && last.frame === 23, `research: the promoted glyph did not stop on its last frame ${JSON.stringify(last)}`);
       const end = samples[samples.length - 1];
-      check(bySlug(end, 'research-loop').length === 0 && await scr.locator('.card .lx-96').count() === 0, 'research: research-loop stays on a finished job');
+      check(bySlug(end, 'research-loop').length === 0 && await scr.locator('.card .lx-48').count() === 0, 'research: research-loop stays on a finished job');
       const refuted = end.find((a) => a.slug === 'outcome:refuted (did not replicate)');
       check(refuted && refuted.paused && refuted.frame === 23 && samples.every((l) => {
         const r = l.find((a) => a.slug === refuted.slug);
@@ -302,8 +308,13 @@ async function main() {
       }), `research: the refuted glyph moved ${JSON.stringify(refuted)}`);
       check(!end.some((a) => a.slug === 'outcome:unsupported') && await glyphCount(page) === 2,
         `research: glyphs drawn: ${await glyphCount(page)} (${JSON.stringify(end)})`);
-      const boxes = await page.evaluate(() => [...document.querySelectorAll('[data-screen="research"] .counts .lx')].map((h) => Math.round(h.getBoundingClientRect().width)));
-      check(boxes.length === 9 && boxes.every((w) => w === 24), `research: glyph boxes ${JSON.stringify(boxes)} (every tile keeps a 24 px box, so the numbers line up)`);
+      // Only the two non-zero outcome cells hold a 24 px glyph, inline before the number, so every
+      // number in the strip sits on one baseline.
+      const boxes = await page.evaluate(() => [...document.querySelectorAll('[data-screen="research"] .ledger-totals .lx')].map((h) => Math.round(h.getBoundingClientRect().width)));
+      check(boxes.length === 2 && boxes.every((w) => w === 24), `research: glyph boxes ${JSON.stringify(boxes)}`);
+      const baselines = await page.evaluate(() => [...document.querySelectorAll('[data-screen="research"] .ledger-totals .stat .v')]
+        .map((v) => Math.round(v.getBoundingClientRect().bottom)));
+      check(new Set(baselines.slice(0, 4)).size === 1, `research: the numbers of the first ledger cells do not share a line ${JSON.stringify(baselines)}`);
       await close();
     }
 
@@ -312,7 +323,7 @@ async function main() {
       const label = `past job (${reducedMotion})`;
       const { page, close } = await open(browser, `#research/${JOB_ID}`, { reducedMotion, label,
         before: (p) => stageJob(p, { status: 'done', posted: true }) });
-      await page.waitForFunction(() => document.querySelectorAll('[data-screen="research"] .counts .lx svg').length === 2);
+      await page.waitForFunction(() => document.querySelectorAll('[data-screen="research"] .ledger-totals .lx svg').length === 2);
       await sleep(300);
       const [g0, g1] = await twice(page);
       const outs = g1.filter((a) => a.slug.startsWith('outcome:'));
@@ -332,7 +343,7 @@ async function main() {
     {
       const { page, close } = await open(browser, `#research/${JOB_ID}`, { reducedMotion: 'reduce', label: 'running (reduce)',
         before: (p) => stageJob(p, { status: 'running', posted: true }) });
-      await page.locator('[data-screen="research"] .card .lx-96 svg').waitFor();
+      await page.locator('[data-screen="research"] .card .lx-48 svg').waitFor();
       const [x0, x1] = await twice(page);
       const [a] = bySlug(x0, 'research-loop');
       const [b] = bySlug(x1, 'research-loop');

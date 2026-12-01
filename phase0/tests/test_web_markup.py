@@ -78,6 +78,7 @@ const cols = [{ label: 'claim', render: (d) => d.c }, { label: 'p', num: true, r
 const rows = [{ data: { c: 'A > B', p: 0.01 } }];
 export const labelled = () => table(cols, rows, 'Promoted claims');
 export const unlabelled = () => table(cols, rows);
+export const stacked = () => table(cols.concat({ label: '', render: () => 'x' }), rows, 'Ledger', { stack: true });
 """
 
 
@@ -97,6 +98,17 @@ def test_table_without_a_label_is_named_by_its_columns():
     assert wrap["attrs"]["aria-label"] == "Table: claim, p"
 
 
+def test_table_cells_carry_their_column_label_and_stack_is_opt_in():
+    mod = inline(_TABLE % module_url("dom.js"))
+    wrap = run_case(mod, "labelled")["tree"]
+    assert [td["attrs"]["data-label"] for td in find_all(wrap, "td")] == ["claim", "p"]
+    stacked = run_case(mod, "stacked")["tree"]
+    assert classes(stacked) == ["table-wrap", "table-stack"]
+    assert stacked["attrs"]["role"] == "region" and stacked["attrs"]["aria-label"] == "Ledger"
+    # a column without a label prints no label in the stacked rows
+    assert [td["attrs"]["data-label"] for td in find_all(stacked, "td")] == ["claim", "p", ""]
+
+
 # ---------------------------------------------------------------- dom.js: demo-mode notice
 def test_demo_notice_shows_only_for_the_stub_language_model():
     r = run_case("js/dom.js", "demoModeNotice", [{"llm": "stub", "embed": "stub"}])
@@ -106,6 +118,8 @@ def test_demo_notice_shows_only_for_the_stub_language_model():
     assert "Hypotheses are built from sentences copied from the papers." in hyp and "Answers are" not in hyp
     assert "titles only (no abstracts)" in hyp
     assert find(r["tree"], "button")["attrs"]["type"] == "button"
+    # a neutral standing note, not a warning: amber is kept for what changes how a result reads
+    assert classes(r["tree"]) == ["warning", "note", "demo-notice"] and r["tree"]["attrs"]["role"] == "note"
     for privacy in ({"llm": "custom"}, {"llm": "openai"}, {}, None):
         assert run_case("js/dom.js", "demoModeNotice", [privacy])["value"] is None, privacy
 
@@ -147,14 +161,34 @@ def test_demo_notice_survives_blocked_storage():
 # ---------------------------------------------------------------- dom.js: oracle chip
 def test_oracle_chip_flags_the_placeholder_oracle():
     r = run_case("js/dom.js", "oracleChip", [{"name": "stub", "kind": "placeholder", "label": "placeholder oracle: pseudo-random"}])
-    assert classes(r["tree"]) == ["chip", "chip-warn"] and r["text"] == "placeholder oracle"
+    assert classes(r["tree"]) == ["chip", "oracle", "chip-warn"] and r["text"] == "placeholder oracle"
     assert r["tree"]["attrs"]["title"] == "placeholder oracle: pseudo-random"
+    # the label is not a tooltip only: it is the chip's accessible description too
+    assert r["tree"]["attrs"]["aria-description"] == "placeholder oracle: pseudo-random"
 
 
-def test_oracle_chip_names_any_other_oracle_plainly():
+def test_oracle_chip_names_any_other_oracle_by_a_short_kind_label():
     r = run_case("js/dom.js", "oracleChip", [{"name": "rdkit", "kind": "cheminformatics"}])
-    assert classes(r["tree"]) == ["chip"] and r["text"] == "rdkit"
-    assert "title" not in r["tree"]["attrs"]
+    assert classes(r["tree"]) == ["chip", "oracle"] and r["text"] == "computed descriptors"
+    assert "title" not in r["tree"]["attrs"] and "aria-description" not in r["tree"]["attrs"]
+    short = {"benchmark": "benchmark function", "heuristic": "sequence heuristic",
+             "cheminformatics": "computed descriptors", "physics": "structure-based score"}
+    for kind, text in short.items():
+        r = run_case("js/dom.js", "oracleChip", [{"name": "n", "kind": kind, "label": "full label"}])
+        assert r["text"] == text and r["tree"]["attrs"]["title"] == "full label", kind
+    # no known kind: the name, then the kind, then 'unknown oracle'
+    assert run_case("js/dom.js", "oracleChip", [{"name": "custom-sim", "kind": "unknown"}])["text"] == "custom-sim"
+    assert run_case("js/dom.js", "oracleChip", [{"kind": "lab"}])["text"] == "lab"
+    assert run_case("js/dom.js", "oracleChip", [{"kind": "unknown"}])["text"] == "unknown oracle"
+
+
+def test_oracle_short_labels_cover_the_servers_oracle_kinds():
+    import re
+
+    from aiscience.surface import ORACLE_LABELS
+    src = (WEB / "js" / "dom.js").read_text(encoding="utf-8")
+    block = re.search(r"export const ORACLE_SHORT = \{(.*?)\};", src, re.S).group(1)
+    assert set(re.findall(r"^\s*(\w+):", block, re.M)) == set(ORACLE_LABELS) - {"unknown"}
     for oracle in (None, "stub", 3):
         assert run_case("js/dom.js", "oracleChip", [oracle])["value"] is None, oracle
 
@@ -188,6 +222,10 @@ def bars_of(tree):
     return find(tree, "div", cls="years")["children"]
 
 
+def year_label(col) -> dict:
+    return find(col, "span", cls="year-label")
+
+
 def test_year_chart_fills_gaps_so_the_axis_is_linear():
     r = run_case("js/library.js", "yearChart", [[{"year": 2021, "count": 4}, {"year": 2019, "count": 2}]])
     t = r["tree"]
@@ -208,8 +246,8 @@ def test_year_chart_fills_gaps_so_the_axis_is_linear():
 def test_year_chart_labels_every_fifth_year_and_the_ends():
     years = [{"year": y, "count": 1} for y in range(2001, 2013)]
     cols = bars_of(run_case("js/library.js", "yearChart", [years])["tree"])
-    shown = [text_of(find(c, "span")) for c in cols
-             if "visibility" not in find(c, "span").get("attrs", {}).get("style", "")]
+    shown = [text_of(year_label(c)) for c in cols
+             if "visibility" not in year_label(c).get("attrs", {}).get("style", "")]
     assert shown == ["2001", "2005", "2010", "2012"]
     assert len(cols) == 12                     # every year still has its column and its label text
 
@@ -220,8 +258,29 @@ def test_year_chart_mutes_future_dated_years():
     cols = bars_of(r["tree"])
     assert [("future" in classes(c)) for c in cols] == [False, False, True]
     assert "future-dated record: check metadata" in cols[2]["attrs"]["title"].lower()
-    assert "opacity" in find(cols[2], "i")["attrs"]["style"]
+    assert classes(find(cols[2], "i")) == ["future"] and "opacity" not in find(cols[2], "i")["attrs"]["style"]
     assert "future" not in cols[1]["attrs"]["title"].lower()
+    # the lighter bar is explained once, only when there is one
+    assert text_of(find(r["tree"], "p", cls="year-legend")) == "Lighter bar: dated in the future, check the record."
+    r = run_case("js/library.js", "yearChart", [[{"year": 2024, "count": 3}, {"year": 2025, "count": 1}]])
+    assert find_all(r["tree"], "p", cls="year-legend") == []
+
+
+def test_year_chart_groups_the_sparse_early_years_into_one_column():
+    years = [{"year": 1982, "count": 1}, {"year": 1990, "count": 2}, {"year": 2010, "count": 3},
+             {"year": 2020, "count": 400}, {"year": 2021, "count": 1000}]
+    r = run_case("js/library.js", "yearChart", [years])
+    chart = find(r["tree"], "div", cls="years")
+    cols = chart["children"]
+    # 1982..2010 hold less than 1% of the peak: one leading column, then 2020 and 2021
+    assert [text_of(year_label(c)) for c in cols] == ["≤ 2010", "2020", "2021"]
+    assert cols[0]["attrs"]["title"] == "2010 and earlier: 6 papers" and "early" in classes(cols[0])
+    assert chart["attrs"]["aria-label"] == "Papers by year, 6 up to 2010, then 2020-2021, peak 2021 with 1,000"
+    # the count sits above the peak (which is also the last bar)
+    assert [text_of(b) for b in find_all(chart, "b", cls="year-count")] == ["1,000"]
+    # the table keeps every year
+    body = find(find(r["tree"], "details"), "tbody")["children"]
+    assert [text_of(tr["children"][0]) for tr in body] == ["1982", "1990", "2010", "2020", "2021"]
 
 
 def test_year_chart_does_not_fill_an_absurd_span():
@@ -243,11 +302,14 @@ def test_hit_card_link_says_it_opens_a_new_tab():
 
 def test_hit_card_shows_the_retrieval_score_when_there_is_no_relevance():
     # /corpus/search no longer runs the LLM relevance step: relevance is null, score is the fused score.
-    r = run_case("js/library.js", "hitCard", [{"title": "T", "relevance": None, "score": 0.0328}])
-    assert "retrieval score 0.033" in r["text"] and "relevance" not in r["text"]
-    # A stored relevance is not shown either; the card names the retrieval score
+    # The score is not printed on screen: it is the rank's title and visually hidden text.
+    r = run_case("js/library.js", "hitCard", [{"title": "T", "relevance": None, "score": 0.0328}, {"rank": 1}])
+    assert text_of(find(r["tree"], "span", cls="sr-only")).strip() == "Retrieval score 0.033."
+    assert find(r["tree"], "span", cls="hit-rank")["attrs"]["title"] == "Retrieval score 0.033"
+    assert "relevance" not in r["text"]
+    # A stored relevance is not shown either
     r = run_case("js/library.js", "hitCard", [{"title": "T", "relevance": 7.5, "score": 0.0328}])
-    assert "7.5/10" not in r["text"] and "relevance" not in r["text"] and "retrieval score 0.033" in r["text"]
+    assert "7.5/10" not in r["text"] and "relevance" not in r["text"] and "Retrieval score 0.033" in r["text"]
 
 
 def _search(hits, **kw):
@@ -263,7 +325,7 @@ def test_library_results_start_with_an_h2_and_announce_the_count():
     hs = headings(section)
     assert hs[0]["tag"] == "h2" and text_of(hs[0]) == "2 papers for “battery”"
     assert [h["tag"] for h in hs[1:]] == ["h3", "h3"]
-    assert text_of(find(r["body"], "span", role="status")) == "2 papers found"
+    assert text_of(find(r["body"], "span", role="status")) == "Showing the 2 closest papers"
     assert r["fetches"][-1]["path"].endswith("/corpus/search?q=battery&k=10")
 
 
@@ -275,16 +337,18 @@ def test_library_no_match_is_said_in_the_status_and_the_results():
     assert text_of(find(r["body"], "span", role="status")) == "No matching papers."
 
 
-def test_library_result_count_field_matches_the_server_cap():
+def test_library_never_asks_for_more_than_the_server_cap():
+    # No result-count field: 10 first, then 'Show 10 more' up to SEARCH_MAX_K, the cap of
+    # GET /corpus/search (a larger k is a 422).
     r = run_case("js/library.js", "renderLibrary", [EL], fetch={"/corpus/stats": {"body": {}}})
-    k = find(r["args"][0], "input", name="k")
-    assert k["attrs"]["max"] == "30" and k["attrs"]["min"] == "1" and "required" in k["attrs"]
-    # Past the cap the form says so instead of sending a request the server answers with 422.
-    r = run_case("js/library.js", "renderLibrary", [EL], fetch={"/corpus/stats": {"body": {}}},
-                 actions=[{"do": "input", "target": "input[name=q]", "value": "x"},
-                          {"do": "input", "target": "input[name=k]", "value": "40"}, SUBMIT])
-    assert [f for f in r["fetches"] if "/corpus/search" in f["path"]] == []
-    assert "Number of results: enter a whole number from 1 to 30." in text_of(r["args"][0])
+    assert find_all(r["args"][0], "input", name="k") == []
+    assert run_case("js/library.js", "SEARCH_MAX_K")["value"] == 30
+    page = {"hits": [{"title": f"P{i}"} for i in range(30)]}
+    more = {"do": "click", "target": "button.more-hits"}
+    r = run_case("js/library.js", "renderLibrary", [EL], fetch={"/corpus/stats": {"body": {}}, "/corpus/search": {"body": page}},
+                 actions=[{"do": "input", "target": "input[name=q]", "value": "x"}, SUBMIT, more, more])
+    ks = [int(f["path"].split("k=")[1].split("&")[0]) for f in r["fetches"] if "/corpus/search" in f["path"]]
+    assert ks == [10, 20, 30] and find_all(r["args"][0], "button", cls="more-hits") == []
 
 
 # ---------------------------------------------------------------- hypothesize.js
@@ -308,7 +372,7 @@ def test_long_hypothesis_is_its_h3_once():
 def test_support_link_says_it_opens_a_new_tab():
     r = run_case("js/hypothesize.js", "supportLink", ["2001.00001"])
     a = r["tree"]
-    assert a["tag"] == "a" and classes(a) == ["chip"] and a["attrs"]["target"] == "_blank"
+    assert a["tag"] == "a" and classes(a) == ["ref"] and a["attrs"]["target"] == "_blank"
     assert a["attrs"]["href"] == "https://arxiv.org/abs/2001.00001"
     assert text_of(a) == "2001.00001" + NEW_TAB
     assert run_case("js/hypothesize.js", "supportLink", ["not-an-id"])["tree"]["tag"] == "span"
@@ -323,3 +387,29 @@ def test_hypothesize_results_start_with_an_h2():
     hs = headings(out)
     assert hs[0]["tag"] == "h2" and [h["tag"] for h in hs[1:]] == ["h3", "h3"]
     assert json.dumps(hs[0]).count("G1") == 1
+
+
+# ---------------------------------------------------------------- dom.js: empty box, reduced motion
+_EMPTY = """
+import { emptyBox, prefersReducedMotion, reducedMotion } from '%s';
+export const plain = () => emptyBox('Nothing yet.');
+export const drawn = () => emptyBox('Nothing yet.', () => {});
+export const motion = () => ({ live: prefersReducedMotion(), once: reducedMotion });
+"""
+
+
+def test_empty_box_takes_a_48_px_animation_host():
+    mod = inline(_EMPTY % module_url("dom.js"))
+    plain = run_case(mod, "plain")["tree"]
+    assert classes(plain) == ["empty"] and text_of(plain) == "Nothing yet."
+    drawn = run_case(mod, "drawn")["tree"]
+    host = drawn["children"][0]
+    assert host["attrs"]["class"] == "lx lx-48" and host["attrs"]["aria-hidden"] == "true"
+    assert text_of(drawn) == "Nothing yet."
+
+
+def test_prefers_reduced_motion_reads_the_setting():
+    mod = inline(_EMPTY % module_url("dom.js"))
+    assert run_case(mod, "motion")["value"] == {"live": False, "once": False}
+    on = run_case(mod, "motion", media={"(prefers-reduced-motion: reduce)": True})["value"]
+    assert on == {"live": True, "once": True}

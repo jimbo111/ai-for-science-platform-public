@@ -115,9 +115,32 @@ def test_summarise_known_events():
 
 
 def test_summarise_fallback_first_three_scalars():
-    ev = {"ts": 5.0, "event": "review", "hid": "h1", "nested": {"a": 1}, "decision": "approve",
+    ev = {"ts": 5.0, "event": "gate_decision", "hid": "h1", "nested": {"a": 1}, "decision": "approve",
           "reviewer": "ann", "note": "fourth scalar"}
     assert surface.summarise_event(ev) == "hid=h1, decision=approve, reviewer=ann"
+    # a review the summariser cannot read (no entry id, an unknown decision) falls back too
+    ev["event"] = "review"
+    assert surface.summarise_event(ev) == "hid=h1, decision=approve, reviewer=ann"
+
+
+def test_summarise_review_design_and_round():
+    review = {"ts": 1.0, "event": "review", "entry_id": "h:646b5ae0c115", "decision": "approved",
+              "reviewer": "R. Tester", "note": "checked the controls"}
+    assert surface.summarise_event(review) == "Approved h:646b5ae0c115 by R. Tester"
+    review.update(decision="rejected", reviewer="")
+    assert surface.summarise_event(review) == "Rejected h:646b5ae0c115"
+    review.update(decision="maybe")
+    assert surface.summarise_event(review).startswith("entry_id=h:646b5ae0c115")
+    for kind in ("design", "preregister"):
+        ev = {"event": kind, "hash": "preg:cf4ede28d87e8999", "plan": {"arms": [1]}, "seed0": 42}
+        assert surface.summarise_event(ev) == "Pre-registered design preg:cf4ede28d87e8999"
+    goal = "find a kinase inhibitor " * 10
+    s = surface.summarise_event({"event": "program_round", "goal": goal, "round": 1, "proposed": 0,
+                                 "tested": 3, "total": 5, "evaluations": 40})
+    assert s.startswith('Round 2: 0 proposed, "find a kinase inhibitor') and s.endswith('…"')
+    assert len(s) < 110
+    assert surface.summarise_event({"event": "program_round", "round": 0, "proposed": 4}) == "Round 1: 4 proposed"
+    assert surface.summarise_event({"event": "hypothesize", "goal": "g", "n": 1}) == '"g" (1 hypothesis)'
 
 
 def test_summaries_of_real_runlog_have_no_payload_reprs(tmp_path):
