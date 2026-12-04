@@ -173,7 +173,7 @@ pip install -e ".[dev,serve,store,chem,api]"            # from phase0/
 PYTHONPATH=. python3 -m pytest tests -q -p no:cacheprovider
 ```
 
-On 2026-11-26 this gave 2,786 passed and 1 skipped in about 3 min 24 s, with node and
+On 2026-12-01 this gave 2,984 passed and 1 skipped in about 4 min 15 s, with node and
 Playwright also installed (the browser tests skip without them). A minimal environment for the
 core tests is `python -m pip install numpy pytest httpx`. Without httpx the model-client tests
 skip, and tests that need other extras skip as well.
