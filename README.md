@@ -269,18 +269,25 @@ PYTHONPATH=. python3 -m aiscience.cli boundary --n 24,32,48 --h 1-5 --beta 5 \
     n=48,beta=5               h*≈3.6 in (3, 4)
 
 attack-reach margin: brute-force sparse-secret search, budget 5000*beta, 180 evaluations, crack threshold 0.50
-  reached: n=48, secret weight h=3 (6.2% of n, binary secret) over 3 config group(s)
+  confirmed reach: n=48, secret weight h=4 (8.3% of n, binary secret) over 10 confirmed config(s)
+  5 config(s) in the pool were not confirmed crackable and bound nothing; they are unsupported, not safe
     reference               dimension      secret weight   in reach?
-    ML-KEM-512                 10.7x short   117.3x short  no  (secret is not sparse)
-    ML-KEM-768                 16.0x short   160.0x short  no  (secret is not sparse)
+    ML-KEM-512                 10.7x short    88.0x short  no  (secret is not sparse)
+    ML-KEM-768                 16.0x short   120.0x short  no  (secret is not sparse)
+    ML-DSA-44                  21.3x short   204.8x short  no  (secret is not sparse)
 ```
 
 `--margin` is the part that answers the question. It reports the gap to each standardised parameter
 set in **two** directions, because they are not interchangeable: the attacks in this literature need
-a *sparse* secret, while ML-KEM draws every coefficient from a centred binomial distribution, so
-about two thirds of them are non-zero. Closing the dimension gap alone would not bring ML-KEM within
-reach — the attack class does not apply to a dense secret at any dimension. Which of the two gaps
-would have to move is the useful thing to know.
+a *sparse* secret, while the standardised secrets are dense — ML-KEM draws every coefficient from a
+centred binomial distribution (about two thirds non-zero) and ML-DSA uniformly from [−η, η] (four
+fifths or more). Closing the dimension gap alone would not bring either within reach: the attack
+class does not apply to a dense secret at any dimension. Which of the two gaps would have to move is
+the useful thing to know.
+
+The reach is what the run **confirmed**: configurations that cleared the threshold under
+Benjamini-Hochberg over the pool, never ones whose average merely looks crackable. A run that
+confirms nothing reports no gap at all rather than an encouraging-looking number.
 
 What this is not: a hardness estimate, a security margin, or a statement about any deployed scheme. A
 factor here is a ratio of parameters and does not convert to bits. The attack that ships is a
@@ -350,13 +357,13 @@ stays valid when tests depend on each other. See
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/figures/corpus-assembly-dark.svg">
-  <img src="docs/figures/corpus-assembly-light.svg" alt="Six paper sources feed a merge step that deduplicates by DOI, then arXiv id, then PMID, then normalized title, and writes 67,708 papers into seven files of at most 10,000.">
+  <img src="docs/figures/corpus-assembly-light.svg" alt="Six paper sources feed a merge step that deduplicates by DOI, then arXiv id, then PMID, then normalized title, and writes 67,717 papers into seven files of at most 10,000.">
 </picture>
 
 The corpus holds 67,717 papers in 35 categories, including 67 hand-picked, widely cited landmark
 papers. The records are in seven files, `papers/papers-0001.json` to `papers-0007.json` (10,000
 each, 7,708 in the last); the program refers to them by the single name `papers/papers.json`. By
-first source: arXiv 41,825; PubMed 13,470; OpenAlex 9,175; bioRxiv 2,402; medRxiv 791; hand-curated 45.
+first source: arXiv 41,825; PubMed 13,470; OpenAlex 9,175; bioRxiv 2,402; medRxiv 791; hand-curated 54.
 
 The public copy's index has 67,717 passages, one title per paper. In the copy with abstracts, which
 is not redistributed, 67,086 records have an abstract and the stub-model index has 191,492 passages.

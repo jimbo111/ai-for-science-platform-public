@@ -85,11 +85,21 @@ it says the standardised sets are a different problem for this attack class. Tel
 *which of the two would have to move* is the part of this that is worth anything.
 
 Reference parameters come from the standards, with the expected weight computed from η rather than
-asserted. ML-DSA is absent on purpose: its secret is also centred binomial, but its per-set η was
-not verified against the standard's table when this was written, and a reference row with a guessed
-parameter is worse than no row. The one sparse-secret entry is the regime where sparse secrets are
-actually deployed — bootstrapping in CKKS, BFV and BGV — because that is where this attack class
-genuinely bites.
+asserted, and the two standards need different arithmetic. ML-KEM's secret is centred binomial
+(FIPS 203), so P(coefficient = 0) = C(2η,η)/2^(2η). ML-DSA's is **not**: FIPS 204 Algorithm 31
+samples "coefficients in [−η, η] computed via rejection sampling", so each coefficient is uniform on
+that interval and P(coefficient = 0) = 1/(2η+1) — a denser secret than ML-KEM's, by about a quarter.
+Using the binomial formula for both would have understated ML-DSA's secret weight by that much. Its
+dimension is 256ℓ, the secret `s1` the public key is built from (FIPS 204 Table 1: (k,ℓ) = (4,4),
+(6,5), (8,7) and η = 2, 4, 2), matching the convention used for ML-KEM. The one sparse-secret entry
+is the regime where sparse secrets are actually deployed — bootstrapping in CKKS, BFV and BGV —
+because that is where this attack class genuinely bites.
+
+The envelope the gaps are measured from is the **confirmed** one: `BoundaryMap.crackable()`, the
+configurations that cleared the threshold under Benjamini-Hochberg over the pool. Reading it off the
+posterior means instead would let one lucky run extend the reported reach, which is exactly the
+failure mode A2 describes. A run that confirms nothing therefore reports no envelope and no gap
+factors, rather than a number that reads as progress.
 
 ### The corpus
 

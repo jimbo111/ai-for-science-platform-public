@@ -142,3 +142,55 @@ def test_a_bad_attack_tier_is_refused_by_the_facade():
     cop = Copilot(Settings(), auto_index=False)
     with pytest.raises(ValueError, match="attack must be 'proxy' or 'baseline'"):
         cop.boundary(["n=16,h=1"], attack="salsa")
+
+
+def test_duplicate_spellings_are_reported_as_merged_not_as_invalid(tmp_path, capsys, monkeypatch):
+    """A collapsed duplicate is not a typo, and saying so sends the reader hunting for one."""
+    monkeypatch.setenv("AISCI_DATA_DIR", str(tmp_path))
+    assert cli.main(["boundary", "--pool", "n=32,h=1;h=1,n=32;n=32,h=1,q=3329",
+                     "--budget", "12"]) == 0
+    err = capsys.readouterr().err
+    assert "2 of 3 configs were duplicate spellings" in err
+    assert "were not valid LWE configurations" not in err
+
+
+def test_an_explicitly_empty_pool_is_refused_not_silently_replaced():
+    """pool=None means the built-in library; pool=[] is a caller error."""
+    from aiscience.app import Copilot
+    from aiscience.config import Settings
+    cop = Copilot(Settings(), auto_index=False)
+    with pytest.raises(ValueError, match="pool is empty"):
+        cop.boundary([], budget=8)
+
+
+def test_a_baseline_run_keeps_the_configured_oracles_cheap_tier():
+    """--attack baseline swaps in the real attack; it must NOT drop an injected difficulty_fn.
+
+    The cheap tier drives the surrogate and the conformal calibration, so dropping an injected
+    estimator here would silently calibrate the placeholder in the one mode that runs an attack.
+    """
+    from aiscience.app import Copilot
+    from aiscience.config import Settings
+    from aiscience.discovery.lwe import LWEAttackSimulator
+    calls = []
+
+    def difficulty(cfg):
+        calls.append(cfg)
+        return 0.5
+
+    cop = Copilot(Settings(), auto_index=False)
+    cop.simulator = LWEAttackSimulator(difficulty_fn=difficulty)
+    cop.boundary(["n=16,h=1,beta=5", "n=16,h=6,beta=5"], budget=12, attack="baseline")
+    assert calls, "the injected difficulty_fn was discarded when a backend was requested"
+
+
+def test_federated_falls_back_when_the_oracle_removes_the_chemistry_slot(monkeypatch, tmp_path):
+    """AISCI_SIM=lwe registers no chemistry domain, so a hard-coded default would break the
+    no-argument call on a registry that is otherwise fine."""
+    from aiscience.app import Copilot
+    from aiscience.config import Settings
+    monkeypatch.setenv("AISCI_DATA_DIR", str(tmp_path))
+    monkeypatch.setenv("AISCI_SIM", "lwe")
+    cop = Copilot(Settings(), auto_index=False)
+    result = cop.federated(None, n_sites=2, rounds=1)     # must not raise "unknown domain"
+    assert result.site_results

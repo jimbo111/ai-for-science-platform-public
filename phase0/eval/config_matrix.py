@@ -58,6 +58,10 @@ CONFIGS = [
                                               "--surrogate", "gp"], {}),
     ("discover:lwe-oracle",              {"AISCI_SIM": "lwe"}, ["discover", "crack", "--rounds", "2",
                                                                 "--batch", "4"], {}),
+    # AISCI_SIM=lwe registers no chemistry domain, so the no-argument default must fall back to a
+    # domain that is registered rather than failing on a registry that is otherwise fine.
+    ("federated:lwe-oracle",             {"AISCI_SIM": "lwe"}, ["federated", "--rounds", "2",
+                                                                "--sites", "2"], {}),
     ("federated:default",                {}, ["federated", "--rounds", "3"], {"expect": ["Benjamini-Hochberg"]}),
     ("federated:online",                 {}, ["federated", "--rounds", "3", "--online"], {}),
     ("federated:arbitrary-dep",          {}, ["federated", "--rounds", "3", "--dependence", "arbitrary"],

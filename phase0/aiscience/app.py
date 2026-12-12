@@ -325,13 +325,23 @@ class Copilot:
         if attack == "baseline":
             from .discovery.lwe_instance import baseline_attack_backend
             backend = baseline_attack_backend
-        # The configured oracle when it is already a cryptanalysis one (so an injected estimator
-        # carries through), else a fresh LWE oracle: the boundary mapper is defined on LWE configs
-        # and a chemistry oracle cannot score them.
+        # The boundary mapper is defined on LWE configs, so a non-cryptanalysis oracle (a chemistry
+        # one, say) cannot score them and is replaced. A cryptanalysis oracle is kept; when a
+        # backend is requested it is rebuilt with that backend AND the configured oracle's own cheap
+        # tier -- an injected estimator-backed difficulty_fn drives the surrogate and the conformal
+        # calibration, so dropping it here would silently calibrate the placeholder instead.
         sim = self.simulator
-        if getattr(sim, "domain", "") != "cryptanalysis" or backend is not None:
+        if getattr(sim, "domain", "") != "cryptanalysis":
             sim = LWEAttackSimulator(attack_backend=backend)
-        cands = list(pool) if pool else list(_LWE_LIBRARY)
+        elif backend is not None:
+            sim = LWEAttackSimulator(noise=getattr(sim, "_sigma", 0.06), attack_backend=backend,
+                                     difficulty_fn=getattr(sim, "_difficulty_fn", None))
+        # `pool is None` means "use the built-in library"; an explicitly empty pool is a caller
+        # error and is refused rather than silently mapping all 16 built-in configs.
+        if pool is not None and not list(pool):
+            raise ValueError("pool is empty: pass None for the built-in LWE library, or at least "
+                             "one configuration")
+        cands = list(pool) if pool is not None else list(_LWE_LIBRARY)
         with self._data_dir_lock():
             result = BoundaryMapper(sim, threshold=threshold, surrogate=surrogate).map(
                 cands, budget=budget, batch=batch, seed0=seed0, fdr_q=fdr_q, dependence=dependence)
@@ -492,7 +502,10 @@ class Copilot:
         from .platform.domains import Domain, build_domains
         rounds = _check_count("rounds", rounds)
         registry = build_domains(self.settings)
-        name = domain_name or "chemistry"
+        # Default to chemistry when it is registered, else the first registered domain: with a
+        # cryptanalysis oracle (AISCI_SIM=lwe) there is no chemistry slot, and a hard-coded default
+        # would make the no-argument call fail on a registry that is otherwise fine.
+        name = domain_name or ("chemistry" if "chemistry" in registry else next(iter(registry), ""))
         base = registry.get(name)
         if base is None:
             raise ValueError(f"unknown domain {name!r}; available: {list(registry)}")

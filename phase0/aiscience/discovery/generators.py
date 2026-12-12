@@ -98,6 +98,11 @@ class LWEConfigMutationGenerator:
 
     Steps are multiplicative on n (dimension is explored on a log-ish scale, where the published
     attacks report their reach) and additive on h and beta.
+
+    One field moves per proposal, except that shrinking n also lowers h when h would otherwise
+    exceed it (h > n is not a configuration). Clamping to the bounds means two different steps can
+    land on the same proposal, so a batch may contain fewer distinct configurations than asked for;
+    the caller (`loop.py`) de-duplicates.
     """
     name = "lwe-mutate"
     _N_STEPS = (0.5, 0.75, 1.5, 2.0)
@@ -137,7 +142,10 @@ class LWEConfigMutationGenerator:
                 lo, hi = _BOUNDS[key]
                 cfg[key] = float(min(max(cfg[key], lo), hi))
             cfg["h"] = float(min(cfg["h"], cfg["n"]))     # h > n is invalid by construction
-            text = ",".join(f"{key}={cfg[key]:g}" for key in ("n", "h", "q", "beta")) \
+            # ":.0f", not ":g": these are integer-valued parameters and %g keeps only 6 significant
+            # digits, so a modulus such as ML-DSA's 8380417 would silently become 8380420 and the
+            # attack would run on a different problem than the one named.
+            text = ",".join(f"{key}={cfg[key]:.0f}" for key in ("n", "h", "q", "beta")) \
                 + f",secret={cfg['secret']}"
             proposal = canonical_config(text)
             if proposal and proposal != canonical_config(base):

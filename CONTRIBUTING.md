@@ -138,9 +138,10 @@ cd phase0 && PYTHONPATH=. python3 -m pytest tests -q -p no:cacheprovider
 
 With the extras above plus node and Playwright, this gives 2,984 passed and 1 skipped in about 4 minutes 15
 seconds (2026-12-01). The one skip, `tests/test_estimator_proxy.py::test_real_estimator_bits_are_sane`, needs
-a separate lattice-estimator environment. With node but without Playwright, the figure on 2026-12-12 was
-3,005 passed and 15 skipped in 1 minute 16 seconds, in the UTC timezone (see the pitfall below if you are
-west of UTC).
+a separate lattice-estimator environment. With node but without Playwright, measured on 2026-12-12:
+`TZ=UTC` gives 3,014 passed, 15 skipped and 0 failed in about 1 minute 13 seconds; the same run in a
+timezone west of UTC gives 3,012 passed, 15 skipped and 2 failed, for the reason in the first
+pitfall below.
 
 CI (`.github/workflows/ci.yml`) runs on pushes to `main`, on pull requests and on manual dispatch, with
 Python 3.11 and 3.12. It installs the package with `pip install ".[dev,serve,store,chem,api]"` and sets up

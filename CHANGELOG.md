@@ -19,9 +19,14 @@ records.
   which one produced the frontier.
 - `--margin` reports how far a measured frontier sits from a standardised parameter set, in lattice
   dimension and in the expected Hamming weight of the secret. Both, because the attacks in this
-  literature need a sparse secret and ML-KEM's is centred binomial: closing the dimension gap alone
-  would not bring it into reach. Reference parameters come from FIPS 203 with the expected weight
-  computed from eta; ML-DSA is omitted rather than guessed. No output converts to bits of security.
+  literature need a sparse secret and the standardised secrets are dense: closing the dimension gap
+  alone would bring neither ML-KEM nor ML-DSA into reach. Reference parameters are read off
+  FIPS 203 Table 2 and FIPS 204 Table 1, with the expected weight computed from eta by the formula
+  that fits each scheme -- centred binomial for ML-KEM, uniform on [-eta, eta] for ML-DSA, which is
+  the denser of the two. No output converts to bits of security.
+- The margin's envelope is the false-discovery-confirmed one (`BoundaryMap.crackable()`), never the
+  configurations whose posterior mean clears the threshold. A run that confirms nothing now reports
+  no envelope and no gap factors instead of an envelope built from unconfirmed means.
 - `AISCI_GENERATE=mutate` on a cryptanalysis oracle proposes valid configurations instead of string
   edits the parser rejects. The LWE oracle declares `kind="cryptanalysis"` and no longer prints as
   an unknown oracle kind.

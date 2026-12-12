@@ -542,10 +542,19 @@ def _boundary_pool(args) -> list[str]:
 
 def _print_boundary(result, args, pool: list[str]) -> None:
     """The boundary map, then the gap report when --margin was given."""
-    dropped = len(pool) - len(result.stats)
-    if dropped > 0:
-        print(f"note: {dropped} of {len(pool)} configs were not valid LWE configurations and were "
+    # Two different causes, counted apart: a config the parser rejects, and two spellings of the
+    # same config that the canonicaliser collapses. Reporting a collapsed duplicate as "not valid"
+    # sends the reader looking for a typo that is not there.
+    from .discovery.lwe import canonical_config
+    canon = [canonical_config(c) for c in pool]
+    invalid = sum(1 for c in canon if c is None)
+    collapsed = len(pool) - invalid - len({c for c in canon if c is not None})
+    if invalid > 0:
+        print(f"note: {invalid} of {len(pool)} configs were not valid LWE configurations and were "
               f"dropped", file=sys.stderr)
+    if collapsed > 0:
+        print(f"note: {collapsed} of {len(pool)} configs were duplicate spellings of another "
+              f"config and were merged", file=sys.stderr)
     print(result.summary())
     if result.stopped_early:
         print(f"  stopped early: {result.evaluations} of the {args.budget} evaluations were enough")
@@ -1264,7 +1273,7 @@ def _parser() -> argparse.ArgumentParser:
                     help="also propose literature-grounded hypotheses (indexes the corpus)")
     fd = command("federated")
     fd.add_argument("domain", nargs="?", default=None,
-                    help=f"domain to federate (default: chemistry). Available: {_DOMAINS}")
+                    help=f"domain to federate (default: the first available). Available: {_DOMAINS}")
     fd.add_argument("--sites", type=positive_int, default=3, help="private sites to simulate")
     fd.add_argument("--objective", default=None, help="objective (default: the domain's first objective)")
     fd.add_argument("--rounds", type=positive_int, default=5, help="screening rounds per site")
@@ -1602,7 +1611,11 @@ def _run(args) -> int:
             print(f"note: only {len(result.site_results)} site(s) were formed: the pool has fewer "
                   f"candidates than the {args.sites} sites requested (each site gets at least one)",
                   file=sys.stderr)
-        name = args.domain or "chemistry"
+        # Same default Copilot.federated applied: chemistry when registered, else the first
+        # domain there (AISCI_SIM=lwe registers no chemistry slot).
+        from .platform.domains import build_domains
+        _reg = build_domains(cop.settings)
+        name = args.domain or ("chemistry" if "chemistry" in _reg else next(iter(_reg), ""))
         _print_federated(result, persisted=bool(args.ledger), policy=policy,
                          oracle=dict(_domain_oracles(cop, [name])).get(name), domain=name)
         _print_saved("federated", cop,

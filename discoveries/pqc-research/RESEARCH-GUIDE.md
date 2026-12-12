@@ -12,7 +12,7 @@ All commands run from `phase0/` with `PYTHONPATH=.` and need no API key, no netw
 
 ## Start here: what the question splits into
 
-The worry about AI and encryption is really three questions, and they need different tools:
+The worry about AI and encryption splits into four questions, and they need different tools:
 
 | Question | What answers it here |
 |---|---|
@@ -101,20 +101,34 @@ Three things in that output are easy to misread, and all three are load-bearing:
 
 ```
 attack-reach margin: brute-force sparse-secret search, budget 5000*beta, 180 evaluations, crack threshold 0.50
-  reached: n=48, secret weight h=3 (6.2% of n, binary secret) over 3 config group(s)
+  confirmed reach: n=48, secret weight h=4 (8.3% of n, binary secret) over 10 confirmed config(s)
+  the largest confirmed n and the largest confirmed h come from different configurations; no single run achieved both
+  5 config(s) in the pool were not confirmed crackable and bound nothing; they are unsupported, not safe
   gap to each reference set (both directions must close for it to be in reach):
     reference               dimension      secret weight   in reach?
-    ML-KEM-512                 10.7x short   117.3x short  no  (secret is not sparse)
-    ML-KEM-768                 16.0x short   160.0x short  no  (secret is not sparse)
-    ML-KEM-1024                21.3x short   213.3x short  no  (secret is not sparse)
-    FHE-bootstrap-sparse     1365.3x short    21.3x short  no
+    ML-KEM-512                 10.7x short    88.0x short  no  (secret is not sparse)
+    ML-KEM-768                 16.0x short   120.0x short  no  (secret is not sparse)
+    ML-KEM-1024                21.3x short   160.0x short  no  (secret is not sparse)
+    ML-DSA-44                  21.3x short   204.8x short  no  (secret is not sparse)
+    ML-DSA-65                  26.7x short   284.4x short  no  (secret is not sparse)
+    ML-DSA-87                  37.3x short   358.4x short  no  (secret is not sparse)
+    FHE-bootstrap-sparse     1365.3x short    16.0x short  no
 ```
 
 **The two columns are the whole point.** The dimension gap is the obvious one. The secret-weight gap
 is the one that gets left out of the public conversation: these attacks need a *sparse* secret, and
-ML-KEM's secret is centred binomial, so about two thirds of its coefficients are non-zero. Closing
-the dimension gap alone would not bring ML-KEM into reach — the attack class does not apply to a
-dense secret at any dimension. That is why both gaps are printed and why "in reach?" requires both.
+the standardised secrets are dense. ML-KEM's is centred binomial, so about two thirds of its
+coefficients are non-zero; ML-DSA's is uniform on [−η, η] (FIPS 204 Algorithm 31), which is denser
+still — four fifths at η=2. Closing the dimension gap alone would bring neither into reach, because
+the attack class does not apply to a dense secret at any dimension. That is why both gaps are
+printed and why "in reach?" requires both.
+
+**"Confirmed reach" means confirmed.** The envelope uses only configurations the false-discovery
+control confirmed, never ones whose average merely sits above the threshold — a pool of
+configurations is a multiple-comparisons problem, and one lucky run must not extend what you report.
+A run that confirms nothing prints no gap factors at all. The largest confirmed `n` and the largest
+confirmed `h` are taken independently, so they may come from different configurations; the report
+says so when they do.
 
 For a defender the useful reading is which direction would have to move, and that also tells you
 where the real exposure is: the one sparse-secret row is bootstrapping in CKKS, BFV and BGV, where
@@ -165,6 +179,7 @@ The reporting rules from [`SETUP.md`](SETUP.md) apply, and these are the ones pe
   interface and names the upstream projects; none is connected or tested.
 - No quantum attack simulation. Quantum attack cost is literature in category 35, not something this
   code computes.
-- No ML-DSA reference row in the margin, because its per-set η was not verified against the standard
-  when the module was written.
+- No reference row for any parameter set whose values were not read off the standard. The table
+  covers ML-KEM (FIPS 203 Table 2), ML-DSA (FIPS 204 Table 1) and one sparse-secret FHE regime;
+  anything else would be a guess, and a guessed row is worse than no row.
 - No hardness estimation of any kind without SageMath and the Lattice Estimator.

@@ -298,9 +298,10 @@ def require_pool(settings, sim_domain: str) -> list:
     if pool is None:
         raise ValueError(
             f"AISCI_SIM={getattr(settings, 'sim', '?')} is a {sim_domain} oracle with no built-in "
-            f"candidate pool; the shipped pools cover {sorted(set(_SIM_DOMAIN_HOME))} oracles "
-            "(molecules, benchmark vectors, peptides and LWE attack configurations). Use a "
-            "supported AISCI_SIM value, or pass your own candidates from Python.")
+            f"candidate pool; AISCI_SIM oracles with a built-in pool are "
+            f"{sorted(set(_SIM_DOMAIN_HOME))} (molecules and LWE attack configurations). The "
+            "optimization and biology domains ship pools too, but no AISCI_SIM oracle selects "
+            "them. Use a supported AISCI_SIM value, or pass your own candidates from Python.")
     return pool
 
 
