@@ -295,6 +295,51 @@ class Copilot:
             return self.discovery.run(cands, objectives=objs, rounds=rounds, batch=batch)
         return self.discovery.run(cands, objective=objs[0], rounds=rounds, batch=batch)
 
+    def boundary(self, pool: list[str] | None = None, *, budget: int = 240, batch: int = 1,
+                 threshold: float = 0.5, surrogate: str = "beta", attack: str = "proxy",
+                 fdr_q: float = 0.1, dependence: str = "independent", seed0: int = 0):
+        """Map the crack/safe boundary of an attack over LWE configurations (`BoundaryMapper`).
+
+        Where `discover` hunts the single most crackable configuration, this spends its budget on
+        the configurations whose crack probability is least certain near `threshold`, and reports a
+        frontier per configuration group plus a false-discovery-controlled crackable verdict.
+
+        `attack` picks which tier actually runs:
+          proxy    — the placeholder crack proxy of `discovery/lwe.py`, a formula in the LWE
+                     parameters. No attack runs; a frontier from it measures the formula.
+          baseline — `lwe_instance.baseline_attack_backend`: generate a real instance and search
+                     sparse secrets under a candidate budget of 5000*beta. Succeeds only on toy
+                     parameters, and a crack counts only when the recovered secret matches.
+
+        `pool=None` uses the cryptography domain's built-in configurations. Needs no corpus index.
+        Returns the `BoundaryMap`; `discovery/margin.py` turns it into a gap report. Holds the
+        data-dir lock while it runs."""
+        from .discovery.boundary import BoundaryMapper
+        from .discovery.lwe import LWEAttackSimulator
+        from .platform.domains import _LWE_LIBRARY
+        if attack not in ("proxy", "baseline"):
+            raise ValueError(f"attack must be 'proxy' or 'baseline', got {attack!r}")
+        budget = _check_count("budget", budget)
+        batch = _check_count("batch", batch)
+        backend = None
+        if attack == "baseline":
+            from .discovery.lwe_instance import baseline_attack_backend
+            backend = baseline_attack_backend
+        # The configured oracle when it is already a cryptanalysis one (so an injected estimator
+        # carries through), else a fresh LWE oracle: the boundary mapper is defined on LWE configs
+        # and a chemistry oracle cannot score them.
+        sim = self.simulator
+        if getattr(sim, "domain", "") != "cryptanalysis" or backend is not None:
+            sim = LWEAttackSimulator(attack_backend=backend)
+        cands = list(pool) if pool else list(_LWE_LIBRARY)
+        with self._data_dir_lock():
+            result = BoundaryMapper(sim, threshold=threshold, surrogate=surrogate).map(
+                cands, budget=budget, batch=batch, seed0=seed0, fdr_q=fdr_q, dependence=dependence)
+        self.log.record("boundary", {"attack": attack, "configs": len(cands),
+                                    "evaluations": result.evaluations, "threshold": threshold,
+                                    "crackable": len(result.crackable()), "surrogate": surrogate})
+        return result
+
     @property
     def kg_path(self):
         return self.settings.data_dir / "kg.json"
