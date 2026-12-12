@@ -121,11 +121,30 @@ def test_help_fallback_names_the_real_cause(capsys, monkeypatch, no_copilot):
     assert "not available with the current configuration (unknown AISCI_EMBED='bogus'" in out
     assert "AISCI_SIM" not in out
     monkeypatch.delenv("AISCI_EMBED")
-    monkeypatch.setenv("AISCI_SIM", "lwe")              # loads, but build_domains refuses it
+    # An oracle whose problem class ships no candidate pool: the settings load, build_domains
+    # refuses, and the help has to name that cause rather than a load failure. AISCI_SIM=lwe is
+    # not such a value any more — it has the cryptography domain.
+    from aiscience.discovery import simulator as sim_mod
+
+    class _Astronomy:
+        name, domain = "telescope", "astronomy"
+
+        def objectives(self):
+            return ["seeing"]
+
+    monkeypatch.setattr(sim_mod, "build_simulator", lambda settings=None: _Astronomy())
     assert cli.main(["research", "-h"]) == 0
     out = " ".join(capsys.readouterr().out.split())
-    assert "not available with the current configuration (AISCI_SIM=lwe" in out
+    assert "not available with the current configuration (AISCI_SIM=stub is a astronomy" in out
     assert "could not be loaded" not in out
+
+
+def test_lwe_help_lists_the_cryptography_domain(capsys, monkeypatch, no_copilot):
+    monkeypatch.setenv("AISCI_SIM", "lwe")              # loads and has a home domain now
+    assert cli.main(["research", "-h"]) == 0
+    out = " ".join(capsys.readouterr().out.split())
+    assert "cryptography (crack)" in out
+    assert "not available with the current configuration" not in out
 
 
 def test_an_empty_string_default_is_not_shown(capsys):

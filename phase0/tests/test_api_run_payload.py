@@ -167,7 +167,8 @@ def test_job_over_all_domains_reports_coverage_and_fdr(real_api):
     assert job["status"] == "done", job
     r = job["result"]
     assert [row["domain"] for row in r["coverage"]][:3] == ["chemistry", "optimization", "biology"]
-    assert {row["domain"] for row in r["coverage"]} == {"chemistry", "optimization", "biology"}
+    assert ({row["domain"] for row in r["coverage"]}
+            == {"chemistry", "optimization", "biology", "cryptography"})
     assert sum(row["tested"] for row in r["coverage"]) == r["tested"] > 0
     assert all(row["tested"] > 0 for row in r["coverage"])
     assert sum(row["promoted"] for row in r["coverage"]) == len(r["promoted"])

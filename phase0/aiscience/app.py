@@ -274,20 +274,17 @@ class Copilot:
 
         `objective` may name several objectives separated by commas (a Pareto run); repeats are
         dropped, and a list that names nothing raises ValueError. rounds and batch must be >= 1.
-        Without `candidates`, the simulator must score molecules (a chemistry or the generic stub
-        oracle); any other oracle (e.g. AISCI_SIM=lwe) raises ValueError, since the only built-in
-        pool is the molecule library."""
-        from .discovery.library import default_library
+        Without `candidates`, the built-in pool for the simulator's problem class is used
+        (`platform.domains.default_pool`): the molecule library for a chemistry or the generic stub
+        oracle, the LWE attack configurations for AISCI_SIM=lwe. An oracle whose problem class ships
+        no pool raises ValueError."""
+        from .platform.domains import require_pool
         rounds = _check_count("rounds", rounds)
         batch = _check_count("batch", batch)
         if candidates is None:
             sim_domain = getattr(self.simulator, "domain", "chemistry")
-            if sim_domain not in ("chemistry", "generic"):
-                raise ValueError(
-                    f"AISCI_SIM={self.settings.sim} is a {sim_domain} oracle with no built-in candidate "
-                    "pool; discover ships the molecule library only. Use AISCI_SIM=stub|rdkit|shape|vina, "
-                    "or pass your own candidates (Copilot.discover(candidates=[...])).")
-        cands = candidates if candidates is not None else default_library()
+            candidates = require_pool(self.settings, sim_domain)
+        cands = candidates
         obj = objective or (self.settings.discover_objective or None)
         if obj is None:
             return self.discovery.run(cands, objective=None, rounds=rounds, batch=batch)

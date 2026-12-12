@@ -7,6 +7,9 @@ get a predicted value before any expensive evaluation — guided search.
 
   - `NullGenerator`           — propose nothing (rank-only; the default).
   - `StringMutationGenerator` — generic/keyless: edit leader strings (for the stub).
+  - `LWEConfigMutationGenerator` — cryptanalysis (AISCI_SIM=lwe / the cryptography domain):
+    move one field of an LWE attack configuration along a fixed ladder of steps, so every
+    proposal is a valid, canonical config rather than text the parser rejects.
   - `SelfiesMutationGenerator`— chemistry (optional `pip install selfies`): mutate at
     the SELFIES level, so every proposal decodes to a VALID molecule (synthesizability
     still gated downstream by the simulator's validity check). The token alphabet is
@@ -82,6 +85,64 @@ class StringMutationGenerator:
         if op == 1:                       # insert
             return s[:pos] + ch + s[pos:]
         return (s[:pos] + s[pos + 1:]) or "A"   # delete (never empty)
+
+
+class LWEConfigMutationGenerator:
+    """Mutate LWE attack configurations so every proposal is a valid, canonical config.
+
+    Generic string edits turn "n=64,h=4" into text that `lwe.parse_config` rejects, so the loop
+    would drop almost every proposal. This generator moves one field at a time along a fixed ladder
+    of steps, clamps the result into `lwe._BOUNDS`, keeps h <= n, and returns the canonical
+    spelling, so a proposal is always a configuration the oracle can score. It proposes nothing for
+    a leader that does not parse, and never returns the leader unchanged.
+
+    Steps are multiplicative on n (dimension is explored on a log-ish scale, where the published
+    attacks report their reach) and additive on h and beta.
+    """
+    name = "lwe-mutate"
+    _N_STEPS = (0.5, 0.75, 1.5, 2.0)
+    _H_STEPS = (-2, -1, 1, 2)
+    _BETA_STEPS = (-10, -5, 5, 10)
+
+    def __init__(self):
+        self._counter = 0
+
+    def reset(self, seed: int = 0) -> None:
+        self._counter = seed                  # same seed -> same proposal sequence
+
+    def propose(self, leaders: list[str], k: int) -> list[str]:
+        from .lwe import _BOUNDS, canonical_config, parse_config
+        if not leaders:
+            return []
+        out: list[str] = []
+        for j in range(k):
+            self._counter += 1
+            base = leaders[j % len(leaders)]
+            cfg = parse_config(base)
+            if cfg is None:                   # not a configuration: nothing sensible to mutate
+                continue
+            h_ = _h(base, self._counter)
+            field = ("n", "h", "beta")[h_ % 3]
+            cfg = dict(cfg)
+            if field == "n":
+                step = self._N_STEPS[(h_ // 3) % len(self._N_STEPS)]
+                cfg["n"] = float(max(2, round(cfg["n"] * step)))
+            elif field == "h":
+                step = self._H_STEPS[(h_ // 3) % len(self._H_STEPS)]
+                cfg["h"] = float(cfg["h"] + step)
+            else:
+                step = self._BETA_STEPS[(h_ // 3) % len(self._BETA_STEPS)]
+                cfg["beta"] = float(cfg["beta"] + step)
+            for key in ("n", "h", "beta"):
+                lo, hi = _BOUNDS[key]
+                cfg[key] = float(min(max(cfg[key], lo), hi))
+            cfg["h"] = float(min(cfg["h"], cfg["n"]))     # h > n is invalid by construction
+            text = ",".join(f"{key}={cfg[key]:g}" for key in ("n", "h", "q", "beta")) \
+                + f",secret={cfg['secret']}"
+            proposal = canonical_config(text)
+            if proposal and proposal != canonical_config(base):
+                out.append(proposal)
+        return out
 
 
 class SelfiesMutationGenerator:
@@ -207,6 +268,8 @@ def build_generator(settings, simulator, llm=None):
         else:
             return LLMGenerator(llm, domain=domain)
     if mode in ("mutate", "llm"):
+        if domain == "cryptanalysis":
+            return LWEConfigMutationGenerator()   # keyless; every proposal parses as a config
         if domain == "chemistry":
             if _has_selfies():
                 return SelfiesMutationGenerator()

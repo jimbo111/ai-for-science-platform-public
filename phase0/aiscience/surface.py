@@ -44,6 +44,8 @@ ORACLE_LABELS: dict[str, str] = {
     "heuristic": "sequence heuristic",
     "cheminformatics": "computed descriptors",
     "physics": "structure-based score",
+    "cryptanalysis": ("attack-configuration proxy: how often one stated attack recovers the secret "
+                      "at its stated budget (not a hardness or security estimate)"),
     "unknown": "unknown oracle kind",
 }
 

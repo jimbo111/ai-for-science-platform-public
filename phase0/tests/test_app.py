@@ -172,16 +172,28 @@ def test_corrupt_kg_is_moved_aside_with_a_clear_error(tmp_path):
 
 # ---- Discover without candidates needs a molecule-scoring oracle ----
 
-def test_discover_refuses_builtin_pool_for_non_chemistry_oracle():
+def test_discover_uses_the_builtin_pool_of_the_oracles_problem_class():
     import pytest
+    from aiscience.platform.domains import _LWE_LIBRARY
     s = Settings()
     s.sim = "lwe"
     cop = Copilot(s, auto_index=False)
-    with pytest.raises(ValueError, match="AISCI_SIM=lwe"):
-        cop.discover()
+    # no candidates given: the LWE configuration pool, not the molecule library
+    d = cop.discover("crack", rounds=1, batch=3)
+    assert d.best in _LWE_LIBRARY
     d = cop.discover("crack", candidates=["n=40,h=1,beta=40", "n=48,h=2,beta=35", "n=400,h=40,beta=20"],
                      rounds=1, batch=2)
     assert d.best
+    # an oracle whose problem class ships no pool still refuses rather than scoring molecules
+    class _Astronomy:
+        name, domain = "telescope", "astronomy"
+
+        def objectives(self):
+            return ["seeing"]
+
+    cop.simulator = _Astronomy()
+    with pytest.raises(ValueError, match="astronomy oracle with no built-in"):
+        cop.discover()
 
 
 # ---- Misspelt names and out-of-range counts raise instead of being substituted ----

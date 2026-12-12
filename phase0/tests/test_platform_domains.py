@@ -118,15 +118,54 @@ def test_canonical_forms_and_noise_keyed_on_them():
         assert b.evaluate("1; 2 ,3,4", seed=seed) == w
 
 
-# ---- A non-chemistry AISCI_SIM has no built-in candidate pool ----
-def test_build_domains_rejects_a_non_chemistry_oracle():
+# ---- The configured oracle is registered in the slot that owns its problem class ----
+def test_lwe_oracle_takes_the_cryptography_slot_and_drops_chemistry():
     from aiscience.config import Settings
     s = Settings()
     s.sim = "lwe"
-    with pytest.raises(ValueError, match="AISCI_SIM=lwe"):
-        build_domains(s)
+    doms = build_domains(s)
+    # the cryptanalysis oracle scores LWE configurations, not molecules, so no chemistry domain
+    assert "chemistry" not in doms
+    assert doms["cryptography"].simulator.name == "lwe"
+    assert doms["cryptography"].objectives == ["crack"]
+    assert {"optimization", "biology"} <= set(doms)
     s.sim = "stub"
-    assert "chemistry" in build_domains(s)
+    doms = build_domains(s)
+    # the default build still ships cryptography, on its own keyless oracle
+    assert doms["chemistry"].simulator.name == "stub"
+    assert doms["cryptography"].simulator.name == "lwe"
+
+
+def test_build_domains_rejects_an_oracle_whose_problem_class_has_no_pool():
+    from aiscience.config import Settings
+    from aiscience.discovery import simulator as sim_mod
+
+    class _Astronomy:
+        name, domain = "telescope", "astronomy"
+
+        def objectives(self):
+            return ["seeing"]
+
+    s = Settings()
+    real = sim_mod.build_simulator
+    sim_mod.build_simulator = lambda settings=None: _Astronomy()
+    try:
+        with pytest.raises(ValueError, match="astronomy oracle with no built-in"):
+            build_domains(s)
+    finally:
+        sim_mod.build_simulator = real
+
+
+def test_cryptography_pool_is_valid_canonical_and_spans_a_transition():
+    doms = build_domains()
+    dom = doms["cryptography"]
+    sim = dom.simulator
+    assert len(dom.candidates) >= 2                     # the hypothesis generator needs two
+    assert all(sim.is_valid(c) for c in dom.candidates)
+    assert all(sim.canonical(c) == c for c in dom.candidates)   # shipped pool already canonical
+    assert len(set(dom.candidates)) == len(dom.candidates)
+    vals = [sim.true_value(c, "crack") for c in dom.candidates]
+    assert max(vals) > 0.8 and min(vals) < 0.2          # a real crack/safe landscape, not a plateau
 
 
 def test_loop_merges_peptide_spelling_variants():
