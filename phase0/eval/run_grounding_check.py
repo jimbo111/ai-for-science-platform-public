@@ -95,10 +95,15 @@ def content(s: str) -> set[str]:
 
 
 # (query, [acceptable domain-category substrings]) — a top-k hit in ANY counts as on-domain.
-# Re-derived 2026-11-25 against all 34 categories of papers/categories.json (01_autonomous-ai-scientists
-# ... 34_scientific-instrumentation-facilities): on-topic papers filed under 08, 09, 21, 23, 24, 27 or 29
-# were scored off-domain by the earlier 01-19-only lists. Every substring must match exactly one
-# category key (tests/test_eval_labels.py).
+# Re-derived 2026-11-25 against the 34 categories of papers/categories.json at that date
+# (01_autonomous-ai-scientists ... 34_scientific-instrumentation-facilities): on-topic papers filed
+# under 08, 09, 21, 23, 24, 27 or 29 were scored off-domain by the earlier 01-19-only lists. On
+# 2026-12-12 the post-quantum probe also began accepting 35_post-quantum-cryptography, the category
+# created that day. No probe was ADDED for it: this list is a relevance regression guard against a
+# fixed floor, and a query whose category holds 13 papers scores near zero and would spend the
+# guard's margin (it dropped mean top-1 from 8.25 to 7.94 against a floor of 7.9). Coverage of a
+# thin field is measured by eval/run_coverage_probe.py, which is where the PQC questions live.
+# Every substring must match exactly one category key (tests/test_eval_labels.py).
 PROBES = [
     ("methods that improve protein-ligand binding affinity prediction", ["12_biology", "13_chemistry", "06_foundation", "24_protein", "27_pharmacology"]),
     ("machine-learning interatomic potentials for molecular dynamics", ["13_chemistry", "04_simulation", "14_physics", "18_ml-methods"]),
@@ -107,7 +112,8 @@ PROBES = [
     ("graph neural networks for molecular property prediction", ["13_chemistry", "18_ml-methods", "12_biology",
                                                                  "27_pharmacology"]),
     ("quantum error correction with surface codes", ["19_quantum"]),
-    ("post-quantum cryptography lattice-based schemes", ["19_quantum", "17_math", "21_cryptography"]),
+    ("post-quantum cryptography lattice-based schemes", ["19_quantum", "17_math", "21_cryptography",
+                                                         "35_post-quantum"]),
     ("diffusion models for de novo molecule generation", ["13_chemistry", "18_ml-methods", "12_biology",
                                                         "24_protein", "27_pharmacology"]),
     ("active learning to reduce experimental cost in materials discovery", ["13_chemistry", "03_experiment", "05_scientific"]),

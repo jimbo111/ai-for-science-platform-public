@@ -173,6 +173,10 @@ class LWEAttackSimulator:
 
     name = "lwe"
     domain = "cryptanalysis"
+    # `kind` names what scored the candidate (surface.ORACLE_LABELS). It describes the tier that
+    # actually ran: the default build has no attack backend, so both tiers are the placeholder
+    # proxy. The label says so; it must never read as a hardness estimate.
+    kind = "cryptanalysis"
 
     def __init__(self, noise: float = 0.06, attack_backend=None, difficulty_fn=None):
         self._sigma = max(0.0, noise)
@@ -184,6 +188,10 @@ class LWEAttackSimulator:
         # so it is NOT cheap.
         self.cheap = difficulty_fn is None and (
             attack_backend is None or getattr(attack_backend, "cheap", False))
+        # `measured` is True when a high-fidelity evaluate() runs a real attack rather than the
+        # placeholder proxy. Read by the domain registry and the CLI to label the run honestly;
+        # it says an attack ran, not that the attack is relevant to any deployed parameter set.
+        self.measured = attack_backend is not None
 
     def canonical(self, candidate: str) -> str:
         """One identity per instance (collapses reordered / default-spelled candidates). Falls back to

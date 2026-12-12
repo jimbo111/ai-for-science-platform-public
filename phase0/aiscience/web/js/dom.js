@@ -115,6 +115,7 @@ export const ORACLE_SHORT = {
   heuristic: 'sequence heuristic',
   cheminformatics: 'computed descriptors',
   physics: 'structure-based score',
+  cryptanalysis: 'attack-configuration proxy',
 };
 export function oracleText(oracle) {
   if (!oracle || typeof oracle !== 'object') return '';

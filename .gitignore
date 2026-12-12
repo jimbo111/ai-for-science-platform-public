@@ -33,3 +33,6 @@ tmp/
 # local audit logs (never committed)
 receipts/
 review-receipts/
+
+# Per-worktree plans
+tasks/todo.md

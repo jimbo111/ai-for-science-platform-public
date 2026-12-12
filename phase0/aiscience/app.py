@@ -274,20 +274,17 @@ class Copilot:
 
         `objective` may name several objectives separated by commas (a Pareto run); repeats are
         dropped, and a list that names nothing raises ValueError. rounds and batch must be >= 1.
-        Without `candidates`, the simulator must score molecules (a chemistry or the generic stub
-        oracle); any other oracle (e.g. AISCI_SIM=lwe) raises ValueError, since the only built-in
-        pool is the molecule library."""
-        from .discovery.library import default_library
+        Without `candidates`, the built-in pool for the simulator's problem class is used
+        (`platform.domains.default_pool`): the molecule library for a chemistry or the generic stub
+        oracle, the LWE attack configurations for AISCI_SIM=lwe. An oracle whose problem class ships
+        no pool raises ValueError."""
+        from .platform.domains import require_pool
         rounds = _check_count("rounds", rounds)
         batch = _check_count("batch", batch)
         if candidates is None:
             sim_domain = getattr(self.simulator, "domain", "chemistry")
-            if sim_domain not in ("chemistry", "generic"):
-                raise ValueError(
-                    f"AISCI_SIM={self.settings.sim} is a {sim_domain} oracle with no built-in candidate "
-                    "pool; discover ships the molecule library only. Use AISCI_SIM=stub|rdkit|shape|vina, "
-                    "or pass your own candidates (Copilot.discover(candidates=[...])).")
-        cands = candidates if candidates is not None else default_library()
+            candidates = require_pool(self.settings, sim_domain)
+        cands = candidates
         obj = objective or (self.settings.discover_objective or None)
         if obj is None:
             return self.discovery.run(cands, objective=None, rounds=rounds, batch=batch)
@@ -297,6 +294,61 @@ class Copilot:
         if len(objs) > 1:                                   # several distinct objectives -> Pareto
             return self.discovery.run(cands, objectives=objs, rounds=rounds, batch=batch)
         return self.discovery.run(cands, objective=objs[0], rounds=rounds, batch=batch)
+
+    def boundary(self, pool: list[str] | None = None, *, budget: int = 240, batch: int = 1,
+                 threshold: float = 0.5, surrogate: str = "beta", attack: str = "proxy",
+                 fdr_q: float = 0.1, dependence: str = "independent", seed0: int = 0):
+        """Map the crack/safe boundary of an attack over LWE configurations (`BoundaryMapper`).
+
+        Where `discover` hunts the single most crackable configuration, this spends its budget on
+        the configurations whose crack probability is least certain near `threshold`, and reports a
+        frontier per configuration group plus a false-discovery-controlled crackable verdict.
+
+        `attack` picks which tier actually runs:
+          proxy    — the placeholder crack proxy of `discovery/lwe.py`, a formula in the LWE
+                     parameters. No attack runs; a frontier from it measures the formula.
+          baseline — `lwe_instance.baseline_attack_backend`: generate a real instance and search
+                     sparse secrets under a candidate budget of 5000*beta. Succeeds only on toy
+                     parameters, and a crack counts only when the recovered secret matches.
+
+        `pool=None` uses the cryptography domain's built-in configurations. Needs no corpus index.
+        Returns the `BoundaryMap`; `discovery/margin.py` turns it into a gap report. Holds the
+        data-dir lock while it runs."""
+        from .discovery.boundary import BoundaryMapper
+        from .discovery.lwe import LWEAttackSimulator
+        from .platform.domains import _LWE_LIBRARY
+        if attack not in ("proxy", "baseline"):
+            raise ValueError(f"attack must be 'proxy' or 'baseline', got {attack!r}")
+        budget = _check_count("budget", budget)
+        batch = _check_count("batch", batch)
+        backend = None
+        if attack == "baseline":
+            from .discovery.lwe_instance import baseline_attack_backend
+            backend = baseline_attack_backend
+        # The boundary mapper is defined on LWE configs, so a non-cryptanalysis oracle (a chemistry
+        # one, say) cannot score them and is replaced. A cryptanalysis oracle is kept; when a
+        # backend is requested it is rebuilt with that backend AND the configured oracle's own cheap
+        # tier -- an injected estimator-backed difficulty_fn drives the surrogate and the conformal
+        # calibration, so dropping it here would silently calibrate the placeholder instead.
+        sim = self.simulator
+        if getattr(sim, "domain", "") != "cryptanalysis":
+            sim = LWEAttackSimulator(attack_backend=backend)
+        elif backend is not None:
+            sim = LWEAttackSimulator(noise=getattr(sim, "_sigma", 0.06), attack_backend=backend,
+                                     difficulty_fn=getattr(sim, "_difficulty_fn", None))
+        # `pool is None` means "use the built-in library"; an explicitly empty pool is a caller
+        # error and is refused rather than silently mapping all 16 built-in configs.
+        if pool is not None and not list(pool):
+            raise ValueError("pool is empty: pass None for the built-in LWE library, or at least "
+                             "one configuration")
+        cands = list(pool) if pool is not None else list(_LWE_LIBRARY)
+        with self._data_dir_lock():
+            result = BoundaryMapper(sim, threshold=threshold, surrogate=surrogate).map(
+                cands, budget=budget, batch=batch, seed0=seed0, fdr_q=fdr_q, dependence=dependence)
+        self.log.record("boundary", {"attack": attack, "configs": len(cands),
+                                    "evaluations": result.evaluations, "threshold": threshold,
+                                    "crackable": len(result.crackable()), "surrogate": surrogate})
+        return result
 
     @property
     def kg_path(self):
@@ -450,7 +502,10 @@ class Copilot:
         from .platform.domains import Domain, build_domains
         rounds = _check_count("rounds", rounds)
         registry = build_domains(self.settings)
-        name = domain_name or "chemistry"
+        # Default to chemistry when it is registered, else the first registered domain: with a
+        # cryptanalysis oracle (AISCI_SIM=lwe) there is no chemistry slot, and a hard-coded default
+        # would make the no-argument call fail on a registry that is otherwise fine.
+        name = domain_name or ("chemistry" if "chemistry" in registry else next(iter(registry), ""))
         base = registry.get(name)
         if base is None:
             raise ValueError(f"unknown domain {name!r}; available: {list(registry)}")

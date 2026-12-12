@@ -28,7 +28,8 @@ variables; no external API is required.
     screening, AutoDock Vina, LWE), GP surrogates (`surrogate.py`), the statistical gate
     (`governance.py`), conformal bands (`conformal.py`) and the experiment designer (`designer.py`).
   - `platform/`: the cross-domain campaign, domain plugins, knowledge graph, Elo ranking and the research
-    program (`program.py`).
+    program (`program.py`). `domains.py` registers four domains (chemistry, optimization, biology,
+    cryptography); `_SIM_DOMAIN_HOME` decides which slot the `AISCI_SIM` oracle takes.
   - `federated/`: the multi-site FDR ledger, frontier and campaign. `privacy.py` holds differential-privacy
     and secure-sum primitives that only the tests and one section of `eval/benchmark_phase3.py` use; the
     federated record path does not call them and sends exact p-values and scores.
@@ -40,12 +41,15 @@ variables; no external API is required.
 - `tools/export_public_corpus.py`: writes the public copy of the corpus with abstracts blanked.
 - `papers/`: the corpus shards, category reading lists, author collections, extra query files and
   [papers/DATA-NOTICE.md](papers/DATA-NOTICE.md) (source credits and how to rebuild abstracts).
-- `architecture/`: design documents 00 to 26. Each starts with a status line saying what exists in code. Read
+- `architecture/`: design documents 00 to 27. Each starts with a status line saying what exists in code. Read
   `11-open-problems-and-limits.md` before changing how results are described; it defines the limits A1
   (in-silico results are not reality), A2 (parallel search inflates false discoveries) and B1 (calibrated
   uncertainty and information-gain selection are defined only when candidates are points in a fixed parametric
   space, not for open-ended mechanism proposals). Code cites these files by number, so do not rename them.
-- `discoveries/`: a write-up of the lattice-cryptanalysis study run with the LWE oracle.
+- `discoveries/`: the cryptography and post-quantum track. `pqc-research/RESEARCH-GUIDE.md` is the
+  researcher-facing path (what to ask, what to measure, what not to claim), `pqc-research/SETUP.md`
+  the reproduction runbook, and `pqc-ml-lattice-cryptanalysis.md` a worked study. The design is
+  `architecture/27`.
 - `Dockerfile` (repository root), `phase0/docker-compose.yml` and `DEPLOY.md`: the container build and the
   self-hosted stack.
 - `.github/workflows/ci.yml`: the CI gate.
@@ -75,6 +79,7 @@ PYTHONPATH=. python3 -m aiscience.cli info                  # active models and 
 PYTHONPATH=. python3 -m aiscience.cli ask "..."             # cited answer from the corpus
 PYTHONPATH=. python3 -m aiscience.cli hypothesize "..."     # ranked, grounded hypotheses
 PYTHONPATH=. python3 -m aiscience.cli discover quality      # one in-silico screening loop
+PYTHONPATH=. python3 -m aiscience.cli boundary --margin     # crack/safe frontier + the gap to ML-KEM
 PYTHONPATH=. python3 -m aiscience.cli campaign              # cross-domain campaign with gates
 PYTHONPATH=. python3 -m aiscience.cli research "goal"       # research program with FDR control
 PYTHONPATH=. python3 -m aiscience.cli federated             # simulated multi-site run
@@ -133,7 +138,10 @@ cd phase0 && PYTHONPATH=. python3 -m pytest tests -q -p no:cacheprovider
 
 With the extras above plus node and Playwright, this gives 2,984 passed and 1 skipped in about 4 minutes 15
 seconds (2026-12-01). The one skip, `tests/test_estimator_proxy.py::test_real_estimator_bits_are_sane`, needs
-a separate lattice-estimator environment.
+a separate lattice-estimator environment. With node but without Playwright, measured on 2026-12-12:
+`TZ=UTC` gives 3,014 passed, 15 skipped and 0 failed in about 1 minute 13 seconds; the same run in a
+timezone west of UTC gives 3,012 passed, 15 skipped and 2 failed, for the reason in the first
+pitfall below.
 
 CI (`.github/workflows/ci.yml`) runs on pushes to `main`, on pull requests and on manual dispatch, with
 Python 3.11 and 3.12. It installs the package with `pip install ".[dev,serve,store,chem,api]"` and sets up
@@ -231,10 +239,20 @@ collect_papers.py` starts a networked collection.
 
 ## Known pitfalls
 
+- Two jsdom tests fail in any timezone west of UTC and pass in CI, which runs UTC:
+  `test_web_markup.py::test_year_chart_mutes_future_dated_years` and
+  `test_web_public_copy.py::test_a_title_is_not_printed_twice_and_a_titles_only_corpus_is_explained`
+  (measured 2026-12-12 in MST, UTC-7). `tests/web_harness.js` stubs `Date.now()` to midnight UTC on
+  1 January, and `web/js/library.js` reads the *local* year from it
+  (`new Date(Date.now()).getFullYear()`, lines 64 and 325), which is the previous year at any
+  negative offset. `TZ=UTC python3 -m pytest tests` passes both, but do not set `TZ=UTC` inside
+  `tests/webui.py`: other cases in `test_web_research.py` assert local-time formatting and then fail
+  instead. The fix belongs in `library.js` (read the year consistently in one zone) together with
+  those tests, and has not been made.
 - The corpus is sharded (`papers/papers-NNNN.json`, 10,000 records per file, one record per line) because
   GitHub refuses files over 100 MB. Never write a single `papers/papers.json`; read everything with
   `aiscience.knowledge.ingest.load_corpus` or concatenate the shards in name order. The working corpus has
-  67,708 records (54 of them curated landmark papers) in 7 shards over 34 categories. Earlier figures in the
+  67,717 records (67 of them curated landmark papers) in 7 shards over 35 categories. Earlier figures in the
   architecture documents (67,713, 38,647, 22,747, 4,839) describe the corpus at the time each was measured.
 - Some PubMed identifiers may still be wrong. The parser once stored the DOI or PMID of a paper cited in the
   reference list; the parser was fixed and the corpus repaired. Measured on 2026-11-26: 17 PubMed records

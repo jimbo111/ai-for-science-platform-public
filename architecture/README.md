@@ -9,8 +9,8 @@ current test and evaluation figures, start at the top-level [README](../README.m
 
 The code is a self-hosted research system with three parts: literature question answering with citations and
 claim-level checks, hypothesis proposal, and in-silico screening loops whose results pass statistical gates
-before a human reviews them. Its knowledge layer is the corpus in [`../papers/`](../papers/): 67,708 papers in
-34 categories, stored as seven shard files. The public copy of the corpus holds bibliographic metadata only,
+before a human reviews them. Its knowledge layer is the corpus in [`../papers/`](../papers/): 67,717 papers in
+35 categories, stored as seven shard files. The public copy of the corpus holds bibliographic metadata only,
 and abstracts must be rebuilt locally ([`../papers/DATA-NOTICE.md`](../papers/DATA-NOTICE.md)); the retrieval
 figures in these documents were measured with abstracts present.
 
@@ -96,6 +96,7 @@ write their gated findings to it, and later runs take their starting candidates 
 | 24 | [Corpus expansion and the web interface](24-corpus-expansion-and-web-interface.md) | the multi-source collector (4,839 to 22,747 papers) and the web UI and HTTP API |
 | 25 | [Corpus branch-out (34 areas) and the PubMed identifier repair](25-corpus-branch-out-and-pubmed-id-repair.md) | growth to 34 categories and 67,713 papers (67,708 after a later repair), the PubMed identifier bug and its repair, the OpenAlex topic filter, and the drop in top-1 retrieval as the corpus grew |
 | 26 | [A real embedder and cross-encoder rerankers, measured](26-real-embedder-and-reranker-measured.md) | `bge-small-en-v1.5` and three cross-encoders on CPU: the embedder helps before the relevance stage, no reranker improved top-1, and the final sort was the first thing to fix |
+| 27 | [The cryptography and post-quantum research track](27-cryptography-and-pqc-research-track.md) | the `cryptography` domain and its LWE configuration pool, `aiscience boundary`, the attack-reach margin against standardised parameter sets, corpus category 35, and the dual-use position |
 
 ## Limits
 

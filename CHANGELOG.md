@@ -1,8 +1,43 @@
 # Changelog
 
 Dates are commit dates. The recorded history begins on 2026-06-27 with the design documents and a first
-working version already in place. Corpus sizes are as of each entry's date; the corpus now has 67,708
+working version already in place. Corpus sizes are as of each entry's date; the corpus now has 67,717
 records.
+
+## 2026-12-12
+
+### A cryptography and post-quantum research track
+
+- `cryptography` is a fourth domain, with a built-in pool of Learning-With-Errors attack
+  configurations, so `campaign`, `research`, `federated`, `/domains` and the Knowledge screen cover
+  it under the same gates as every other domain. `AISCI_SIM=lwe` no longer raises from the domain
+  registry or from `discover`: the configured oracle is placed in the slot that owns its problem
+  class, and with a cryptanalysis oracle no `chemistry` domain is registered.
+- `aiscience boundary` maps the crack/safe frontier that `BoundaryMapper` computes, which until now
+  was reachable only from Python. The pool is an `--n` x `--h` sweep or an explicit `--pool`, and
+  `--attack` chooses the placeholder formula or the brute-force sparse-secret search; the run says
+  which one produced the frontier.
+- `--margin` reports how far a measured frontier sits from a standardised parameter set, in lattice
+  dimension and in the expected Hamming weight of the secret. Both, because the attacks in this
+  literature need a sparse secret and the standardised secrets are dense: closing the dimension gap
+  alone would bring neither ML-KEM nor ML-DSA into reach. Reference parameters are read off
+  FIPS 203 Table 2 and FIPS 204 Table 1, with the expected weight computed from eta by the formula
+  that fits each scheme -- centred binomial for ML-KEM, uniform on [-eta, eta] for ML-DSA, which is
+  the denser of the two. No output converts to bits of security.
+- The margin's envelope is the false-discovery-confirmed one (`BoundaryMap.crackable()`), never the
+  configurations whose posterior mean clears the threshold. A run that confirms nothing now reports
+  no envelope and no gap factors instead of an envelope built from unconfirmed means.
+- `AISCI_GENERATE=mutate` on a cryptanalysis oracle proposes valid configurations instead of string
+  edits the parser rejects. The LWE oracle declares `kind="cryptanalysis"` and no longer prints as
+  an unknown oracle kind.
+- Corpus category `35_post-quantum-cryptography` for cryptography proper, with 26 built-in queries,
+  a 44-item branch-query file and 13 curated landmark papers; category 21 keeps machine learning for
+  software and AI-system security, and its scope line says so. The corpus is 67,717 papers in 35
+  categories. The networked collection that fills the category has not been run, so the field is
+  thin: `eval/run_coverage_probe.py` scores its four questions at 4.3, 7.1, 3.8 and one below the
+  relevance floor.
+- The design, limits and dual-use position are in `architecture/27`; the researcher-facing path is
+  `discoveries/pqc-research/RESEARCH-GUIDE.md`.
 
 ## 2026-11-30
 

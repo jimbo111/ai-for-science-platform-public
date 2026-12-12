@@ -2,8263 +2,8263 @@
 
 Scope: Machine learning for quantum computing and quantum physics: error-correction decoding, quantum control, variational circuits, state tomography, many-body and electronic-structure problems.
 
-3,135 papers, sorted by citation count, then by year, newest first.
+3,135 papers, sorted with the 3 curated landmarks (marked `(landmark)`) first, then by citation count, then by year, newest first.
 
-### 1. Machine learning and the physical sciences
+### 1. SALSA: Attacking Lattice Cryptography with Transformers (landmark)
+*Emily Wenger, Mingjie Chen, François Charton, Kristin Lauter*, 2022, arXiv (NeurIPS 2022), 4 citations
+[doi](https://doi.org/10.52202/068431-2535), [arxiv](https://arxiv.org/abs/2207.04785)
+
+### 2. SALSA PICANTE: a machine learning attack on LWE with binary secrets (landmark)
+*Cathy Li, Jana Sotáková, Emily Wenger, Mohamed Malhou, Evrard Garcelon, Francois Charton, +1 more*, 2023, arXiv (ACM CCS 2023), preprint
+[arxiv](https://arxiv.org/abs/2303.04178)
+
+### 3. SALSA VERDE: a machine learning attack on Learning With Errors with sparse small secrets (landmark)
+*Cathy Yuanchen Li, Emily Wenger, Zeyuan Allen-Zhu, Francois Charton, Kristin Lauter*, 2023, arXiv (NeurIPS 2023), preprint
+[arxiv](https://arxiv.org/abs/2306.11641)
+
+### 4. Machine learning and the physical sciences
 *Giuseppe Carleo, Ignacio Cirac, Kyle Cranmer, Laurent Daudet, Maria Schuld, Naftali Tishby, +2 more*, 2019, arXiv (physics.comp-ph), 2,429 citations
 [doi](https://doi.org/10.1103/revmodphys.91.045002), [arxiv](https://arxiv.org/abs/1903.10563)
 
-### 2. Supervised learning with quantum enhanced feature spaces
+### 5. Supervised learning with quantum enhanced feature spaces
 *Vojtech Havlicek, Antonio D. Córcoles, Kristan Temme, Aram W. Harrow, Abhinav Kandala, Jerry M. Chow, +1 more*, 2018, arXiv (quant-ph), 2,094 citations
 [doi](https://doi.org/10.1038/s41586-019-0980-2), [arxiv](https://arxiv.org/abs/1804.11326)
 
-### 3. Quantum machine learning: a classical perspective
+### 6. Quantum machine learning: a classical perspective
 *Carlo Ciliberto, Mark Herbster, Alessandro Davide Ialongo, Massimiliano Pontil, Andrea Rocchetto, Simone Severini B, +1 more*, 2018, Proceedings of the Royal Society A Mathematical Physical and Engineering Sciences, 557 citations
 [doi](https://doi.org/10.1098/rspa.2017.0551), [arxiv](https://arxiv.org/abs/1707.08561)
 
-### 4. Unifying machine learning and quantum chemistry -- a deep neural network for molecular wavefunctions
+### 7. Unifying machine learning and quantum chemistry -- a deep neural network for molecular wavefunctions
 *K. T. Schütt, M. Gastegger, A. Tkatchenko, K. -R. Müller, R. J. Maurer*, 2019, arXiv (physics.chem-ph), 408 citations
 [doi](https://doi.org/10.1038/s41467-019-12875-2), [arxiv](https://arxiv.org/abs/1906.10033)
 
-### 5. An initialization strategy for addressing barren plateaus in parametrized quantum circuits
+### 8. An initialization strategy for addressing barren plateaus in parametrized quantum circuits
 *Edward Grant, Leonard Wossnig, Mateusz Ostaszewski, Marcello Benedetti*, 2019, arXiv (quant-ph), 369 citations
 [doi](https://doi.org/10.22331/q-2019-12-09-214), [arxiv](https://arxiv.org/abs/1903.05076)
 
-### 6. Transfer learning in hybrid classical-quantum neural networks
+### 9. Transfer learning in hybrid classical-quantum neural networks
 *Andrea Mari, Thomas R. Bromley, Josh Izaac, Maria Schuld, Nathan Killoran*, 2019, arXiv (quant-ph), 338 citations
 [doi](https://doi.org/10.22331/q-2020-10-09-340), [arxiv](https://arxiv.org/abs/1912.08278)
 
-### 7. Molecular Quantum Computing by an Optimal Control Algorithm for Unitary Transformations
+### 10. Molecular Quantum Computing by an Optimal Control Algorithm for Unitary Transformations
 *Jose P. Palao, Ronnie Kosloff*, 2002, arXiv (quant-ph), 301 citations
 [doi](https://doi.org/10.1103/physrevlett.89.188301), [arxiv](https://arxiv.org/abs/quant-ph/0204101)
 
-### 8. Systematic Literature Review: Quantum Machine Learning and its applications
+### 11. Systematic Literature Review: Quantum Machine Learning and its applications
 *David Peral García, Juan Cruz-Benito, Francisco José García-Peñalvo*, 2022, arXiv (quant-ph), 208 citations
 [doi](https://doi.org/10.1016/j.cosrev.2024.100619), [arxiv](https://arxiv.org/abs/2201.04093)
 
-### 9. Provably efficient machine learning for quantum many-body problems
+### 12. Provably efficient machine learning for quantum many-body problems
 *Hsin-Yuan Huang, Richard Kueng, Giacomo Torlai, Victor V. Albert, John Preskill*, 2021, arXiv (quant-ph), 191 citations
 [doi](https://doi.org/10.1126/science.abk3333), [arxiv](https://arxiv.org/abs/2106.12627)
 
-### 10. Quantum agents in the Gym: a variational quantum algorithm for deep Q-learning
+### 13. Quantum agents in the Gym: a variational quantum algorithm for deep Q-learning
 *Andrea Skolik, Sofiene Jerbi, Vedran Dunjko*, 2021, arXiv (quant-ph), 161 citations
 [doi](https://doi.org/10.22331/q-2022-05-24-720), [arxiv](https://arxiv.org/abs/2103.15084)
 
-### 11. Fidelity-based Probabilistic Q-learning for Control of Quantum Systems
+### 14. Fidelity-based Probabilistic Q-learning for Control of Quantum Systems
 *Chunlin Chen, Daoyi Dong, Han-Xiong Li, Jian Chu, Tzyh-Jong Tarn*, 2018, arXiv (cs.LG), 132 citations
 [doi](https://doi.org/10.1109/tnnls.2013.2283574), [arxiv](https://arxiv.org/abs/1806.03145)
 
-### 12. Machine learning method for state preparation and gate synthesis on photonic quantum computers
+### 15. Machine learning method for state preparation and gate synthesis on photonic quantum computers
 *Juan Miguel Arrazola, Thomas R. Bromley, Josh Izaac, Casey R. Myers, Kamil Brádler, Nathan Killoran*, 2018, arXiv (quant-ph), 130 citations
 [doi](https://doi.org/10.1088/2058-9565/aaf59e), [arxiv](https://arxiv.org/abs/1807.10781)
 
-### 13. Machine learning for many-body physics: The case of the Anderson impurity model
+### 16. Machine learning for many-body physics: The case of the Anderson impurity model
 *Louis-François Arsenault, Alejandro Lopez-Bezanilla, O. Anatole von Lilienfeld, Andrew J. Millis*, 2014, arXiv (cond-mat.str-el), 124 citations
 [doi](https://doi.org/10.1103/physrevb.90.155136), [arxiv](https://arxiv.org/abs/1408.1143)
 
-### 14. NetKet 3: Machine Learning Toolbox for Many-Body Quantum Systems
+### 17. NetKet 3: Machine Learning Toolbox for Many-Body Quantum Systems
 *Filippo Vicentini, Damian Hofmann, Attila Szabó, Dian Wu, Christopher Roth, Clemens Giuliani, +5 more*, 2021, arXiv (quant-ph), 117 citations
 [doi](https://doi.org/10.21468/scipostphyscodeb.7), [arxiv](https://arxiv.org/abs/2112.10526)
 
-### 15. POSEIDON: Privacy-Preserving Federated Neural Network Learning
+### 18. POSEIDON: Privacy-Preserving Federated Neural Network Learning
 *Sinem Sav, Apostolos Pyrgelis, Juan R. Troncoso-Pastoriza, David Froelicher, Jean-Philippe Bossuat, Joao Sa Sousa, +1 more*, 2020, arXiv (cs.CR), 110 citations
 [doi](https://doi.org/10.14722/ndss.2021.24119), [arxiv](https://arxiv.org/abs/2009.00349)
 
-### 16. A Threshold for Quantum Advantage in Derivative Pricing
+### 19. A Threshold for Quantum Advantage in Derivative Pricing
 *Shouvanik Chakrabarti, Rajiv Krishnakumar, Guglielmo Mazzola, Nikitas Stamatopoulos, Stefan Woerner, William J. Zeng*, 2020, arXiv (quant-ph), 99 citations
 [doi](https://doi.org/10.22331/q-2021-06-01-463), [arxiv](https://arxiv.org/abs/2012.03819)
 
-### 17. Higher Order Derivatives of Quantum Neural Networks with Barren Plateaus
+### 20. Higher Order Derivatives of Quantum Neural Networks with Barren Plateaus
 *M. Cerezo, Patrick J. Coles*, 2020, arXiv (quant-ph), 99 citations
 [doi](https://doi.org/10.1088/2058-9565/abf51a), [arxiv](https://arxiv.org/abs/2008.07454)
 
-### 18. Identifying optimal cycles in quantum thermal machines with reinforcement-learning
+### 21. Identifying optimal cycles in quantum thermal machines with reinforcement-learning
 *Paolo Andrea Erdman, Frank Noé*, 2021, arXiv (quant-ph), 98 citations
 [doi](https://doi.org/10.1038/s41534-021-00512-0), [arxiv](https://arxiv.org/abs/2108.13525)
 
-### 19. Decoding Small Surface Codes with Feedforward Neural Networks
+### 22. Decoding Small Surface Codes with Feedforward Neural Networks
 *Savvas Varsamopoulos, Ben Criger, Koen Bertels*, 2017, arXiv (quant-ph), 95 citations
 [doi](https://doi.org/10.1088/2058-9565/aa955a), [arxiv](https://arxiv.org/abs/1705.00857)
 
-### 20. Generalizable control for quantum parameter estimation through reinforcement learning
+### 23. Generalizable control for quantum parameter estimation through reinforcement learning
 *Han Xu, Junning Li, Liqiang Liu, Yu Wang, Haidong Yuan, Xin Wang*, 2019, arXiv (quant-ph), 89 citations
 [doi](https://doi.org/10.1038/s41534-019-0198-z), [arxiv](https://arxiv.org/abs/1904.11298)
 
-### 21. Learning to Optimize Variational Quantum Circuits to Solve Combinatorial Problems
+### 24. Learning to Optimize Variational Quantum Circuits to Solve Combinatorial Problems
 *Sami Khairy, Ruslan Shaydulin, Lukasz Cincio, Yuri Alexeev, Prasanna Balaprakash*, 2019, arXiv (cs.LG), 89 citations
 [doi](https://doi.org/10.1609/aaai.v34i03.5616), [arxiv](https://arxiv.org/abs/1911.11071)
 
-### 22. Autoregressive neural-network wavefunctions for ab initio quantum chemistry
+### 25. Autoregressive neural-network wavefunctions for ab initio quantum chemistry
 *Thomas D. Barrett, Aleksei Malyshev, A. I. Lvovsky*, 2021, arXiv (physics.chem-ph), 84 citations
 [doi](https://doi.org/10.1038/s42256-022-00461-z), [arxiv](https://arxiv.org/abs/2109.12606)
 
-### 23. Theoretical Guarantees for Permutation-Equivariant Quantum Neural Networks
+### 26. Theoretical Guarantees for Permutation-Equivariant Quantum Neural Networks
 *Louis Schatzki, Martin Larocca, Quynh T. Nguyen, Frederic Sauvage, M. Cerezo*, 2022, arXiv (quant-ph), 83 citations
 [doi](https://doi.org/10.1038/s41534-024-00804-1), [arxiv](https://arxiv.org/abs/2210.09974)
 
-### 24. MaskedNet: The First Hardware Inference Engine Aiming Power Side-Channel Protection
+### 27. MaskedNet: The First Hardware Inference Engine Aiming Power Side-Channel Protection
 *Anuj Dubey, Rosario Cammarota, Aydin Aysu*, 2019, arXiv (cs.CR), 81 citations
 [doi](https://doi.org/10.1109/host45689.2020.9300276), [arxiv](https://arxiv.org/abs/1910.13063)
 
-### 25. OrbNet Denali: A machine learning potential for biological and organic chemistry with semi-empirical cost and DFT accuracy
+### 28. OrbNet Denali: A machine learning potential for biological and organic chemistry with semi-empirical cost and DFT accuracy
 *Anders S. Christensen, Sai Krishna Sirumalla, Zhuoran Qiao, Michael B. O'Connor, Daniel G. A. Smith, Feizhi Ding, +5 more*, 2021, arXiv (physics.chem-ph), 76 citations
 [doi](https://doi.org/10.1063/5.0061990), [arxiv](https://arxiv.org/abs/2107.00299)
 
-### 26. Unsupervised phase discovery with deep anomaly detection
+### 29. Unsupervised phase discovery with deep anomaly detection
 *Korbinian Kottmann, Patrick Huembeli, Maciej Lewenstein, Antonio Acin*, 2020, arXiv (quant-ph), 74 citations
 [doi](https://doi.org/10.1103/physrevlett.125.170603), [arxiv](https://arxiv.org/abs/2003.09905)
 
-### 27. Learning hard quantum distributions with variational autoencoders
+### 30. Learning hard quantum distributions with variational autoencoders
 *Andrea Rocchetto, Edward Grant, Sergii Strelchuk, Giuseppe Carleo, Simone Severini*, 2017, arXiv (quant-ph), 72 citations
 [doi](https://doi.org/10.1038/s41534-018-0077-z), [arxiv](https://arxiv.org/abs/1710.00725)
 
-### 28. An Improved BKW Algorithm for LWE with Applications to Cryptography and Lattices
+### 31. An Improved BKW Algorithm for LWE with Applications to Cryptography and Lattices
 *Paul Kirchner, Pierre-Alain Fouque*, 2015, arXiv (cs.CR), 70 citations
 [doi](https://doi.org/10.1007/978-3-662-47989-6_3), [arxiv](https://arxiv.org/abs/1506.02717)
 
-### 29. Towards adiabatic quantum computing using compressed quantum circuits
+### 32. Towards adiabatic quantum computing using compressed quantum circuits
 *Conor Mc Keever, Michael Lubasch*, 2023, arXiv (quant-ph), 68 citations
 [doi](https://doi.org/10.1103/prxquantum.5.020362), [arxiv](https://arxiv.org/abs/2311.05544)
 
-### 30. Efficient quantum state tomography with convolutional neural networks
+### 33. Efficient quantum state tomography with convolutional neural networks
 *Tobias Schmale, Moritz Reh, Martin Gärttner*, 2021, arXiv (quant-ph), 68 citations
 [doi](https://doi.org/10.1038/s41534-022-00621-4), [arxiv](https://arxiv.org/abs/2109.13776)
 
-### 31. Neural network quantum state tomography in a two-qubit experiment
+### 34. Neural network quantum state tomography in a two-qubit experiment
 *Marcel Neugebauer, Laurin Fischer, Alexander Jäger, Stefanie Czischek, Selim Jochim, Matthias Weidemüller, +1 more*, 2020, arXiv (quant-ph), 68 citations
 [doi](https://doi.org/10.1103/physreva.102.042604), [arxiv](https://arxiv.org/abs/2007.16185)
 
-### 32. Neural-Network Decoders for Quantum Error Correction using Surface Codes:A Space Exploration of the Hardware Cost-Performance Trade-Offs
+### 35. Neural-Network Decoders for Quantum Error Correction using Surface Codes:A Space Exploration of the Hardware Cost-Performance Trade-Offs
 *Ramon Overwater, Masoud Babaie, Fabio Sebastiano*, 2022, arXiv (quant-ph), 67 citations
 [doi](https://doi.org/10.1109/tqe.2022.3174017), [arxiv](https://arxiv.org/abs/2202.05741)
 
-### 33. Machine Learning Bell Nonlocality in Quantum Many-body Systems
+### 36. Machine Learning Bell Nonlocality in Quantum Many-body Systems
 *Dong-Ling Deng*, 2017, arXiv (quant-ph), 67 citations
 [doi](https://doi.org/10.1103/physrevlett.120.240402), [arxiv](https://arxiv.org/abs/1710.04226)
 
-### 34. Local-measurement-based quantum state tomography via neural networks
+### 37. Local-measurement-based quantum state tomography via neural networks
 *Tao Xin, Sirui Lu, Ningping Cao, Galit Anikeeva, Dawei Lu, Jun Li, +2 more*, 2018, arXiv (quant-ph), 64 citations
 [doi](https://doi.org/10.1038/s41534-019-0222-3), [arxiv](https://arxiv.org/abs/1807.07445)
 
-### 35. Adaptive Quantum State Tomography with Neural Networks
+### 38. Adaptive Quantum State Tomography with Neural Networks
 *Yihui Quek, Stanislav Fort, Hui Khoon Ng*, 2018, arXiv (quant-ph), 64 citations
 [doi](https://doi.org/10.1038/s41534-021-00436-9), [arxiv](https://arxiv.org/abs/1812.06693)
 
-### 36. Machine Learning Phase Transitions with a Quantum Processor
+### 39. Machine Learning Phase Transitions with a Quantum Processor
 *Alexey Uvarov, Andrey Kardashin, Jacob Biamonte*, 2019, arXiv (quant-ph), 61 citations
 [doi](https://doi.org/10.1103/physreva.102.012415), [arxiv](https://arxiv.org/abs/1906.10155)
 
-### 37. Precise atom manipulation through deep reinforcement learning
+### 40. Precise atom manipulation through deep reinforcement learning
 *I-Ju Chen, Markus Aapro, Abraham Kipnis, Alexander Ilin, Peter Liljeroth, Adam S. Foster*, 2022, arXiv (cond-mat.mes-hall), 60 citations
 [doi](https://doi.org/10.1038/s41467-022-35149-w), [arxiv](https://arxiv.org/abs/2203.06975)
 
-### 38. A Tutorial on Optimal Control and Reinforcement Learning methods for Quantum Technologies
+### 41. A Tutorial on Optimal Control and Reinforcement Learning methods for Quantum Technologies
 *Luigi Giannelli, Sofia Sgroi, Jonathon Brown, Gheorghe Sorin Paraoanu, Mauro Paternostro, Elisabetta Paladino, +1 more*, 2021, arXiv (quant-ph), 55 citations
 [doi](https://doi.org/10.1016/j.physleta.2022.128054), [arxiv](https://arxiv.org/abs/2112.07453)
 
-### 39. Machine Learning Topological Phases with a Solid-state Quantum Simulator
+### 42. Machine Learning Topological Phases with a Solid-state Quantum Simulator
 *Wenqian Lian, Sheng-Tao Wang, Sirui Lu, Yuanyuan Huang, Fei Wang, Xinxing Yuan, +6 more*, 2019, arXiv (cond-mat.dis-nn), 54 citations
 [doi](https://doi.org/10.1103/physrevlett.122.210503), [arxiv](https://arxiv.org/abs/1905.03255)
 
-### 40. Verifying Results of the IBM Qiskit Quantum Circuit Compilation Flow
+### 43. Verifying Results of the IBM Qiskit Quantum Circuit Compilation Flow
 *Lukas Burgholzer, Rudy Raymond, Robert Wille*, 2020, arXiv (quant-ph), 50 citations
 [doi](https://doi.org/10.1109/qce49297.2020.00051), [arxiv](https://arxiv.org/abs/2009.02376)
 
-### 41. Avoiding Barren Plateaus with Classical Deep Neural Networks
+### 44. Avoiding Barren Plateaus with Classical Deep Neural Networks
 *Lucas Friedrich, Jonas Maziero*, 2022, arXiv (quant-ph), 48 citations
 [doi](https://doi.org/10.1103/physreva.106.042433), [arxiv](https://arxiv.org/abs/2205.13418)
 
-### 42. Semiconductor Defect Detection by Hybrid Classical-Quantum Deep Learning
+### 45. Semiconductor Defect Detection by Hybrid Classical-Quantum Deep Learning
 *YuanFu Yang, Min Sun*, 2022, arXiv (cs.CV), 47 citations
 [doi](https://doi.org/10.1109/cvpr52688.2022.00236), [arxiv](https://arxiv.org/abs/2208.03514)
 
-### 43. A deep neural network for molecular wave functions in quasi-atomic minimal basis representation
+### 46. A deep neural network for molecular wave functions in quasi-atomic minimal basis representation
 *M. Gastegger, A. McSloy, M. Luya, K. T. Schütt, R. J. Maurer*, 2020, arXiv (physics.comp-ph), 47 citations
 [doi](https://doi.org/10.1063/5.0012911), [arxiv](https://arxiv.org/abs/2005.06979)
 
-### 44. Curriculum-based Deep Reinforcement Learning for Quantum Control
+### 47. Curriculum-based Deep Reinforcement Learning for Quantum Control
 *Hailan Ma, Daoyi Dong, Steven X. Ding, Chunlin Chen*, 2020, arXiv (quant-ph), 45 citations
 [doi](https://doi.org/10.1109/tnnls.2022.3153502), [arxiv](https://arxiv.org/abs/2012.15427)
 
-### 45. Self-Correcting Quantum Many-Body Control using Reinforcement Learning with Tensor Networks
+### 48. Self-Correcting Quantum Many-Body Control using Reinforcement Learning with Tensor Networks
 *Friederike Metz, Marin Bukov*, 2022, arXiv (quant-ph), 39 citations
 [doi](https://doi.org/10.1038/s42256-023-00687-5), [arxiv](https://arxiv.org/abs/2201.11790)
 
-### 46. ResQNets: A Residual Approach for Mitigating Barren Plateaus in Quantum Neural Networks
+### 49. ResQNets: A Residual Approach for Mitigating Barren Plateaus in Quantum Neural Networks
 *Muhammad Kashif, Saif Al-kuwari*, 2023, arXiv (quant-ph), 36 citations
 [doi](https://doi.org/10.1140/epjqt/s40507-023-00216-8), [arxiv](https://arxiv.org/abs/2305.03527)
 
-### 47. Quantum-inspired Machine Learning on high-energy physics data
+### 50. Quantum-inspired Machine Learning on high-energy physics data
 *Timo Felser, Marco Trenti, Lorenzo Sestini, Alessio Gianelle, Davide Zuliani, Donatella Lucchesi, +1 more*, 2020, arXiv (stat.ML), 36 citations
 [doi](https://doi.org/10.1038/s41534-021-00443-w), [arxiv](https://arxiv.org/abs/2004.13747)
 
-### 48. QTN-VQC: An End-to-End Learning framework for Quantum Neural Networks
+### 51. QTN-VQC: An End-to-End Learning framework for Quantum Neural Networks
 *Jun Qi, Chao-Han Huck Yang, Pin-Yu Chen*, 2021, arXiv (quant-ph), 35 citations
 [doi](https://doi.org/10.1088/1402-4896/ad14d6), [arxiv](https://arxiv.org/abs/2110.03861)
 
-### 49. Non-IID Quantum Federated Learning with One-shot Communication Complexity
+### 52. Non-IID Quantum Federated Learning with One-shot Communication Complexity
 *Haimeng Zhao*, 2022, arXiv (quant-ph), 33 citations
 [doi](https://doi.org/10.1007/s42484-022-00091-z), [arxiv](https://arxiv.org/abs/2209.00768)
 
-### 50. Machine learning discovery of new phases in programmable quantum simulator snapshots
+### 53. Machine learning discovery of new phases in programmable quantum simulator snapshots
 *Cole Miles, Rhine Samajdar, Sepehr Ebadi, Tout T. Wang, Hannes Pichler, Subir Sachdev, +4 more*, 2021, arXiv (quant-ph), 33 citations
 [doi](https://doi.org/10.1103/physrevresearch.5.013026), [arxiv](https://arxiv.org/abs/2112.10789)
 
-### 51. Quantum Kernel Methods under Scrutiny: A Benchmarking Study
+### 54. Quantum Kernel Methods under Scrutiny: A Benchmarking Study
 *Jan Schnabel, Marco Roth*, 2024, arXiv (quant-ph), 32 citations
 [doi](https://doi.org/10.1007/s42484-025-00273-5), [arxiv](https://arxiv.org/abs/2409.04406)
 
-### 52. Decoding surface code with a distributed neural network based decoder
+### 55. Decoding surface code with a distributed neural network based decoder
 *Savvas Varsamopoulos, Koen Bertels, Carmen G. Almudever*, 2019, arXiv (quant-ph), 29 citations
 [doi](https://doi.org/10.1007/s42484-020-00015-9), [arxiv](https://arxiv.org/abs/1901.10847)
 
-### 53. NNQS-Transformer: an Efficient and Scalable Neural Network Quantum States Approach for Ab initio Quantum Chemistry
+### 56. NNQS-Transformer: an Efficient and Scalable Neural Network Quantum States Approach for Ab initio Quantum Chemistry
 *Yangjun Wu, Chu Guo, Yi Fan, Pengyu Zhou, Honghui Shang*, 2023, arXiv (quant-ph), 28 citations
 [doi](https://doi.org/10.1145/3581784.3607061), [arxiv](https://arxiv.org/abs/2306.16705)
 
-### 54. BEINIT: Avoiding Barren Plateaus in Variational Quantum Algorithms
+### 57. BEINIT: Avoiding Barren Plateaus in Variational Quantum Algorithms
 *Ankit Kulshrestha, Ilya Safro*, 2022, arXiv (quant-ph), 28 citations
 [doi](https://doi.org/10.1109/qce53715.2022.00039), [arxiv](https://arxiv.org/abs/2204.13751)
 
-### 55. Efficient Quantum State Sample Tomography with Basis-dependent Neural-networks
+### 58. Efficient Quantum State Sample Tomography with Basis-dependent Neural-networks
 *Alistair W. R. Smith, Johnnie Gray, M. S. Kim*, 2020, arXiv (quant-ph), 28 citations
 [doi](https://doi.org/10.1103/prxquantum.2.020348), [arxiv](https://arxiv.org/abs/2009.07601)
 
-### 56. Enabling robust offline active learning for machine learning potentials using simple physics-based priors
+### 59. Enabling robust offline active learning for machine learning potentials using simple physics-based priors
 *Muhammed Shuaibi, Saurabh Sivakumar, Rui Qi Chen, Zachary W. Ulissi*, 2020, arXiv (physics.comp-ph), 27 citations
 [doi](https://doi.org/10.1088/2632-2153/abcc44), [arxiv](https://arxiv.org/abs/2008.10773)
 
-### 57. Deep reinforcement learning for universal quantum state preparation via dynamic pulse control
+### 60. Deep reinforcement learning for universal quantum state preparation via dynamic pulse control
 *Run-Hong He, Rui Wang, Jing Wu, Shen-Shuang Nie, Jia-Hui Zhang, Zhao-Ming Wang*, 2020, arXiv (quant-ph), 26 citations
 [doi](https://doi.org/10.1140/epjqt/s40507-021-00119-6), [arxiv](https://arxiv.org/abs/2012.00326)
 
-### 58. Quantum Circuit Compiler for a Shuttling-Based Trapped-Ion Quantum Computer
+### 61. Quantum Circuit Compiler for a Shuttling-Based Trapped-Ion Quantum Computer
 *Fabian Kreppel, Christian Melzer, Diego Olvera Millán, Janis Wagner, Janine Hilder, Ulrich Poschinger, +2 more*, 2022, arXiv (quant-ph), 25 citations
 [doi](https://doi.org/10.22331/q-2023-11-08-1176), [arxiv](https://arxiv.org/abs/2207.01964)
 
-### 59. Equivalence Checking of Parameterized Quantum Circuits: Verifying the Compilation of Variational Quantum Algorithms
+### 62. Equivalence Checking of Parameterized Quantum Circuits: Verifying the Compilation of Variational Quantum Algorithms
 *Tom Peham, Lukas Burgholzer, Robert Wille*, 2022, arXiv (quant-ph), 25 citations
 [doi](https://doi.org/10.1145/3566097.3567932), [arxiv](https://arxiv.org/abs/2210.12166)
 
-### 60. Quantum machine learning with adaptive linear optics
+### 63. Quantum machine learning with adaptive linear optics
 *Ulysse Chabaud, Damian Markham, Adel Sohbi*, 2021, arXiv (quant-ph), 25 citations
 [doi](https://doi.org/10.22331/q-2021-07-05-496), [arxiv](https://arxiv.org/abs/2102.04579)
 
-### 61. Benchmarking quantum machine learning kernel training for classification tasks
+### 64. Benchmarking quantum machine learning kernel training for classification tasks
 *Diego Alvarez-Estevez*, 2024, arXiv (quant-ph), 24 citations
 [doi](https://doi.org/10.1109/tqe.2025.3541882), [arxiv](https://arxiv.org/abs/2408.10274)
 
-### 62. Cracking the Quantum Scaling Limit with Machine Learned Electron Densities
+### 65. Cracking the Quantum Scaling Limit with Machine Learned Electron Densities
 *Joshua A. Rackers, Lucas Tecot, Mario Geiger, Tess E. Smidt*, 2022, arXiv (physics.chem-ph), 24 citations
 [doi](https://doi.org/10.1088/2632-2153/acb314), [arxiv](https://arxiv.org/abs/2201.03726)
 
-### 63. Tight and Efficient Gradient Bounds for Parameterized Quantum Circuits
+### 66. Tight and Efficient Gradient Bounds for Parameterized Quantum Circuits
 *Alistair Letcher, Stefan Woerner, Christa Zoufal*, 2023, arXiv (quant-ph), 22 citations
 [doi](https://doi.org/10.22331/q-2024-09-25-1484), [arxiv](https://arxiv.org/abs/2309.12681)
 
-### 64. Resource-Optimized Fermionic Local-Hamiltonian Simulation on Quantum Computer for Quantum Chemistry
+### 67. Resource-Optimized Fermionic Local-Hamiltonian Simulation on Quantum Computer for Quantum Chemistry
 *Qingfeng Wang, Ming Li, Christopher Monroe, Yunseong Nam*, 2020, arXiv (quant-ph), 22 citations
 [doi](https://doi.org/10.22331/q-2021-07-26-509), [arxiv](https://arxiv.org/abs/2004.04151)
 
-### 65. De-Signing Hamiltonians for Quantum Adiabatic Optimization
+### 68. De-Signing Hamiltonians for Quantum Adiabatic Optimization
 *Elizabeth Crosson, Tameem Albash, Itay Hen, A. P. Young*, 2020, arXiv (quant-ph), 20 citations
 [doi](https://doi.org/10.22331/q-2020-09-24-334), [arxiv](https://arxiv.org/abs/2004.07681)
 
-### 66. Fast optimization of parametrized quantum optical circuits
+### 69. Fast optimization of parametrized quantum optical circuits
 *Filippo M. Miatto, Nicolás Quesada*, 2020, arXiv (quant-ph), 20 citations
 [doi](https://doi.org/10.22331/q-2020-11-30-366), [arxiv](https://arxiv.org/abs/2004.11002)
 
-### 67. Evaluating the Potential of Quantum Machine Learning in Cybersecurity: A Case-Study on PCA-based Intrusion Detection Systems
+### 70. Evaluating the Potential of Quantum Machine Learning in Cybersecurity: A Case-Study on PCA-based Intrusion Detection Systems
 *Armando Bellante, Tommaso Fioravanti, Michele Carminati, Stefano Zanero, Alessandro Luongo*, 2025, arXiv (quant-ph), 19 citations
 [doi](https://doi.org/10.1016/j.cose.2025.104341), [arxiv](https://arxiv.org/abs/2502.11173)
 
-### 68. A Machine Learning-Based Error Mitigation Approach For Reliable Software Development On IBM'S Quantum Computers
+### 71. A Machine Learning-Based Error Mitigation Approach For Reliable Software Development On IBM'S Quantum Computers
 *Asmar Muqeet, Shaukat Ali, Tao Yue, Paolo Arcaini*, 2024, arXiv (cs.SE), 18 citations
 [doi](https://doi.org/10.1145/3663529.3663830), [arxiv](https://arxiv.org/abs/2404.12892)
 
-### 69. Adaptive quantum error mitigation using pulse-based inverse evolutions
+### 72. Adaptive quantum error mitigation using pulse-based inverse evolutions
 *Ivan Henao, Jader P. Santos, Raam Uzdin*, 2023, arXiv (quant-ph), 18 citations
 [doi](https://doi.org/10.1038/s41534-023-00785-7), [arxiv](https://arxiv.org/abs/2303.05001)
 
-### 70. Quantum reinforcement learning in continuous action space
+### 73. Quantum reinforcement learning in continuous action space
 *Shaojun Wu, Shan Jin, Dingding Wen, Donghong Han, Xiaoting Wang*, 2020, arXiv (quant-ph), 18 citations
 [doi](https://doi.org/10.22331/q-2025-03-12-1660), [arxiv](https://arxiv.org/abs/2012.10711)
 
-### 71. Continuous LWE is as Hard as LWE & Applications to Learning Gaussian Mixtures
+### 74. Continuous LWE is as Hard as LWE & Applications to Learning Gaussian Mixtures
 *Aparna Gupte, Neekon Vafa, Vinod Vaikuntanathan*, 2022, arXiv (cs.CR), 17 citations
 [doi](https://doi.org/10.1109/focs54457.2022.00112), [arxiv](https://arxiv.org/abs/2204.02550)
 
-### 72. Learning quantum phase transitions through Topological Data Analysis
+### 75. Learning quantum phase transitions through Topological Data Analysis
 *Andrea Tirelli, Natanael C. Costa*, 2021, arXiv (cond-mat.str-el), 17 citations
 [doi](https://doi.org/10.1103/physrevb.104.235146), [arxiv](https://arxiv.org/abs/2109.09555)
 
-### 73. Potential and limitations of random Fourier features for dequantizing quantum machine learning
+### 76. Potential and limitations of random Fourier features for dequantizing quantum machine learning
 *Ryan Sweke, Erik Recio-Armengol, Sofiene Jerbi, Elies Gil-Fuster, Bryce Fuller, Jens Eisert, +1 more*, 2023, arXiv (quant-ph), 16 citations
 [doi](https://doi.org/10.22331/q-2025-02-20-1640), [arxiv](https://arxiv.org/abs/2309.11647)
 
-### 74. Enhanced Quantum Synchronization via Quantum Machine Learning
+### 77. Enhanced Quantum Synchronization via Quantum Machine Learning
 *F. A. Cárdenas-López, M. Sanz, J. C. Retamal, E. Solano*, 2017, arXiv (quant-ph), 16 citations
 [doi](https://doi.org/10.1002/qute.201800076), [arxiv](https://arxiv.org/abs/1709.08519)
 
-### 75. Ensemble-learning error mitigation for variational quantum shallow-circuit classifiers
+### 78. Ensemble-learning error mitigation for variational quantum shallow-circuit classifiers
 *Qingyu Li, Yuhan Huang, Xiaokai Hou, Ying Li, Xiaoting Wang, Abolfazl Bayat*, 2023, arXiv (quant-ph), 15 citations
 [doi](https://doi.org/10.1103/physrevresearch.6.013027), [arxiv](https://arxiv.org/abs/2301.12707)
 
-### 76. Machine-Learning Study using Improved Correlation Configuration and Application to Quantum Monte Carlo Simulation
+### 79. Machine-Learning Study using Improved Correlation Configuration and Application to Quantum Monte Carlo Simulation
 *Yusuke Tomita, Kenta Shiina, Yutaka Okabe, Hwee Kuan Lee*, 2020, arXiv (cond-mat.stat-mech), 15 citations
 [doi](https://doi.org/10.1103/physreve.102.021302), [arxiv](https://arxiv.org/abs/2007.15477)
 
-### 77. Quantum random access memory architectures using superconducting cavities
+### 80. Quantum random access memory architectures using superconducting cavities
 *D. K. Weiss, Shruti Puri, S. M. Girvin*, 2023, arXiv (quant-ph), 14 citations
 [doi](https://doi.org/10.1103/prxquantum.5.020312), [arxiv](https://arxiv.org/abs/2310.08288)
 
-### 78. Convolutional neural network based decoders for surface codes
+### 81. Convolutional neural network based decoders for surface codes
 *Simone Bordoni, Stefano Giagu*, 2023, arXiv (quant-ph), 14 citations
 [doi](https://doi.org/10.1007/s11128-023-03898-2), [arxiv](https://arxiv.org/abs/2312.03508)
 
-### 79. Machine Learning-Enhanced Calculation of Quantum-Classical Binding Free Energies
+### 82. Machine Learning-Enhanced Calculation of Quantum-Classical Binding Free Energies
 *Moritz Bensberg, Marco Eckhoff, F. Emil Thomasen, William Bro‐Jørgensen, Matthew S. Teynor, Valentina Sora, +6 more*, 2025, Journal of Chemical Theory and Computation, 13 citations
 [doi](https://doi.org/10.1021/acs.jctc.5c00388), [arxiv](https://arxiv.org/abs/2503.03955)
 
-### 80. Neural network decoder for near-term surface-code experiments
+### 83. Neural network decoder for near-term surface-code experiments
 *Boris M. Varbanov, Marc Serra-Peralta, David Byfield, Barbara M. Terhal*, 2023, arXiv (quant-ph), 13 citations
 [doi](https://doi.org/10.1103/physrevresearch.7.013029), [arxiv](https://arxiv.org/abs/2307.03280)
 
-### 81. Testing symmetry on quantum computers
+### 84. Testing symmetry on quantum computers
 *Margarite L. LaBorde, Soorya Rethinasamy, Mark M. Wilde*, 2021, arXiv (quant-ph), 13 citations
 [doi](https://doi.org/10.22331/q-2023-09-25-1120), [arxiv](https://arxiv.org/abs/2105.12758)
 
-### 82. Neural-Shadow Quantum State Tomography
+### 85. Neural-Shadow Quantum State Tomography
 *Victor Wei, W. A. Coish, Pooya Ronagh, Christine A. Muschik*, 2023, arXiv (quant-ph), 12 citations
 [doi](https://doi.org/10.1103/physrevresearch.6.023250), [arxiv](https://arxiv.org/abs/2305.01078)
 
-### 83. Investigating Berezinskii-Kosterlitz-Thouless phase transitions in Kagome spin ice by quantifying Monte Carlo process: Distribution of Hamming distances
+### 86. Investigating Berezinskii-Kosterlitz-Thouless phase transitions in Kagome spin ice by quantifying Monte Carlo process: Distribution of Hamming distances
 *Wen-Yu Su, Feng Hu, Chen Cheng, Nvsen Ma*, 2023, arXiv (cond-mat.stat-mech), 12 citations
 [doi](https://doi.org/10.1103/physrevb.108.134422), [arxiv](https://arxiv.org/abs/2307.04218)
 
-### 84. Exploring quantum active learning for materials design and discovery
+### 87. Exploring quantum active learning for materials design and discovery
 *Maicon Pierre Lourenço, Hadi Zadeh‐Haghighi, Jiří Hostaš, Mosayeb Naseri, Daya Ram Gaur, Christoph Simon, +1 more*, 2026, Physical Chemistry Chemical Physics, 11 citations
 [doi](https://doi.org/10.1039/d5cp04800a), [arxiv](https://arxiv.org/abs/2407.18731)
 
-### 85. Towards an Automatic Framework for Solving Optimization Problems with Quantum Computers
+### 88. Towards an Automatic Framework for Solving Optimization Problems with Quantum Computers
 *Deborah Volpe, Nils Quetschlich, Mariagrazia Graziano, Giovanna Turvani, Robert Wille*, 2024, arXiv (quant-ph), 11 citations
 [doi](https://doi.org/10.1109/qsw62656.2024.00019), [arxiv](https://arxiv.org/abs/2406.12840)
 
-### 86. Post-Quantum Cryptography Neural Network
+### 89. Post-Quantum Cryptography Neural Network
 *Abel C. H. Chen*, 2024, arXiv (cs.CR), 11 citations
 [doi](https://doi.org/10.1109/icsses58299.2023.10201083), [arxiv](https://arxiv.org/abs/2402.16002)
 
-### 87. Quantum Next Generation Reservoir Computing: An Efficient Quantum Algorithm for Forecasting Quantum Dynamics
+### 90. Quantum Next Generation Reservoir Computing: An Efficient Quantum Algorithm for Forecasting Quantum Dynamics
 *Apimuk Sornsaeng, Ninnat Dangniam, Thiparat Chotibut*, 2023, arXiv (quant-ph), 11 citations
 [doi](https://doi.org/10.1007/s42484-024-00188-7), [arxiv](https://arxiv.org/abs/2308.14239)
 
-### 88. Enhancing quantum state tomography via resource-efficient attention-based neural networks
+### 91. Enhancing quantum state tomography via resource-efficient attention-based neural networks
 *Adriano Macarone Palmieri, Guillem Müller-Rigat, Anubhav Kumar Srivastava, Maciej Lewenstein, Grzegorz Rajchel-Mieldzioć, Marcin Płodzień*, 2023, arXiv (quant-ph), 11 citations
 [doi](https://doi.org/10.1103/physrevresearch.6.033248), [arxiv](https://arxiv.org/abs/2309.10616)
 
-### 89. Benchmarking energy consumption and latency for neuromorphic computing in condensed matter and particle physics
+### 92. Benchmarking energy consumption and latency for neuromorphic computing in condensed matter and particle physics
 *Dominique J. Kösters, Bryan A. Kortman, Irem Boybat, Elena Ferro, Sagar Dolas, Roberto de Austri, +6 more*, 2022, arXiv (cs.ET), 11 citations
 [doi](https://doi.org/10.1063/5.0116699), [arxiv](https://arxiv.org/abs/2209.10481)
 
-### 90. Efficient algorithms for quantum information bottleneck
+### 93. Efficient algorithms for quantum information bottleneck
 *Masahito Hayashi, Yuxiang Yang*, 2022, arXiv (quant-ph), 11 citations
 [doi](https://doi.org/10.22331/q-2023-03-02-936), [arxiv](https://arxiv.org/abs/2208.10342)
 
-### 91. Quantum Optimization for Training Quantum Neural Networks
+### 94. Quantum Optimization for Training Quantum Neural Networks
 *Yidong Liao, Min-Hsiu Hsieh, Chris Ferrie*, 2021, arXiv (quant-ph), 11 citations
 [doi](https://doi.org/10.1007/s42484-024-00169-w), [arxiv](https://arxiv.org/abs/2103.17047)
 
-### 92. Reinforcement Learning Enhanced Quantum-inspired Algorithm for Combinatorial Optimization
+### 95. Reinforcement Learning Enhanced Quantum-inspired Algorithm for Combinatorial Optimization
 *Dmitrii Beloborodov, A. E. Ulanov, Jakob N. Foerster, Shimon Whiteson, A. I. Lvovsky*, 2020, arXiv (cs.LG), 11 citations
 [doi](https://doi.org/10.1088/2632-2153/abc328), [arxiv](https://arxiv.org/abs/2002.04676)
 
-### 93. Classical and Quantum Algorithms for Tensor Principal Component Analysis
+### 96. Classical and Quantum Algorithms for Tensor Principal Component Analysis
 *M. B. Hastings*, 2019, arXiv (quant-ph), 11 citations
 [doi](https://doi.org/10.22331/q-2020-02-27-237), [arxiv](https://arxiv.org/abs/1907.12724)
 
-### 94. Enhancing Quantum Security over Federated Learning via Post-Quantum Cryptography
+### 97. Enhancing Quantum Security over Federated Learning via Post-Quantum Cryptography
 *Pingzhi Li, Tianlong Chen, Junyu Liu*, 2024, arXiv (quant-ph), 10 citations
 [doi](https://doi.org/10.1109/tps-isa62245.2024.00067), [arxiv](https://arxiv.org/abs/2409.04637)
 
-### 95. Deep learning of many-body observables and quantum information scrambling
+### 98. Deep learning of many-body observables and quantum information scrambling
 *Naeimeh Mohseni, Junheng Shi, Tim Byrnes, Michael J. Hartmann*, 2023, arXiv (quant-ph), 10 citations
 [doi](https://doi.org/10.22331/q-2024-07-18-1417), [arxiv](https://arxiv.org/abs/2302.04621)
 
-### 96. Quantum Goemans-Williamson Algorithm with the Hadamard Test and Approximate Amplitude Constraints
+### 99. Quantum Goemans-Williamson Algorithm with the Hadamard Test and Approximate Amplitude Constraints
 *Taylor L. Patti, Jean Kossaifi, Anima Anandkumar, Susanne F. Yelin*, 2022, arXiv (quant-ph), 10 citations
 [doi](https://doi.org/10.22331/q-2023-07-12-1057), [arxiv](https://arxiv.org/abs/2206.14999)
 
-### 97. Machine-Learning Side-Channel Attacks on the GALACTICS Constant-Time Implementation of BLISS
+### 100. Machine-Learning Side-Channel Attacks on the GALACTICS Constant-Time Implementation of BLISS
 *Soundes Marzougui, Nils Wisiol, Patrick Gersch, Juliane Krämer, Jean-Pierre Seifert*, 2021, arXiv (cs.CR), 10 citations
 [doi](https://doi.org/10.1145/3538969.3538980), [arxiv](https://arxiv.org/abs/2109.09461)
 
-### 98. MOFSimBench: Evaluating Universal Machine Learning Interatomic Potentials In Metal--Organic Framework Molecular Modeling
+### 101. MOFSimBench: Evaluating Universal Machine Learning Interatomic Potentials In Metal--Organic Framework Molecular Modeling
 *Hendrik Kraß, Ju Huang, Seyed Mohamad Moosavi*, 2025, arXiv (cond-mat.mtrl-sci), 9 citations
 [doi](https://doi.org/10.1038/s41524-025-01872-3), [arxiv](https://arxiv.org/abs/2507.11806)
 
-### 99. Generalization Error Bound for Quantum Machine Learning in NISQ Era -- A Survey
+### 102. Generalization Error Bound for Quantum Machine Learning in NISQ Era -- A Survey
 *Bikram Khanal, Pablo Rivas, Arun Sanjel, Korn Sooksatra, Ernesto Quevedo, Alejandro Rodriguez*, 2024, arXiv (quant-ph), 9 citations
 [doi](https://doi.org/10.1007/s42484-024-00204-w), [arxiv](https://arxiv.org/abs/2409.07626)
 
-### 100. Semisupervised Anomaly Detection using Support Vector Regression with Quantum Kernel
+### 103. Semisupervised Anomaly Detection using Support Vector Regression with Quantum Kernel
 *Kilian Tscharke, Sebastian Issel, Pascal Debus*, 2023, arXiv (quant-ph), 9 citations
 [doi](https://doi.org/10.1109/qce57702.2023.00075), [arxiv](https://arxiv.org/abs/2308.00583)
 
-### 101. Learning ground states of gapped quantum Hamiltonians with Kernel Methods
+### 104. Learning ground states of gapped quantum Hamiltonians with Kernel Methods
 *Clemens Giuliani, Filippo Vicentini, Riccardo Rossi, Giuseppe Carleo*, 2023, arXiv (quant-ph), 9 citations
 [doi](https://doi.org/10.22331/q-2023-08-29-1096), [arxiv](https://arxiv.org/abs/2303.08902)
 
-### 102. Robust optimization for quantum reinforcement learning control using partial observations
+### 105. Robust optimization for quantum reinforcement learning control using partial observations
 *Chen Jiang, Yu Pan, Zheng-Guang Wu, Qing Gao, Daoyi Dong*, 2022, arXiv (quant-ph), 9 citations
 [doi](https://doi.org/10.1103/physreva.105.062443), [arxiv](https://arxiv.org/abs/2206.14420)
 
-### 103. Quantum Semi-Supervised Kernel Learning
+### 106. Quantum Semi-Supervised Kernel Learning
 *Seyran Saeedi, Aliakbar Panahi, Tom Arodz*, 2022, arXiv (cs.LG), 9 citations
 [doi](https://doi.org/10.1007/s42484-021-00053-x), [arxiv](https://arxiv.org/abs/2204.10700)
 
-### 104. Joint Privacy Enhancement and Quantization in Federated Learning
+### 107. Joint Privacy Enhancement and Quantization in Federated Learning
 *Natalie Lang, Elad Sofer, Tomer Shaked, Nir Shlezinger*, 2022, arXiv (cs.LG), 9 citations
 [doi](https://doi.org/10.1109/isit50566.2022.9834551), [arxiv](https://arxiv.org/abs/2208.10888)
 
-### 105. Single-component gradient rules for variational quantum algorithms
+### 108. Single-component gradient rules for variational quantum algorithms
 *Thomas Hubregtsen, Frederik Wilde, Shozab Qasim, Jens Eisert*, 2021, arXiv (quant-ph), 9 citations
 [doi](https://doi.org/10.1088/2058-9565/ac6824), [arxiv](https://arxiv.org/abs/2106.01388)
 
-### 106. Image Classification with Rotation-Invariant Variational Quantum Circuits
+### 109. Image Classification with Rotation-Invariant Variational Quantum Circuits
 *Paul San Sebastian, Mikel Cañizo, Román Orús*, 2024, arXiv (quant-ph), 8 citations
 [doi](https://doi.org/10.1103/physrevresearch.7.013082), [arxiv](https://arxiv.org/abs/2403.15031)
 
-### 107. Efficient Parameter Optimisation for Quantum Kernel Alignment: A Sub-sampling Approach in Variational Training
+### 110. Efficient Parameter Optimisation for Quantum Kernel Alignment: A Sub-sampling Approach in Variational Training
 *M. Emre Sahin, Benjamin C. B. Symons, Pushpak Pati, Fayyaz Minhas, Declan Millar, Maria Gabrani, +2 more*, 2024, arXiv (quant-ph), 8 citations
 [doi](https://doi.org/10.22331/q-2024-10-18-1502), [arxiv](https://arxiv.org/abs/2401.02879)
 
-### 108. Highly Efficient Encoding for Job-Shop Scheduling Problems and its Application on Quantum Computers
+### 111. Highly Efficient Encoding for Job-Shop Scheduling Problems and its Application on Quantum Computers
 *Mathias Schmid, Sarah Braun, Rudolf Sollacher, Michael J. Hartmann*, 2024, arXiv (quant-ph), 8 citations
 [doi](https://doi.org/10.1088/2058-9565/ad9cba), [arxiv](https://arxiv.org/abs/2401.16381)
 
-### 109. Phase-space negativity as a computational resource for quantum kernel methods
+### 112. Phase-space negativity as a computational resource for quantum kernel methods
 *Ulysse Chabaud, Roohollah Ghobadi, Salman Beigi, Saleh Rahimi-Keshari*, 2024, arXiv (quant-ph), 8 citations
 [doi](https://doi.org/10.22331/q-2024-11-07-1519), [arxiv](https://arxiv.org/abs/2405.12378)
 
-### 110. Exponentially improved efficient machine learning for quantum many-body states with provable guarantees
+### 113. Exponentially improved efficient machine learning for quantum many-body states with provable guarantees
 *Yanming Che, Clemens Gneiting, Franco Nori*, 2023, arXiv (quant-ph), 8 citations
 [doi](https://doi.org/10.1103/physrevresearch.6.033035), [arxiv](https://arxiv.org/abs/2304.04353)
 
-### 111. Resource frugal optimizer for quantum machine learning
+### 114. Resource frugal optimizer for quantum machine learning
 *Charles Moussa, Max Hunter Gordon, Michal Baczyk, M. Cerezo, Lukasz Cincio, Patrick J. Coles*, 2022, arXiv (quant-ph), 8 citations
 [doi](https://doi.org/10.1088/2058-9565/acef55), [arxiv](https://arxiv.org/abs/2211.04965)
 
-### 112. Using the Parameterized Quantum Circuit combined with Variational-Quantum-Eigensolver (VQE) to create an Intelligent social workers' schedule problem solver
+### 115. Using the Parameterized Quantum Circuit combined with Variational-Quantum-Eigensolver (VQE) to create an Intelligent social workers' schedule problem solver
 *Atchade Parfait Adelomou, Elisabet Golobardes Ribe, Xavier Vilasis Cardona*, 2020, arXiv (quant-ph), 8 citations
 [doi](https://doi.org/10.1007/978-3-030-61705-9_21), [arxiv](https://arxiv.org/abs/2010.05863)
 
-### 113. Unrolling SVT to obtain computationally efficient SVT for n-qubit quantum state tomography
+### 116. Unrolling SVT to obtain computationally efficient SVT for n-qubit quantum state tomography
 *Siva Shanmugam, Sheetal Kalyani*, 2022, arXiv (quant-ph), 7 citations
 [doi](https://doi.org/10.1109/tsp.2023.3241851), [arxiv](https://arxiv.org/abs/2212.08852)
 
-### 114. Training-free hyperparameter optimization of neural networks for electronic structures in matter
+### 117. Training-free hyperparameter optimization of neural networks for electronic structures in matter
 *Lenz Fiedler, Nils Hoffmann, Parvez Mohammed, Gabriel A. Popoola, Tamar Yovell, Vladyslav Oles, +3 more*, 2022, arXiv (cond-mat.mtrl-sci), 7 citations
 [doi](https://doi.org/10.1088/2632-2153/ac9956), [arxiv](https://arxiv.org/abs/2202.09186)
 
-### 115. The Effect of Noise on the Performance of Variational Algorithms for Quantum Chemistry
+### 118. The Effect of Noise on the Performance of Variational Algorithms for Quantum Chemistry
 *Waheeda Saib, Petros Wallden, Ismail Akhalwaya*, 2021, arXiv (quant-ph), 7 citations
 [doi](https://doi.org/10.1109/qce52317.2021.00020), [arxiv](https://arxiv.org/abs/2108.12388)
 
-### 116. Quantum machine learning for multiclass classification beyond kernel methods
+### 119. Quantum machine learning for multiclass classification beyond kernel methods
 *Chao Ding, Shi Wang, Yaonan Wang, Weibo Gao*, 2024, arXiv (quant-ph), 6 citations
 [doi](https://doi.org/10.1103/physreva.111.062410), [arxiv](https://arxiv.org/abs/2411.02913)
 
-### 117. Security Concerns in Quantum Machine Learning as a Service
+### 120. Security Concerns in Quantum Machine Learning as a Service
 *Satwik Kundu, Swaroop Ghosh*, 2024, arXiv (quant-ph), 6 citations
 [doi](https://doi.org/10.1145/3696843.3696846), [arxiv](https://arxiv.org/abs/2408.09562)
 
-### 118. Quantum similarity learning for anomaly detection
+### 121. Quantum similarity learning for anomaly detection
 *A. Hammad, Mihoko M. Nojiri, Masahito Yamazaki*, 2024, arXiv (hep-ph), 6 citations
 [doi](https://doi.org/10.1007/jhep02(2025)081), [arxiv](https://arxiv.org/abs/2411.09927)
 
-### 119. Transfer learning from Hermitian to non-Hermitian quantum many-body physics
+### 122. Transfer learning from Hermitian to non-Hermitian quantum many-body physics
 *Sharareh Sayyad, Jose L. Lado*, 2023, arXiv (quant-ph), 6 citations
 [doi](https://doi.org/10.1088/1361-648x/ad22f8), [arxiv](https://arxiv.org/abs/2309.06303)
 
-### 120. Scalable quantum measurement error mitigation via conditional independence and transfer learning
+### 123. Scalable quantum measurement error mitigation via conditional independence and transfer learning
 *ChangWon Lee, Daniel K. Park*, 2023, arXiv (quant-ph), 6 citations
 [doi](https://doi.org/10.1088/2632-2153/ad1007), [arxiv](https://arxiv.org/abs/2308.00320)
 
-### 121. GEM-2: Next Generation Molecular Property Prediction Network by Modeling Full-range Many-body Interactions
+### 124. GEM-2: Next Generation Molecular Property Prediction Network by Modeling Full-range Many-body Interactions
 *Lihang Liu, Donglong He, Xiaomin Fang, Shanzhuo Zhang, Fan Wang, Jingzhou He, +1 more*, 2022, arXiv (cs.LG), 6 citations
 [doi](https://doi.org/10.21203/rs.3.rs-2151362/v1), [arxiv](https://arxiv.org/abs/2208.05863)
 
-### 122. Information flow in parameterized quantum circuits
+### 125. Information flow in parameterized quantum circuits
 *Abhinav Anand, Lasse Bjørn Kristensen, Felix Frohnert, Sukin Sim, Alán Aspuru-Guzik*, 2022, arXiv (quant-ph), 6 citations
 [doi](https://doi.org/10.1088/2058-9565/ad3eab), [arxiv](https://arxiv.org/abs/2207.05149)
 
-### 123. Coppersmith's lattices and "focus groups": an attack on small-exponent RSA
+### 126. Coppersmith's lattices and "focus groups": an attack on small-exponent RSA
 *Stephen D. Miller, Bhargav Narayanan, Ramarathnam Venkatesan*, 2017, arXiv (cs.CR), 6 citations
 [doi](https://doi.org/10.1016/j.jnt.2021.01.002), [arxiv](https://arxiv.org/abs/1708.09445)
 
-### 124. PQS-BFL: A Post-Quantum Secure Blockchain-based Federated Learning Framework
+### 127. PQS-BFL: A Post-Quantum Secure Blockchain-based Federated Learning Framework
 *Daniel Commey, Garth V. Crosby*, 2025, arXiv (cs.CR), 5 citations
 [doi](https://doi.org/10.1016/j.eswa.2026.131449), [arxiv](https://arxiv.org/abs/2505.01866)
 
-### 125. Noise-Agnostic Quantum Error Mitigation with Data Augmented Neural Models
+### 128. Noise-Agnostic Quantum Error Mitigation with Data Augmented Neural Models
 *Manwen Liao, Yan Zhu, Giulio Chiribella, Yuxiang Yang*, 2023, arXiv (quant-ph), 5 citations
 [doi](https://doi.org/10.1038/s41534-025-00960-y), [arxiv](https://arxiv.org/abs/2311.01727)
 
-### 126. Reinforcement Learning vs. Gradient-Based Optimisation for Robust Energy Landscape Control of Spin-1/2 Quantum Networks
+### 129. Reinforcement Learning vs. Gradient-Based Optimisation for Robust Energy Landscape Control of Spin-1/2 Quantum Networks
 *I. Khalid, C. A. Weidner, E. A. Jonckheere, S. G. Schirmer, F. C. Langbein*, 2021, arXiv (quant-ph), 5 citations
 [doi](https://doi.org/10.1109/cdc45484.2021.9683463), [arxiv](https://arxiv.org/abs/2109.07226)
 
-### 127. Sample-efficient learning of quantum many-body systems
+### 130. Sample-efficient learning of quantum many-body systems
 *Anurag Anshu, Srinivasan Arunachalam, Tomotaka Kuwahara, Mehdi Soleimanifar*, 2020, arXiv (quant-ph), 5 citations
 [doi](https://doi.org/10.1109/focs46700.2020.00069), [arxiv](https://arxiv.org/abs/2004.07266)
 
-### 128. Compressed space quantum approximate optimization algorithm for constrained combinatorial optimization
+### 131. Compressed space quantum approximate optimization algorithm for constrained combinatorial optimization
 *Tatsuhiko Shirai, Nozomu Togawa*, 2024, arXiv (quant-ph), 4 citations
 [doi](https://doi.org/10.1109/tqe.2025.3602404), [arxiv](https://arxiv.org/abs/2410.05703)
 
-### 129. Error-mitigated photonic quantum circuit Born machine
+### 132. Error-mitigated photonic quantum circuit Born machine
 *Alexia Salavrakos, Tigran Sedrakyan, James Mills, Shane Mansfield, Rawad Mezher*, 2024, arXiv (quant-ph), 4 citations
 [doi](https://doi.org/10.1103/physreva.111.l030401), [arxiv](https://arxiv.org/abs/2405.02277)
 
-### 130. Schrödinger as a Quantum Programmer: Estimating Entanglement via Steering
+### 133. Schrödinger as a Quantum Programmer: Estimating Entanglement via Steering
 *Aby Philip, Soorya Rethinasamy, Vincent Russo, Mark M. Wilde*, 2023, arXiv (quant-ph), 4 citations
 [doi](https://doi.org/10.22331/q-2024-06-11-1366), [arxiv](https://arxiv.org/abs/2303.07911)
 
-### 131. SnCQA: A hardware-efficient equivariant quantum convolutional circuit architecture
+### 134. SnCQA: A hardware-efficient equivariant quantum convolutional circuit architecture
 *Han Zheng, Christopher Kang, Gokul Subramanian Ravi, Hanrui Wang, Kanav Setia, Frederic T. Chong, +1 more*, 2022, arXiv (quant-ph), 4 citations
 [doi](https://doi.org/10.1109/qce57702.2023.00034), [arxiv](https://arxiv.org/abs/2211.12711)
 
-### 132. RosneT: A Block Tensor Algebra Library for Out-of-Core Quantum Computing Simulation
+### 135. RosneT: A Block Tensor Algebra Library for Out-of-Core Quantum Computing Simulation
 *Sergio Sánchez-Ramírez, Javier Conejero, Francesc Lordan, Anna Queralt, Toni Cortes, Rosa M Badia, +1 more*, 2022, arXiv (quant-ph), 4 citations
 [doi](https://doi.org/10.1109/qcs54837.2021.00004), [arxiv](https://arxiv.org/abs/2201.06620)
 
-### 133. Quantum computing with differentiable quantum transforms
+### 136. Quantum computing with differentiable quantum transforms
 *Olivia Di Matteo, Josh Izaac, Tom Bromley, Anthony Hayes, Christina Lee, Maria Schuld, +3 more*, 2022, arXiv (quant-ph), 4 citations
 [doi](https://doi.org/10.1145/3592622), [arxiv](https://arxiv.org/abs/2202.13414)
 
-### 134. qLEET: Visualizing Loss Landscapes, Expressibility, Entangling Power and Training Trajectories for Parameterized Quantum Circuits
+### 137. qLEET: Visualizing Loss Landscapes, Expressibility, Entangling Power and Training Trajectories for Parameterized Quantum Circuits
 *Utkarsh Azad, Animesh Sinha*, 2022, arXiv (quant-ph), 4 citations
 [doi](https://doi.org/10.1007/s11128-023-03998-z), [arxiv](https://arxiv.org/abs/2205.02095)
 
-### 135. FV-Train: Quantum Convolutional Neural Network Training with a Finite Number of Qubits by Extracting Diverse Features
+### 138. FV-Train: Quantum Convolutional Neural Network Training with a Finite Number of Qubits by Extracting Diverse Features
 *Hankyul Baek, Won Joon Yun, Joongheon Kim*, 2022, arXiv (quant-ph), 4 citations
 [doi](https://doi.org/10.1609/aaai.v37i13.26938), [arxiv](https://arxiv.org/abs/2209.08727)
 
-### 136. Fuzzing+Hardware Performance Counters-Based Detection of Algorithm Subversion Attacks on Post-Quantum Signature Schemes
+### 139. Fuzzing+Hardware Performance Counters-Based Detection of Algorithm Subversion Attacks on Post-Quantum Signature Schemes
 *Animesh Basak Chowdhury, Anushree Mahapatra, Deepraj Soni, Ramesh Karri*, 2022, arXiv (cs.CR), 4 citations
 [doi](https://doi.org/10.1109/tcad.2022.3159749), [arxiv](https://arxiv.org/abs/2203.06782)
 
-### 137. SALSA: Attacking Lattice Cryptography with Transformers
-*Emily Wenger, Mingjie Chen, François Charton, Kristin Lauter*, 2022, arXiv (cs.CR), 4 citations
-[doi](https://doi.org/10.52202/068431-2535), [arxiv](https://arxiv.org/abs/2207.04785)
-
-### 138. Neural Decoder for Topological Codes using Pseudo-Inverse of Parity Check Matrix
+### 140. Neural Decoder for Topological Codes using Pseudo-Inverse of Parity Check Matrix
 *Chaitanya Chinni, Abhishek Kulkarni, Dheeraj M. Pai, Kaushik Mitra, Pradeep Kiran Sarvepalli*, 2019, arXiv (quant-ph), 4 citations
 [doi](https://doi.org/10.1109/itw44776.2019.8989133), [arxiv](https://arxiv.org/abs/1901.07535)
 
-### 139. Reinforcement Learning Using Quantum Boltzmann Machines
+### 141. Reinforcement Learning Using Quantum Boltzmann Machines
 *Daniel Crawford, Anna Levit, Navid Ghadermarzy, Jaspreet S. Oberoi, Pooya Ronagh*, 2016, arXiv (quant-ph), 4 citations
 [doi](https://doi.org/10.5220/0010762100003116), [arxiv](https://arxiv.org/abs/1612.05695)
 
-### 140. SOLAX: A Python solver for fermionic quantum systems with neural network support
+### 142. SOLAX: A Python solver for fermionic quantum systems with neural network support
 *Louis Thirion, Philipp Hansmann, Pavlo Bilous*, 2024, arXiv (physics.comp-ph), 3 citations
 [doi](https://doi.org/10.21468/scipostphyscodeb.51), [arxiv](https://arxiv.org/abs/2408.16915)
 
-### 141. Learning the expressibility of quantum circuit ansatz using transformer
+### 143. Learning the expressibility of quantum circuit ansatz using transformer
 *Fei Zhang, Jie Li, Zhimin He, Haozhen Situ*, 2024, arXiv (quant-ph), 3 citations
 [doi](https://doi.org/10.1002/qute.202400366), [arxiv](https://arxiv.org/abs/2405.18837)
 
-### 142. Enhancing Variational Quantum Circuit Training: An Improved Neural Network Approach for Barren Plateau Mitigation
+### 144. Enhancing Variational Quantum Circuit Training: An Improved Neural Network Approach for Barren Plateau Mitigation
 *Zhehao Yi, Yanying Liang, Haozhen Situ*, 2024, arXiv (quant-ph), 3 citations
 [doi](https://doi.org/10.1088/1402-4896/adf0ae), [arxiv](https://arxiv.org/abs/2411.09226)
 
-### 143. HQNET: Harnessing Quantum Noise for Effective Training of Quantum Neural Networks in NISQ Era
+### 145. HQNET: Harnessing Quantum Noise for Effective Training of Quantum Neural Networks in NISQ Era
 *Muhammad Kashif, Muhammad Shafique*, 2024, arXiv (quant-ph), 3 citations
 [doi](https://doi.org/10.1109/qai63978.2025.00066), [arxiv](https://arxiv.org/abs/2402.08475)
 
-### 144. Compressed Private Aggregation for Scalable and Robust Federated Learning over Massive Networks
+### 146. Compressed Private Aggregation for Scalable and Robust Federated Learning over Massive Networks
 *Natalie Lang, Nir Shlezinger, Rafael G. L. D'Oliveira, Salim El Rouayheb*, 2023, arXiv (cs.CR), 3 citations
 [doi](https://doi.org/10.1109/tmc.2025.3564390), [arxiv](https://arxiv.org/abs/2308.00540)
 
-### 145. Optimized architectures for universal quantum state transformations using photonic path and polarization
+### 147. Optimized architectures for universal quantum state transformations using photonic path and polarization
 *Dong-Xu Chen, Junliang Jia, Pei Zhang, Chui-Ping Yang*, 2022, arXiv (quant-ph), 3 citations
 [doi](https://doi.org/10.1088/2058-9565/aca11b), [arxiv](https://arxiv.org/abs/2212.02703)
 
-### 146. Bidirectional information flow quantum state tomography
+### 148. Bidirectional information flow quantum state tomography
 *Huikang Huang, Haozhen Situ, Shenggen Zheng*, 2021, arXiv (quant-ph), 3 citations
 [doi](https://doi.org/10.1088/0256-307x/38/4/040303), [arxiv](https://arxiv.org/abs/2103.16781)
 
-### 147. Error mitigation in variational quantum eigensolvers using tailored probabilistic machine learning
+### 149. Error mitigation in variational quantum eigensolvers using tailored probabilistic machine learning
 *Tao Jiang, John Rogers, Marius S. Frank, Ove Christiansen, Yong-Xin Yao, Nicola Lanatà*, 2021, arXiv (quant-ph), 3 citations
 [doi](https://doi.org/10.1103/physrevresearch.6.033069), [arxiv](https://arxiv.org/abs/2111.08814)
 
-### 148. Democratizing Atomistic Simulation Workflows for the AI Era with the Quantum Accelerator
+### 150. Democratizing Atomistic Simulation Workflows for the AI Era with the Quantum Accelerator
 *Andrew S. Rosen, Naisargi Goyal, Brad Ayers, Vineet Bansal, Julia H. Baratta, Samuel M. Blau, +6 more*, 2026, arXiv (cond-mat.mtrl-sci), 2 citations
 [doi](https://doi.org/10.48550/arxiv.2609.33823), [arxiv](https://arxiv.org/abs/2609.33823)
 
-### 149. Is data-efficient learning feasible with quantum models?
+### 151. Is data-efficient learning feasible with quantum models?
 *Alona Sakhnenko, Christian B. Mendl, Jeanette Miriam Lorenz*, 2026, Quantum Machine Intelligence, 2 citations
 [doi](https://doi.org/10.1007/s42484-026-00461-x), [arxiv](https://arxiv.org/abs/2508.19437)
 
-### 150. Quanvolutional Neural Networks for Pneumonia Detection: An Efficient Quantum-Assisted Feature Extraction Paradigm
+### 152. Quanvolutional Neural Networks for Pneumonia Detection: An Efficient Quantum-Assisted Feature Extraction Paradigm
 *Gazi Tanbhir, Md. Farhan Shahriyar, Abdullah Md Raihan Chy*, 2025, arXiv (cs.LG), 2 citations
 [doi](https://doi.org/10.1109/ncim65934.2025.11160275), [arxiv](https://arxiv.org/abs/2510.23660)
 
-### 151. Quantum Surrogate-Driven Image Classifier: A Gradient-Free Approach to Avoid Barren Plateaus
+### 153. Quantum Surrogate-Driven Image Classifier: A Gradient-Free Approach to Avoid Barren Plateaus
 *Yichen Xie*, 2025, arXiv (quant-ph), 2 citations
 [doi](https://doi.org/10.1109/qccl65142.2025.11158317), [arxiv](https://arxiv.org/abs/2505.05249)
 
-### 152. Variational Optimization for Quantum Problems using Deep Generative Networks
+### 154. Variational Optimization for Quantum Problems using Deep Generative Networks
 *Lingxia Zhang, Xiaodie Lin, Peidong Wang, Kaiyan Yang, Xiao Zeng, Zhaohui Wei, +1 more*, 2024, arXiv (quant-ph), 2 citations
 [doi](https://doi.org/10.1038/s42005-025-02261-4), [arxiv](https://arxiv.org/abs/2404.18041)
 
-### 153. Graph Neural Networks for Parameterized Quantum Circuits Expressibility Estimation
+### 155. Graph Neural Networks for Parameterized Quantum Circuits Expressibility Estimation
 *Shamminuj Aktar, Andreas Bärtschi, Diane Oyen, Stephan Eidenbenz, Abdel-Hameed A. Badawy*, 2024, arXiv (quant-ph), 2 citations
 [doi](https://doi.org/10.2172/2350603), [arxiv](https://arxiv.org/abs/2405.08100)
 
-### 154. Fast quantum gate design with deep reinforcement learning using real-time feedback on readout signals
+### 156. Fast quantum gate design with deep reinforcement learning using real-time feedback on readout signals
 *Emily Wright, Rogério de Sousa*, 2023, arXiv (quant-ph), 2 citations
 [doi](https://doi.org/10.1109/qce57702.2023.00146), [arxiv](https://arxiv.org/abs/2305.01169)
 
-### 155. Quantum Circuit Optimization through Iteratively Pre-Conditioned Gradient Descent
+### 157. Quantum Circuit Optimization through Iteratively Pre-Conditioned Gradient Descent
 *Dhruv Srinivasan, Kushal Chakrabarti, Nikhil Chopra, Avik Dutt*, 2023, arXiv (quant-ph), 2 citations
 [doi](https://doi.org/10.1109/qce57702.2023.00057), [arxiv](https://arxiv.org/abs/2309.09957)
 
-### 156. A Cryogenic Memristive Neural Decoder for Fault-tolerant Quantum Error Correction
+### 158. A Cryogenic Memristive Neural Decoder for Fault-tolerant Quantum Error Correction
 *Victor Yon, Frédéric Marcotte, Pierre-Antoine Mouny, Gebremedhin A. Dagnew, Bohdan Kulchytskyy, Sophie Rochette, +3 more*, 2023, arXiv (quant-ph), 2 citations
 [doi](https://doi.org/10.1088/2058-9565/adc3ba), [arxiv](https://arxiv.org/abs/2307.09463)
 
-### 157. Adiabatic quantum computing with parameterized quantum circuits
+### 159. Adiabatic quantum computing with parameterized quantum circuits
 *Ioannis Kolotouros, Ioannis Petrongonas, Miloš Prokop, Petros Wallden*, 2022, arXiv (quant-ph), 2 citations
 [doi](https://doi.org/10.1088/2058-9565/ad80c0), [arxiv](https://arxiv.org/abs/2206.04373)
 
-### 158. Importance of Kernel Bandwidth in Quantum Machine Learning
+### 160. Importance of Kernel Bandwidth in Quantum Machine Learning
 *Ruslan Shaydulin, Stefan M. Wild*, 2021, arXiv (quant-ph), 2 citations
 [doi](https://doi.org/10.21203/rs.3.rs-1087188/v1), [arxiv](https://arxiv.org/abs/2111.05451)
 
-### 159. Quantum Kernel Machine Learning for Autonomous Materials Science
+### 161. Quantum Kernel Machine Learning for Autonomous Materials Science
 *Felix Adams, Daiwei Zhu, David W. Steuerman, A. Gilad Kusne, Ichiro Takeuchi*, 2026, arXiv (cond-mat.mtrl-sci), 1 citations
 [doi](https://doi.org/10.1063/5.0304141), [arxiv](https://arxiv.org/abs/2601.11775)
 
-### 160. Crystal Nucleation in Eutectic Al-Si Alloys by Machine-Learned Molecular Dynamics
+### 162. Crystal Nucleation in Eutectic Al-Si Alloys by Machine-Learned Molecular Dynamics
 *Quentin Bizot, Noel Jakse*, 2025, arXiv (cond-mat.mtrl-sci), 1 citations
 [doi](https://doi.org/10.1103/jwmw-3lds), [arxiv](https://arxiv.org/abs/2506.08818)
 
-### 161. Learning to decode logical circuits
+### 163. Learning to decode logical circuits
 *Yiqing Zhou, Chao Wan, Yichen Xu, Jin Peng Zhou, Kilian Q. Weinberger, Eun-Ah Kim*, 2025, arXiv (quant-ph), 1 citations
 [doi](https://doi.org/10.1038/s43588-025-00897-4), [arxiv](https://arxiv.org/abs/2504.16999)
 
-### 162. Noise-Mitigated Variational Quantum Eigensolver with Pre-training and Zero-Noise Extrapolation
+### 164. Noise-Mitigated Variational Quantum Eigensolver with Pre-training and Zero-Noise Extrapolation
 *Wanqi Sun, Jungang Xu, Chenghua Duan*, 2025, arXiv (quant-ph), 1 citations
 [doi](https://doi.org/10.1109/icassp49660.2025.10887977), [arxiv](https://arxiv.org/abs/2501.01646)
 
-### 163. Quantum Enhanced Anomaly Detection for ADS-B Data using Hybrid Deep Learning
+### 165. Quantum Enhanced Anomaly Detection for ADS-B Data using Hybrid Deep Learning
 *Rani Naaman, Felipe Gohring de Magalhaes, Jean-Yves Ouattara, Gabriela Nicolescu*, 2025, arXiv (quant-ph), 1 citations
 [doi](https://doi.org/10.1109/dasc66011.2025.11257365), [arxiv](https://arxiv.org/abs/2509.15991)
 
-### 164. Sentry: Authenticating Machine Learning Artifacts on the Fly
+### 166. Sentry: Authenticating Machine Learning Artifacts on the Fly
 *Andrew Gan, Zahra Ghodsi*, 2025, arXiv (cs.CR), 1 citations
 [doi](https://doi.org/10.1145/3719027.3765070), [arxiv](https://arxiv.org/abs/2510.00554)
 
-### 165. Collaborative penetration testing suite for emerging generative AI algorithms
+### 167. Collaborative penetration testing suite for emerging generative AI algorithms
 *Petar Radanliev*, 2025, arXiv (cs.CR), 1 citations
 [doi](https://doi.org/10.1007/s10489-025-06908-1), [arxiv](https://arxiv.org/abs/2510.19303)
 
-### 166. Reinforcement learning to learn quantum states for Heisenberg scaling accuracy
+### 168. Reinforcement learning to learn quantum states for Heisenberg scaling accuracy
 *Jeongwoo Jae, Jeonghoon Hong, Jinho Choo, Yeong-Dae Kwon*, 2024, arXiv (quant-ph), 1 citations
 [doi](https://doi.org/10.1002/qute.202500206), [arxiv](https://arxiv.org/abs/2412.02334)
 
-### 167. Quantum Adversarial Machine Learning and Defense Strategies: Challenges and Opportunities
+### 169. Quantum Adversarial Machine Learning and Defense Strategies: Challenges and Opportunities
 *Eric Yocam, Anthony Rizi, Mahesh Kamepalli, Varghese Vaidyan, Yong Wang, Gurcan Comert*, 2024, arXiv (quant-ph), 1 citations
 [doi](https://doi.org/10.1007/978-3-032-11153-1_4), [arxiv](https://arxiv.org/abs/2412.12373)
 
-### 168. Finding the Dynamics of an Integrable Quantum Many-Body System via Machine Learning
+### 170. Finding the Dynamics of an Integrable Quantum Many-Body System via Machine Learning
 *Victor Wei, Alev Orfi, Felix Fehse, W. A. Coish*, 2023, arXiv (quant-ph), 1 citations
 [doi](https://doi.org/10.1002/apxr.202300078), [arxiv](https://arxiv.org/abs/2307.03310)
 
-### 169. Learning Energy-Based Representations of Quantum Many-Body States
+### 171. Learning Energy-Based Representations of Quantum Many-Body States
 *Abhijith Jayakumar, Marc Vuffray, Andrey Y. Lokhov*, 2023, arXiv (quant-ph), 1 citations
 [doi](https://doi.org/10.1103/physrevresearch.6.033201), [arxiv](https://arxiv.org/abs/2304.04058)
 
-### 170. NISQ-Compatible Error Correction of Quantum Data Using Modified Dissipative Quantum Neural Networks
+### 172. NISQ-Compatible Error Correction of Quantum Data Using Modified Dissipative Quantum Neural Networks
 *Armin Ahmadkhaniha, Marzieh Bathaee*, 2023, arXiv (quant-ph), 1 citations
 [doi](https://doi.org/10.1103/physreva.109.032620), [arxiv](https://arxiv.org/abs/2311.10467)
 
-### 171. Stochastic Security as a Performance Metric for Quantum-enhanced Generative AI
+### 173. Stochastic Security as a Performance Metric for Quantum-enhanced Generative AI
 *Noah A. Crum, Leanto Sunny, Pooya Ronagh, Raymond Laflamme, Radhakrishnan Balu, George Siopsis*, 2023, arXiv (cs.LG), 1 citations
 [doi](https://doi.org/10.1007/s42484-025-00256-6), [arxiv](https://arxiv.org/abs/2305.07973)
 
-### 172. Quantum Minimal Learning Machine: A Fidelity-Based Approach to Error Mitigation
+### 174. Quantum Minimal Learning Machine: A Fidelity-Based Approach to Error Mitigation
 *Clemens Lindner, Joonas Hämäläinen, Matti Raasakka*, 2026, arXiv (quant-ph), 0 citations
 [doi](https://doi.org/10.1007/978-3-032-13852-1_30), [arxiv](https://arxiv.org/abs/2603.07532)
 
-### 173. kALDo 2.0: Scalable Thermal Transport from First Principles and Machine Learning Potentials
+### 175. kALDo 2.0: Scalable Thermal Transport from First Principles and Machine Learning Potentials
 *Giuseppe Barbalinardo, Zekun Chen, Dylan Folkner, Bohan Li, Nicholas W. Lundgren, Nathaniel Troup, +2 more*, 2026, arXiv (cond-mat.mtrl-sci), 0 citations
 [doi](https://doi.org/10.1016/j.cpc.2026.110282), [arxiv](https://arxiv.org/abs/2602.23728)
 
-### 174. Vibe Calibration: Autonomous Bring-up of a 112-Qubit Superconducting Quantum Processor by a Skill-Orchestrating Language Agent
+### 176. Vibe Calibration: Autonomous Bring-up of a 112-Qubit Superconducting Quantum Processor by a Skill-Orchestrating Language Agent
 *Huikai Xu, Jiaxiu Han, Shigang Ou, Cheng Ye, Zisong Shen, Jing Gao, +8 more*, 2026, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2606.22376)
 
-### 175. Sparse Mamba Decoder for Quantum Error Correction: Efficient Defect-Centric Processing of Surface Code Syndromes
+### 177. Sparse Mamba Decoder for Quantum Error Correction: Efficient Defect-Centric Processing of Surface Code Syndromes
 *Samira Sayedsalehi, Nader Bagherzadeh, Maxim Shcherbakov, Jean-Luc Gaudiot*, 2026, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2605.17156)
 
-### 176. Generation of many-body Bell correlations with short-range interactions in analog and digital quantum simulators
+### 178. Generation of many-body Bell correlations with short-range interactions in analog and digital quantum simulators
 *Marcin Płodzień, Jan Chwedeńczuk*, 2026, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2603.17071)
 
-### 177. Anomalous waiting-time distributions in postselection-free quantum many-body dynamics under continuous monitoring
+### 179. Anomalous waiting-time distributions in postselection-free quantum many-body dynamics under continuous monitoring
 *Kazuki Yamamoto, Ryusuke Hamazaki*, 2026, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2604.00358)
 
-### 178. Approximate simulation of complex quantum circuits using sparse tensors
+### 180. Approximate simulation of complex quantum circuits using sparse tensors
 *Benjamin N. Miller, Peter K. Elgee, Jason R. Pruitt, Kevin C. Cox*, 2026, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2602.04011)
 
-### 179. Energetics of Rydberg-atom Quantum Computing
+### 181. Energetics of Rydberg-atom Quantum Computing
 *Óscar Alves, Marco Pezzutto, Yasser Omar*, 2026, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2601.03141)
 
-### 180. Continuous Quantum Aperture: Beamforming with a Single-Vapor-Cell Rydberg Receiver
+### 182. Continuous Quantum Aperture: Beamforming with a Single-Vapor-Cell Rydberg Receiver
 *Mingyao Cui, Qunsong Zeng, Minze Chen, Yilin Wang, Zhiao Zhu, Tianqi Mao, +3 more*, 2026, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2604.09068)
 
-### 181. Physics-aware neural networks enable robust and full atomic structure determination via low-dose atomic electron tomography
+### 183. Physics-aware neural networks enable robust and full atomic structure determination via low-dose atomic electron tomography
 *Yao Zhang, Lanyi Cao, Zhen Sun, Jihan Zhou*, 2026, arXiv (cond-mat.mtrl-sci), 0 citations
 [doi](https://doi.org/10.1038/s41524-026-02363-9), [arxiv](https://arxiv.org/abs/2603.19942)
 
-### 182. Supervised Learning with Quantum Hamiltonian Embeddings
+### 184. Supervised Learning with Quantum Hamiltonian Embeddings
 *Riccardo Molteni, Minjun Jeon, Paolo Braccia, Abhinav Deshpande, Vedran Dunjko, Liang Jiang, +5 more*, 2026, arXiv (quant-ph), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2610.26833), [arxiv](https://arxiv.org/abs/2610.26833)
 
-### 183. Stable charged energy and phase transitions in an anisotropic Dicke quantum battery with Kerr nonlinearity
+### 185. Stable charged energy and phase transitions in an anisotropic Dicke quantum battery with Kerr nonlinearity
 *Shao-Fan He, Lv-Ting Gong, Fu-Quan Dou*, 2026, arXiv (quant-ph), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2610.28373), [arxiv](https://arxiv.org/abs/2610.28373)
 
-### 184. Reinforcement Learning in High-Energy Physics: A Survey from Accelerator Control to Theory Exploration
+### 186. Reinforcement Learning in High-Energy Physics: A Survey from Accelerator Control to Theory Exploration
 *Luca Anzalone*, 2026, arXiv (Cornell University), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2611.02049), [arxiv](https://arxiv.org/abs/2611.02049)
 
-### 185. Hybrid tensor network and neural network quantum states for quantum chemistry
+### 187. Hybrid tensor network and neural network quantum states for quantum chemistry
 *Zibo Wu, Bohan Zhang, Wei-Hai Fang, Zhendong Li*, 2025, arXiv (physics.chem-ph), 0 citations
 [doi](https://doi.org/10.1021/acs.jctc.5c01228.s001), [arxiv](https://arxiv.org/abs/2507.19276)
 
-### 186. Efficient and Accurate Spatial Mixing of Machine Learned Interatomic Potentials for Materials Science
+### 188. Efficient and Accurate Spatial Mixing of Machine Learned Interatomic Potentials for Materials Science
 *Fraser Birks, Matthew Nutter, Thomas D Swinburne, James R Kermode*, 2025, arXiv (cond-mat.mtrl-sci), 0 citations
 [doi](https://doi.org/10.1038/s41524-026-01982-6), [arxiv](https://arxiv.org/abs/2502.19081)
 
-### 187. Automated Machine Learning Pipeline: Large Language Models-Assisted Automated Dataset Generation for Training Machine-Learned Interatomic Potentials
+### 189. Automated Machine Learning Pipeline: Large Language Models-Assisted Automated Dataset Generation for Training Machine-Learned Interatomic Potentials
 *Adam Lahouari, Jutta Rogal, Mark E. Tuckerman*, 2025, arXiv (cond-mat.mtrl-sci), 0 citations
 [doi](https://doi.org/10.1021/acs.jctc.5c01610.s001), [arxiv](https://arxiv.org/abs/2509.21647)
 
-### 188. Learning Minimal Representations of Many-Body Physics from Snapshots of a Quantum Simulator
+### 190. Learning Minimal Representations of Many-Body Physics from Snapshots of a Quantum Simulator
 *Frederik Møller, Gabriel Fernández-Fernández, Thomas Schweigler, Paulin de Schoulepnikoff, Jörg Schmiedmayer, Gorka Muñoz-Gil*, 2025, arXiv (quant-ph), 0 citations
 [doi](https://doi.org/10.1103/r7pj-gl7r), [arxiv](https://arxiv.org/abs/2509.13821)
 
-### 189. Quantum-Efficient Reinforcement Learning Solutions for Last-Mile On-Demand Delivery
+### 191. Quantum-Efficient Reinforcement Learning Solutions for Last-Mile On-Demand Delivery
 *Farzan Moosavi, Bilal Farooq*, 2025, arXiv (quant-ph), 0 citations
 [doi](https://doi.org/10.1109/qai63978.2025.00069), [arxiv](https://arxiv.org/abs/2508.09183)
 
-### 190. Large-scale Neural Network Quantum States for ab initio Quantum Chemistry Simulations on Fugaku
+### 192. Large-scale Neural Network Quantum States for ab initio Quantum Chemistry Simulations on Fugaku
 *Hongtao Xu, Zibo Wu, Mingzhen Li, Weile Jia*, 2025, arXiv (cs.DC), 0 citations
 [doi](https://doi.org/10.1109/ispa67752.2025.00188), [arxiv](https://arxiv.org/abs/2506.23809)
 
-### 191. Information geometry of nonmonotonic quantum natural gradient
+### 193. Information geometry of nonmonotonic quantum natural gradient
 *Hideyuki Miyahara*, 2025, arXiv (quant-ph), 0 citations
 [doi](https://doi.org/10.1007/s42484-025-00322-z), [arxiv](https://arxiv.org/abs/2510.18286)
 
-### 192. Quantum-Augmented AI/ML for O-RAN: Hierarchical Threat Detection with Synergistic Intelligence and Interpretability (Technical Report)
+### 194. Quantum-Augmented AI/ML for O-RAN: Hierarchical Threat Detection with Synergistic Intelligence and Interpretability (Technical Report)
 *Tan Le, Van Le, Sachin Shetty*, 2025, arXiv (cs.CR), 0 citations
 [doi](https://doi.org/10.36227/techrxiv.176594693.32723934/v1), [arxiv](https://arxiv.org/abs/2512.14742)
 
-### 193. Q-BEAST: A Practical Course on Experimental Evaluation and Characterization of Quantum Computing Systems
+### 195. Q-BEAST: A Practical Course on Experimental Evaluation and Characterization of Quantum Computing Systems
 *Minh Chung, Yaknan Gambo, Burak Mete, Xiao-Ting Michelle To, Florian Krötz, Korbinian Staudacher, +6 more*, 2025, arXiv (physics.ed-ph), 0 citations
 [doi](https://doi.org/10.1109/qce65121.2025.20530), [arxiv](https://arxiv.org/abs/2508.14084)
 
-### 194. Quantum Physics-Informed Neural Networks for Maxwell's Equations: Circuit Design, "Black Hole" Barren Plateaus Mitigation, and GPU Acceleration
+### 196. Quantum Physics-Informed Neural Networks for Maxwell's Equations: Circuit Design, "Black Hole" Barren Plateaus Mitigation, and GPU Acceleration
 *Ziv Chen, Gal G. Shaviner, Hemanth Chandravamsi, Shimon Pisnoy, Steven H. Frankel, Uzi Pereg*, 2025, arXiv (quant-ph), 0 citations
 [doi](https://doi.org/10.21203/rs.3.rs-7010088/v1), [arxiv](https://arxiv.org/abs/2506.23246)
 
-### 195. A Classical-Quantum Hybrid Architecture for Physics-Informed Neural Networks
+### 197. A Classical-Quantum Hybrid Architecture for Physics-Informed Neural Networks
 *Said Lantigua, Gilson Giraldi, Renato Portugal*, 2025, arXiv (quant-ph), 0 citations
 [doi](https://doi.org/10.1103/fdd3-qz1s), [arxiv](https://arxiv.org/abs/2511.07216)
 
-### 196. Robust and Verifiable MPC with Applications to Linear Machine Learning Inference
+### 198. Robust and Verifiable MPC with Applications to Linear Machine Learning Inference
 *Tzu-Shen Wang, Jimmy Dani, Juan Garay, Soamar Homsi, Nitesh Saxena*, 2025, arXiv (cs.CR), 0 citations
 [doi](https://doi.org/10.1007/978-3-032-10759-6_6), [arxiv](https://arxiv.org/abs/2506.00518)
 
-### 197. Physics-inspired Machine Learning for Quantum Error Mitigation
+### 199. Physics-inspired Machine Learning for Quantum Error Mitigation
 *Xiao-Yue Xu, Xin Xue, Tianyu Chen, Chen Ding, Tian Li, Haoyi Zhou, +2 more*, 2025, arXiv (quant-ph), 0 citations
 [doi](https://doi.org/10.21203/rs.3.rs-6647259/v1), [arxiv](https://arxiv.org/abs/2501.04558)
 
-### 198. Q-Cluster: Quantum Error Mitigation Through Noise-Aware Unsupervised Learning
+### 200. Q-Cluster: Quantum Error Mitigation Through Noise-Aware Unsupervised Learning
 *Hrushikesh Pramod Patil, Dror Baron, Huiyang Zhou*, 2025, arXiv (quant-ph), 0 citations
 [doi](https://doi.org/10.1109/qce65121.2025.00097), [arxiv](https://arxiv.org/abs/2504.10801)
 
-### 199. Sample-efficient quantum error mitigation via classical learning surrogates
+### 201. Sample-efficient quantum error mitigation via classical learning surrogates
 *Wei-You Liao, Ge Yan, Yujin Song, Tian-Ci Tian, Wei-Ming Zhu, De-Tao Jiang, +2 more*, 2025, arXiv (quant-ph), 0 citations
 [doi](https://doi.org/10.21203/rs.3.rs-8659832/v1), [arxiv](https://arxiv.org/abs/2511.07092)
 
-### 200. Discovering autonomous quantum error correction via deep reinforcement learning
+### 202. Discovering autonomous quantum error correction via deep reinforcement learning
 *Yue Yin, Tailong Xiao, Xiaoyang Deng, Ming He, Jianping Fan, Guihua Zeng*, 2025, arXiv (quant-ph), 0 citations
 [doi](https://doi.org/10.1103/rgy3-z928), [arxiv](https://arxiv.org/abs/2511.12482)
 
-### 201. Tianyan: Cloud services with quantum advantage
+### 203. Tianyan: Cloud services with quantum advantage
 * Tianyan Quantum Group*, 2025, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2512.10504)
 
-### 202. Quantum Error Correction in Quaternionic Hilbert Spaces
+### 204. Quantum Error Correction in Quaternionic Hilbert Spaces
 *Valentine Nyirahafashimana, Nurisya Mohd Shah, Umair Abdul Halim, Mohamed Othman, Sharifah Kartini Said Husain*, 2025, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2504.19833)
 
-### 203. Fault-tolerant quantum computation with constant overhead for general noise
+### 205. Fault-tolerant quantum computation with constant overhead for general noise
 *Matthias Christandl, Omar Fawzi, Ashutosh Goswami*, 2025, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2512.02760)
 
-### 204. Performance analysis of GKP error correction
+### 206. Performance analysis of GKP error correction
 *Frederik K. Marqversen, Janus H. Wesenberg, Nikolaj T. Zinner, Ulrik L. Andersen*, 2025, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2505.14775)
 
-### 205. Quantum Galilei group as quantum reference frame transformations
+### 207. Quantum Galilei group as quantum reference frame transformations
 *Angel Ballesteros, Diego Fernandez-Silvestre, Flaminia Giacomini, Giulia Gubitosi*, 2025, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2504.00569)
 
-### 206. Quantum Optimization Algorithms
+### 208. Quantum Optimization Algorithms
 *Jonas Stein, Maximilian Zorn, Leo Sünkel, Thomas Gabor*, 2025, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2511.12379)
 
-### 207. Digital-Analog quantum Rabi simulation in the Deep Strong Coupling Regime
+### 209. Digital-Analog quantum Rabi simulation in the Deep Strong Coupling Regime
 *Noureddine Rochdi, Rachid Ahl Laamara, Mohamed Bennai*, 2025, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2502.19156)
 
-### 208. Universal Dynamics with Globally Controlled Analog Quantum Simulators
+### 210. Universal Dynamics with Globally Controlled Analog Quantum Simulators
 *Hong-Ye Hu, Abigail McClain Gomez, Liyuan Chen, Aaron Trowbridge, Andy J. Goldschmidt, Zachary Manchester, +3 more*, 2025, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2508.19075)
 
-### 209. Non-zero noise extrapolation: accurately simulating noisy quantum circuits with tensor networks
+### 211. Non-zero noise extrapolation: accurately simulating noisy quantum circuits with tensor networks
 *Anthony P. Thompson, Arie Soeteman, Chris Cade, Ido Niesen*, 2025, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2501.13237)
 
-### 210. Direct Analysis of Zero-Noise Extrapolation: Polynomial Methods, Error Bounds, and Simultaneous Physical-Algorithmic Error Mitigation
+### 212. Direct Analysis of Zero-Noise Extrapolation: Polynomial Methods, Error Bounds, and Simultaneous Physical-Algorithmic Error Mitigation
 *Pegah Mohammadipour, Xiantao Li*, 2025, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2502.20673)
 
-### 211. All-to-all connectivity of Rydberg-atom-based quantum processors with messenger qubits
+### 213. All-to-all connectivity of Rydberg-atom-based quantum processors with messenger qubits
 *Ivan V. Dudinets, Stanislav S. Straupe, Aleksey K. Fedorov, Oleg V. Lychkovskiy*, 2025, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2504.05087)
 
-### 212. Quantum Architecture Search with Unsupervised Representation Learning
+### 214. Quantum Architecture Search with Unsupervised Representation Learning
 *Yize Sun, Zixin Wu, Volker Tresp, Yunpu Ma*, 2024, arXiv (quant-ph), 0 citations
 [doi](https://doi.org/10.22331/q-2026-02-03-1994), [arxiv](https://arxiv.org/abs/2401.11576)
 
-### 213. Detection states of ions in a Paul trap via conventional and quantum machine learning algorithms
+### 215. Detection states of ions in a Paul trap via conventional and quantum machine learning algorithms
 *Ilia Khomchenko, Andrei Fionov, Artem Alekseev, Daniil Volkov, Ilya A. Semerikov, Nikolay N. Kolachevsky, +1 more*, 2024, arXiv (quant-ph), 0 citations
 [doi](https://doi.org/10.21203/rs.3.rs-6635946/v1), [arxiv](https://arxiv.org/abs/2412.10934)
 
-### 214. Polynomially efficient quantum enabled variational Monte Carlo for training neural-network quantum states for physico-chemical applications
+### 216. Polynomially efficient quantum enabled variational Monte Carlo for training neural-network quantum states for physico-chemical applications
 *Manas Sajjan, Vinit Singh, Sabre Kais*, 2024, arXiv (quant-ph), 0 citations
 [doi](https://doi.org/10.21203/rs.3.rs-8887785/v1), [arxiv](https://arxiv.org/abs/2412.12398)
 
-### 215. Scalable quantum dynamics compilation via quantum machine learning
+### 217. Scalable quantum dynamics compilation via quantum machine learning
 *Yuxuan Zhang, Roeland Wiersema, Juan Carrasquilla, Lukasz Cincio, Yong Baek Kim*, 2024, arXiv (quant-ph), 0 citations
 [doi](https://doi.org/10.1103/wswv-nq6d), [arxiv](https://arxiv.org/abs/2409.16346)
 
-### 216. Quantum Signal Processing and Quantum Singular Value Transformation on $U(N)$
+### 218. Quantum Signal Processing and Quantum Singular Value Transformation on $U(N)$
 *Xi Lu, Yuan Liu, Hongwei Lin*, 2024, arXiv (quant-ph), 0 citations
 [doi](https://doi.org/10.1093/9780191964381.003.0014), [arxiv](https://arxiv.org/abs/2408.01439)
 
-### 217. Equivariant Machine Learning Decoder for 3D Toric Codes
+### 219. Equivariant Machine Learning Decoder for 3D Toric Codes
 *Oliver Weissl, Evgenii Egorov*, 2024, arXiv (quant-ph), 0 citations
 [doi](https://doi.org/10.1109/qcnc64685.2025.00112), [arxiv](https://arxiv.org/abs/2409.04300)
 
-### 218. Distributed and Secure Kernel-Based Quantum Machine Learning
+### 220. Distributed and Secure Kernel-Based Quantum Machine Learning
 *Arjhun Swaminathan, Mete Akgün*, 2024, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2408.10265)
 
-### 219. Enhancing the Trainability of Variational Quantum Circuits with Regularization Strategies
+### 221. Enhancing the Trainability of Variational Quantum Circuits with Regularization Strategies
 *Jun Zhuang, Jack Cunningham, Chaowen Guan*, 2024, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2405.01606)
 
-### 220. Investigating and Mitigating Barren Plateaus in Variational Quantum Circuits: A Survey
+### 222. Investigating and Mitigating Barren Plateaus in Variational Quantum Circuits: A Survey
 *Jack Cunningham, Jun Zhuang*, 2024, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2407.17706)
 
-### 221. Beyond unital noise in variational quantum algorithms: noise-induced barren plateaus and limit sets
+### 223. Beyond unital noise in variational quantum algorithms: noise-induced barren plateaus and limit sets
 *P. Singkanipa, D. A. Lidar*, 2024, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2402.08721)
 
-### 222. Neural-network Generated Quantum State Can Mitigate the Barren Plateau in Variational Quantum Circuits
+### 224. Neural-network Generated Quantum State Can Mitigate the Barren Plateau in Variational Quantum Circuits
 *Zhehao Yi, Rahul Bhadani*, 2024, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2411.08238)
 
-### 223. Batched Line Search Strategy for Navigating through Barren Plateaus in Quantum Circuit Training
+### 225. Batched Line Search Strategy for Navigating through Barren Plateaus in Quantum Circuit Training
 *Jakab Nádori, Gregory Morse, Barna Fülöp Villám, Zita Majnay-Takács, Zoltán Zimborás, Péter Rakyta*, 2024, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2402.05227)
 
-### 224. Fault-tolerant quantum input/output
+### 226. Fault-tolerant quantum input/output
 *Matthias Christandl, Omar Fawzi, Ashutosh Goswami*, 2024, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2408.05260)
 
-### 225. Fault-tolerant quantum computation using large spin cat-codes
+### 227. Fault-tolerant quantum computation using large spin cat-codes
 *Sivaprasad Omanakuttan, Vikas Buchemmavari, Jonathan A. Gross, Ivan H Deutsch, Milad Marvian*, 2024, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2401.04271)
 
-### 226. Low-Overhead Transversal Fault Tolerance for Universal Quantum Computation
+### 228. Low-Overhead Transversal Fault Tolerance for Universal Quantum Computation
 *Hengyun Zhou, Chen Zhao, Madelyn Cain, Dolev Bluvstein, Nishad Maskara, Casey Duckering, +4 more*, 2024, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2406.17653)
 
-### 227. Low-density parity-check representation of fault-tolerant quantum circuits
+### 229. Low-density parity-check representation of fault-tolerant quantum circuits
 *Ying Li*, 2024, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2403.10268)
 
-### 228. Fault-Tolerant Quantum LDPC Encoders
+### 230. Fault-Tolerant Quantum LDPC Encoders
 *Abhi Kumar Sharma, Shayan Srinivasa Garani*, 2024, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2405.07242)
 
-### 229. Quantum games and synchronicity
+### 231. Quantum games and synchronicity
 *Adina Goldberg*, 2024, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2408.15444)
 
-### 230. Improving Quantum Approximate Optimization by Noise-Directed Adaptive Remapping
+### 232. Improving Quantum Approximate Optimization by Noise-Directed Adaptive Remapping
 *Filip B. Maciejewski, Jacob Biamonte, Stuart Hadfield, Davide Venturelli*, 2024, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2404.01412)
 
-### 231. Digital quantum simulation of cosmological particle creation with IBM quantum computers
+### 233. Digital quantum simulation of cosmological particle creation with IBM quantum computers
 *Marco Díaz Maceda, Carlos Sabín*, 2024, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2410.02412)
 
-### 232. Q-gen: A Parameterized Quantum Circuit Generator
+### 234. Q-gen: A Parameterized Quantum Circuit Generator
 *Yikai Mao, Shaswot Shresthamali, Masaaki Kondo*, 2024, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2407.18697)
 
-### 233. Deep Circuit Compression for Quantum Dynamics via Tensor Networks
+### 235. Deep Circuit Compression for Quantum Dynamics via Tensor Networks
 *Joe Gibbs, Lukasz Cincio*, 2024, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2409.16361)
 
-### 234. Application of zero-noise extrapolation-based quantum error mitigation to a silicon spin qubit
+### 236. Application of zero-noise extrapolation-based quantum error mitigation to a silicon spin qubit
 *Hanseo Sohn, Jaewon Jung, Jaemin Park, Hyeongyu Jang, Lucas E. A. Stehouwer, Davide Degli Esposti, +2 more*, 2024, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2410.10339)
 
-### 235. Circuit-based leakage-to-erasure conversion in a neutral atom quantum processor
+### 237. Circuit-based leakage-to-erasure conversion in a neutral atom quantum processor
 *Matthew N. H. Chow, Vikas Buchemmavari, Sivaprasad Omanakuttan, Bethany J. Little, Saurabh Pandey, Ivan H. Deutsch, +1 more*, 2024, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2405.10434)
 
-### 236. All you need is spin: SU(2) equivariant variational quantum circuits based on spin networks
+### 238. All you need is spin: SU(2) equivariant variational quantum circuits based on spin networks
 *Richard D. P. East, Guillermo Alonso-Linaje, Chae-Yeun Park*, 2023, arXiv (quant-ph), 0 citations
 [doi](https://doi.org/10.1088/2058-9565/ae4cff), [arxiv](https://arxiv.org/abs/2309.07250)
 
-### 237. HOAX: A Hyperparameter Optimization Algorithm Explorer for Neural Networks
+### 239. HOAX: A Hyperparameter Optimization Algorithm Explorer for Neural Networks
 *Albert Thie, Maximilian F. S. J. Menger, Shirin Faraji*, 2023, arXiv (physics.chem-ph), 0 citations
 [doi](https://doi.org/10.26434/chemrxiv-2023-1qbb5), [arxiv](https://arxiv.org/abs/2302.00374)
 
-### 238. Quantum Machine Learning Implementations: Proposals and Experiments
+### 240. Quantum Machine Learning Implementations: Proposals and Experiments
 *Lucas Lamata*, 2023, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2303.06263)
 
-### 239. Measurement-Induced Landscape Transitions and Coding Barren Plateaus in Hybrid Variational Quantum Circuits
+### 241. Measurement-Induced Landscape Transitions and Coding Barren Plateaus in Hybrid Variational Quantum Circuits
 *Gaurav Gyawali, Sonny Rappaport, Tiago Sereno, Michael J. Lawler*, 2023, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2312.09135)
 
-### 240. Energy-dependent barren plateau in bosonic variational quantum circuits
+### 242. Energy-dependent barren plateau in bosonic variational quantum circuits
 *Bingzhi Zhang, Quntao Zhuang*, 2023, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2305.01799)
 
-### 241. Efficient estimation of trainability for variational quantum circuits
+### 243. Efficient estimation of trainability for variational quantum circuits
 *Valentin Heyraud, Zejian Li, Kaelan Donatella, Alexandre Le Boité, Cristiano Ciuti*, 2023, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2302.04649)
 
-### 242. Fourier Analysis of Parameterized Quantum Circuits and the Barren Plateau Problem
+### 244. Fourier Analysis of Parameterized Quantum Circuits and the Barren Plateau Problem
 *Shun Okumura, Masayuki Ohzeki*, 2023, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2309.06740)
 
-### 243. Quantum error-correcting codes with a covariant encoding
+### 245. Quantum error-correcting codes with a covariant encoding
 *Aurélie Denys, Anthony Leverrier*, 2023, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2306.11621)
 
-### 244. Superpositions of thermalisations in relativistic quantum field theory
+### 246. Superpositions of thermalisations in relativistic quantum field theory
 *Joshua Foo, Magdalena Zych*, 2023, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2307.02593)
 
-### 245. NISQ-compatible approximate quantum algorithm for unconstrained and constrained discrete optimization
+### 247. NISQ-compatible approximate quantum algorithm for unconstrained and constrained discrete optimization
 *M. R. Perelshtein, A. I. Pakhomchik, Ar. A. Melnikov, M. Podobrii, A. Termanova, I. Kreidich, +4 more*, 2023, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2305.14197)
 
-### 246. Parameter Setting in Quantum Approximate Optimization of Weighted Problems
+### 248. Parameter Setting in Quantum Approximate Optimization of Weighted Problems
 *Shree Hari Sureshbabu, Dylan Herman, Ruslan Shaydulin, Joao Basso, Shouvanik Chakrabarti, Yue Sun, +1 more*, 2023, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2305.15201)
 
-### 247. Complexity of Digital Quantum Simulation in the Low-Energy Subspace: Applications and a Lower Bound
+### 249. Complexity of Digital Quantum Simulation in the Low-Energy Subspace: Applications and a Lower Bound
 *Weiyuan Gong, Shuo Zhou, Tongyang Li*, 2023, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2312.08867)
 
-### 248. A Semi-Tensor Product based Circuit Simulation for SAT-sweeping
+### 250. A Semi-Tensor Product based Circuit Simulation for SAT-sweeping
 *Hongyang Pan, Ruibing Zhang, Yinshui Xia, Lunyao Wang, Fan Yang, Xuan Zeng, +1 more*, 2023, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2312.00421)
 
-### 249. Convergence and Quantum Advantage of Trotterized MERA for Strongly-Correlated Systems
+### 251. Convergence and Quantum Advantage of Trotterized MERA for Strongly-Correlated Systems
 *Qiang Miao, Thomas Barthel*, 2023, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2303.08910)
 
-### 250. Best practices for quantum error mitigation with digital zero-noise extrapolation
+### 252. Best practices for quantum error mitigation with digital zero-noise extrapolation
 *Ritajit Majumdar, Pedro Rivero, Friederike Metz, Areeq Hasan, Derek S Wang*, 2023, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2307.05203)
 
-### 251. Benchmarking Noisy Intermediate Scale Quantum Error Mitigation Strategies for Ground State Preparation of the HCl Molecule
+### 253. Benchmarking Noisy Intermediate Scale Quantum Error Mitigation Strategies for Ground State Preparation of the HCl Molecule
 *Tim Weaving, Alexis Ralli, William M. Kirby, Peter J. Love, Sauro Succi, Peter V. Coveney*, 2023, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2303.00445)
 
-### 252. Purity-Assisted Zero-Noise Extrapolation for Quantum Error Mitigation
+### 254. Purity-Assisted Zero-Noise Extrapolation for Quantum Error Mitigation
 *Tian-Ren Jin, Yun-Hao Shi, Zheng-An Wang, Tian-Ming Li, Kai Xu, Heng Fan*, 2023, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2310.10037)
 
-### 253. Folding-Free ZNE: A Comprehensive Quantum Zero-Noise Extrapolation Approach for Mitigating Depolarizing and Decoherence Noise
+### 255. Folding-Free ZNE: A Comprehensive Quantum Zero-Noise Extrapolation Approach for Mitigating Depolarizing and Decoherence Noise
 *Hrushikesh Patil, Peiyi Li, Ji Liu, Huiyang Zhou*, 2023, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2305.00622)
 
-### 254. Logical quantum processor based on reconfigurable atom arrays
+### 256. Logical quantum processor based on reconfigurable atom arrays
 *Dolev Bluvstein, Simon J. Evered, Alexandra A. Geim, Sophie H. Li, Hengyun Zhou, Tom Manovitz, +6 more*, 2023, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2312.03982)
 
-### 255. Compiling Quantum Circuits for Dynamically Field-Programmable Neutral Atoms Array Processors
+### 257. Compiling Quantum Circuits for Dynamically Field-Programmable Neutral Atoms Array Processors
 *Daniel Bochen Tan, Dolev Bluvstein, Mikhail D. Lukin, Jason Cong*, 2023, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2306.03487)
 
-### 256. Fractional quantum anomalous Hall phase for Raman superarray of Rydberg atoms
+### 258. Fractional quantum anomalous Hall phase for Raman superarray of Rydberg atoms
 *Ting-Fung Jeffrey Poon, Xin-Chi Zhou, Bao-Zong Wang, Tian-Hua Yang, Xiong-Jun Liu*, 2023, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2302.13104)
 
-### 257. Scalably learning quantum many-body Hamiltonians from dynamical data
+### 259. Scalably learning quantum many-body Hamiltonians from dynamical data
 *Frederik Wilde, Augustine Kshetrimayum, Ingo Roth, Dominik Hangleiter, Ryan Sweke, Jens Eisert*, 2022, arXiv (quant-ph), 0 citations
 [doi](https://doi.org/10.1088/2058-9565/ae6fe3), [arxiv](https://arxiv.org/abs/2209.14328)
 
-### 258. Investigating Quantum Many-Body Systems with Tensor Networks, Machine Learning and Quantum Computers
+### 260. Investigating Quantum Many-Body Systems with Tensor Networks, Machine Learning and Quantum Computers
 *Korbinian Kottmann*, 2022, arXiv (quant-ph), 0 citations
 [doi](https://doi.org/10.5821/dissertation-2117-379461), [arxiv](https://arxiv.org/abs/2210.11130)
 
-### 259. Neural-network quantum state tomography
+### 261. Neural-network quantum state tomography
 *D. Koutny, L. Motka, Z. Hradil, J. Rehacek, L. L. Sanchez-Soto*, 2022, arXiv (quant-ph), 0 citations
 [doi](https://doi.org/10.1016/j.optcom.2026.132946), [arxiv](https://arxiv.org/abs/2206.06736)
 
-### 260. Quantum error correction with fractal topological codes
+### 262. Quantum error correction with fractal topological codes
 *Arpit Dua, Tomas Jochym-O'Connor, Guanyu Zhu*, 2022, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2201.03568)
 
-### 261. Spin squeezed GKP codes for quantum error correction in atomic ensembles
+### 263. Spin squeezed GKP codes for quantum error correction in atomic ensembles
 *Sivaprasad Omanakuttan, T. J. Volkoff*, 2022, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2211.05181)
 
-### 262. Modern graph neural networks do worse than classical greedy algorithms in solving combinatorial optimization problems like maximum independent set
+### 264. Modern graph neural networks do worse than classical greedy algorithms in solving combinatorial optimization problems like maximum independent set
 *Maria Chiara Angelini, Federico Ricci-Tersenghi*, 2022, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2206.13211)
 
-### 263. Simulating quantum circuits using tree tensor networks
+### 265. Simulating quantum circuits using tree tensor networks
 *Philipp Seitz, Ismael Medina, Esther Cruz, Qunsheng Huang, Christian B. Mendl*, 2022, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2206.01000)
 
-### 264. Quantum Circuit Cutting for Classical Shadows
+### 266. Quantum Circuit Cutting for Classical Shadows
 *Daniel T. Chen, Zain H. Saleem, Michael A. Perlin*, 2022, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2212.00761)
 
-### 265. Synergetic quantum error mitigation by randomized compiling and zero-noise extrapolation for the variational quantum eigensolver
+### 267. Synergetic quantum error mitigation by randomized compiling and zero-noise extrapolation for the variational quantum eigensolver
 *Tomochika Kurita, Hammam Qassim, Masatoshi Ishii, Hirotaka Oshima, Shintaro Sato, Joseph Emerson*, 2022, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2212.11198)
 
-### 266. Generalization in Quantum Machine Learning: a Quantum Information Perspective
+### 268. Generalization in Quantum Machine Learning: a Quantum Information Perspective
 *Leonardo Banchi, Jason Pereira, Stefano Pirandola*, 2021, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2102.08991)
 
-### 267. Quantum Alphatron: quantum advantage for learning with kernels and noise
+### 269. Quantum Alphatron: quantum advantage for learning with kernels and noise
 *Siyi Yang, Naixu Guo, Miklos Santha, Patrick Rebentrost*, 2021, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2108.11670)
 
-### 268. Fault-tolerant syndrome extraction and cat state preparation with fewer qubits
+### 270. Fault-tolerant syndrome extraction and cat state preparation with fewer qubits
 *Prithviraj Prabhu, Ben W. Reichardt*, 2021, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2108.02184)
 
-### 269. Fault-tolerant operation of a logical qubit in a diamond quantum processor
+### 271. Fault-tolerant operation of a logical qubit in a diamond quantum processor
 *M. H. Abobeih, Y. Wang, J. Randall, S. J. H. Loenen, C. E. Bradley, M. Markham, +3 more*, 2021, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2108.01646)
 
-### 270. Achieving fault tolerance on capped color codes with few ancillas
+### 272. Achieving fault tolerance on capped color codes with few ancillas
 *Theerapat Tansuwannont, Debbie Leung*, 2021, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2106.02649)
 
-### 271. Quantum Low-Density Parity-Check Codes
+### 273. Quantum Low-Density Parity-Check Codes
 *Nikolas P. Breuckmann, Jens Niklas Eberhardt*, 2021, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2103.06309)
 
-### 272. Low overhead fault-tolerant quantum error correction with the surface-GKP code
+### 274. Low overhead fault-tolerant quantum error correction with the surface-GKP code
 *Kyungjoo Noh, Christopher Chamberland, Fernando G. S. L. Brandão*, 2021, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2103.06994)
 
-### 273. All-optical cat-code quantum error correction
+### 275. All-optical cat-code quantum error correction
 *Jacob Hastrup, Ulrik Lund Andersen*, 2021, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2108.12225)
 
-### 274. A full circuit-based quantum algorithm for excited-states in quantum chemistry
+### 276. A full circuit-based quantum algorithm for excited-states in quantum chemistry
 *Jingwei Wen, Zhengan Wang, Chitong Chen, Junxiang Xiao, Hang Li, Ling Qian, +4 more*, 2021, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2112.14193)
 
-### 275. Efficient ground state preparation in variational quantum eigensolver with symmetry-breaking layers
+### 277. Efficient ground state preparation in variational quantum eigensolver with symmetry-breaking layers
 *Chae-Yeun Park*, 2021, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2106.02509)
 
-### 276. Achieving the quantum field theory limit in far-from-equilibrium quantum link models
+### 278. Achieving the quantum field theory limit in far-from-equilibrium quantum link models
 *Jad C. Halimeh, Maarten Van Damme, Torsten V. Zache, Debasish Banerjee, Philipp Hauke*, 2021, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2112.04501)
 
-### 277. A Benchmarking Study of Quantum Algorithms for Combinatorial Optimization
+### 279. A Benchmarking Study of Quantum Algorithms for Combinatorial Optimization
 *Krishanu Sankar, Artur Scherer, Satoshi Kako, Sam Reifenstein, Navid Ghadermarzy, Willem B. Krayenhoff, +5 more*, 2021, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2105.03528)
 
-### 278. Error mitigation in quantum metrology via zero noise extrapolation
+### 280. Error mitigation in quantum metrology via zero noise extrapolation
 *Zhuo Zhao, Kok Chuan Tan*, 2021, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2101.03766)
 
-### 279. Single-site Rydberg addressing in 3D atomic arrays for quantum computing with neutral atoms
+### 281. Single-site Rydberg addressing in 3D atomic arrays for quantum computing with neutral atoms
 *Xiao-Feng Shi*, 2021, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2102.00341)
 
-### 280. Low Density Parity Check Code (LDPC Codes) Overview
+### 282. Low Density Parity Check Code (LDPC Codes) Overview
 *Saumya Borwankar, Dhruv Shah*, 2020, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2009.08645)
 
-### 281. Continuous-variable gate teleportation and bosonic-code error correction
+### 283. Continuous-variable gate teleportation and bosonic-code error correction
 *Blayney W. Walshe, Ben Q. Baragiola, Rafael N. Alexander, Nicolas C. Menicucci*, 2020, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2008.12791)
 
-### 282. Benchmarking adaptive variational quantum eigensolvers
+### 284. Benchmarking adaptive variational quantum eigensolvers
 *Daniel Claudino, Jerimiah Wright, Alexander J. McCaskey, Travis S. Humble*, 2020, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2011.01279)
 
-### 283. Searching for Coherent States: From Origins to Quantum Gravity
+### 285. Searching for Coherent States: From Origins to Quantum Gravity
 *Pierre Martin-Dussaud*, 2020, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2003.11810)
 
-### 284. Classical variational simulation of the Quantum Approximate Optimization Algorithm
+### 286. Classical variational simulation of the Quantum Approximate Optimization Algorithm
 *Matija Medvidovic, Giuseppe Carleo*, 2020, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2009.01760)
 
-### 285. Quantum approximate algorithm for NP optimization problems with constraints
+### 287. Quantum approximate algorithm for NP optimization problems with constraints
 *Yue Ruan, Samuel Marsh, Xilin Xue, Xi Li, Zhihao Liu, Jingbo Wang*, 2020, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2002.00943)
 
-### 286. Digital Quantum Simulation of Non-Equilibrium Quantum Many-Body Systems
+### 288. Digital Quantum Simulation of Non-Equilibrium Quantum Many-Body Systems
 *Benedikt Fauseweh, Jian-Xin Zhu*, 2020, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2009.07375)
 
-### 287. Efficient classical simulation of noisy random quantum circuits in one dimension
+### 289. Efficient classical simulation of noisy random quantum circuits in one dimension
 *Kyungjoo Noh, Liang Jiang, Bill Fefferman*, 2020, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2003.13163)
 
-### 288. Digital zero noise extrapolation for quantum error mitigation
+### 290. Digital zero noise extrapolation for quantum error mitigation
 *Tudor Giurgica-Tiron, Yousef Hindy, Ryan LaRose, Andrea Mari, William J. Zeng*, 2020, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2005.10921)
 
-### 289. A concise review of Rydberg atom based quantum computation and quantum simulation
+### 291. A concise review of Rydberg atom based quantum computation and quantum simulation
 *Xiaoling Wu, Xinhui Liang, Yaoqi Tian, Fan Yang, Cheng Chen, Yong-Chun Liu, +2 more*, 2020, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2012.10614)
 
-### 290. Quantum simulation and computing with Rydberg-interacting qubits
+### 292. Quantum simulation and computing with Rydberg-interacting qubits
 *M. Morgado, S. Whitlock*, 2020, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2011.03031)
 
-### 291. Quantum Error Correction
+### 293. Quantum Error Correction
 *Todd A. Brun*, 2019, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1910.03672)
 
-### 292. Fault-tolerant bosonic quantum error correction with the surface-GKP code
+### 294. Fault-tolerant bosonic quantum error correction with the surface-GKP code
 *Kyungjoo Noh, Christopher Chamberland*, 2019, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1908.03579)
 
-### 293. Quantum Error Correction with the GKP Code and Concatenation with Stabilizer Codes
+### 295. Quantum Error Correction with the GKP Code and Concatenation with Stabilizer Codes
 *Yang Wang*, 2019, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1908.00147)
 
-### 294. Benchmarking the Quantum Approximate Optimization Algorithm
+### 296. Benchmarking the Quantum Approximate Optimization Algorithm
 *Madita Willsch, Dennis Willsch, Fengping Jin, Hans De Raedt, Kristel Michielsen*, 2019, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1907.02359)
 
-### 295. Simulating quantum many-body dynamics on a current digital quantum computer
+### 297. Simulating quantum many-body dynamics on a current digital quantum computer
 *Adam Smith, M. S. Kim, Frank Pollmann, Johannes Knolle*, 2019, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1906.06343)
 
-### 296. Possibilistic simulation of quantum circuits by classical circuits
+### 298. Possibilistic simulation of quantum circuits by classical circuits
 *Daochen Wang*, 2019, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1904.05282)
 
-### 297. Fault-tolerant magic state preparation with flag qubits
+### 299. Fault-tolerant magic state preparation with flag qubits
 *Christopher Chamberland, Andrew W. Cross*, 2018, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1811.00566)
 
-### 298. Fault-tolerant gates via homological product codes
+### 300. Fault-tolerant gates via homological product codes
 *Tomas Jochym-O'Connor*, 2018, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1807.09783)
 
-### 299. Scheduling and Checkpointing optimization algorithm for Byzantine fault tolerance in Cloud Clusters
+### 301. Scheduling and Checkpointing optimization algorithm for Byzantine fault tolerance in Cloud Clusters
 *Sathya Chinnathambi, Agilan Santhanam*, 2018, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1802.00951)
 
-### 300. Quantum Error Correction with the Toric-GKP Code
+### 302. Quantum Error Correction with the Toric-GKP Code
 *Christophe Vuillot, Hamed Asasi, Yang Wang, Leonid P. Pryadko, Barbara M. Terhal*, 2018, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1810.00047)
 
-### 301. Theory of variational quantum simulation
+### 303. Theory of variational quantum simulation
 *Xiao Yuan, Suguru Endo, Qi Zhao, Ying Li, Simon Benjamin*, 2018, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1812.08767)
 
-### 302. Fault-tolerant quantum computation with few qubits
+### 304. Fault-tolerant quantum computation with few qubits
 *Rui Chao, Ben W. Reichardt*, 2017, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1705.05365)
 
-### 303. Quantum Learning with Noise and Decoherence: A Robust Quantum Neural Network
+### 305. Quantum Learning with Noise and Decoherence: A Robust Quantum Neural Network
 *Nam H. Nguyen, Elizabeth C. Behrman, James E. Steck*, 2016, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1612.07593)
 
-### 304. Entanglement-Assisted Quantum Error-Correcting Codes
+### 306. Entanglement-Assisted Quantum Error-Correcting Codes
 *Todd Brun, Min-Hsiu Hsieh*, 2016, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1610.04013)
 
-### 305. Fault-tolerant quantum error detection
+### 307. Fault-tolerant quantum error detection
 *N. M. Linke, M. Gutierrez, K. A. Landsman, C. Figgatt, S. Debnath, K. R. Brown, +1 more*, 2016, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1611.06946)
 
-### 306. Simulation of the many-body dynamical quantum Hall effect in an optical lattice
+### 308. Simulation of the many-body dynamical quantum Hall effect in an optical lattice
 *Dan-Wei Zhang, Xu-Chen Yang*, 2016, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1601.04929)
 
-### 307. Quantum and Classical Frontiers of Noise
+### 309. Quantum and Classical Frontiers of Noise
 *X. Oriols*, 2016, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1612.03430)
 
-### 308. Quantum computing with atomic qubits and Rydberg interactions: Progress and challenges
+### 310. Quantum computing with atomic qubits and Rydberg interactions: Progress and challenges
 *M. Saffman*, 2016, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1605.05207)
 
-### 309. Quantum Machine Learning
+### 311. Quantum Machine Learning
 *Jacob Biamonte, Peter Wittek, Nicola Pancotti, Patrick Rebentrost, Nathan Wiebe, Seth Lloyd*, 2016, arXiv (quant-ph), 0 citations
 [doi](https://doi.org/10.1201/9781042002818), [arxiv](https://arxiv.org/abs/1611.09347)
 
-### 310. An introduction to Fault-tolerant Quantum Computing
+### 312. An introduction to Fault-tolerant Quantum Computing
 *Alexandru Paler, Simon J. Devitt*, 2015, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1508.03695)
 
-### 311. Orthogonal Fault Tolerance for Dynamically Adaptive Systems
+### 313. Orthogonal Fault Tolerance for Dynamically Adaptive Systems
 *Sobia K Khan*, 2014, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1404.6830)
 
-### 312. A Quantum Approximate Optimization Algorithm Applied to a Bounded Occurrence Constraint Problem
+### 314. A Quantum Approximate Optimization Algorithm Applied to a Bounded Occurrence Constraint Problem
 *Edward Farhi, Jeffrey Goldstone, Sam Gutmann*, 2014, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1412.6062)
 
-### 313. Continuous-time quantum error correction
+### 315. Continuous-time quantum error correction
 *Ognyan Oreshkov*, 2013, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1311.2485)
 
-### 314. Fault tolerance for holonomic quantum computation
+### 316. Fault tolerance for holonomic quantum computation
 *Ognyan Oreshkov, Todd A. Brun, Daniel A. Lidar*, 2013, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1312.0165)
 
-### 315. Entanglement in many-body quantum systems
+### 317. Entanglement in many-body quantum systems
 *J. Ignacio Cirac*, 2012, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1205.3742)
 
-### 316. The three and a half layers of dynamics : analog, digital, semi-digital, analog
+### 318. The three and a half layers of dynamics : analog, digital, semi-digital, analog
 *T. P. Singh*, 2011, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1106.0911)
 
-### 317. Digital Quantum Simulation with Rydberg Atoms
+### 319. Digital Quantum Simulation with Rydberg Atoms
 *H. Weimer, M. Müller, H. P. Büchler, I. Lesanovsky*, 2011, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1104.3081)
 
-### 318. Apologizing Comment on \`Quantum Quasi-Cyclic Low-Density Parity-Check codes$\,$"
+### 320. Apologizing Comment on \`Quantum Quasi-Cyclic Low-Density Parity-Check codes$\,$"
 *Dazu Huang, Zhigang Chen, Xin Li, Ying Guo*, 2010, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1004.4488)
 
-### 319. Quantum error correction beyond qubits
+### 321. Quantum error correction beyond qubits
 *Takao Aoki, Go Takahashi, Tadashi Kajiya, Jun-ichi Yoshikawa, Samuel L. Braunstein, Peter van Loock, +1 more*, 2008, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/0811.3734)
 
-### 320. An Introduction to Error-Correcting Codes: From Classical to Quantum
+### 322. An Introduction to Error-Correcting Codes: From Classical to Quantum
 *Hsun-Hsien Chang*, 2006, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/quant-ph/0602157)
 
-### 321. On the Parity-Check Density and Achievable Rates of LDPC Codes
+### 323. On the Parity-Check Density and Achievable Rates of LDPC Codes
 *Gil Wiechman, Igal Sason*, 2005, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/cs/0505078)
 
-### 322. Quantum Computing and Error Correction
+### 324. Quantum Computing and Error Correction
 *A. M. Steane*, 2003, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/quant-ph/0304016)
 
-### 323. Relativistic Quantum Dynamics of Many-Body Systems
+### 325. Relativistic Quantum Dynamics of Many-Body Systems
 *F. Coester, W. N. Polyzou*, 2001, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/nucl-th/0102050)
 
-### 324. Fault-Tolerant Quantum Computation with Higher-Dimensional Systems
+### 326. Fault-Tolerant Quantum Computation with Higher-Dimensional Systems
 *Daniel Gottesman*, 1998, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/quant-ph/9802007)
 
-### 325. MerLin: A Discovery Engine for Photonic and Hybrid Quantum Machine Learning
+### 327. MerLin: A Discovery Engine for Photonic and Hybrid Quantum Machine Learning
 *Cassandre Notton, Benjamin Stott, Philippe Schoeb, Anthony Walsh, Grégoire Leboucher, Vincent Espitalier, +4 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2602.11092)
 
-### 326. From Evaluation to Design: Using Potential Energy Surface Smoothness Metrics to Guide Machine Learning Interatomic Potential Architectures
+### 328. From Evaluation to Design: Using Potential Energy Surface Smoothness Metrics to Guide Machine Learning Interatomic Potential Architectures
 *Ryan Liu, Eric Qu, Tobias Kreiman, Samuel M. Blau, Aditi S. Krishnapriyan*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2602.04861)
 
-### 327. Data Curation for Machine Learning Interatomic Potentials by Determinantal Point Processes
+### 329. Data Curation for Machine Learning Interatomic Potentials by Determinantal Point Processes
 *Joanna Zou, Youssef Marzouk*, 2026, arXiv (stat.AP), preprint
 [arxiv](https://arxiv.org/abs/2603.22160)
 
-### 328. Adaptive Control of Stochastic Error Accumulation in Fault-Tolerant Quantum Computation
+### 330. Adaptive Control of Stochastic Error Accumulation in Fault-Tolerant Quantum Computation
 *Tirtha Haque*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2603.14687)
 
-### 329. USDs: A universal stabilizer decoder framework using symmetry
+### 331. USDs: A universal stabilizer decoder framework using symmetry
 *Hoshitaro Ohnishi, Hideo Mukai*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2601.15361)
 
-### 330. Reinforcement Learning for Quantum Technology
+### 332. Reinforcement Learning for Quantum Technology
 *Marin Bukov, Florian Marquardt*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2601.18953)
 
-### 331. Error-mitigated quantum state tomography using neural networks
+### 333. Error-mitigated quantum state tomography using neural networks
 *Yixuan Hu, Mengru Ma, Jiangwei Shang*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2602.09733)
 
-### 332. The Average Relative Entropy and Transpilation Depth determines the noise robustness in Variational Quantum Classifiers
+### 334. The Average Relative Entropy and Transpilation Depth determines the noise robustness in Variational Quantum Classifiers
 *Aakash Ravindra Shinde, Arianne Meijer - van de Griend, Jukka K. Nurminen*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2603.21300)
 
-### 333. An Iterative Dual-Channel Neural Quantum State Algorithm for Selected Configuration Interaction
+### 335. An Iterative Dual-Channel Neural Quantum State Algorithm for Selected Configuration Interaction
 *Jen-Yu Chang, Yi-Chun Chang, Yu-Jui Lin, Ming-Chun Yang, Hsiu-Chi Tsai, Tai-Yue Li, +3 more*, 2026, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2606.26760)
 
-### 334. Neural Quantum States Based on Selected Configurations
+### 336. Neural Quantum States Based on Selected Configurations
 *Marco Julian Solanki, Lexin Ding, Markus Reiher*, 2026, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2602.12993)
 
-### 335. Bipartite Cholesky Graph Networks for Many-Body Quantum Chemistry
+### 337. Bipartite Cholesky Graph Networks for Many-Body Quantum Chemistry
 *Abdul Samad Khan*, 2026, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.25268)
 
-### 336. Categorification of Chemical Reactions: a bottom-up tower from stoichiometry to quantum structure
+### 338. Categorification of Chemical Reactions: a bottom-up tower from stoichiometry to quantum structure
 *Kyunghoon Han*, 2026, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.14974)
 
-### 337. Can machine learning for quantum-gas experiments be explainable?
+### 339. Can machine learning for quantum-gas experiments be explainable?
 *I. B. Spielman amd J. P. Zwolak*, 2026, arXiv (cond-mat.quant-gas), preprint
 [arxiv](https://arxiv.org/abs/2605.18689)
 
-### 338. Impact of Circuit Depth versus Qubit Count on Variational Quantum Classifiers for Higgs Boson Signal Detection
+### 340. Impact of Circuit Depth versus Qubit Count on Variational Quantum Classifiers for Higgs Boson Signal Detection
 *Fatih Maulana*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2601.11937)
 
-### 339. Entanglement and discord classification via deep learning
+### 341. Entanglement and discord classification via deep learning
 *Katherine Muñoz-Mellado, Daniel Uzcátegui-Contreras, Antonio Guerra, Aldo Delgado, Dardo Goyeneche*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2601.22253)
 
-### 340. Learning Entanglement Quasiprobability from Noisy and Incomplete Data
+### 342. Learning Entanglement Quasiprobability from Noisy and Incomplete Data
 *Yu-Zhuo Li, Li-Chao Peng, Ke-Mi Xu*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2603.18414)
 
-### 341. Hybrid Quantum-Classical AI for Industrial Defect Classification in Welding Images
+### 343. Hybrid Quantum-Classical AI for Industrial Defect Classification in Welding Images
 *Akshaya Srinivasan, Xiaoyin Cheng, Jianming Yi, Alexander Geng, Desislava Ivanova, Andreas Weinmann, +1 more*, 2026, arXiv (cs.CV), preprint
 [arxiv](https://arxiv.org/abs/2603.28995)
 
-### 342. Unveiling Energetic Advantage in Superconducting Cat-Qubits Quantum Computation
+### 344. Unveiling Energetic Advantage in Superconducting Cat-Qubits Quantum Computation
 *Pedro Ramos, Marco Pezzutto, Yasser Omar*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.19854)
 
-### 343. Mitigating Barren Plateaus in Variational Quantum Circuits through PDE-Constrained Loss Functions
+### 345. Mitigating Barren Plateaus in Variational Quantum Circuits through PDE-Constrained Loss Functions
 *Prasad Nimantha Madusanka Ukwatta Hewage, Midhun Chakkravarthy, Ruvan Kumara Abeysekara*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2604.09957)
 
-### 344. QERS: Quantum Encryption Resilience Score for Post-Quantum Cryptography in Computer, IoT, and IIoT Systems
+### 346. QERS: Quantum Encryption Resilience Score for Post-Quantum Cryptography in Computer, IoT, and IIoT Systems
 *Jonatan Rassekhnia*, 2026, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2601.13399)
 
-### 345. Quantum Computing for Financial Transformation: A Review of Optimisation, Pricing, Risk, Machine Learning, and Post-Quantum Security
+### 347. Quantum Computing for Financial Transformation: A Review of Optimisation, Pricing, Risk, Machine Learning, and Post-Quantum Security
 *Hui Gong, Akash Sedai, Thomas Schroeder, Francesca Medda*, 2026, arXiv (q-fin.CP), preprint
 [arxiv](https://arxiv.org/abs/2604.08180)
 
-### 346. Hardware-Agnostic Modeling of Quantum Side-Channel Leakage via Conditional Dynamics and Learning from Full Correlation Data
+### 348. Hardware-Agnostic Modeling of Quantum Side-Channel Leakage via Conditional Dynamics and Learning from Full Correlation Data
 *Brennan Bell, Andreas Trügler, Konstantin Beyer, Paul Erker*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2602.15966)
 
-### 347. Informationally Compressive Anonymization: Non-Degrading Sensitive Input Protection for Privacy-Preserving Supervised Machine Learning
+### 349. Informationally Compressive Anonymization: Non-Degrading Sensitive Input Protection for Privacy-Preserving Supervised Machine Learning
 *Jeremy J Samuelson*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2603.15842)
 
-### 348. Simple Power Analysis on Post-Quantum Code Based Cryptosystems
+### 350. Simple Power Analysis on Post-Quantum Code Based Cryptosystems
 *Konstantinos Spalas*, 2026, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2605.17116)
 
-### 349. When the Learning With Errors Problem Meets the Coherent Ising Machine: A Penalty-Free Algorithm-Hardware Co-Design
+### 351. When the Learning With Errors Problem Meets the Coherent Ising Machine: A Penalty-Free Algorithm-Hardware Co-Design
 *Shuxian Jiang*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2606.22843)
 
-### 350. FedGraph-VASP: Privacy-Preserving Federated Graph Learning with Post-Quantum Security for Cross-Institutional Anti-Money Laundering
+### 352. FedGraph-VASP: Privacy-Preserving Federated Graph Learning with Post-Quantum Security for Cross-Institutional Anti-Money Laundering
 *Daniel Commey, Matilda Nkoom, Yousef Alsenani, Sena G. Hounsinou, Garth V. Crosby*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2601.17935)
 
-### 351. Securing Cryptography in the Age of Quantum Computing and AI: Threats, Implementations, and Strategic Response
+### 353. Securing Cryptography in the Age of Quantum Computing and AI: Threats, Implementations, and Strategic Response
 *Viraaji Mothukuri, Reza M. Parizi*, 2026, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2603.06969)
 
-### 352. Improving ML Attacks on LWE with Data Repetition and Stepwise Regression
+### 354. Improving ML Attacks on LWE with Data Repetition and Stepwise Regression
 *Alberto Alfarano, Eshika Saxena, Emily Wenger, François Charton, Kristin Lauter*, 2026, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2604.03903)
 
-### 353. Byzantine-Robust Federated Learning Framework with Post-Quantum Secure Aggregation for Real-Time Threat Intelligence Sharing in Critical IoT Infrastructure
+### 355. Byzantine-Robust Federated Learning Framework with Post-Quantum Secure Aggregation for Real-Time Threat Intelligence Sharing in Critical IoT Infrastructure
 *Milad Rahmati, Nima Rahmati*, 2026, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2601.01053)
 
-### 354. TAPAS: Efficient Two-Server Asymmetric Private Aggregation Beyond Prio(+)
+### 356. TAPAS: Efficient Two-Server Asymmetric Private Aggregation Beyond Prio(+)
 *Harish Karthikeyan, Antigoni Polychroniadou*, 2026, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2603.19949)
 
-### 355. Machine Learning-based Quantum Error Mitigation for Variational Algorithms
+### 357. Machine Learning-based Quantum Error Mitigation for Variational Algorithms
 *Nikita Korolev, Kirill Lakhmanskiy, Daniil Rabinovich*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2606.02697)
 
-### 356. Deep Learning Approaches to Quantum Error Mitigation
+### 358. Deep Learning Approaches to Quantum Error Mitigation
 *Leonardo Placidi, Ifan Williams, Enrico Rinaldi, Daniel Mills, Cristina Cîrstoiu, Vanya Eccles, +1 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2601.14226)
 
-### 357. Learning to Decode in Parallel: Self-Coordinating Neural Network for Real-Time Quantum Error Correction
+### 359. Learning to Decode in Parallel: Self-Coordinating Neural Network for Real-Time Quantum Error Correction
 *Kai Zhang, Zhengzhong Yi, Shaojun Guo, Linghang Kong, Situ Wang, Xiaoyu Zhan, +6 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2601.09921)
 
-### 358. Real-time Surface-Code Error Correction Using an FPGA-based Neural-Network Decoder
+### 360. Real-time Surface-Code Error Correction Using an FPGA-based Neural-Network Decoder
 *Xiaohan Yang, Xuandong Sun, Zhiyi Wu, Jiawei Zhang, Ji Jiang, Xiayu Linpeng, +6 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.04892)
 
-### 359. Optimized Compilation of Logical Clifford Circuits
+### 361. Optimized Compilation of Logical Clifford Circuits
 *Alexander Popov, Nico Meyer, Daniel D. Scherer, Guido Dietl*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2602.12831)
 
-### 360. Intelligent Optimal Control of Rydberg Gates with Incremental-Update Deep Reinforcement Learning
+### 362. Intelligent Optimal Control of Rydberg Gates with Incremental-Update Deep Reinforcement Learning
 *Yue Cai, Hanlin Zhang, Keye Zhang, Jing Qian*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.04628)
 
-### 361. Normalizing flows for all-orders QED corrections in lattice field theory
+### 363. Normalizing flows for all-orders QED corrections in lattice field theory
 *Nils Hermansson-Truedsson, Gurtej Kanwar*, 2026, arXiv (hep-lat), preprint
 [arxiv](https://arxiv.org/abs/2605.22444)
 
-### 362. PolyGraphPy: A unified Python framework for atomistic simulation and machine learning-driven polymer design
+### 364. PolyGraphPy: A unified Python framework for atomistic simulation and machine learning-driven polymer design
 *João G. C. S. Duarte, Shruti Venkatram, Morgan Cencer, Traian Dumitricǎ, Ketson R. M. dos Santos*, 2026, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2606.06415)
 
-### 363. Statistical and Algorithmic Foundations of Probing Quantum Systems with Compressive Measurements: A Review
+### 365. Statistical and Algorithmic Foundations of Probing Quantum Systems with Compressive Measurements: A Review
 *Zhen Qin, Michael B. Wakin, Zhihui Zhu*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.27191)
 
-### 364. Quantum Machine Learning for Complex Systems
+### 366. Quantum Machine Learning for Complex Systems
 *Vinit Singh, Amandeep Singh Bhatia, Mandeep Kaur Saggi, Manas Sajjan, Sabre Kais*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2602.20352)
 
-### 365. An LLM System for Autonomous Variational Quantum Circuit Design
+### 367. An LLM System for Autonomous Variational Quantum Circuit Design
 *Kenya Sakka, Wataru Mizukami, Kosuke Mitarai*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2606.13380)
 
-### 366. Efficient molecular dynamics simulation of 2D penta-silicene materials using machine learning potentials
+### 368. Efficient molecular dynamics simulation of 2D penta-silicene materials using machine learning potentials
 *Le Huu Nghia, Pham Thi Bich Thao, Truong Do Anh Kha, Vo Khuong Dien, Nguyen Thanh Tien*, 2026, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2602.11548)
 
-### 367. Variational Quantum Attention for Molecular Graph Learning
+### 369. Variational Quantum Attention for Molecular Graph Learning
 *Yu-Cheng Lin, Yu-Chao Hsu, Tai-Yue Li, Nan-Yow Chen, Samuel Yen-Chi Chen*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.04588)
 
-### 368. MANDALA: An E(3)-Equivariant Graph Neural Network Framework for Learning Electronic-Structure Operators with Observable Guidance
+### 370. MANDALA: An E(3)-Equivariant Graph Neural Network Framework for Learning Electronic-Structure Operators with Observable Guidance
 *Bartosz Brzoza, Wiktoria Szopa, Zakaria Elabid, Vincent Martinetto, Varadarajan Rengaraj, Mani Lokamani, +2 more*, 2026, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2607.24997)
 
-### 369. Latent unified smooth Hamiltonians for excited state chemistry
+### 371. Latent unified smooth Hamiltonians for excited state chemistry
 *David Juergens, Martin Stöhr, Andreas E. Hillers-Bendtsen, O. Jonathan Fajen, Todd J. Martínez*, 2026, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.01871)
 
-### 370. An Ontology for Machine Learning Interatomic Potentials
+### 372. An Ontology for Machine Learning Interatomic Potentials
 *Daniel Hernández, Jong Hyun Jung, Yuji Ikeda, Yongliang Ou, Pranav Kumar, Tom Schächtel, +6 more*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2607.23219)
 
-### 371. High-Throughput Computational Discovery of Inverted Resistive Switching in Two-Dimensional Materials
+### 373. High-Throughput Computational Discovery of Inverted Resistive Switching in Two-Dimensional Materials
 *Sanchali Mitra, Arnab Kabiraj, Benjamin W. J. Chen, Han Zhang, Haiyu Meng, Shi-Jun Liang, +5 more*, 2026, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2609.03578)
 
-### 372. Deep Learning Detection of Beyond-General-Relativity Deviations in Gravitational-Wave Signals: A Detection-Threshold Study with Real LIGO Noise
+### 374. Deep Learning Detection of Beyond-General-Relativity Deviations in Gravitational-Wave Signals: A Detection-Threshold Study with Real LIGO Noise
 *Muhammad Adnan Shahzad*, 2026, arXiv (gr-qc), preprint
 [arxiv](https://arxiv.org/abs/2609.19416)
 
-### 373. Position: The Inevitable Transition to Machine Learning in Quantum Chemistry
+### 375. Position: The Inevitable Transition to Machine Learning in Quantum Chemistry
 *Karen Sargsyan, Chao-Ping Hsu*, 2026, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.18281)
 
-### 374. Quantum-inspired tensor networks in machine learning models
+### 376. Quantum-inspired tensor networks in machine learning models
 *Guillermo Valverde, Igor García-Olaizola, Giannicola Scarpa, Alejandro Pozas-Kerstjens*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2604.14287)
 
-### 375. Universality of Many-body Projected Ensemble for Learning Quantum Data Distribution
+### 377. Universality of Many-body Projected Ensemble for Learning Quantum Data Distribution
 *Quoc Hoan Tran, Koki Chinzei, Yasuhiro Endo, Hirotaka Oshima*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2601.18637)
 
-### 376. Provable learning separation for predicting time-evolution of quantum many-body systems
+### 378. Provable learning separation for predicting time-evolution of quantum many-body systems
 *Rahul Bandyopadhyay, Riccardo Molteni, Jens Eisert, Vedran Dunjko, Sofiene Jerbi*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.06472)
 
-### 377. Putting machine learning to the test in a quantum many-body system
+### 379. Putting machine learning to the test in a quantum many-body system
 *Yilun Gao, Alberto Rodríguez, Rudolf A. Römer*, 2026, arXiv (cond-mat.dis-nn), preprint
 [arxiv](https://arxiv.org/abs/2602.01981)
 
-### 378. Distance learning from projective measurements as an information-geometric probe of many-body physics
+### 380. Distance learning from projective measurements as an information-geometric probe of many-body physics
 *Oleksii Malyshev, Simon M. Linsel, Fabian Grusdt, Annabelle Bohrdt, Eugene Demler, Ivan Morera*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2603.13485)
 
-### 379. The surprising simplicity of forecasting quantum chaotic many-body dynamics
+### 381. The surprising simplicity of forecasting quantum chaotic many-body dynamics
 *Francesco Perciavalle, Agostino Gallo, Francesco Plastina, Gianluigi Greco, Nicola Lo Gullo, Carlo Adornetto*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.10697)
 
-### 380. Parametric Matrix Models for Emulation in Nuclear and Many-Body Physics
+### 382. Parametric Matrix Models for Emulation in Nuclear and Many-Body Physics
 *Patrick Cook*, 2026, arXiv (nucl-th), preprint
 [arxiv](https://arxiv.org/abs/2608.12837)
 
-### 381. Quantum Annealing: Optimisation, Sampling, and Many-Body Dynamics
+### 383. Quantum Annealing: Optimisation, Sampling, and Many-Body Dynamics
 *Steven Abel, Andrei Constantin, Luca A. Nutricati*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.06857)
 
-### 382. An Agentic Formalization for Certified Quantum Neural Network Design
+### 384. An Agentic Formalization for Certified Quantum Neural Network Design
 *Mingrui Jing, Lei Zhang, Yusheng Zhao, Hongshun Yao, Xin Wang*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.12981)
 
-### 383. AG-CoT: Verified Algorithmic Traces for LLM Program Synthesis on Clifford Circuits
+### 385. AG-CoT: Verified Algorithmic Traces for LLM Program Synthesis on Clifford Circuits
 *Lu Wei, Yufeng Wang, Chenfeng Cao, Lu Pang, Haibin Ling*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2609.33192)
 
-### 384. Simulation-Based Quantum System Inference with Neural Posterior Estimation
+### 386. Simulation-Based Quantum System Inference with Neural Posterior Estimation
 *Hang Zou, Anton Frisk Kockum, Martin Rahm, Simon Olsson*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.34995)
 
-### 385. Noise Models Impacts and Mitigation Strategies in Photonic Quantum Machine Learning
+### 387. Noise Models Impacts and Mitigation Strategies in Photonic Quantum Machine Learning
 *A. M. A. S. D. Alagiyawanna, Asoka Karunananda*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2603.09645)
 
-### 386. Machine Learning Approaches to Decoding Topological Quantum Codes
+### 388. Machine Learning Approaches to Decoding Topological Quantum Codes
 *Changwon Lee, Tak Hur, Jeongwoo Jae, Daniel K. Park*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.15760)
 
-### 387. Verifiable Sampling for Delegated Generative Quantum Machine Learning
+### 389. Verifiable Sampling for Delegated Generative Quantum Machine Learning
 *Matteo Inajetovic, Anna Pappa, Petros Wallden*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.13211)
 
-### 388. Continuous Quantum Feedback Control via Kraus-Parameterized Belief Reinforcement Learning
+### 390. Continuous Quantum Feedback Control via Kraus-Parameterized Belief Reinforcement Learning
 *Priyanshi Singh, Krishna Bhatia*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.15715)
 
-### 389. Adaptive Reinforcement Learning for Robust Open Quantum System Control: A Multi-Task Framework with Temporal Optimization
+### 391. Adaptive Reinforcement Learning for Robust Open Quantum System Control: A Multi-Task Framework with Temporal Optimization
 *Haftu W. Fentaw, Steve Campbell, Simon Caton*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.26925)
 
-### 390. Quantum control of solid state qubits via Reinforcement Learning
+### 392. Quantum control of solid state qubits via Reinforcement Learning
 *Dennis Herb, Mirko Rossini, Sabine Wölk, Joachim Ankerhold, Dominik Maile, Alessio Belenchia*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.21987)
 
-### 391. The pros and cons of using deep reinforcement learning or genetic algorithms to design control schemes for quantum state transfer on qubit chains
+### 393. The pros and cons of using deep reinforcement learning or genetic algorithms to design control schemes for quantum state transfer on qubit chains
 *Sofía Perón Santana, Ariel Fiuri, Martín Domínguez, Omar Osenda*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2601.06303)
 
-### 392. Reinforcement Learning for Robust Calibration of Multi-Qudit Quantum Gates
+### 394. Reinforcement Learning for Robust Calibration of Multi-Qudit Quantum Gates
 *Amine Jaouadi, Sahel Ashhab*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2604.19990)
 
-### 393. Enhanced Reinforcement Learning-based Process Synthesis via Quantum Computing
+### 395. Enhanced Reinforcement Learning-based Process Synthesis via Quantum Computing
 *Austin Braniff, Fengqi You, Yuhe Tian*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.21213)
 
-### 394. Quantum reinforcement learning-based active flow control
+### 396. Quantum reinforcement learning-based active flow control
 *Hongfu Zhang, Hui Tang*, 2026, arXiv (physics.flu-dyn), preprint
 [arxiv](https://arxiv.org/abs/2601.17801)
 
-### 395. Quantum-Inspired Reinforcement Learning for Secure and Sustainable AIoT-Driven Supply Chain Systems
+### 397. Quantum-Inspired Reinforcement Learning for Secure and Sustainable AIoT-Driven Supply Chain Systems
 *Muhammad Bilal Akram Dastagir, Omer Tariq, Shahid Mumtaz, Saif Al-Kuwari, Ahmed Farouk*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2601.22339)
 
-### 396. Uncovering Latent Structures in Robust Pulse Sequences: A Model-Based Reinforcement Learning Approach for Adaptable Quantum Control
+### 398. Uncovering Latent Structures in Robust Pulse Sequences: A Model-Based Reinforcement Learning Approach for Adaptable Quantum Control
 *Tobias Kiermeyer, Thomas Heydenreich, Léo Van Damme, Sebastian Hohenemser, Florian Marquardt, Steffen J. Glaser*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2606.24507)
 
-### 397. Complexity scaling and optimal policy degeneracy in quantum reinforcement learning via analytically solvable unitary-control-then-measure models
+### 399. Complexity scaling and optimal policy degeneracy in quantum reinforcement learning via analytically solvable unitary-control-then-measure models
 *Andrea Cintio, Alessandro Michelangeli, Dmitrii Tsutskov*, 2026, arXiv (math.GM), preprint
 [arxiv](https://arxiv.org/abs/2604.13096)
 
-### 398. Reinforcement learning for quantum processes with memory
+### 400. Reinforcement learning for quantum processes with memory
 *Josep Lumbreras, Ruo Cheng Huang, Yanglin Hu, Marco Fanizza, Mile Gu*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2603.25138)
 
-### 399. Quantum vs. Classical Machine Learning: A Unified Empirical Comparison
+### 401. Quantum vs. Classical Machine Learning: A Unified Empirical Comparison
 *Chuanming Yu, Jiaming Liu, Zihao Ge, Xiongfei Wu, Lulu Zhu, Pengzhan Zhao, +1 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2607.01197)
 
-### 400. Harnessing Environmental Memory with Reinforcement Learning in Open Quantum Systems
+### 402. Harnessing Environmental Memory with Reinforcement Learning in Open Quantum Systems
 *Safae Gaidi, Abdallah Slaoui, Mohammed EL Falaki, Amine Jaouadi*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2601.01252)
 
-### 401. Parametric Quantum State Tomography with HyperRBMs
+### 403. Parametric Quantum State Tomography with HyperRBMs
 *Simon Tonner, Viet T. Tran, Richard Kueng*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2601.20950)
 
-### 402. Quantum Light Detection with Enhanced Photonic Neural Network
+### 404. Quantum Light Detection with Enhanced Photonic Neural Network
 *Stanisław Świerczewski, Dogyun Ko, Amir Rahmani, Juan Camilo López Carreño, Wouter Verstraelen, Piotr Deuar, +4 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2601.19721)
 
-### 403. Sparsified Kolmogorov-Arnold Networks for Interpretable Quantum State Tomography
+### 405. Sparsified Kolmogorov-Arnold Networks for Interpretable Quantum State Tomography
 *Xinge Wu, Huaxin Wang, Jiajun Liu, Ruiqing He, Jiandong Shang, Hengliang Guo, +1 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2606.11814)
 
-### 404. Structured Factorization Approaches for Quantum State Tomography
+### 406. Structured Factorization Approaches for Quantum State Tomography
 *Zhen Qin, Joseph M. Lukens, Brian T. Kirby, Zhihui Zhu*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.01608)
 
-### 405. Information-Theoretic Scaling Laws of Neural Quantum States
+### 407. Information-Theoretic Scaling Laws of Neural Quantum States
 *Yiming Lu, Sriram Bharadwaj, Dikshant Rathore, Di Luo*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2603.23468)
 
-### 406. End-to-End Neural and Quantum Transcoding for Compressed Latent Representation under Channel Noise
+### 408. End-to-End Neural and Quantum Transcoding for Compressed Latent Representation under Channel Noise
 *Hyunho Cha, Wonjung Kim, Jungwoo Lee*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.10963)
 
-### 407. Operator Learning with Variational Quantum Circuits
+### 409. Operator Learning with Variational Quantum Circuits
 *Jorgen Wu, Masoud Barati, Peyman Givi*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.14131)
 
-### 408. Quantum Hierarchical Reinforcement Learning via Variational Quantum Circuits
+### 410. Quantum Hierarchical Reinforcement Learning via Variational Quantum Circuits
 *Yu-Ting Lee, Samuel Yen-Chi Chen*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2605.03434)
 
-### 409. Scalable Quantum Machine Learning via Multi-layer Fully-Connected Variational Quantum Circuits
+### 411. Scalable Quantum Machine Learning via Multi-layer Fully-Connected Variational Quantum Circuits
 *Howard Su, Chen-Yu Liu, Samuel Yen-Chi Chen, Kuan-Cheng Chen, Huan-Hsin Tseng*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2602.16623)
 
-### 410. Analyzing Images of Blood Cells with Quantum Machine Learning Methods: Equilibrium Propagation and Variational Quantum Circuits to Detect Acute Myeloid Leukemia
+### 412. Analyzing Images of Blood Cells with Quantum Machine Learning Methods: Equilibrium Propagation and Variational Quantum Circuits to Detect Acute Myeloid Leukemia
 *A. Bano, L. Liebovitch*, 2026, arXiv (cs.ET), preprint
 [arxiv](https://arxiv.org/abs/2601.18710)
 
-### 411. Classical $\mathrm{SU}(2)$ Models Match or Exceed Shallow Variational Quantum Circuits on Vision Benchmarks
+### 413. Classical $\mathrm{SU}(2)$ Models Match or Exceed Shallow Variational Quantum Circuits on Vision Benchmarks
 *Christopher Fulton, Irene Tsapara, Lawrence Fulton*, 2026, arXiv (cs.PF), preprint
 [arxiv](https://arxiv.org/abs/2608.07822)
 
-### 412. SAFE Quantum Machine Learning with Variational Quantum Classifiers
+### 414. SAFE Quantum Machine Learning with Variational Quantum Classifiers
 *Ying Chen, Paolo Giudici, Vasily Kolesnikov, Paolo Recchia*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2605.16067)
 
-### 413. Architectural Robustness to Label Noise Using Variational Quantum Circuits for Medical Image Classification
+### 415. Architectural Robustness to Label Noise Using Variational Quantum Circuits for Medical Image Classification
 *Yasoda Lasiru Ariyarathna Epa, Yaseema Rusiru Ariyarathna Epa, Sandaru Liyanaarachchi, Kavindu Jayathissa, Kalana G. Abeywardena, Kithmin Wickremasinghe, +2 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.16153)
 
-### 414. Comparing Classical and Quantum Variational Classifiers on the XOR Problem
+### 416. Comparing Classical and Quantum Variational Classifiers on the XOR Problem
 *Miras Seilkhan, Adilbek Taizhanov*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2602.24220)
 
-### 415. Variational Quantum Circuit-Based Reinforcement Learning for Dynamic Portfolio Optimization
+### 417. Variational Quantum Circuit-Based Reinforcement Learning for Dynamic Portfolio Optimization
 *Vincent Gurgul, Ying Chen, Stefan Lessmann*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2601.18811)
 
-### 416. Quantum-Enhanced Synthetic Data Generation Using Quantum Circuit Born Machines for Imbalanced Tabular Learning
+### 418. Quantum-Enhanced Synthetic Data Generation Using Quantum Circuit Born Machines for Imbalanced Tabular Learning
 *Tanapol Nuatho, Narisorn Sangnakara, Prapong Prechaprapranwong, Rajchawit Sarochawikasit*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.09113)
 
-### 417. Nonorthogonal variational quantum simulation for quantum chemistry
+### 419. Nonorthogonal variational quantum simulation for quantum chemistry
 *Zongkang Zhang, Jiajun Ren, Xiao Yuan*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.29337)
 
-### 418. Interpretation of Crystal Energy Landscapes with Kolmogorov-Arnold Networks
+### 420. Interpretation of Crystal Energy Landscapes with Kolmogorov-Arnold Networks
 *Gen Zu, Ning Mao, Claudia Felser, Yang Zhang*, 2026, arXiv (cond-mat.dis-nn), preprint
 [arxiv](https://arxiv.org/abs/2604.04636)
 
-### 419. TetrisCNN for interpretable detection of phases of matter from experimental quantum simulator data
+### 421. TetrisCNN for interpretable detection of phases of matter from experimental quantum simulator data
 *Kacper Cybiński, Björn van Zwol, James Enouen, Guillaume Bornet, Thierry Lahaye, Antoine Browaeys, +2 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.20693)
 
-### 420. Distilling first-principles accuracy into compact machine learning potentials for condensed-phase chemistry
+### 422. Distilling first-principles accuracy into compact machine learning potentials for condensed-phase chemistry
 *Sijia Chen, Niamh O'Neill, Benjamin X. Shi, Venkat Kapil*, 2026, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2606.06848)
 
-### 421. A Hybrid Quantum Mechanics Machine Learning Forcefield (QM/ML) Framework for Accurate Solute-Dislocation Interaction Simulations
+### 423. A Hybrid Quantum Mechanics Machine Learning Forcefield (QM/ML) Framework for Accurate Solute-Dislocation Interaction Simulations
 *Junting Zhang, Colleen Reynolds, Ryan S. Stroud, Jana Smutna, Daniel J. M. King, Andrew P. Horsfield, +1 more*, 2026, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2606.26834)
 
-### 422. Breaking QAOA's Fixed Target Hamiltonian Barrier: A Fully Connected Quantum Boltzmann Machine via Bilevel Optimization
+### 424. Breaking QAOA's Fixed Target Hamiltonian Barrier: A Fully Connected Quantum Boltzmann Machine via Bilevel Optimization
 *Jun Liu*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.07473)
 
-### 423. Generative Quantum Machine Learning Methods for Cancer Detection using Augmented Datasets
+### 425. Generative Quantum Machine Learning Methods for Cancer Detection using Augmented Datasets
 *Sophia Knutson, Nandika Goyal, Gennaro De Luca, Glen Uehara, Tanay Kamlesh Patel, Andreas Spanias*, 2026, arXiv (eess.IV), preprint
 [arxiv](https://arxiv.org/abs/2610.15110)
 
-### 424. Quantum-Enhanced Learning Framework for Intelligent and AI-Native 6G Wireless Networks
+### 426. Quantum-Enhanced Learning Framework for Intelligent and AI-Native 6G Wireless Networks
 *Muhammad Bilal Akram Dastagir, Rakesh Saini, Omer Tariq, Saif Al-Kuwari, Shahid Mumtaz, Anwer Al-Dulaimi, +1 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.06814)
 
-### 425. Quantum-Classical Hybrid Methods for Optimization: Lessons from Classical Decomposition
+### 427. Quantum-Classical Hybrid Methods for Optimization: Lessons from Classical Decomposition
 *David E. Bernal Neira*, 2026, arXiv (math.OC), preprint
 [arxiv](https://arxiv.org/abs/2610.27362)
 
-### 426. Energetics of Fault-Tolerant Spin-Qubit Quantum Computation
+### 428. Energetics of Fault-Tolerant Spin-Qubit Quantum Computation
 *João Santos, Jayshankar Nath, Marco Pezzutto, Valentin Savin, Tristan Meunier, Yasser Omar*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.22199)
 
-### 427. Hybrid Quantum-Classical Ridgelet Neural Networks for Portfolio Optimization
+### 429. Hybrid Quantum-Classical Ridgelet Neural Networks for Portfolio Optimization
 *Bahadur Yadav, Sanjay Kumar Mohanty*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2601.03654)
 
-### 428. When Close Enough Is Not Enough: Autoregressive Drift in Quantum Circuit Synthesis
+### 430. When Close Enough Is Not Enough: Autoregressive Drift in Quantum Circuit Synthesis
 *Mehdi Saeedi, Eddie Richter, Paul Hartke*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.12780)
 
-### 429. Towards an Optimally Distributed Quantum Fourier Transform Circuit
+### 431. Towards an Optimally Distributed Quantum Fourier Transform Circuit
 *Zachary Vernec, Michael Silver, Hans-Arno Jacobsen*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2606.18494)
 
-### 430. QiT: Quantum-Inspired Transformer for Visual Recognition Task
+### 432. QiT: Quantum-Inspired Transformer for Visual Recognition Task
 *Badri N. Patro, Vijay Agneeswaran*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.17789)
 
-### 431. Quantum mechanical framework for quantization-based optimization: from Gradient flow to Schroedinger equation
+### 433. Quantum mechanical framework for quantization-based optimization: from Gradient flow to Schroedinger equation
 *Jinwuk Seok, Changsik Cho*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2603.11536)
 
-### 432. Hardware-Aware QUBO Reformulation of Constrained Binary Optimization via the Walsh-Fourier Transform
+### 434. Hardware-Aware QUBO Reformulation of Constrained Binary Optimization via the Walsh-Fourier Transform
 *Loong Kuan Lee, Harsha Nagarajan, Thore Gerlach, Sascha Mücke, Ragavi Krishnamoorthy, Nico Piatkowski*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.26349)
 
-### 433. Random-Matrix-Induced Simplicity Bias in Over-parameterized Variational Quantum Circuits
+### 435. Random-Matrix-Induced Simplicity Bias in Over-parameterized Variational Quantum Circuits
 *Jun Qi, Chao-Han Huck Yang, Pin-Yu Chen, Min-Hsiu Hsieh*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2601.01877)
 
-### 434. Challenges in Barren Plateau Mitigation with Dynamic Parameterized Quantum Circuits
+### 436. Challenges in Barren Plateau Mitigation with Dynamic Parameterized Quantum Circuits
 *Sumeet Shirgure, Efekan Kökcü, Siyuan Niu*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2606.23751)
 
-### 435. How to find expressible and trainable parameterized quantum circuits?
+### 437. How to find expressible and trainable parameterized quantum circuits?
 *Peter Röseler, Dennis Willsch, Kristel Michielsen*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2603.14451)
 
-### 436. CutBackdoor: A Circuit Cut Triggered Backdoor Attack on Variational Quantum Algorithms
+### 438. CutBackdoor: A Circuit Cut Triggered Backdoor Attack on Variational Quantum Algorithms
 *Ahatesham Bhuiyan, Hoang Ngo, Cheng Chu, Qian Lou, Lei Jiang, My T. Thai, +1 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.18126)
 
-### 437. A Variational Dissipative Framework for Quantum Algorithms
+### 439. A Variational Dissipative Framework for Quantum Algorithms
 *Yuan Yao, Ruipeng Xing, Yongjian Gu, Yiming Huang, Xiao Yuan*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.25841)
 
-### 438. Benchmarking Modular Optimization Strategies for Parameterized Quantum Circuits
+### 440. Benchmarking Modular Optimization Strategies for Parameterized Quantum Circuits
 *Carla Cotea, Stefan Balauca, Andreea Arusoaie*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.10254)
 
-### 439. Beyond Logical Circuits: Hardware-Aware Analysis of Expressibility and Trainability in Variational Quantum Algorithms
+### 441. Beyond Logical Circuits: Hardware-Aware Analysis of Expressibility and Trainability in Variational Quantum Algorithms
 *Muhammad Kashif, Muhammad Shafique*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.25552)
 
-### 440. Measurement-Efficient Differentiable Quantum Architecture Search for Combinatorial Optimization
+### 442. Measurement-Efficient Differentiable Quantum Architecture Search for Combinatorial Optimization
 *Lukas Theißinger, Thore Gerlach, Christian Bauckhage*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.10351)
 
-### 441. Defeating Barren Plateaus with Task-Aligned Symmetry
+### 443. Defeating Barren Plateaus with Task-Aligned Symmetry
 *Ruipeng Xing, Yanan Li, Zhen Shang, Shengbin Wang, Yongjian Gu, Zhimin Wang*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.12100)
 
-### 442. Q-Capsule: A Localized Capsule-Based Quantum Neural Architecture for Barren Plateau Mitigation
+### 444. Q-Capsule: A Localized Capsule-Based Quantum Neural Architecture for Barren Plateau Mitigation
 *Awal Ahmed Fime, Tasfia Zaman Samiha, Saika Zaman, Dimitris Pados, George Sklivanitis, Abdur R. Shahid, +1 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.11261)
 
-### 443. Modeling quantum neural network gradient with reinforcement learning
+### 445. Modeling quantum neural network gradient with reinforcement learning
 *Nhan Trong Luu, Duong Trung Luu, Nam Ngoc Pham, Thang Cong Truong*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.31066)
 
-### 444. Beyond the Expressivity-Trainability Paradox: A Dynamical Lie Algebra Perspective on Navigating Barren Plateaus in Quantum Machine Learning
+### 446. Beyond the Expressivity-Trainability Paradox: A Dynamical Lie Algebra Perspective on Navigating Barren Plateaus in Quantum Machine Learning
 *Kung-Ming Lan, Edward Huang*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2606.31536)
 
-### 445. Layer-wise QUBO-Based Training of CNN Classifiers for Quantum Annealing
+### 447. Layer-wise QUBO-Based Training of CNN Classifiers for Quantum Annealing
 *Mostafa Atallah, Rebekah Herrman*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2603.02958)
 
-### 446. Rethinking Expressibility-Trainability Trade-off in Hybrid Quantum Neural Networks
+### 448. Rethinking Expressibility-Trainability Trade-off in Hybrid Quantum Neural Networks
 *Muhammad Kashif, Muhammad Shafique*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.25768)
 
-### 447. A hardware efficient quantum residual neural network without post-selection
+### 449. A hardware efficient quantum residual neural network without post-selection
 *Amena Khatun, Akib Karim, Muhammad Usman*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2604.06866)
 
-### 448. WSBD: Freezing-Based Optimizer for Quantum Neural Networks
+### 450. WSBD: Freezing-Based Optimizer for Quantum Neural Networks
 *Christopher Kverne, Mayur Akewar, Yuqian Huo, Tirthak Patel, Janki Bhimani*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2602.11383)
 
-### 449. Quantum-Enhanced Neural Contextual Bandit Algorithms
+### 451. Quantum-Enhanced Neural Contextual Bandit Algorithms
 *Yuqi Huang, Vincent Y. F Tan, Sharu Theresa Jose*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2601.02870)
 
-### 450. Can the Quantum Fisher Effective Dimension Judge a Hybrid Quantum Neural Network?
+### 452. Can the Quantum Fisher Effective Dimension Judge a Hybrid Quantum Neural Network?
 *Md Masum Mia, Amith Khandakar, Mohamed Arselene Ayari*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.14070)
 
-### 451. Variational Quantum Physics-Informed Neural Networks for Hydrological PDE-Constrained Learning with Inherent Uncertainty Quantification
+### 453. Variational Quantum Physics-Informed Neural Networks for Hydrological PDE-Constrained Learning with Inherent Uncertainty Quantification
 *Prasad Nimantha Madusanka Ukwatta Hewage, Midhun Chakkravarthy, Ruvan Kumara Abeysekara*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2604.09374)
 
-### 452. Compositional Quantum Heuristics for Max-Clique Detection
+### 454. Compositional Quantum Heuristics for Max-Clique Detection
 *Tiffany Duneau, Colin Krawchuk, Anna Pearson*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.07611)
 
-### 453. Quantum Algorithm for Distributed Reduction of Entanglements (QADR): A Trainable and Simulation-Efficient QML Framework
+### 455. Quantum Algorithm for Distributed Reduction of Entanglements (QADR): A Trainable and Simulation-Efficient QML Framework
 *Syed Farhan Ahmad, Gregory T. Byrd*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2606.01291)
 
-### 454. A Novel Parallel QCNN Architecture with Efficient Classical Simulability
+### 456. A Novel Parallel QCNN Architecture with Efficient Classical Simulability
 *Lawrence Nguyen, Hiu Yung Wong*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.08928)
 
-### 455. Statistical Mechanics of Learning on Product Wasserstein Manifolds
+### 457. Statistical Mechanics of Learning on Product Wasserstein Manifolds
 *Srinivasa Rao P Vangmayi P Reddy*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2608.01434)
 
-### 456. Comment on 'Supervised quantum machine learning models are kernel methods'
+### 458. Comment on 'Supervised quantum machine learning models are kernel methods'
 *Rajiv Krishnakumar*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.24923)
 
-### 457. The Cross-Kernel Margin: A Robustness Measure for Quantum Kernel Methods
+### 459. The Cross-Kernel Margin: A Robustness Measure for Quantum Kernel Methods
 *Saarisha Govender, Ilya Sinayskiy*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2601.23084)
 
-### 458. Towards Automated Selection of Quantum Encoding Circuits via Meta-Learning
+### 460. Towards Automated Selection of Quantum Encoding Circuits via Meta-Learning
 *Dao Duy Tung, Nguyen Quoc Chuong, Vu Tuan Hai, Le Bin Ho, Lan Nguyen Tran*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2604.19076)
 
-### 459. Non-variational supervised quantum kernel methods: a review
+### 461. Non-variational supervised quantum kernel methods: a review
 *John Tanner, Chon-Fai Kam, Jingbo Wang*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2604.07896)
 
-### 460. Scalable Malware Family Classification Using Quantum Kernel Based Machine Learning
+### 462. Scalable Malware Family Classification Using Quantum Kernel Based Machine Learning
 *Ratun Rahman, Hassan Jalil Hadi, Christopher Gabriel Pedraza Pohlenz, Ali Shoker*, 2026, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2606.16191)
 
-### 461. Spectral Phase Encoding for Quantum Kernel Methods
+### 463. Spectral Phase Encoding for Quantum Kernel Methods
 *Pablo Herrero Gómez, Antonio Jimeno Morenilla, David Muñoz-Hernández, Higinio Mora Mora*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2602.19644)
 
-### 462. Benchmarking Quantum Kernel Support Vector Machines Against Classical Baselines on Tabular Data: A Rigorous Empirical Study with Hardware Validation
+### 464. Benchmarking Quantum Kernel Support Vector Machines Against Classical Baselines on Tabular Data: A Rigorous Empirical Study with Hardware Validation
 *Siavash Kakavand, Christoph Strohmeyer, Michael Schlotter*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2604.18837)
 
-### 463. QuaRK: A Quantum Reservoir Kernel for Time Series Learning
+### 465. QuaRK: A Quantum Reservoir Kernel for Time Series Learning
 *Abdallah Aaraba, Soumaya Cherkaoui, Ola Ahmad, Shengrui Wang*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2602.13531)
 
-### 464. Quantum Generator Kernels
+### 466. Quantum Generator Kernels
 *Philipp Altmann, Maximilian Mansky, Maximilian Zorn, Jonas Stein, Claudia Linnhoff-Popien*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2602.00361)
 
-### 465. Statevector-to-Hardware Reconstruction of a Four-Qubit ZZ Quantum Kernel: A Single-Backend Case Study of Three Execution Jobs
+### 467. Statevector-to-Hardware Reconstruction of a Four-Qubit ZZ Quantum Kernel: A Single-Backend Case Study of Three Execution Jobs
 *Rostyslav Sipakov*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.20377)
 
-### 466. Towards quantum machine learning for assessing the resilience of post-quantum cryptography
+### 468. Towards quantum machine learning for assessing the resilience of post-quantum cryptography
 *Jarosław A. Miszczak*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.13722)
 
-### 467. Private and interpretable clinical prediction with quantum-inspired tensor train models
+### 469. Private and interpretable clinical prediction with quantum-inspired tensor train models
 *José Ramón Pareja Monturiol, Juliette Sinnott, Roger G. Melko, Mohammad Kohandel*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2602.06110)
 
-### 468. Learning the Word Problem: Geodesic Lengths and Cryptographic Applications
+### 470. Learning the Word Problem: Geodesic Lengths and Cryptographic Applications
 *Elisabeth Fink*, 2026, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2607.26241)
 
-### 469. Quantum-Resilient Decentralized AI Economies: Proof-of-Useful-Work and Post-Quantum Security
+### 471. Quantum-Resilient Decentralized AI Economies: Proof-of-Useful-Work and Post-Quantum Security
 *Connor Barbaccia, Sudip Vhaduri, Sayanton Dibbo*, 2026, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2606.24942)
 
-### 470. MAGIQ: A Post-Quantum Multi-Agentic AI Governance System with Provable Security
+### 472. MAGIQ: A Post-Quantum Multi-Agentic AI Governance System with Provable Security
 *Sepideh Avizheh, Tushin Mallick, Alina Oprea, Cristina Nita-Rotaru, Reihaneh Safavi-Naini*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2605.06933)
 
-### 471. Evaluating PQC KEMs, Combiners, and Cascade Encryption via Adaptive IND-CPA Testing Using Deep Learning
+### 473. Evaluating PQC KEMs, Combiners, and Cascade Encryption via Adaptive IND-CPA Testing Using Deep Learning
 *Simon Calderon, Niklas Johansson, Onur Günlü*, 2026, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2604.06942)
 
-### 472. Eidolon: A Post-Quantum Signature Scheme Based on k-Colorability in the Age of Graph Neural Networks
+### 474. Eidolon: A Post-Quantum Signature Scheme Based on k-Colorability in the Age of Graph Neural Networks
 *Asmaa Cherkaoui, Ramon Flores, Delaram Kahrobaei, Richard Wilson*, 2026, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2602.02689)
 
-### 473. Keyed Provenance Watermarking with Complementary Lattice-Based Secure Aggregation for Federated Learning
+### 475. Keyed Provenance Watermarking with Complementary Lattice-Based Secure Aggregation for Federated Learning
 *Xinyun Liu, Zhi Lu, Yu Chen, Ronghua Xu*, 2026, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2608.20580)
 
-### 474. AI-Native Closed-Loop Security for 6G-Enabled Cyber-Physical Systems: From Edge Detection to Network-Wide Mitigation
+### 476. AI-Native Closed-Loop Security for 6G-Enabled Cyber-Physical Systems: From Edge Detection to Network-Wide Mitigation
 *Bilal Hussain, Muhammad Bilal, Tan Li, Haris Pervaiz, Xiao Tang, Qinghe Du, +3 more*, 2026, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2606.08173)
 
-### 475. Exposing LLM Safety Gaps Through Mathematical Encoding:New Attacks and Systematic Analysis
+### 477. Exposing LLM Safety Gaps Through Mathematical Encoding:New Attacks and Systematic Analysis
 *Haoyu Zhang, Mohammad Zandsalimy, Shanu Sushmita*, 2026, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2605.03441)
 
-### 476. When Topology Betrays Privacy: Lattice-Based Reconstruction Attacks on Secure Aggregation in Decentralized Federated Learning
+### 478. When Topology Betrays Privacy: Lattice-Based Reconstruction Attacks on Secure Aggregation in Decentralized Federated Learning
 *Wenrui Yu, Changlong Ji, Johannes Bjerva, Qiongxiu Li*, 2026, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2609.08476)
 
-### 477. Implementing a White-Box Undetectable Backdoor for Random Fourier Features
+### 479. Implementing a White-Box Undetectable Backdoor for Random Fourier Features
 *Michael Collins, Jada Cumberland, Brianne Dunn, Ross Gore, Samuel Jackson, Sachin Shetty*, 2026, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2609.16403)
 
-### 478. Progressive-Resolution Secure Aggregation for Federated Learning
+### 480. Progressive-Resolution Secure Aggregation for Federated Learning
 *Seyed Mohammad Azimi-Abarghouyi*, 2026, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2610.00695)
 
-### 479. Look-Ahead-Freedom as Temporal Non-Interference: A Verifiable Correctness Property for Backtesting and Agentic Trading Pipelines
+### 481. Look-Ahead-Freedom as Temporal Non-Interference: A Verifiable Correctness Property for Backtesting and Agentic Trading Pipelines
 *Xavier Fonseca*, 2026, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2607.04958)
 
-### 480. Byzantine Accountability Without Consensus: Strong Eventual Consistency for Non-Associative, Stochastic, Robust Aggregation
+### 482. Byzantine Accountability Without Consensus: Strong Eventual Consistency for Non-Associative, Stochastic, Robust Aggregation
 *Ryan Gillespie*, 2026, arXiv (cs.DC), preprint
 [arxiv](https://arxiv.org/abs/2607.10305)
 
-### 481. Capability-Gated Language Models: Security Composes, Utility Does Not
+### 483. Capability-Gated Language Models: Security Composes, Utility Does Not
 *Patrikas Vanagas, Augustas Mačijauskas, Laurynas Lopata*, 2026, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2609.00445)
 
-### 482. Pauli Weight Hamiltonian Term Selection for Optimized Machine Learning Based Quantum Error Mitigation
+### 484. Pauli Weight Hamiltonian Term Selection for Optimized Machine Learning Based Quantum Error Mitigation
 *Fadhil Fatih Shiddiq, Darell Timothy Tarigan, Hadyan Luthfan Prihadi, Jusak S. Kosasih, Yanoar P. Sarwono, Leong-Chuan Kwek, +1 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2606.31195)
 
-### 483. Context-Aware Error Mitigation Orchestration for Hybrid Quantum Reinforcement Learning on NISQ Systems
+### 485. Context-Aware Error Mitigation Orchestration for Hybrid Quantum Reinforcement Learning on NISQ Systems
 *Bisma Majid, Shabir Ahmed Sofi, Mir Mohammad Yousuf*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2610.01253)
 
-### 484. APGEM: Adaptive Policy-Guided Error Mitigation for Quantum Reinforcement Learning on a Real-World CVRP Case Study
+### 486. APGEM: Adaptive Policy-Guided Error Mitigation for Quantum Reinforcement Learning on a Real-World CVRP Case Study
 *Shabir Ahmad Sofi, Bisma Majid, Mir Mohammad Yousuf*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2609.18219)
 
-### 485. Physics-Guided Linear Mapper for Quantum Error Mitigation
+### 487. Physics-Guided Linear Mapper for Quantum Error Mitigation
 *Tulsi Chaudhari, Krishna Bhatia, Shalini Devendrababu, Srinjoy Ganguly, Luis Gerardo Ayala Bertel*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.23109)
 
-### 486. When Error Mitigation Makes Things Worse: Budget-Aware Evaluation, Extrapolation Failure, and the Calibration Trust Boundary
+### 488. When Error Mitigation Makes Things Worse: Budget-Aware Evaluation, Extrapolation Failure, and the Calibration Trust Boundary
 *Guilin Zhang, Kai Zhao, Xiquan Cui, Henry Heng, Xu Chu, Aletta Johanna Blanken*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.38713)
 
-### 487. QEMScore: How Much Does the Measurement Add to Learned Quantum Error Mitigation?
+### 489. QEMScore: How Much Does the Measurement Add to Learned Quantum Error Mitigation?
 *Yue Zhao, Huayue Gu, Yushun Dong, Xiyang Hu*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.17896)
 
-### 488. Extrapolative Quantum Error Mitigation in Continuous-Variable Systems beyond the Training Horizon
+### 490. Extrapolative Quantum Error Mitigation in Continuous-Variable Systems beyond the Training Horizon
 *Jingpeng Zhang, Shengyong Li, Jie Han, Qianchuan Zhao, Jing Zhang, Zeliang Xiang*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2603.08548)
 
-### 489. Quantum score matching with applications to learning thermal states
+### 491. Quantum score matching with applications to learning thermal states
 *Yulong Dong, Jiaqi Leng*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.28391)
 
-### 490. Robustness Evaluation of Hybrid Quantum Neural Networks under Noise Models via System-Level Error Mitigation
+### 492. Robustness Evaluation of Hybrid Quantum Neural Networks under Noise Models via System-Level Error Mitigation
 *Jesse Roberta Mingue Njiki, Nouhaila Innan, Alberto Marchisio, Muhammad Kashif, Jean-Michel Dricot, Muhammad Shafique*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2604.17515)
 
-### 491. Quantum Error Mitigation with Diffusion-Like Models
+### 493. Quantum Error Mitigation with Diffusion-Like Models
 *Yuval Idan, Ofek Nourian, Elad Mentovich, Taylor L. Patti, Eliahu Cohen*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.05382)
 
-### 492. Scalable Quantum Error Mitigation with Physically Informed Graph Neural Networks
+### 494. Scalable Quantum Error Mitigation with Physically Informed Graph Neural Networks
 *Huaxin Wang, Xinge Wu, Jiajun Liu, Ruiqing He, Jiandong Shang, Hengliang Guo, +1 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2604.16815)
 
-### 493. Software Between Quantum and Machine Learning -- And Down to Pulses
+### 495. Software Between Quantum and Machine Learning -- And Down to Pulses
 *Maja Franz, Melvin Strobl, Jonathan Hunz, Lukas Scheller, Lucas van der Horst, Eileen Kuehn, +2 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.21286)
 
-### 494. GSC-QEMit: A Telemetry-Driven Hierarchical Forecast-and-Bandit Framework for Adaptive Quantum Error Mitigation
+### 496. GSC-QEMit: A Telemetry-Driven Hierarchical Forecast-and-Bandit Framework for Adaptive Quantum Error Mitigation
 *Steven Szachara, Sheeraja Rajakrishnan, Dylan Jay Van Allen, Jason Pollack, Travis Desell, Daniel Krutz*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2604.24551)
 
-### 495. Few-Shot Cross-Device Transfer for Quantum Noise Modeling on Real Hardware
+### 497. Few-Shot Cross-Device Transfer for Quantum Noise Modeling on Real Hardware
 *Sahil Al Farib, Sheikh Redwanul Islam, Azizur Rahman Anik*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2604.24397)
 
-### 496. Fourier Symmetrization for Geometric Quantum Machine Learning
+### 498. Fourier Symmetrization for Geometric Quantum Machine Learning
 *Letao Wang, Abdel Lisser, Sreejith Sreekumar, Zeno Toffano*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.01874)
 
-### 497. Quantum Bit Error Rate Analysis in BB84 Quantum Key Distribution: Measurement, Statistical Estimation, and Eavesdropping Detection
+### 499. Quantum Bit Error Rate Analysis in BB84 Quantum Key Distribution: Measurement, Statistical Estimation, and Eavesdropping Detection
 *Jaydeep Rath, Prajwal Panth, P. S. N. Bhaskar*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2603.27278)
 
-### 498. Smart Machine Learning for Solving the Full Electron-Nuclear Schrödinger Equation with a Quantum-Chemically Inspired Wavefunction Ansatz
+### 500. Smart Machine Learning for Solving the Full Electron-Nuclear Schrödinger Equation with a Quantum-Chemically Inspired Wavefunction Ansatz
 *Yaolong Zhang, Bin Jiang, Hua Guo*, 2026, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.40112)
 
-### 499. QAdapt: A Noise-Adaptive Neural Pre-Decoding Framework for Quantum Error Correction
+### 501. QAdapt: A Noise-Adaptive Neural Pre-Decoding Framework for Quantum Error Correction
 *Ran Miao, Rui Luo, Xiaohan Shan, Xiaoming Sun*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2607.28422)
 
-### 500. Latency-Constrained Hardware-Aware Quantum Error Correction Co-Design with Adaptive Confidence-Gated Neural Decoding for the Rotated Surface Code
+### 502. Latency-Constrained Hardware-Aware Quantum Error Correction Co-Design with Adaptive Confidence-Gated Neural Decoding for the Rotated Surface Code
 *Sumit Chongder*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.05814)
 
-### 501. A Code-Agnostic Graph Neural Network Decoder from the Detection Error Model
+### 503. A Code-Agnostic Graph Neural Network Decoder from the Detection Error Model
 *Federico Alberto Astolfi, Guido Pupillo*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.01683)
 
-### 502. QuantiSpect: A Structure-Aware Lightweight 3D CNN Pre-Decoder for Scalable Surface Code Quantum Error Correction
+### 504. QuantiSpect: A Structure-Aware Lightweight 3D CNN Pre-Decoder for Scalable Surface Code Quantum Error Correction
 *Pan Gao, Xu-Sheng Xu, Ji-Ze Han, Jing-Wei Wen, Ling Qian, Xudong Lv, +3 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.18204)
 
-### 503. Physics-Informed Graph-Neural Decoding of the Surface Code: the Logical Signal as an Exact Topological Pairing
+### 505. Physics-Informed Graph-Neural Decoding of the Surface Code: the Logical Signal as an Exact Topological Pairing
 *P. E. Trevisanutto, S. Dhanpal, S. Basak, L. Petit, J. Thiyagalingam*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.20060)
 
-### 504. Neural network decoder confidence as a learned proxy for the logical gap
+### 506. Neural network decoder confidence as a learned proxy for the logical gap
 *David Dentelski*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2606.08758)
 
-### 505. Lottery BP: Unlocking Quantum Error Decoding at Scale
+### 507. Lottery BP: Unlocking Quantum Error Decoding at Scale
 *Yanzhang Zhu, Chen-Yu Peng, Yun Hao Chen, Yeong-Luh Ueng, Di Wu*, 2026, arXiv (cs.AR), preprint
 [arxiv](https://arxiv.org/abs/2605.00038)
 
-### 506. Surface code logical operations on a superconducting quantum processor
+### 508. Surface code logical operations on a superconducting quantum processor
 *Weiping Lin, Shaojun Guo, Yuwei Ma, Zhengzhong Yi, Kai Zhang, Jiahao Bei, +6 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.01473)
 
-### 507. Graph Neural Post-selection for Quantum Error Correction
+### 509. Graph Neural Post-selection for Quantum Error Correction
 *Conor Carty, Tamas Noszko, Joschka Roffe, Roberto Bondesan*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.00504)
 
-### 508. Fast and accurate AI-based pre-decoders for color codes
+### 510. Fast and accurate AI-based pre-decoders for color codes
 *Jan Olle, Christopher Chamberland, Muyuan Li, Igor Baratta*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.10058)
 
-### 509. Projected logical ensembles in surface codes via the random-matrix theory of quantum dots
+### 511. Projected logical ensembles in surface codes via the random-matrix theory of quantum dots
 *Mircea Bejan, Jan Behrends, Max McGinley, Benjamin Béri*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2606.17140)
 
-### 510. Machine Learning Optimal Quantum Error Correction Thresholds
+### 512. Machine Learning Optimal Quantum Error Correction Thresholds
 *Dominik Seip, Luis Colmenarez, Markus Schmitt, Markus Müller*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2606.22194)
 
-### 511. When Quantum Meets AI: Quantum Methods for Machine Learning and Machine Learning Methods for Quantum Systems
+### 513. When Quantum Meets AI: Quantum Methods for Machine Learning and Machine Learning Methods for Quantum Systems
 *Tak Hur*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.25641)
 
-### 512. Low Latency GNN Accelerator for Quantum Error Correction
+### 514. Low Latency GNN Accelerator for Quantum Error Correction
 *Alessio Cicero, Luigi Altamura, Moritz Lange, Mats Granath, Pedro Trancoso*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2603.22149)
 
-### 513. Low-Overhead Quantum Error Correction with Boundary-Connected Planar Modules
+### 515. Low-Overhead Quantum Error Correction with Boundary-Connected Planar Modules
 *Oscar Higgott, Hasan Sayginel, Francisco J. H. Heras, Zhiyang He, Tomas Jochym-O'Connor, Andrew W. Senior, +6 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.03682)
 
-### 514. Generative Learning for Quantum Measurement Design
+### 516. Generative Learning for Quantum Measurement Design
 *Jun Dai, Olivier Nahman-Lévesque, Guillaume Rabusseau, Hong-Ye Hu, Cunlu Zhou*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.11396)
 
-### 515. AQ-Stacker: An Adaptive Quantum Matrix Multiplication Algorithm with Scaling via Parallel Hadamard Stacking
+### 517. AQ-Stacker: An Adaptive Quantum Matrix Multiplication Algorithm with Scaling via Parallel Hadamard Stacking
 *Wladimir Silva*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2604.02530)
 
-### 516. Rapid Gaussian Boson Sampling Circuit Screening for GKP States Creation via a Two-Stage Machine Learning Surrogate
+### 518. Rapid Gaussian Boson Sampling Circuit Screening for GKP States Creation via a Two-Stage Machine Learning Surrogate
 *Mohammad Amin Khanpour, Hossein Davoodi Yeganeh*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2606.05992)
 
-### 517. Weight-Space Physics: Interpretable Hypernetworks for Lattice Quantum Field Theories
+### 519. Weight-Space Physics: Interpretable Hypernetworks for Lattice Quantum Field Theories
 *Tobias Göbel, Julian R. Ebelt, Zier Mensch, Mathis Gerdes, Miranda C. N. Cheng*, 2026, arXiv (hep-lat), preprint
 [arxiv](https://arxiv.org/abs/2607.07127)
 
-### 518. Deep neural networks as lattice gauge theories
+### 520. Deep neural networks as lattice gauge theories
 *Ro Jefferson, Shradha Ramakrishnan*, 2026, arXiv (hep-th), preprint
 [arxiv](https://arxiv.org/abs/2608.19331)
 
-### 519. Towards Precision-Controlled Partonic Structures from First Principles
+### 521. Towards Precision-Controlled Partonic Structures from First Principles
 *Jinchen He*, 2026, arXiv (hep-lat), preprint
 [arxiv](https://arxiv.org/abs/2610.02430)
 
-### 520. A Sim-to-Real Study of Surface-Code Decoder Benchmarking
+### 522. A Sim-to-Real Study of Surface-Code Decoder Benchmarking
 *Shay J. Manor, Leila S. Erhili, Yassine Jebbouri*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.04557)
 
-### 521. Probabilistic Algorithms for Ising Machines from Optimization to Generative AI
+### 523. Probabilistic Algorithms for Ising Machines from Optimization to Generative AI
 *Corentin Delacour, Xiuqi Zhang, Abdelrahman S. Abdelrahman, Saleh Bunaiyan, Kyle Lee, Shuvro Chowdhury, +1 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2610.03972)
 
-### 522. Hybrid Quantum Neural Networks: Theory, Implementations, and Applications
+### 524. Hybrid Quantum Neural Networks: Theory, Implementations, and Applications
 *Léo Monbroussou, Maniraman Periyasamy, Viacheslav Kuzmin, Pavel Sekatski, Viktoria Patapovich, Asel Sagingalieva, +1 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.01194)
 
-### 523. The Future of Computing for Materials Science Challenges
+### 525. The Future of Computing for Materials Science Challenges
 *Phalgun Lolur, Richard P. Padbury, George H. Booth, Katherine Inzani, Nicole Holzmann, Thomas W. Keal, +6 more*, 2026, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2606.14387)
 
-### 524. The AI Theorist reveals excitonic structure in $α$-RuCl$\_3$
+### 526. The AI Theorist reveals excitonic structure in $α$-RuCl$\_3$
 *Hongjian Zhou, Xianfan Nie, Sean Wu, Tarun Patel, Jinge Wu, Andrew Liu, +2 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2610.02417)
 
-### 525. PADO-Pauli: A GPU-Accelerated Implementation of Pauli Propagation
+### 527. PADO-Pauli: A GPU-Accelerated Implementation of Pauli Propagation
 *Hyunwoo Kim, Youngseok Lee*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.17755)
 
-### 526. Hierarchical universal open structure dataset for atomistic modeling
+### 528. Hierarchical universal open structure dataset for atomistic modeling
 *Sofiia Chorna, Cesare Malosso, Jonathan Schmidt, Michele Ceriotti*, 2026, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.21771)
 
-### 527. Learning ab initio phase-field models
+### 529. Learning ab initio phase-field models
 *Mengyi Chen, Peichen Zhong, Zihan Zhang, Qianxiao Li*, 2026, arXiv (cond-mat.stat-mech), preprint
 [arxiv](https://arxiv.org/abs/2610.01432)
 
-### 528. AdaptNTK: Adaptive Uncertainty Quantification and Active Learning for Neural Network Potentials
+### 530. AdaptNTK: Adaptive Uncertainty Quantification and Active Learning for Neural Network Potentials
 *Prajwal Ananth, Shuwen Yue*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2609.00488)
 
-### 529. Universal Machine-learning Molecular Dynamics at the Speed of Empirical Potentials
+### 531. Universal Machine-learning Molecular Dynamics at the Speed of Empirical Potentials
 *Tiancheng Li, Jianming Xue, Linfeng Zhang, Duo Zhang, Han Wang*, 2026, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.19041)
 
-### 530. A nuclear-quantum-corrected machine-learning potential reveals quantum-enhanced hydrogen segregation at general grain boundaries in alpha-iron
+### 532. A nuclear-quantum-corrected machine-learning potential reveals quantum-enhanced hydrogen segregation at general grain boundaries in alpha-iron
 *Kazuma Ito*, 2026, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2608.16652)
 
-### 531. Local gradient neural operator
+### 533. Local gradient neural operator
 *Baiming Zhang, Jinsong Tang, Ying Xu, Lihua Chen, Shiying Xiong*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2609.07752)
 
-### 532. Quantum Fokker-Planck solvers as trainable generative models
+### 534. Quantum Fokker-Planck solvers as trainable generative models
 *Tariq Mahassen, Marcin Jastrzebski, Oleksandr Kyriienko*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.31330)
 
-### 533. A Digital Simulation Toolkit for Physics-Based Generation of Realistic Experimental Scanning Tunneling Microscopy Images
+### 535. A Digital Simulation Toolkit for Physics-Based Generation of Realistic Experimental Scanning Tunneling Microscopy Images
 *Huanhuan Zhao, Laxmi Bhurtel, Connor Vernachio, Fahmy Paiziah, Wonhee Ko, Arpan Biswas*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2609.36639)
 
-### 534. Nonadiabatic Molecular Dynamics on Real-time Excited-State Surfaces via Machine Learning Hamiltonians
+### 536. Nonadiabatic Molecular Dynamics on Real-time Excited-State Surfaces via Machine Learning Hamiltonians
 *Changwei Zhang, Yang Zhong, Zhi-Guo Tao, Yingzhou Li, Zhenggang Lan, Oleg V. Prezhdo, +3 more*, 2026, arXiv (physics.comp-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.08095)
 
-### 535. Enabling Domain-Specific Atomistic Models: A Machine Learning Potential for the Solid Acid Family
+### 537. Enabling Domain-Specific Atomistic Models: A Machine Learning Potential for the Solid Acid Family
 *Jonas Hänseroth, Rose Asuka Baroness von Stackelberg, Christian Dreßler*, 2026, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2609.38531)
 
-### 536. The WEST code for large-scale excited-state materials simulations
+### 538. The WEST code for large-scale excited-state materials simulations
 *Victor Wen-zhe Yu, Siyuan Chen, Yu Jin, Vrindaa Somjit, Stefano Paolo Villani, Jiawei Zhan, +2 more*, 2026, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2607.14025)
 
-### 537. Agentic multi-fidelity learning of quasiparticle and excitonic properties
+### 539. Agentic multi-fidelity learning of quasiparticle and excitonic properties
 *Arnab Neogi, Aaron Forde, Christopher A. Lane, Sergei Tretiak, Jian-Xin Zhu*, 2026, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2606.07836)
 
-### 538. Accelerating point defect simulations using data-driven and machine learning approaches
+### 540. Accelerating point defect simulations using data-driven and machine learning approaches
 *Arun Mannodi-Kanakkithodi, Menglin Huang, Prashun Gorai, Seán R. Kavanagh*, 2026, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2604.21069)
 
-### 539. Transferable FB-GNN-MBE Framework for Potential Energy Surfaces: Data-Adaptive Transfer Learning in Deep Learned Many-Body Expansion Theory
+### 541. Transferable FB-GNN-MBE Framework for Potential Energy Surfaces: Data-Adaptive Transfer Learning in Deep Learned Many-Body Expansion Theory
 *Siqi Chen, Zhiqiang Wang, Yili Shen, Xianqi Deng, Xi Cheng, Cheng-Wei Ju, +5 more*, 2026, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2604.09320)
 
-### 540. Rethinking Noise in Quantum Machine Learning: When Noise Improves Learning
+### 542. Rethinking Noise in Quantum Machine Learning: When Noise Improves Learning
 *Linghua Zhu, Ziyu Zhang, Yulong Dong, Xiaosong Li*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2601.13275)
 
-### 541. Testing General Relativity Through Gravitational Wave Classification: A Convolutional Neural Network Framework
+### 543. Testing General Relativity Through Gravitational Wave Classification: A Convolutional Neural Network Framework
 *Lavinia Heisenberg, Shayan Hemmatyar, Hector Villarrubia-Rojo*, 2026, arXiv (gr-qc), preprint
 [arxiv](https://arxiv.org/abs/2605.02453)
 
-### 542. NEMORA: Neural Equivariant Multipole Operators for Long-Range Atomistic Learning
+### 544. NEMORA: Neural Equivariant Multipole Operators for Long-Range Atomistic Learning
 *Jay L. Kaplan, Samuel Varner, Rebecca Willett, Juan J. de Pablo*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2610.10776)
 
-### 543. Out-of-control Hamiltonian Learning
+### 545. Out-of-control Hamiltonian Learning
 *Weiyuan Gong, Muzhou Ma, Sitan Chen, Jordan Cotler, Hsin-Yuan Huang*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.06709)
 
-### 544. Generalization of Transformer-Based Neural Quantum States via In-Context Learning
+### 546. Generalization of Transformer-Based Neural Quantum States via In-Context Learning
 *Zhen Qin, Qing Qu, Alfred O. Hero*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.03463)
 
-### 545. Native implementation of the machine-learned Skala exchange-correlation functional in CP2K: Unified one-centre reconstruction for molecular and condensed-phase calculations
+### 547. Native implementation of the machine-learned Skala exchange-correlation functional in CP2K: Unified one-centre reconstruction for molecular and condensed-phase calculations
 *Johann Pototschnig, Franz Pöschel, Jürg Hutter, Thomas D. Kühne*, 2026, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2609.34055)
 
-### 546. Apparent Compression, Real Stability: The Intrinsic Dimension of Learning a Quantum Wavefunction
+### 548. Apparent Compression, Real Stability: The Intrinsic Dimension of Learning a Quantum Wavefunction
 *Lu Wei, Yufeng Wang, Chenfeng Cao, Haibin Ling*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2609.33193)
 
-### 547. Geometric Mean Pooling for Equal-Weight Multiplicative Coarse-Graining
+### 549. Geometric Mean Pooling for Equal-Weight Multiplicative Coarse-Graining
 *Ang-Kun Wu, Fangdi Wen, Jingtao Zhang*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2609.21876)
 
-### 548. Gradient-estimator design overcomes trainability barriers in neural-network-based variational optimization
+### 550. Gradient-estimator design overcomes trainability barriers in neural-network-based variational optimization
 *Yi-Ran Xue, Rui Wang, Baigeng Wang, Chenan Wei*, 2026, arXiv (cond-mat.dis-nn), preprint
 [arxiv](https://arxiv.org/abs/2609.22342)
 
-### 549. Temporal information processing on a 4,500-qubit quantum annealer
+### 551. Temporal information processing on a 4,500-qubit quantum annealer
 *Antonio Sannia, Roberto Menta, Pratik Sathe, Dario De Santis, Vittorio Giovannetti, Luis Pedro García-Pintos, +4 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.19308)
 
-### 550. QALPA: Property-guided diffusion modeling for efficient exploration of chemical spaces of flexible molecules
+### 552. QALPA: Property-guided diffusion modeling for efficient exploration of chemical spaces of flexible molecules
 *Michael Hanna, Julian Cremer, Zekiye Erarslan, Leonardo Medrano Sandonas*, 2026, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.16527)
 
-### 551. Adaptive Entangled Neurons in the Brain and Natural Intelligence Simulations for Artificial General Intelligence
+### 553. Adaptive Entangled Neurons in the Brain and Natural Intelligence Simulations for Artificial General Intelligence
 *Haochen Li, Xinshuai Guo, Jingdong Ouyang, Wei Zhang, Leilei Shi*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2609.09226)
 
-### 552. Stochastic Optimization of Tree Tensor Networks
+### 554. Stochastic Optimization of Tree Tensor Networks
 *Marius Willner, Maximilian Scharf, André Uschmajew, Timo Felser, Marco Trenti*, 2026, arXiv (math.OC), preprint
 [arxiv](https://arxiv.org/abs/2609.00870)
 
-### 553. Task-Resolved Fisher Spectroscopy for Quantum Reservoir Computing
+### 555. Task-Resolved Fisher Spectroscopy for Quantum Reservoir Computing
 *Yang Peng*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.29570)
 
-### 554. Superextensive learning in quantum reservoirs at the onset of information scrambling
+### 556. Superextensive learning in quantum reservoirs at the onset of information scrambling
 *Jonas Freiheit, Francesco Campaioli*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.25511)
 
-### 555. TT-net: Quantum Inspired Tensor Network Denoising in Conditional GANs
+### 557. TT-net: Quantum Inspired Tensor Network Denoising in Conditional GANs
 *Michal A. Sterzel, Marko J. Rančić*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2608.19789)
 
-### 556. Quantum Tensor Network Learning with DMRG
+### 558. Quantum Tensor Network Learning with DMRG
 *Gustav J L Jäger, Martin B Plenio, Hans-Martin Rieser*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.18901)
 
-### 557. Noise-aware emulation and cross-device validation of neutral atom analog quantum processing units
+### 559. Noise-aware emulation and cross-device validation of neutral atom analog quantum processing units
 *Constantin Dalyac, Sergi Julià-Farré, Lucas Leclerc, Vittorio Vitale, Boris Albrecht, Lucas Béguin, +6 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.28364)
 
-### 558. Stacking the Deck: Tunable Trainability in Stacked LCUs
+### 560. Stacking the Deck: Tunable Trainability in Stacked LCUs
 *Nikhil Khatri, Stefan Zohren, Gabriel Matos*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.24686)
 
-### 559. Fast Trainable Multilinear Bases for Image Compression
+### 561. Fast Trainable Multilinear Bases for Image Compression
 *Shiwen An, Zhongyi Ni, Huanhai Zhou, Jin-Guo Liu*, 2026, arXiv (eess.IV), preprint
 [arxiv](https://arxiv.org/abs/2608.00053)
 
-### 560. Enhanced Neural Quantum State via Annealed Gradient Descent
+### 562. Enhanced Neural Quantum State via Annealed Gradient Descent
 *Shiwei Zhou, Yiming Huang, Xiao Yuan, Xiaoxia Cai*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.18865)
 
-### 561. AutoHF: a general Hartree-Fock solver utilizing direct energy minimization with automatic differentiation
+### 563. AutoHF: a general Hartree-Fock solver utilizing direct energy minimization with automatic differentiation
 *Ryan Levy, Brandon Eskridge, Lukas Weber, Miguel A. Morales, Shiwei Zhang*, 2026, arXiv (cond-mat.str-el), preprint
 [arxiv](https://arxiv.org/abs/2607.14263)
 
-### 562. Learning Topological Quantum Phases from Limited Subsystems
+### 564. Learning Topological Quantum Phases from Limited Subsystems
 *Mehran Khosrojerdi, Sougato Bose, Alessandro Cuccoli, Paola Verrucchi, Abolfazl Bayat, Leonardo Banchi*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.10656)
 
-### 563. One More Time: Revisiting Neural Quantum States from a Reinforcement Learning Perspective
+### 565. One More Time: Revisiting Neural Quantum States from a Reinforcement Learning Perspective
 *Juan Agustín Duque, Sergio García Heredia, Vinicius Hernandes, Eliška Greplová, Thomas Spriggs, Aaron Courville, +1 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2607.02292)
 
-### 564. Mechanistic Interpretability and Causal Feature Steering of Neural Quantum States via Sparse Autoencoders
+### 566. Mechanistic Interpretability and Causal Feature Steering of Neural Quantum States via Sparse Autoencoders
 *Zihao Qi, Christopher Earls*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.01336)
 
-### 565. Construction of Nuclear Covariant Energy Density Functional from A Physics-Guaranteed Neural Network Approach
+### 567. Construction of Nuclear Covariant Energy Density Functional from A Physics-Guaranteed Neural Network Approach
 *W. F. Li, Z. M. Niu, H. Z. Liang, Y. F. Niu, B. H. Sun*, 2026, arXiv (nucl-th), preprint
 [arxiv](https://arxiv.org/abs/2606.30326)
 
-### 566. Learning Inhomogeneous Heisenberg Hamiltonians in Nanographene Spin Chains
+### 568. Learning Inhomogeneous Heisenberg Hamiltonians in Nanographene Spin Chains
 *Greta Lupi, Saketh Ravuri, Chenxiao Zhao, Weidan Zhang, Cesare Roncaglia, Renxiang Liu, +6 more*, 2026, arXiv (cond-mat.mes-hall), preprint
 [arxiv](https://arxiv.org/abs/2606.29281)
 
-### 567. Two-dimensional Hyperbolic RNN Neural Quantum State
+### 569. Two-dimensional Hyperbolic RNN Neural Quantum State
 *H. L. Dao*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2606.25600)
 
-### 568. A Tensor Network Framework for Interpretable Graph Analysis of Brain Networks
+### 570. A Tensor Network Framework for Interpretable Graph Analysis of Brain Networks
 *Domenico Pomarico, Giuseppe Magnifico, Alessandro Grecucci, Loredana Bellantuono, Jesus M. Cortes, Marianna La Rocca, +6 more*, 2026, arXiv (q-bio.NC), preprint
 [arxiv](https://arxiv.org/abs/2608.21368)
 
-### 569. Learning ground state observables from quantum computing experiments
+### 571. Learning ground state observables from quantum computing experiments
 *Ben Jaderberg, Freya Shah, Minjun Jeon, M. Emre Sahin, Christa Zoufal, Kunal Sharma*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2606.15983)
 
-### 570. Generative modelling powered by room-temperature polariton condensates
+### 572. Generative modelling powered by room-temperature polariton condensates
 *Yuan Wang, Marcin Muszynski, Avinash Dash, Rishabh Kaurav, Vinod M. Menon, Oleksandr Kyriienko*, 2026, arXiv (cond-mat.dis-nn), preprint
 [arxiv](https://arxiv.org/abs/2606.15344)
 
-### 571. Physics-Informed Variational Quantum Classifier for Phase Detection in Strongly Correlated Matter
+### 573. Physics-Informed Variational Quantum Classifier for Phase Detection in Strongly Correlated Matter
 *Hugo Catalá, Ezequiel Valero, Germán Rodrigo*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2606.14489)
 
-### 572. Degree of tensor train varieties via integral geometry
+### 574. Degree of tensor train varieties via integral geometry
 *Andrea Rosana, Otto T. P. Schmidt*, 2026, arXiv (math.AG), preprint
 [arxiv](https://arxiv.org/abs/2606.11847)
 
-### 573. Quantum annealing for materials
+### 575. Quantum annealing for materials
 *Alfredo Fiorentino, Nicola Marzari*, 2026, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2606.03405)
 
-### 574. Information Hierarchy in Many-Body Berry Phase
+### 576. Information Hierarchy in Many-Body Berry Phase
 *Kai Watanabe*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2606.02155)
 
-### 575. Physically Constrained Ensemble Gaussian Process Modelling for Expensive Quantum Systems with Heteroskedastic Noise
+### 577. Physically Constrained Ensemble Gaussian Process Modelling for Expensive Quantum Systems with Heteroskedastic Noise
 *Arpan Biswas, Sutirtha Paul, Joseph Agada, Matthias Thamm, Adrian Del Maestro*, 2026, arXiv (physics.comp-ph), preprint
 [arxiv](https://arxiv.org/abs/2606.11240)
 
-### 576. WF-Bench: A Benchmark for Neural Network WaveFunction Expressivity and Scaling Laws
+### 578. WF-Bench: A Benchmark for Neural Network WaveFunction Expressivity and Scaling Laws
 *Lixing Zhang, Guijing Duan, Di Luo*, 2026, arXiv (physics.comp-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.29683)
 
-### 577. How Atoms Interact Within Molecules
+### 579. How Atoms Interact Within Molecules
 *Adil Kabylda, Malte Esders, Matteo Gori, Stefan Chmiela, Klaus-Robert Müller, Alexandre Tkatchenko*, 2026, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.28960)
 
-### 578. Machine Learning Multiscale Interactions
+### 580. Machine Learning Multiscale Interactions
 *Àlex Solé, Sergio Suárez-Dou, Albert Mosella-Montoro, Silvia Gómez-Coca, Eliseo Ruiz, Alexandre Tkatchenko, +1 more*, 2026, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.25710)
 
-### 579. A Hamiltonian-Inspired Local-Operator Ansatz for Slimming Large Language Models
+### 581. A Hamiltonian-Inspired Local-Operator Ansatz for Slimming Large Language Models
 *Ying Lu, Peng-Fei Zhou, Qi-Xuan Fang, Pan Zhang, Shi-Ju Ran, Gang Su*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2605.25344)
 
-### 580. Analytic Origin of Green-Function Compression in the Intermediate Representation
+### 582. Analytic Origin of Green-Function Compression in the Intermediate Representation
 *Takahiro Misawa*, 2026, arXiv (cond-mat.str-el), preprint
 [arxiv](https://arxiv.org/abs/2605.24814)
 
-### 581. Parallel Scan Recurrent Neural Quantum States for Scalable Variational Monte Carlo
+### 583. Parallel Scan Recurrent Neural Quantum States for Scalable Variational Monte Carlo
 *Ejaaz Merali, Mohamed Hibat-Allah, Mohammad Kohandel, Richard T. Scalettar, Ehsan Khatami*, 2026, arXiv (cond-mat.str-el), preprint
 [arxiv](https://arxiv.org/abs/2605.13807)
 
-### 582. Expander attention as exchange-correlation
+### 584. Expander attention as exchange-correlation
 *Karim K. Alaa El-Din, Antonius v. Strachwitz, Sam M. Vinko*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.10265)
 
-### 583. Quantum Feature Selection for Biomedical Data Analysis
+### 585. Quantum Feature Selection for Biomedical Data Analysis
 *Hongbin Liu, Robert Lahmann, Benjamin Campbell, Zhemin Zhang, Zhiding Liang, Siona Bapat, +1 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.30256)
 
-### 584. Generative Replay Mitigates Sample Starvation in Quantum Architecture Search
+### 586. Generative Replay Mitigates Sample Starvation in Quantum Architecture Search
 *Akash Kundu, Amit Kumar Jaiswal, Sebastian Feld, Prayag Tiwari*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.11248)
 
-### 585. Bridging Number-Theoretic Primality Testing And Algorithmic Optimization: An Adaptive Cryptographic Framework
+### 587. Bridging Number-Theoretic Primality Testing And Algorithmic Optimization: An Adaptive Cryptographic Framework
 *Tran Minh Thanh, Vo Hoai Viet*, 2026, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2610.30935)
 
-### 586. Steering the Fidelity in State Preparation on Noisy Bosonic Systems with Risk-Seeking Optimization
+### 588. Steering the Fidelity in State Preparation on Noisy Bosonic Systems with Risk-Seeking Optimization
 *Riccardo Piantoni, Riccardo Pellini, Maurizio Ferrari Dacrema, Paolo Cremonesi*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.18495)
 
-### 587. On the Computational Complexity of Blind Quantum Machine Learning
+### 589. On the Computational Complexity of Blind Quantum Machine Learning
 *Rex Fleur, Tzula B. Propp, Sebastian Feld*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.17145)
 
-### 588. Aspects of $\mathcal{N}=2$ SUSY gauge theories and applications to Quantum Field Theory and Gravity
+### 590. Aspects of $\mathcal{N}=2$ SUSY gauge theories and applications to Quantum Field Theory and Gravity
 *Andrea Cipriani*, 2026, arXiv (hep-th), preprint
 [arxiv](https://arxiv.org/abs/2610.15619)
 
-### 589. Dynamical Lie Algebras for Fixed-Gate Quantum Ansätze
+### 591. Dynamical Lie Algebras for Fixed-Gate Quantum Ansätze
 *Orlane Zang, Daniel Juteau, Tony Quertier, Grégoire Barrué*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.13709)
 
-### 590. Divide et Impera quantum neural networks for modular hybrid computing architectures
+### 592. Divide et Impera quantum neural networks for modular hybrid computing architectures
 *Emanuele Casciaro, Fabio Mascherpa, Alfonso Amendola, Filippo Caruso*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.09623)
 
-### 591. Nonlinear Spectral Computing
+### 593. Nonlinear Spectral Computing
 *Ludovica Falsi, Francesco Coppini, Claudio Conti*, 2026, arXiv (nlin.SI), preprint
 [arxiv](https://arxiv.org/abs/2610.09081)
 
-### 592. Fast Quantum Algorithms for Learning Linear Threshold Functions
+### 594. Fast Quantum Algorithms for Learning Linear Threshold Functions
 *Aleksandrs Krivcenko, Tuyen Nguyen, Ronald de Wolf*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.40331)
 
-### 593. An (almost) efficient classical algorithm for sampling from typical Gibbs states
+### 595. An (almost) efficient classical algorithm for sampling from typical Gibbs states
 *Saleh Naghdi, Eric R. Anschuetz*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.40250)
 
-### 594. Advantage of Sample Complexity in Quantum PAC Learning Requires Inverse Access to State-Preparation Unitaries
+### 596. Advantage of Sample Complexity in Quantum PAC Learning Requires Inverse Access to State-Preparation Unitaries
 *Natsuto Isogai, Satoshi Yoshida, Mio Murao*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.38403)
 
-### 595. Linear-Scaling Quantum Transport from Machine-Learning Density Functional Theory Hamiltonians
+### 597. Linear-Scaling Quantum Transport from Machine-Learning Density Functional Theory Hamiltonians
 *Bang Liu, Yang Zhong, Zhi-Xin Guo, Xin-Gao Gong, Hongjun Xiang*, 2026, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2609.37058)
 
-### 596. Quantum Computing for Network Security Classification: Near-Term Classification and Long-Term Memory Efficiency
+### 598. Quantum Computing for Network Security Classification: Near-Term Classification and Long-Term Memory Efficiency
 *Yuqing Li, Poonam Bala Nehru, Yunpeng Zhang, Danindu Gammanpilage, Xin Jin, Zeguan Wu, +1 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.36479)
 
-### 597. A Near-Optimal Joint Lower Bound for Sparse Quantum Linear System Solvers
+### 599. A Near-Optimal Joint Lower Bound for Sparse Quantum Linear System Solvers
 *Dhrumil Patel*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.22445)
 
-### 598. Guiding Agents of Quantum Games to Equilibrium using Matrix Exponential Fixed-Point Iteration
+### 600. Guiding Agents of Quantum Games to Equilibrium using Matrix Exponential Fixed-Point Iteration
 *Alireza Habibi, Luis F. Abanto Leon, Setareh Maghsudi*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.21944)
 
-### 599. A Block Tensor Train Burer-Monteiro Framework for Low-Rank Quantum State Tomography
+### 601. A Block Tensor Train Burer-Monteiro Framework for Low-Rank Quantum State Tomography
 *Shakir Showkat Sofi, Charlotte Vermeylen, Fatemeh Mohammadi, Lieven De Lathauwer*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.09457)
 
-### 600. Parameterised graph theory for tensor networks: entanglement rerouting, structural simplification, and agnostic tomography
+### 602. Parameterised graph theory for tensor networks: entanglement rerouting, structural simplification, and agnostic tomography
 *Matthias C. Caro, Natalie McHugh, Sergii Strelchuk*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.04165)
 
-### 601. Projected Riemannian Gradient Descent for the Bures-Wasserstein Barycenter: Dimension-Independent Linear Convergence at Unit Step Size
+### 603. Projected Riemannian Gradient Descent for the Bures-Wasserstein Barycenter: Dimension-Independent Linear Convergence at Unit Step Size
 *A. Afham*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2609.03762)
 
-### 602. SALTED: a symmetry-adapted machine-learning program for predicting electron-densities in molecules and materials
+### 604. SALTED: a symmetry-adapted machine-learning program for predicting electron-densities in molecules and materials
 *Zekun Lou, Alan M. Lewis, Théophane Bernhard, Lukas Seifert, Agustin Salcedo, Florian Kleemiss, +2 more*, 2026, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2609.03576)
 
-### 603. Quantum-Stable Robust Principal Component Analysis: Theory and Evidence from NISQ Regimes
+### 605. Quantum-Stable Robust Principal Component Analysis: Theory and Evidence from NISQ Regimes
 *Angshul Majumdar*, 2026, arXiv (eess.SP), preprint
 [arxiv](https://arxiv.org/abs/2609.22193)
 
-### 604. Quantum Blackhole Learning-Optimized Hadamard Neural Network Model for Dynamic Resource Reservation in Industry Clouds
+### 606. Quantum Blackhole Learning-Optimized Hadamard Neural Network Model for Dynamic Resource Reservation in Industry Clouds
 *Deepika Saxena, Hari Mohan Gaur, Ashutosh Kumar Singh, Anand Mohan*, 2026, arXiv (cs.DC), preprint
 [arxiv](https://arxiv.org/abs/2608.25754)
 
-### 605. REE-TM: Reliable and Energy-Efficient Traffic Management Model for Diverse Cloud Workloads
+### 607. REE-TM: Reliable and Energy-Efficient Traffic Management Model for Diverse Cloud Workloads
 *Ashutosh Kumar Singh, Deepika Saxena, Volker Lindenstruth*, 2026, arXiv (cs.DC), preprint
 [arxiv](https://arxiv.org/abs/2608.25747)
 
-### 606. Scalable quantum simulation of continuous-time generative models via tensor networks
+### 608. Scalable quantum simulation of continuous-time generative models via tensor networks
 *Nathan X. Kodama, L. Andrew Wray, Sam Cochran, Chad Rigetti, Shravan Veerapaneni, Michael J. Keiser*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.21700)
 
-### 607. Comment on "Scalable Quantum Machine Learning: Trainability, Expressivity and Efficiency": Polynomial Evaluation of the Triplet-Block Readout
+### 609. Comment on "Scalable Quantum Machine Learning: Trainability, Expressivity and Efficiency": Polynomial Evaluation of the Triplet-Block Readout
 *Erfan Amidi*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.20435)
 
-### 608. Iterative tensor network transformations for element-wise evaluation of elementary and filtering functions
+### 610. Iterative tensor network transformations for element-wise evaluation of elementary and filtering functions
 *Xiao Wang, Tomohiro Hashizume, Pia Siegl, Dieter Jaksch*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2608.17135)
 
-### 609. Quantum Speedups for Log-Concave Sampling from Local Structure
+### 611. Quantum Speedups for Log-Concave Sampling from Local Structure
 *Chenghua Liu, Qisheng Wang, Zhengfeng Ji*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.20253)
 
-### 610. A Quantum/Classical Example Oracle Separation for Making Things Up
+### 612. A Quantum/Classical Example Oracle Separation for Making Things Up
 *Kenny Chen*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.11648)
 
-### 611. Unifying Physical Backpropagation
+### 613. Unifying Physical Backpropagation
 *Cyrill Bösch, Yigithan Gediz, Clara C. Wanjura, Hakan E. Türeci*, 2026, arXiv (cond-mat.dis-nn), preprint
 [arxiv](https://arxiv.org/abs/2608.11585)
 
-### 612. Aicir: A Full-Stack Quantum Circuit Simulator with AscendNPU Support
+### 614. Aicir: A Full-Stack Quantum Circuit Simulator with AscendNPU Support
 *Xian Lu, Xinying Li, Fei Wang, Shuai Hou, Chengkang Pan, Xin Yi, +1 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.09733)
 
-### 613. Newton-Schulz Retraction-Based Inference Enables Hidden Quantum Markov Models to Outperform Classical HMMs
+### 615. Newton-Schulz Retraction-Based Inference Enables Hidden Quantum Markov Models to Outperform Classical HMMs
 *Ning Ning*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2608.06554)
 
-### 614. Learning to Rank Tensor Network Contraction Plans for GPU-Accelerated Quantum Circuit Simulation
+### 616. Learning to Rank Tensor Network Contraction Plans for GPU-Accelerated Quantum Circuit Simulation
 *Alfred M. Pastor, Maribel Castillo, Jose M. Badia*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2608.05819)
 
-### 615. Provably Efficient Self-Calibrating Quantum Fault Tolerance
+### 617. Provably Efficient Self-Calibrating Quantum Fault Tolerance
 *Weiyuan Gong, Hong-Ye Hu*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.05686)
 
-### 616. Beyond the Gegenbauer Paradigm: q-Orthogonal Kernels for Machine Learning
+### 618. Beyond the Gegenbauer Paradigm: q-Orthogonal Kernels for Machine Learning
 *Álvaro Sánchez-Paniagua Ríos, Juan P. Llerena, Alberto Lastra, Nuria Torrado, Edmundo J. Huertas*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2608.03482)
 
-### 617. Cross-Ecosystem Bug Classification in Quantum Software
+### 619. Cross-Ecosystem Bug Classification in Quantum Software
 *Mir Mohammad Yousuf, Shabir Ahmad Sofi, Bisma Majid*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2608.03173)
 
-### 618. Physics-Informed Quantum Machine Learning with Hard Constraint Embedding for Nonlinear Differential Equations of the First Order
+### 620. Physics-Informed Quantum Machine Learning with Hard Constraint Embedding for Nonlinear Differential Equations of the First Order
 *Mengke Xu, Xi Li, Xiao Chen, Xunan Wang, Wanli Huo, Long Ma, +1 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.03029)
 
-### 619. Improved Quantum Algorithms for Reinforcement Learning Under a Generative Model
+### 621. Improved Quantum Algorithms for Reinforcement Learning Under a Generative Model
 *Joao F. Doriguello*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.02826)
 
-### 620. Scalable Quantum Machine Learning: Trainability, Expressivity and Efficiency
+### 622. Scalable Quantum Machine Learning: Trainability, Expressivity and Efficiency
 *Iordanis Kerenidis*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.24014)
 
-### 621. New class of exactly flat topological bands - compact localised states protected by local graph topology
+### 623. New class of exactly flat topological bands - compact localised states protected by local graph topology
 *Tamaghna Hazra*, 2026, arXiv (cond-mat.str-el), preprint
 [arxiv](https://arxiv.org/abs/2607.22831)
 
-### 622. Benchmarking Agents for Proving Theorems in Quantum Algorithms and Quantum Information
+### 624. Benchmarking Agents for Proving Theorems in Quantum Algorithms and Quantum Information
 *Lei Zhang, Yusheng Zhao, Yimeng Cao, Ranyiliu Chen, Mingrui Jing, Jizhe Lai, +6 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.21533)
 
-### 623. Distributional Lifting for Discrete Optimization
+### 625. Distributional Lifting for Discrete Optimization
 *Ningji Wei, Jiaming Liang*, 2026, arXiv (math.OC), preprint
 [arxiv](https://arxiv.org/abs/2610.26521)
 
-### 624. Quantum Enhanced Deep Reinforcement Learning for Distribution Network Reconfiguration
+### 626. Quantum Enhanced Deep Reinforcement Learning for Distribution Network Reconfiguration
 *Daniel Germain, Mason Blanchard, Audrey Versteegen, Nora Bauer, Jonathan Mei, Claudio Girotto, +2 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.40327)
 
-### 625. Adaptive AI for Pulse-Level Quantum Control
+### 627. Adaptive AI for Pulse-Level Quantum Control
 *Sanjeev Shapkota, Yayu Mo, Sanjaya Lohani*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.08727)
 
-### 626. Titans-QFWP: A Regime-Aware Hybrid Quantum Fast Weight Programmer for Portfolio Optimization
+### 628. Titans-QFWP: A Regime-Aware Hybrid Quantum Fast Weight Programmer for Portfolio Optimization
 *Ming-Kai Hung, Jun-Hao Chen, Yun-Cheng Tsai, Samuel Yen-Chi Chen*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2608.29093)
 
-### 627. Photonic Quantum Computing vs. Classical Solvers in Constrained Factor Portfolio Optimization
+### 629. Photonic Quantum Computing vs. Classical Solvers in Constrained Factor Portfolio Optimization
 *Nirvik Sahoo, Chyng Wen Tee, Paul Robert Griffin*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.14134)
 
-### 628. Inverse Design of Quantum Control Sequences with Fourier Neural Operators
+### 630. Inverse Design of Quantum Control Sequences with Fourier Neural Operators
 *Anastasia Pipi, Valentin Duruisseaux, Emily Been, Xuecheng Tao, Taylor L. Patti, Anima Anandkumar, +1 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.03702)
 
-### 629. Reinforcement-Learned Electric-Field Sensing with Asymmetrically Blockaded Rydberg Arrays
+### 631. Reinforcement-Learned Electric-Field Sensing with Asymmetrically Blockaded Rydberg Arrays
 *Shi-Qiang Qiao, Xue-Ke Song, Shi-Lei Su, Liu Ye, Dong Wang*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.01832)
 
-### 630. Feasibility-Aware Security-Constrained Unit Commitment via Hybrid Soft Actor-Critic with Quantum-Sampled Features
+### 632. Feasibility-Aware Security-Constrained Unit Commitment via Hybrid Soft Actor-Critic with Quantum-Sampled Features
 *George Dimas, Amin Masoumi, Mert Korkali*, 2026, arXiv (eess.SY), preprint
 [arxiv](https://arxiv.org/abs/2607.17031)
 
-### 631. Entanglement as a Structural Complexity Axis: A PAC-Bayesian View of Generalization in Quantum Policies and Value Functions
+### 633. Entanglement as a Structural Complexity Axis: A PAC-Bayesian View of Generalization in Quantum Policies and Value Functions
 *Jian Xu, Delu Zeng, John Paisley, Qibin Zhao*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.06230)
 
-### 632. Optimization Algorithms for Joint OFDM Waveform Design and RIS Configuration in 6G Networks: From Convex Relaxation to Foundation Models
+### 634. Optimization Algorithms for Joint OFDM Waveform Design and RIS Configuration in 6G Networks: From Convex Relaxation to Foundation Models
 *Ahmet Kaplan*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2606.31334)
 
-### 633. Adaptive Shot Allocation for Recursive QAOA via Reinforcement Learning
+### 635. Adaptive Shot Allocation for Recursive QAOA via Reinforcement Learning
 *Euimin Lee, Shiho Kim*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.26544)
 
-### 634. Neuro-Inspired Inverse Learning for Planning and Control
+### 636. Neuro-Inspired Inverse Learning for Planning and Control
 *Maryna Kapitonova, Tonio Ball*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2605.24152)
 
-### 635. QuantFPFlow: Quantum Amplitude Estimation for Fokker--Planck Policy Optimisation in Continuous Reinforcement Learning
+### 637. QuantFPFlow: Quantum Amplitude Estimation for Fokker--Planck Policy Optimisation in Continuous Reinforcement Learning
 *Abraham Itzhak Weinberg*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2605.16429)
 
-### 636. Sequential vs. Synchronized Entanglement Swapping: QKD Secret-Key Rate under Optimized Link-Layer Control
+### 638. Sequential vs. Synchronized Entanglement Swapping: QKD Secret-Key Rate under Optimized Link-Layer Control
 *Priyam Srivastava, Akshat R. Sabavat, Siddharth Jain, Alan Scheller-Wolf, Sridhar Tayur, David Tipper, +3 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.04047)
 
-### 637. Towards Real-time Control of a CartPole System on a Quantum Computer
+### 639. Towards Real-time Control of a CartPole System on a Quantum Computer
 *Nguyen Truong Thu Ngo, Väinö Mehtola, Jérome Lenssen, Peiyong Wang, Francesco Cosco, Tien-Fu Lu, +1 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.01716)
 
-### 638. Qubit-Scalable CVRP via Lagrangian Knapsack Decomposition and Noise-Aware Quantum Execution
+### 640. Qubit-Scalable CVRP via Lagrangian Knapsack Decomposition and Noise-Aware Quantum Execution
 *Monit Sharma, Hoong Chuin Lau*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2604.22194)
 
-### 639. Quantum optimisation in cities: Limitations and prospects of urban transport systems
+### 641. Quantum optimisation in cities: Limitations and prospects of urban transport systems
 *Junxiang Xu, Chence Niu, Divya Jayakumar Nair, Vinayak Dixit*, 2026, arXiv (math.OC), preprint
 [arxiv](https://arxiv.org/abs/2604.02671)
 
-### 640. A Longitudinal Analysis of the CEC Single-Objective Competitions (2010-2024) and Implications for Variational Quantum Optimization
+### 642. A Longitudinal Analysis of the CEC Single-Objective Competitions (2010-2024) and Implications for Variational Quantum Optimization
 *Vojtěch Novák, Tomáš Bezděk, Ivan Zelinka, Swagatam Das, Martin Beseda*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2603.24140)
 
-### 641. Reinforcement Learning for Fast and Robust Longitudinal Qubit Readout
+### 643. Reinforcement Learning for Fast and Robust Longitudinal Qubit Readout
 *Yiming Yu, Yuan Qiu, Xinyu Zhao, Ye-Hong Chen, Yan Xia*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2603.18060)
 
-### 642. Critical States Preparation With Deep Reinforcement Learning
+### 644. Critical States Preparation With Deep Reinforcement Learning
 *Jia-Wen Yu, Yi-Ming Yu, Ke-Xiong Yan, Jun-Hao Lin, Jie Song, Ye-Hong Chen, +1 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2603.09135)
 
-### 643. AML-QKD: Adaptive Machine Learning Framework for Real-time Parameter Tuning in QKD
+### 645. AML-QKD: Adaptive Machine Learning Framework for Real-time Parameter Tuning in QKD
 *Noureldin Mohamed, Jawaher Kaldari, Saif Al-Kuwari*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2603.04192)
 
-### 644. The Laplacian Keyboard: Beyond the Linear Span
+### 646. The Laplacian Keyboard: Beyond the Linear Span
 *Siddarth Chandrasekar, Marlos C. Machado*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2602.07730)
 
-### 645. Certifying Adversarial Robustness of Quantum Classifiers under Known-Readout Query Access
+### 647. Certifying Adversarial Robustness of Quantum Classifiers under Known-Readout Query Access
 *Ji Guan, Mingyu Huang*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.11637)
 
-### 646. Self-Attention for Quantum Entanglement Prediction
+### 648. Self-Attention for Quantum Entanglement Prediction
 *Anuj Gore, Roopayan Ghosh, Dylan Lewis, Sougato Bose*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.02767)
 
-### 647. Tailor Made Embeddings for Quantum Machine Learning
+### 649. Tailor Made Embeddings for Quantum Machine Learning
 *Aldo Lamarre, Dominik Šafránek*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2606.26312)
 
-### 648. Entropy Estimation in Multi-Qutrit Systems via Variational and Classical Neural Networks
+### 650. Entropy Estimation in Multi-Qutrit Systems via Variational and Classical Neural Networks
 *Sai Sakunthala Guddanti, Anil Prabhakar, Ria Rushin Joseph*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2606.20504)
 
-### 649. Learning partial transpose signatures in qubit ququart states from a few measurements
+### 651. Learning partial transpose signatures in qubit ququart states from a few measurements
 *Christian Candeago, Paolo Da Rold, Michele Grossi, Pawel Horodecki, Antonio Mandarino*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2602.19307)
 
-### 650. Unit-Aware Differentially Private Quantum Machine Learning for Clinical and Wearable Health Data
+### 652. Unit-Aware Differentially Private Quantum Machine Learning for Clinical and Wearable Health Data
 *Md Khalid Syfullah, Alvi Ataur Khalil*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2610.28968)
 
-### 651. Learning angles for quantum approximate optimization
+### 653. Learning angles for quantum approximate optimization
 *Johannes Jakubik, Isabelle Wittmann, Zaheed Gaffoor, Gciniwe Simphiwe Baloyi, Craig Mahlasi, Etienne Vos, +2 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.23296)
 
-### 652. Quantum-Classical Neural Networks for Solving Lindblad Master Equations
+### 654. Quantum-Classical Neural Networks for Solving Lindblad Master Equations
 *Rafael Florencio Díaz, Julio Guerrero García, Elvira Romera Gutiérrez*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.22691)
 
-### 653. Same Spectrum, Harder First-Order Training: Phase-Locking in Single- versus Multi-Qubit Re-Uploading Circuits
+### 655. Same Spectrum, Harder First-Order Training: Phase-Locking in Single- versus Multi-Qubit Re-Uploading Circuits
 *Michael Poppel, David Bucher, Maximilian Zorn, Markus Baumann, Sebastian Wölckert, Claudia Linnhoff-Popien, +2 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.21778)
 
-### 654. A Quantum Machine Learning Approach to Content-Based Media Recommendation
+### 656. A Quantum Machine Learning Approach to Content-Based Media Recommendation
 *Mina Abbaszadeh, Ouissal Moumou, Anna Pearson, Bob Coecke, Rob Cooper, Alessandro Piscopo, +1 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2610.21562)
 
-### 655. A Tutorial on Quantum Amplitude Embedding with Data Re-Uploading
+### 657. A Tutorial on Quantum Amplitude Embedding with Data Re-Uploading
 *Hyojun Ahn, Joongheon Kim*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.17836)
 
-### 656. QBFF: Deep Quantum Bottleneck for Automatic Speaker Verification Anti-Spoofing
+### 658. QBFF: Deep Quantum Bottleneck for Automatic Speaker Verification Anti-Spoofing
 *Anton Firc, Nouhaila Innan, Vojtěch Staněk, Kamil Malinka, Martin Perešini, Zbyněk Lička, +3 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.16390)
 
-### 657. A 4-Qubit Variational Quantum Classifier for Sequence-Specific Classification of DNMT3A and DNMT3B Flanking Methylation Preferences
+### 659. A 4-Qubit Variational Quantum Classifier for Sequence-Specific Classification of DNMT3A and DNMT3B Flanking Methylation Preferences
 *Murat Isik, Yusuf Moinuddin, Humaira Gowher, Sabre Kais*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2610.15998)
 
-### 658. An Annealing-based Quantum Neural Network with Discrete Wavelet Transforms for Enhanced Air Pollution Nowcasting
+### 660. An Annealing-based Quantum Neural Network with Discrete Wavelet Transforms for Enhanced Air Pollution Nowcasting
 *Otto Menegasso Pires, André Saimon, Daniela Herrmann, Prashant Kumar, Marcelo Moret, Erick Giovani Sperandio Nascimento*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.13882)
 
-### 659. Diversity-Aware Ensemble of Quantum-Classical Models via Combinatorial Fusion
+### 661. Diversity-Aware Ensemble of Quantum-Classical Models via Combinatorial Fusion
 *Jingyan Xu, Yuanhong Wu, Samuel Yen-Chi Chen, Sean Patten, Christina Schweikert, D. Frank Hsu*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.13808)
 
-### 660. Toward Joint Optimization of Circuit Depth and Training Data Size in Adaptively Grown Quantum Classifiers
+### 662. Toward Joint Optimization of Circuit Depth and Training Data Size in Adaptively Grown Quantum Classifiers
 *Saeefa Rubaiyet Nowmi, Md Mahmuduzzaman Kamol, Mohammad Saidur Rahman*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.12428)
 
-### 661. What a Reporting Convention Hides: A Matched-Budget Audit of Quantum Natural Gradient with an Exactly Computed Metric
+### 663. What a Reporting Convention Hides: A Matched-Budget Audit of Quantum Natural Gradient with an Exactly Computed Metric
 *Lu Wei, Yufeng Wang, Haibin Ling*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2610.09425)
 
-### 662. Post-Selection-Free Quantum Automated Learning
+### 664. Post-Selection-Free Quantum Automated Learning
 *Junkai Wang, Jin-Peng Liu*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.08219)
 
-### 663. Mu-DisCoCat: A Variational Pipeline for Compositional Generalization on Quantum Processors
+### 665. Mu-DisCoCat: A Variational Pipeline for Compositional Generalization on Quantum Processors
 *Mina Abbaszadeh, Matilda Karabina Moore, Raem Haq, Martha Lewis, Mehrnoosh Sadrzadeh*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2610.08131)
 
-### 664. What Does It Cost to Simulate a Quantum Sentence Classifier? An Energy and Compute Perspective on Near-Term QNLP
+### 666. What Does It Cost to Simulate a Quantum Sentence Classifier? An Energy and Compute Perspective on Near-Term QNLP
 *Kishlay Kashyap, Sandipan Ganguly*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.06176)
 
-### 665. Adaptive-Shot Hybrid Quantum Anomaly Detection for Tactile Internet Security: Reliability-Aware Measurement Allocation Under Resource Constraints
+### 667. Adaptive-Shot Hybrid Quantum Anomaly Detection for Tactile Internet Security: Reliability-Aware Measurement Allocation Under Resource Constraints
 *Mubassir Serneabat Sudipto, Shakil Ahmed, Ashfaq Khokhar, Samir M. Iqbal*, 2026, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2610.05835)
 
-### 666. Evaluating Hybrid Quantum-Classical Models for Reduced-Order Brain Deformation Dynamics
+### 668. Evaluating Hybrid Quantum-Classical Models for Reduced-Order Brain Deformation Dynamics
 *Tao Liu, Ge He, Dongyu Liang, Wujie Wen*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2610.00554)
 
-### 667. QC-Stark: A Multi-Task Benchmark Revealing Capability Dissociations in LLMs Evaluated on Quantum Computing Tasks
+### 669. QC-Stark: A Multi-Task Benchmark Revealing Capability Dissociations in LLMs Evaluated on Quantum Computing Tasks
 *Pranav Gupta*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.35581)
 
-### 668. Terminal-Register Certification for Finite-Measurement Learning of Multiscale Quantum States
+### 670. Terminal-Register Certification for Finite-Measurement Learning of Multiscale Quantum States
 *Bhvain Makwana, Kashyap Patel, Manjunath Joshi, Jaideep Mulherkar*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.33567)
 
-### 669. Quantum Machine Learning for Cybersecurity Applications: Simulation and Hardware Validation
+### 671. Quantum Machine Learning for Cybersecurity Applications: Simulation and Hardware Validation
 *Zirui Zhu, Zisheng Chen, Xiangyang Li*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.32911)
 
-### 670. Encryptability As a Coordinate Choice: Depth-One Homomorphic Federated Learning of Quantum Neural Networks
+### 672. Encryptability As a Coordinate Choice: Depth-One Homomorphic Federated Learning of Quantum Neural Networks
 *Marcel Mordarski, Nathan Mani, Arshad Patel, William Knottenbelt, Roberto Bondesan*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.30581)
 
-### 671. Subspace Controllability in Variational Quantum Circuits: Maximising Expressivity and Increasing Search Efficiency with Dynamical Lie Algebras
+### 673. Subspace Controllability in Variational Quantum Circuits: Maximising Expressivity and Increasing Search Efficiency with Dynamical Lie Algebras
 *Andrew Rowan Barlow, Hans-Martin Rieser, Markus Lange*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.24475)
 
-### 672. Comparative Study of Quantum and Classical Machine Learning Models in Binary Classification
+### 674. Comparative Study of Quantum and Classical Machine Learning Models in Binary Classification
 *Anand Kumar Mishra, Ramanuj Awasthi*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.23476)
 
-### 673. Watching Quantum Models Think: Hilbert-Space Interpretability in Quantum Transformer Blocks
+### 675. Watching Quantum Models Think: Hilbert-Space Interpretability in Quantum Transformer Blocks
 *Diego Iacopetta, Andrea Gasparini*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.23016)
 
-### 674. From IceCube to IT-Sphere: A Hybrid Quantum-Classical GNN for Banking IT Root Cause Analysis
+### 676. From IceCube to IT-Sphere: A Hybrid Quantum-Classical GNN for Banking IT Root Cause Analysis
 *Antonio Greco, Riccardo Paoletti, Roberto Cappuccio, Mario Onorato*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.22822)
 
-### 675. Recursive Quantum Long Short-Term Memory for Stable Short-Horizon Temperature Forecasting
+### 677. Recursive Quantum Long Short-Term Memory for Stable Short-Horizon Temperature Forecasting
 *Mu-En Lee, Yen-Ku Liu, Samuel Yen-Chi Chen, Yun-Cheng Tsai*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2609.20594)
 
-### 676. Learning to Program Adaptive Non-Local Observables for Machine Learning
+### 678. Learning to Program Adaptive Non-Local Observables for Machine Learning
 *Yu-Ting Lee, Samuel Yen-Chi Chen, Huan-Hsin Tseng*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2609.18655)
 
-### 677. Variational Quantum Transformer Architecture for Synthetic Language Generation
+### 679. Variational Quantum Transformer Architecture for Synthetic Language Generation
 *Julian Hager, Michael Kölle, Gerhard Stenzel, Tobias Rohe, Jonas Stein, Claudia Linnhoff-Popien*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.18565)
 
-### 678. Hybrid Variational Quantum Circuits for Multivariate Regression and High-Dimensional Data Reconstruction
+### 680. Hybrid Variational Quantum Circuits for Multivariate Regression and High-Dimensional Data Reconstruction
 *Koffi Ognandon Ayena, Frédéric Holweck, Serge Iovleff, Amah S d'Almeida*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2609.17358)
 
-### 679. Towards Surrogate Based Dequantization of Quantum Reinforcement Learning
+### 681. Towards Surrogate Based Dequantization of Quantum Reinforcement Learning
 *Pablo Rodriguez-Grasa, Sofiene Jerbi, Mikel Sanz, Ryan Sweke*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.16266)
 
-### 680. Feature-Adaptive Fusion in Hybrid Quantum-Classical Neural Networks for Robust Biomedical Image Classification
+### 682. Feature-Adaptive Fusion in Hybrid Quantum-Classical Neural Networks for Robust Biomedical Image Classification
 *Yan-Yan Hou, Jian Li, Chongqiang Ye, Hengji Li, Zhuo Wang, Qinghui Liu*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.15267)
 
-### 681. Parameter-Efficient Quantum NLP for Paraphrase Detection: Performance, Robustness, and Entanglement
+### 683. Parameter-Efficient Quantum NLP for Paraphrase Detection: Performance, Robustness, and Entanglement
 *Farha Nausheen, Khandakar Ahmed, Farina Riaz*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.14529)
 
-### 682. Certification cost of quantum models: measurement correlation, not parameter count
+### 684. Certification cost of quantum models: measurement correlation, not parameter count
 *Pavel Sulimov, Claude Lehmann*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.14424)
 
-### 683. Hybrid Quantum-Classical NLP Classification with Compact Semantic Representations: An Experimental Analysis of Representation Compression
+### 685. Hybrid Quantum-Classical NLP Classification with Compact Semantic Representations: An Experimental Analysis of Representation Compression
 *Ali Hassan, Zijia Zhao, Maha A. Metawei*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2609.10089)
 
-### 684. Quantum Wavefunction Augmentation via Variational Autoencoders
+### 686. Quantum Wavefunction Augmentation via Variational Autoencoders
 *Sonaldeep Halder, Chayan Patra, Rahul Maitra*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.07972)
 
-### 685. Hierarchical Fourier Approximation for Variational Quantum Distribution Learning
+### 687. Hierarchical Fourier Approximation for Variational Quantum Distribution Learning
 *Taha Hoseinpour Asli, Sajjad Hashemian, Ebrahim Ardeshir-Larijani*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.06307)
 
-### 686. Unbiased sampling from Boltzmann distributions with noisy energies
+### 688. Unbiased sampling from Boltzmann distributions with noisy energies
 *Iwo Sanderski, Gian Gentinetta, Giuseppe Carleo*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.01204)
 
-### 687. Hybrid Variational Quantum-Classical Framework with Adaptive Weighting and Efficiency Assessment
+### 689. Hybrid Variational Quantum-Classical Framework with Adaptive Weighting and Efficiency Assessment
 *Dilli Hang Rai*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.28491)
 
-### 688. Scaling Density Functional Theory with Gaussian Splatting
+### 690. Scaling Density Functional Theory with Gaussian Splatting
 *Andrés Guzmán-Cordero, Cindy Zhang, Majdi Hassan, Marta Skreta, Kirill Neklyudov, Matija Medvidović*, 2026, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.31483)
 
-### 689. A Hybrid Quantum Neural Network to Analyse Big Experimental Powder X-ray Diffraction Data
+### 691. A Hybrid Quantum Neural Network to Analyse Big Experimental Powder X-ray Diffraction Data
 *H. Dong, S. D. M. Jacques, M. Q. Hlatshwayo, E. Papoutsellis, K. Georgopoulos, A. M. Beale, +1 more*, 2026, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2609.22376)
 
-### 690. Prescreening Point Defects in Semiconductors With Machine Learning
+### 692. Prescreening Point Defects in Semiconductors With Machine Learning
 *Paul Karlsson, Joel Davidsson, Rickard Armiento*, 2026, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2609.14846)
 
-### 691. A machine-learned dynamical phase diagram of the one-dimensional nonlinear Schrödinger equation with quasiperiodic disorder and a static field
+### 693. A machine-learned dynamical phase diagram of the one-dimensional nonlinear Schrödinger equation with quasiperiodic disorder and a static field
 *Marcos Pérez*, 2026, arXiv (cond-mat.quant-gas), preprint
 [arxiv](https://arxiv.org/abs/2609.10045)
 
-### 692. Voltage-embedded equivariant machine learning potential for open system simulations
+### 694. Voltage-embedded equivariant machine learning potential for open system simulations
 *Yiming Guan, Rongzhi Gao, ChiYung Yam, GuanHua Chen, Ziyang Hu*, 2026, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.04696)
 
-### 693. QArray+: A physics-informed GPU-accelerated simulator for quantum dot arrays
+### 695. QArray+: A physics-informed GPU-accelerated simulator for quantum dot arrays
 *Pranav Vaidhyanathan, Barnaby van Straaten, Alice Petrillo, Rahul Marchand, Edwin De Nicolo, Menno Veldhorst, +3 more*, 2026, arXiv (cond-mat.mes-hall), preprint
 [arxiv](https://arxiv.org/abs/2609.02736)
 
-### 694. Ab initio Modeling of MoS2/Oxide Device Interfaces with Machine Learned Electronic Structures
+### 696. Ab initio Modeling of MoS2/Oxide Device Interfaces with Machine Learned Electronic Structures
 *Manasa Kaniselvan, Mauro Dossena, Denghui Lu, Alexander Maeder, Nicolas Vetsch, Alexandros Nikolaos Ziogas, +1 more*, 2026, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2608.27533)
 
-### 695. Physics-guided machine learning for sim-to-real calibration of NV diamond magnetometers
+### 697. Physics-guided machine learning for sim-to-real calibration of NV diamond magnetometers
 *Jonathan Daniel, Martin Y. Kim, Jesse Hernandez, Emanuel Suarez, Sangwoo Lee, Jinhee Lee, +1 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.19582)
 
-### 696. Molecular Implementation of the Machine-Learned Skala Exchange-Correlation Functional in CP2K through GauXC
+### 698. Molecular Implementation of the Machine-Learned Skala Exchange-Correlation Functional in CP2K through GauXC
 *Franz Pöschel, Johann Pototschnig, Frederick Stein, Andreas Knüpfer, Thijs Vogels, Stefano Battaglia, +3 more*, 2026, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.19033)
 
-### 697. Learning Spin Hamiltonians from Terahertz Two-Dimensional Coherent Spectroscopy
+### 699. Learning Spin Hamiltonians from Terahertz Two-Dimensional Coherent Spectroscopy
 *Martin Mootz, Chuankun Huang, Liang Luo, Jigang Wang, Yong-Xin Yao*, 2026, arXiv (physics.comp-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.14460)
 
-### 698. Denoising Diffusion Monte Carlo Electron Densities with Physically Informed Variance Stabilization: From Fourier Filters to 3D UNETs
+### 700. Denoising Diffusion Monte Carlo Electron Densities with Physically Informed Variance Stabilization: From Fourier Filters to 3D UNETs
 *Kenneth O. Berard, Brenda Rubenstein, Jaron T. Krogel*, 2026, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2608.08152)
 
-### 699. Next Generation of Ultra-Coarse-Graining: Self-Consistent Inference of Critical Internal States
+### 701. Next Generation of Ultra-Coarse-Graining: Self-Consistent Inference of Critical Internal States
 *Weizhi Xue, Xiao Shuai, Gregory A. Voth*, 2026, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.05388)
 
-### 700. Stochastic Counterdiabatic Driving via Biorthogonal Liouvillian Eigenmodes
+### 702. Stochastic Counterdiabatic Driving via Biorthogonal Liouvillian Eigenmodes
 *Sandeep Suresh Cranganore, Sebastian Lehner, Johannes Brandstetter, Max Welling*, 2026, arXiv (physics.comp-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.24393)
 
-### 701. CP2K: An electronic structure and molecular dynamics software package - Dynamics, Transport, and Spectroscopic Response
+### 703. CP2K: An electronic structure and molecular dynamics software package - Dynamics, Transport, and Spectroscopic Response
 *Jan Wilhelm, Anna-Sophia Hehn, Hossam Elgabarty, Beliz Sertcan Gökmen, Maximilian Graml, Stepan Marek, +6 more*, 2026, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.22916)
 
-### 702. Practical advantage beyond the quadratic speedup limit with fully-quantum walks
+### 704. Practical advantage beyond the quadratic speedup limit with fully-quantum walks
 *Massimiliano Incudini, Guglielmo Mazzola*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.22818)
 
-### 703. Nuclear Quantum Effects as a Denoising Problem
+### 705. Nuclear Quantum Effects as a Denoising Problem
 *Weizhou Wang, Jonathan Weare, Aaron R. Dinner*, 2026, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.19680)
 
-### 704. Towards a universal model for spin-orbit coupled Wannier Hamiltonians
+### 706. Towards a universal model for spin-orbit coupled Wannier Hamiltonians
 *Alexander C. Tyner*, 2026, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2607.18403)
 
-### 705. Physics-constrained machine learning for decoding multi-nanobubble configurations in graphene
+### 707. Physics-constrained machine learning for decoding multi-nanobubble configurations in graphene
 *Jihye Kim, Taegeun Song, Nojoon Myoung*, 2026, arXiv (cond-mat.mes-hall), preprint
 [arxiv](https://arxiv.org/abs/2607.17866)
 
-### 706. Structural Origin of Water Heat Capacity Anomaly from Classical and Quantum Simulations
+### 708. Structural Origin of Water Heat Capacity Anomaly from Classical and Quantum Simulations
 *Kam-Tung Chan, Dylan A. Folkner, Zekun Chen, Margaret L. Berrens, Alexei A. Stuchebrukhov, Lee-Ping Wang, +1 more*, 2026, arXiv (cond-mat.stat-mech), preprint
 [arxiv](https://arxiv.org/abs/2607.08957)
 
-### 707. Canonical quantization of neurons
+### 709. Canonical quantization of neurons
 *Alexander He, Nana Liu, Mark M. Wilde*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.05000)
 
-### 708. Beyond Drug Discovery: The Nanotechnology Molecular Optimization (NMO) Benchmark
+### 710. Beyond Drug Discovery: The Nanotechnology Molecular Optimization (NMO) Benchmark
 *Matthias Blaschke, Daniel Kienzle, Zsuzsanna Koczor-Benda, Julian Lorenz, Rainer Lienhart, Fabian Pauly*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2606.30170)
 
-### 709. STEMGym: Benchmarking Sequential Decision-Making under Dose Budgets in Autonomous Electron Microscopy
+### 711. STEMGym: Benchmarking Sequential Decision-Making under Dose Budgets in Autonomous Electron Microscopy
 *Can Polat, Erchin Serpedin, Mustafa Kurban, Hasan Kurban*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2606.29592)
 
-### 710. Capturing Nuclear Quantum Effects in Hydrogen Diffusion through MoS2 via Machine-Learning-Enhanced Path-Integral Simulations
+### 712. Capturing Nuclear Quantum Effects in Hydrogen Diffusion through MoS2 via Machine-Learning-Enhanced Path-Integral Simulations
 *Ismail Eren, Ege Yigit Erbil, Maria-Judith Caisachana-Lozada, Hossein Mirhosseini, Thomas D. Kühne, Agnieszka B. Kuc*, 2026, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2606.25991)
 
-### 711. Multi-scale reconstruction of single-ion damage tracks in diamond via nitrogen-vacancy centers
+### 713. Multi-scale reconstruction of single-ion damage tracks in diamond via nitrogen-vacancy centers
 *Daniel G. Ang, Jiashen Tang, Maximilian Shen, Michael Titze, Gavishta Liyanage, Jordan Chapman, +6 more*, 2026, arXiv (physics.ins-det), preprint
 [arxiv](https://arxiv.org/abs/2606.23621)
 
-### 712. LLM-Guided Test-Time Discovery of Quantum-Chemical Approximation Algorithms
+### 714. LLM-Guided Test-Time Discovery of Quantum-Chemical Approximation Algorithms
 *Masaya Hagai, Yuta Suzuki, Tomoya Murata, Shuhei Kurita, Masaki Adachi*, 2026, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2606.20729)
 
-### 713. An Extensible Agentic Framework for Expert-Level Automation of Atomistic Simulations
+### 715. An Extensible Agentic Framework for Expert-Level Automation of Atomistic Simulations
 *Yutack Park, Yeonwoo Chung, Jinmu You, Jisu Kim, Suyeon Ju, Seungwu Han*, 2026, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2606.09422)
 
-### 714. Mamba Quantum Eigensolver (MQE): A Selective State Space Model for Scalable Ground State Simulations in Quantum Chemistry
+### 716. Mamba Quantum Eigensolver (MQE): A Selective State Space Model for Scalable Ground State Simulations in Quantum Chemistry
 *G. X. A. Petronilo, M. R. Araújo, Erico S. Teixeira, Clebson Cruz*, 2026, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.29779)
 
-### 715. Optimal Quantum-Circuit Synthesis and Implementation of General Unitaries with Parallelized Bitstring-Conditioned Rotations
+### 717. Optimal Quantum-Circuit Synthesis and Implementation of General Unitaries with Parallelized Bitstring-Conditioned Rotations
 *Heikki Suominen, Suman Kundu, Heidi Kivijärvi, Sasu Tuohino, Mikko Tuokkola, Eemeli Forsbom, +4 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.28057)
 
-### 716. Orchestrating Key Scarcity: Global Capacity Allocation in Hybrid QKD-PQC Networks
+### 718. Orchestrating Key Scarcity: Global Capacity Allocation in Hybrid QKD-PQC Networks
 *Pablo P. Rejo, Manuel Fernández-Veiga, Ana Fernández-Vilas, Diego Cajaraville-Aboy, Javier Vecino-Peñas, Rebeca P. Díaz-Redondo*, 2026, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2610.27332)
 
-### 717. Quantum error correction well below the color code threshold
+### 719. Quantum error correction well below the color code threshold
 *Ali Lavasani, Adam P. Reed, Joan M. Dreiling, Annie J. Park, Michael Mills, Matteo Puviani, +6 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.24077)
 
-### 718. Quantum Algorithms for Multivariable Polynomial Transformations: From Efficient Synthesis to Quantum Channel Transformations
+### 720. Quantum Algorithms for Multivariable Polynomial Transformations: From Efficient Synthesis to Quantum Channel Transformations
 *Zheyu Shen, Yusen Wu, Xiao Yuan, Xiao-Ming Zhang, Yukun Zhang*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.08714)
 
-### 719. Measurement Complexity of Quantum Compressed Sensing
+### 721. Measurement Complexity of Quantum Compressed Sensing
 *Jianyong Hu, Wei Li*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.08234)
 
-### 720. Black Hole Radiation Decoding in the Haar Random Oracle Model
+### 722. Black Hole Radiation Decoding in the Haar Random Oracle Model
 *Ezekiel Cochran, Atul Mantri*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.07124)
 
-### 721. Exact Unitary Synthesis: Simultaneously Optimal in Size and Depth-Ancilla Tradeoff
+### 723. Exact Unitary Synthesis: Simultaneously Optimal in Size and Depth-Ancilla Tradeoff
 *Pei Yuan, Wei Zi, Shengyu Zhang*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.07010)
 
-### 722. Less precise but less noisy: local circuits for momentum-space state preparation and measurement
+### 724. Less precise but less noisy: local circuits for momentum-space state preparation and measurement
 *Etienne Granet, Henrik Dreyer*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.01704)
 
-### 723. Multivariate Quantum Signal Processing
+### 725. Multivariate Quantum Signal Processing
 *Guang Hao Low*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.01125)
 
-### 724. Noisy Quantum Query Complexity via Fractional Block Sensitivity
+### 726. Noisy Quantum Query Complexity via Fractional Block Sensitivity
 *Mehil Agarwal, Shravas Rao, Fang Song*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.00506)
 
-### 725. Planted Cliques and Quantum Symmetry-Adapted Measurements
+### 727. Planted Cliques and Quantum Symmetry-Adapted Measurements
 *Vojtech Havlicek, Jordan Docter, Subhash Khot*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.40310)
 
-### 726. Towards Scalable Quantum Unit Commitment in Power Systems: Encoding and Complexity Reduction Techniques
+### 728. Towards Scalable Quantum Unit Commitment in Power Systems: Encoding and Complexity Reduction Techniques
 *Marc Carrillo-MuÑoz, Sergio MartÍnez-Hermida, Sara Barja-MartÍnez, Antonio E. SaldaÑa GonzÁlez, MÒnica AragÜÉs-PeÑalba*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.36999)
 
-### 727. Image Compression Using Quantum Wavelet Transform and Quantum Convolutional Networks
+### 729. Image Compression Using Quantum Wavelet Transform and Quantum Convolutional Networks
 *Harshdeep Jadhav, Sreeraj Rajan Warrier, Jayasri Dontabhaktuni*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.28387)
 
-### 728. Entanglement Cost of Optimal Distributed Quantum State Purification
+### 730. Entanglement Cost of Optimal Distributed Quantum State Purification
 *Jiayi Zhao, Chengkai Zhu, Xin Wang, Ge Bai*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.23441)
 
-### 729. Benchmarking StreamNTT with a Verilog-to-Routing Toolchain
+### 731. Benchmarking StreamNTT with a Verilog-to-Routing Toolchain
 *Wei He, Young-kyu Choi, Hyunwoo Park, Sunwoong Kim*, 2026, arXiv (cs.AR), preprint
 [arxiv](https://arxiv.org/abs/2609.23116)
 
-### 730. Optical Mode Sorting with a Programmable Diffractive Neural Network
+### 732. Optical Mode Sorting with a Programmable Diffractive Neural Network
 *Qian Zhang, Shiyue Chen, Juergen W Czarske*, 2026, arXiv (physics.optics), preprint
 [arxiv](https://arxiv.org/abs/2609.22015)
 
-### 731. A Bi-Objective Routing Framework for Hybrid Terrestrial-Satellite Quantum Networks
+### 733. A Bi-Objective Routing Framework for Hybrid Terrestrial-Satellite Quantum Networks
 *Yashpreet Khambay, Nitish K. Panigrahy*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.19561)
 
-### 732. Quantum-Inspired Trainable and Parameter-Efficient Tensor Networks for Image Inpainting
+### 734. Quantum-Inspired Trainable and Parameter-Efficient Tensor Networks for Image Inpainting
 *Shiwen An, Konstantinos Slavakis*, 2026, arXiv (eess.IV), preprint
 [arxiv](https://arxiv.org/abs/2609.17298)
 
-### 733. Per-Matrix Optimality Is Not Enough: Three-Level Optimization for Low-Rank LLM Compression
+### 735. Per-Matrix Optimality Is Not Enough: Three-Level Optimization for Low-Rank LLM Compression
 *Huicheng Zhang, Xiyao Feng, Ze-Tong Li, Chengkai Zhu, Xiao Shi, Xiwei Pan, +3 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2609.15838)
 
-### 734. Computational framework for quantum state tomography of spin ensembles
+### 736. Computational framework for quantum state tomography of spin ensembles
 *Jiwoo Seo, Vesna F. Mitrović*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.11868)
 
-### 735. A Comprehensive Review of One-Pixel Attack: Research Status, Taxonomy, Applications, Regulation Policy and Future Directions
+### 737. A Comprehensive Review of One-Pixel Attack: Research Status, Taxonomy, Applications, Regulation Policy and Future Directions
 *Mirza Niaz Morshed, Md. Masudul Islam, Galib Muhammad Shahriar Himel, Md. Aslam Uddin, Hui Liu, Md. Shafiqul Islam*, 2026, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2610.00125)
 
-### 736. Computational analysis and performance optimization of SrScCu3Se4-based solar cells using COMSOL Multiphysics
+### 738. Computational analysis and performance optimization of SrScCu3Se4-based solar cells using COMSOL Multiphysics
 *Khalid Mahmud, Md. Nahid Hasan, Md. Islahur Rahman Ebon, Bipanko Kumar Mondal, Jaker Hossain*, 2026, arXiv (physics.optics), preprint
 [arxiv](https://arxiv.org/abs/2609.08502)
 
-### 737. Quantum lower bounds for convex optimization and real matrix-vector query problems
+### 739. Quantum lower bounds for convex optimization and real matrix-vector query problems
 *Andrew M. Childs*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.05679)
 
-### 738. Memory-Optimal Sequential Synthesis of Multimode Gaussian Transformations
+### 740. Memory-Optimal Sequential Synthesis of Multimode Gaussian Transformations
 *Fucheng Guo, Frank Mueller, Yuan Liu*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.05250)
 
-### 739. Factorized Boolean representations for efficient quantum synthesis
+### 741. Factorized Boolean representations for efficient quantum synthesis
 *Mehul Shah, Robert Fiszer, Marek Perkowski*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.27430)
 
-### 740. Hardware-Aware Fermion-to-Qubit Mappings for Simulating the 2D Hubbard Model on Heavy-Hexagon Quantum Processors
+### 742. Hardware-Aware Fermion-to-Qubit Mappings for Simulating the 2D Hubbard Model on Heavy-Hexagon Quantum Processors
 *Alessio Esposito, Andrea Giachero, Zoltàn Zimboràs, Leonardo Banchi*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.25024)
 
-### 741. Toward Quantum Advantage in Learning Parities with Structured Noise via Lower Bound Optimization of the Condition Number
+### 743. Toward Quantum Advantage in Learning Parities with Structured Noise via Lower Bound Optimization of the Condition Number
 *Yusen Han, Xuelian Li, Juntao Gao, Bo Song*, 2026, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2608.19122)
 
-### 742. Teaching Quantum Design Automation with Block-Based Programming
+### 744. Teaching Quantum Design Automation with Block-Based Programming
 *Damian Rovara, Robert Wille*, 2026, arXiv (physics.ed-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.18206)
 
-### 743. Memory-, Circuit-, and Ansatz-Efficient VQLS for CFD on Hybrid Quantum-HPC Systems
+### 745. Memory-, Circuit-, and Ansatz-Efficient VQLS for CFD on Hybrid Quantum-HPC Systems
 *Chao Lu, Muralikrishnan Gopalakrishnan Meena, Eduardo Antonio Coello Perez, Kalyana Chakravarthi Gottiparthi, Seongmin Kim*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.09661)
 
-### 744. Quantum Hashing Circuit Optimization for Arbitrary Qubit Connectivity Graphs Based on 1-Covering Path
+### 746. Quantum Hashing Circuit Optimization for Arbitrary Qubit Connectivity Graphs Based on 1-Covering Path
 *Kamil Khadiev, Aliya Khadieva, Vadim Sagitov, Kamil Khasanov, Mansur Ziatdinov*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.09134)
 
-### 745. Quantum computer-based simulation of Stark many-body localization in a 1D Fermi-Hubbard model
+### 747. Quantum computer-based simulation of Stark many-body localization in a 1D Fermi-Hubbard model
 *Abdul Kalam, Prasenjit Deb, Akitada Sakurai, Tapan Mishra, V. S. Prasannaa, B. P. Das*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.02245)
 
-### 746. Towards Tensor-Network SAT-Solvers for Quantum-Classical Workflows
+### 748. Towards Tensor-Network SAT-Solvers for Quantum-Classical Workflows
 *Benjamin Zec, Lukas Schmidbauer, Maja Franz, Wolfgang Mauerer*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.02041)
 
-### 747. Transformer fault diagnosis using an efficient simulation-driven variational quantum classifier with domain-aware feature encoding
+### 749. Transformer fault diagnosis using an efficient simulation-driven variational quantum classifier with domain-aware feature encoding
 *Huy Hoang Le, Ba Tu Phung, Dai Huynh, Kim-Anh Nguyen*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.20214)
 
-### 748. Universal Optimization and Tighter Fidelity Bounds for Approximate Quantum Error Correction
+### 750. Universal Optimization and Tighter Fidelity Bounds for Approximate Quantum Error Correction
 *Jing Wu, Michele Grossi, Doga Kurkcuoglu, Silvia Zorzetti*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.24968)
 
-### 749. Pulse engineering via projection of response functions at infinite nonlinear order
+### 751. Pulse engineering via projection of response functions at infinite nonlinear order
 *Lia Kley, Ludwig Mathey*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.24725)
 
-### 750. Optimal Dynamic Cooling of Multiple Qubits
+### 752. Optimal Dynamic Cooling of Multiple Qubits
 *Mattia Reda, Massimiliano Sacchi, Chiara Macchiavello, Giacomo Guarnieri*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.23641)
 
-### 751. Self-adjoint extensions of $k$-photon light-matter Hamiltonians
+### 753. Self-adjoint extensions of $k$-photon light-matter Hamiltonians
 *Felix Fischer, Felix Knapp, Daniel Burgarth, Davide Lonigro*, 2026, arXiv (math-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.22378)
 
-### 752. Quantum-Resilient Distributed Optimization for Multi-Region Unit Commitment
+### 754. Quantum-Resilient Distributed Optimization for Multi-Region Unit Commitment
 *Junhong Liu, Qinfei Long, Alex Pengfei Zhao, Xianping Zhong, Yunfeng Li, Xiaohai Dai, +1 more*, 2026, arXiv (eess.SY), preprint
 [arxiv](https://arxiv.org/abs/2607.19581)
 
-### 753. Optimization Geometry of QAOA and Variational Quantum Algorithms
+### 755. Optimization Geometry of QAOA and Variational Quantum Algorithms
 *Vojtěch Novák, Ivan Zelinka, Silvie Illésová, Swagatam Das, Martin Beseda*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.05524)
 
-### 754. Training Variational Quantum Algorithms Is NP-Hard, Even Locally
+### 756. Training Variational Quantum Algorithms Is NP-Hard, Even Locally
 *Dax Enshan Koh, Triscia Mundo, Iosif Sakos, Antonios Varvitsiotis*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.05128)
 
-### 755. Evaluation-efficient quantum architecture search with ZX-calculus-based topological reuse
+### 757. Evaluation-efficient quantum architecture search with ZX-calculus-based topological reuse
 *Chenlu Li, Hui Zeng, Dazhi Ding*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.29098)
 
-### 756. Variational Real-Time Dynamics on Reduced Operator Manifolds
+### 758. Variational Real-Time Dynamics on Reduced Operator Manifolds
 *Aeishah Ameera Anuar, PV Sriluckshmy, Riccardo Rossi, Fedor Simkovic*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.15272)
 
-### 757. A Representation-Theoretic Framework for Characterizing Barren Plateaus
+### 759. A Representation-Theoretic Framework for Characterizing Barren Plateaus
 *Pedro Alcântara, Leandro Morais, Rafael Chaves*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.04462)
 
-### 758. Quantum Imaginary Time Evolution on an Infinite 1D Chain
+### 760. Quantum Imaginary Time Evolution on an Infinite 1D Chain
 *Hao-Ti Hung, Tung Tsao, Ying-Jer Kao*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.30363)
 
-### 759. CLOPS: Benchmarking System Speed at Utility Scale
+### 761. CLOPS: Benchmarking System Speed at Utility Scale
 *Andrew Wack*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.18044)
 
-### 760. Evaluating QAOA expectation values can be as hard as counting optimal solutions
+### 762. Evaluating QAOA expectation values can be as hard as counting optimal solutions
 *Stuart Hadfield*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.11385)
 
-### 761. Efficient re-sampling in quasi-probability decompositions
+### 763. Efficient re-sampling in quasi-probability decompositions
 *Sara Santos, Stefan Woerner, Vincenzo Savona, Julien Gacon*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.02075)
 
-### 762. LLM-Guided Initialization for Accelerated Hybrid Quantum-Classical Medical Image Classification
+### 764. LLM-Guided Initialization for Accelerated Hybrid Quantum-Classical Medical Image Classification
 *Riza Alaudin Syah, Irwan Alnarus Kautsar, Haza Nuzly Bin Abdull Hamed*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.27262)
 
-### 763. A Model Predictive Control-Inspired Quantum Algorithm
+### 765. A Model Predictive Control-Inspired Quantum Algorithm
 *Dominic Messina, Alicia B. Magann, Mohan Sarovar, Helen Durand*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.24992)
 
-### 764. Expressibility and trainability of a two-dimensional pairwise quantum-circuit ansatz
+### 766. Expressibility and trainability of a two-dimensional pairwise quantum-circuit ansatz
 *Shuai Zhang, Wei Liu, Ji-Chong Yang*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.12996)
 
-### 765. Simulation of Lindbladian dynamics via adaptive variational quantum trajectory compression
+### 767. Simulation of Lindbladian dynamics via adaptive variational quantum trajectory compression
 *Huan-Yu Liu, Cheng Xue, Yun-Jie Wang, Xi-Ning Zhuang, Chao Wang, Yu-Chun Wu, +2 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.09051)
 
-### 766. Grokking and epoch-wise double descent in quantum neural networks
+### 768. Grokking and epoch-wise double descent in quantum neural networks
 *Daniel Pranjić, Marco Roth, Christian Tutschku*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.08350)
 
-### 767. Variational Learning with Sparse Long-range Entangling Gates
+### 769. Variational Learning with Sparse Long-range Entangling Gates
 *Helene M. Lösl, Aydin Deger, Andrew J. Daley*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.07547)
 
-### 768. Parametrized-circuit-free quantum regression with variance regularization
+### 770. Parametrized-circuit-free quantum regression with variance regularization
 *Yerassyl Balkybek, Andrey Kardashin, Vladimir V. Palyulin, Konstantin Antipin*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.02696)
 
-### 769. Ravines in quantum cost landscapes: opportunities for improved VQA predictions
+### 771. Ravines in quantum cost landscapes: opportunities for improved VQA predictions
 *Felix J. Beckmann, João F. Bravo*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.01329)
 
-### 770. A Modular Benchmark of Variational Quantum Attack Algorithms for S-DES
+### 772. A Modular Benchmark of Variational Quantum Attack Algorithms for S-DES
 *Zeguo Wang, Quanfeng Lu, Wentao Yang, Shijie Wei, Gui-Lu Long, Kai Wen*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2606.30143)
 
-### 771. Trainable Quantum Spectral Models for Partial Differential Equations
+### 773. Trainable Quantum Spectral Models for Partial Differential Equations
 *Gabriel Mejia, Eileen Kuehn, Melvin Strobl, Achim Streit*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.31248)
 
-### 772. Quantum State Preparation via Neural Network Encoding in Quantum Machine Learning
+### 774. Quantum State Preparation via Neural Network Encoding in Quantum Machine Learning
 *Kevin W. Aoun, Florian J. Kiwit, Carlos A. Riofrío, Samer Saab, Charbel Al Bateh, Joe Tekli, +1 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.31006)
 
-### 773. A Variational Quantum Algorithm for Nonlinear Finite Element Analysis of Hyperelastic Materials
+### 775. A Variational Quantum Algorithm for Nonlinear Finite Element Analysis of Hyperelastic Materials
 *Uditnarayan Kouskiya, Caglar Oskay*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.29181)
 
-### 774. SAFE ma-QAOA: Surrogate-Assisted and Fine-Tuning Enhanced Multi-Angle QAOA with Parameter Distillation
+### 776. SAFE ma-QAOA: Surrogate-Assisted and Fine-Tuning Enhanced Multi-Angle QAOA with Parameter Distillation
 *Hyunwoo Kim, Youngseok Lee*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.23377)
 
-### 775. Classical State Preparation for Variational Quantum Algorithms via Reinforcement Learning
+### 777. Classical State Preparation for Variational Quantum Algorithms via Reinforcement Learning
 *Gino Kwun, Dhanvi Bharadwaj, Gokul Subramanian Ravi*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.23138)
 
-### 776. Mechanism of Efficacy in QAOA for Random k-SAT: From Adiabatic Manifold to Sublinear Parameter Optimization
+### 778. Mechanism of Efficacy in QAOA for Random k-SAT: From Adiabatic Manifold to Sublinear Parameter Optimization
 *Mingyou Wu, Hanwu Chen*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.20288)
 
-### 777. Structural $f$-divergence: Tight universal bounds for cost function moments and gradients in parameterized quantum circuits
+### 779. Structural $f$-divergence: Tight universal bounds for cost function moments and gradients in parameterized quantum circuits
 *Tomohiro Nishiyama, Yoshihiko Hasegawa*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.18051)
 
-### 778. Zero-shot Quantum Neural Architecture Search
+### 780. Zero-shot Quantum Neural Architecture Search
 *Tung Dao, Son N. Tran, Huynh Thi Thanh Binh*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.27410)
 
-### 779. GHZ is All You Need: Quantum Sensing with VISTA
+### 781. GHZ is All You Need: Quantum Sensing with VISTA
 *Oskar Novak, Christos N. Gagatsos, Narayanan Rengaswamy*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.04203)
 
-### 780. Unified adiabatic and diabatic excited-state description via the ensemble-variational quantum eigensolver
+### 782. Unified adiabatic and diabatic excited-state description via the ensemble-variational quantum eigensolver
 *Christophe Soule, Bruno Senjean, Benjamin Lasorne*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2604.17317)
 
-### 781. Efficient Transpilation of OpenQASM 3.0 Dynamic Circuits to CUDA-Q: Performance and Expressiveness Advantages
+### 783. Efficient Transpilation of OpenQASM 3.0 Dynamic Circuits to CUDA-Q: Performance and Expressiveness Advantages
 *Vinooth Kulkarni, Jaehyun Lee, Adam Hutchings, Anas Albahri, Jai Nana, Shuai Xu, +1 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2604.11599)
 
-### 782. A Review of Variational Quantum Algorithms: Insights into Fault-Tolerant Quantum Computing
+### 784. A Review of Variational Quantum Algorithms: Insights into Fault-Tolerant Quantum Computing
 *Zhirao Wang, Junxiang Huang, Runyu Ye, Qingyu Li, Qi-Ming Ding, Yiming Huang, +5 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2604.07909)
 
-### 783. Pricing Lookback Options on a Quantum Computer
+### 785. Pricing Lookback Options on a Quantum Computer
 *Florence Paquette, Tania Belabbas, Emmanuel Hamel, Anne MacKay*, 2026, arXiv (q-fin.CP), preprint
 [arxiv](https://arxiv.org/abs/2604.00389)
 
-### 784. Mitigating Barren Plateaus via Domain Decomposition in Variational Quantum Algorithms for Nonlinear PDEs
+### 786. Mitigating Barren Plateaus via Domain Decomposition in Variational Quantum Algorithms for Nonlinear PDEs
 *Laila S. Busaleh, Jeonghyeuk Kwon, Orlane Zang, Muhammad Hassan, Yvon Maday*, 2026, arXiv (math.NA), preprint
 [arxiv](https://arxiv.org/abs/2603.24523)
 
-### 785. Empirical Study of Observable Sets in Multiclass Quantum Classification
+### 787. Empirical Study of Observable Sets in Multiclass Quantum Classification
 *Paul San Sebastian, Mikel Cañizo, Roman Orus*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2602.08485)
 
-### 786. Pre-optimization of quantum circuits, barren plateaus and classical simulability: tensor networks to unlock the variational quantum eigensolver
+### 788. Pre-optimization of quantum circuits, barren plateaus and classical simulability: tensor networks to unlock the variational quantum eigensolver
 *Baptiste Anselme Martin, Thomas Ayral*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2602.04676)
 
-### 787. Investigating Quantum Circuit Designs Using Neuro-Evolution
+### 789. Investigating Quantum Circuit Designs Using Neuro-Evolution
 *Devroop Kar, Daniel Krutz, Travis Desell*, 2026, arXiv (cs.NE), preprint
 [arxiv](https://arxiv.org/abs/2602.03840)
 
-### 788. Noise Resilience and Robust Convergence Guarantees for the Variational Quantum Eigensolver
+### 790. Noise Resilience and Robust Convergence Guarantees for the Variational Quantum Eigensolver
 *Mirko Legnini, Julian Berberich*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2601.16758)
 
-### 789. Prototype-Guided Optimization of Quantum Data Embeddings with Linear Cost
+### 791. Prototype-Guided Optimization of Quantum Data Embeddings with Linear Cost
 *Seokhoon Jeong, Daniel K. Park*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.24403)
 
-### 790. Expressivity of IQP Feature-Map Quantum Kernels via Reproducing Kernel Hilbert Spaces
+### 792. Expressivity of IQP Feature-Map Quantum Kernels via Reproducing Kernel Hilbert Spaces
 *Valeria Repetto, Stefano Melchionna, Romina D'Aurizio*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.23692)
 
-### 791. Pareto-optimal quantum kernel selection for unsupervised anomaly detection on real malware beaconing data
+### 793. Pareto-optimal quantum kernel selection for unsupervised anomaly detection on real malware beaconing data
 *Boaz Micah, Nadia Milazzo, Maissa Beji, Borja Aizpurua, Llorenç Espinosa-Portalés, Esteban Payares, +5 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.09717)
 
-### 792. Do Neural Networks Learn Structure-Preserving Maps? A Case Study in Latent-to-Hilbert Embeddings
+### 794. Do Neural Networks Learn Structure-Preserving Maps? A Case Study in Latent-to-Hilbert Embeddings
 *Muhammad Adnan Shahzad*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2610.05297)
 
-### 793. Reduced Cost Quantum Kernel Training
+### 795. Reduced Cost Quantum Kernel Training
 *Daniel R. Germain, Benjamin Goldweber, Kayla J. Rodriguez, Kristen Rhinehardt*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.04190)
 
-### 794. On Evaluating Quantum Kernel Robustness for Low-Resource Cross-Corpus Audio Deepfake Detection
+### 796. On Evaluating Quantum Kernel Robustness for Low-Resource Cross-Corpus Audio Deepfake Detection
 *Lisan Al Amin, Lei Zhang, Vandana P. Janeja*, 2026, arXiv (cs.SD), preprint
 [arxiv](https://arxiv.org/abs/2610.00649)
 
-### 795. Quantum Feature Engineering for Credit Default Prediction: When and Why IQP Circuits Help Linear Classifiers
+### 797. Quantum Feature Engineering for Credit Default Prediction: When and Why IQP Circuits Help Linear Classifiers
 *Menachem Finkelstein, Diana Legziel Levy, Zohar Yakhini, Sarel Cohen*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2609.10505)
 
-### 796. Granular-Ball Quantum Clustering for Resource-Efficient and Robust Learning
+### 798. Granular-Ball Quantum Clustering for Resource-Efficient and Robust Learning
 *Suzhen Yuan, Qilin Xie, Lifeng Shen, Shuyin Xia, Jermiah D. Deng, Guoying Wang*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2609.06016)
 
-### 797. QGB-W$k$NN: Quantum Granular-Ball Learning for Robust Classification
+### 799. QGB-W$k$NN: Quantum Granular-Ball Learning for Robust Classification
 *Suzhen Yuan, Dehang Chen, Lifeng Shen, Shuyin Xia, Jeremiah D. Deng*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2609.05952)
 
-### 798. Resolving positive semi-definiteness in physics-informed kernels for scientific machine learning
+### 800. Resolving positive semi-definiteness in physics-informed kernels for scientific machine learning
 *J. Moser, C. Albert, S. Ranftl*, 2026, arXiv (physics.comp-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.20985)
 
-### 799. Quantum Kernel Estimation for the Discovery of Early Lung Cancer Detection
+### 801. Quantum Kernel Estimation for the Discovery of Early Lung Cancer Detection
 *Hamed Javidi, Alex Zajichek, Hakan Doga, Laxmi Parida, Filippo Utro, Peter J. Mazzone*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2608.19304)
 
-### 800. The Input Problem: A Permanent Bottleneck for Quantum Machine Learning
+### 802. The Input Problem: A Permanent Bottleneck for Quantum Machine Learning
 *Muhammad Faryad*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.08433)
 
-### 801. A Multiclass Quantum Aligned Centroid Kernel
+### 803. A Multiclass Quantum Aligned Centroid Kernel
 *Kilian Tscharke, Pascal Debus*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.19782)
 
-### 802. $\mathtt{Q^2SAR}$: overcoming classical bottlenecks in drug discovery via quantum multiple kernel learning
+### 804. $\mathtt{Q^2SAR}$: overcoming classical bottlenecks in drug discovery via quantum multiple kernel learning
 *Mariano Caruso, Daniel Ruiz, Alejandro Giraldo, Guido Bellomo*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.11701)
 
-### 803. Platonic Projection Structures: Operator-Induced Observability in Representation Learning
+### 805. Platonic Projection Structures: Operator-Induced Observability in Representation Learning
 *Kazuo Ishii, Bishnu Prasad Gautam, Jieling Wu, Saher Javaid*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2607.05175)
 
-### 804. Balancing Expressivity and Learnability in Quantum Kernel Bandit Optimization
+### 806. Balancing Expressivity and Learnability in Quantum Kernel Bandit Optimization
 *Yuqi Huang, Vincent Y. F. Tan, Sharu Theresa Jose*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2607.01080)
 
-### 805. Optimal Ansatz-free Hamiltonian Learning In Situ
+### 807. Optimal Ansatz-free Hamiltonian Learning In Situ
 *Taiqi Zhou, Weiyuan Gong*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2606.19486)
 
-### 806. Dimensionality Reduction of QAOA Parameter Space with Kernel PCA for Max-Cut
+### 808. Dimensionality Reduction of QAOA Parameter Space with Kernel PCA for Max-Cut
 *Sidharth Brahmandam, Vayd Ramkumar*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2606.23718)
 
-### 807. Adaptive Measurement Allocation for Learning Kernelized SVMs Under Noisy Observations
+### 809. Adaptive Measurement Allocation for Learning Kernelized SVMs Under Noisy Observations
 *Artur Miroszewski*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2605.22275)
 
-### 808. Benchmarking a machine-learning differential equations solver on a neutral-atom logical processor
+### 810. Benchmarking a machine-learning differential equations solver on a neutral-atom logical processor
 *Pauline Mathiot, Elio Garnaoui, Axel-Ugo Leriche, Evan Philip, Boris Albrecht, Clémence Briosne-Fréjaville, +6 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.21276)
 
-### 809. Supervised Latent Restructuring for Small-Data Quantum Learning in Plant Phenomics
+### 811. Supervised Latent Restructuring for Small-Data Quantum Learning in Plant Phenomics
 *Alakananda Mitra, David H. Fleisher, Vangimalla Reddy, Chittaranjan Ray*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2605.20413)
 
-### 810. Large-Scale Quantum Kernels for Hyperspectral Data Classification
+### 812. Large-Scale Quantum Kernels for Hyperspectral Data Classification
 *A. Delilbasic, A. Miroszewski, A. Wijata, J. Nalepa, J. Mielczarek, M. Riedel, +1 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.17587)
 
-### 811. Data-driven complete basis set limit estimates from a minimal auxiliary basis
+### 813. Data-driven complete basis set limit estimates from a minimal auxiliary basis
 *Nicolas Grimblat, Gabriel Klassen, Guido Falk von Rudorff*, 2026, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.15927)
 
-### 812. AQKA: Active Quantum Kernel Acquisition Under a Shot Budget
+### 814. AQKA: Active Quantum Kernel Acquisition Under a Shot Budget
 *Jian Xu, Chao Li, Delu Zeng, John Paisley, Qibin Zhao*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2605.14672)
 
-### 813. CTQWformer: A CTQW-based Transformer for Graph Classification
+### 815. CTQWformer: A CTQW-based Transformer for Graph Classification
 *Zhan Li, Wuqing Yu, Yusen Wu, Chuan Wang*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2605.09486)
 
-### 814. Machine-learned, finite temperature Fermi-operator expansions suitable for GPUs and AI-hardware
+### 816. Machine-learned, finite temperature Fermi-operator expansions suitable for GPUs and AI-hardware
 *Stanislaw Kowalski, Christian F. A. Negre, Anders M. N. Niklasson, Kipton Barros, Joshua Finkelstein*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.08523)
 
-### 815. Quantum Kernels for Parity-Structured Classification: A Hybrid Pipeline
+### 817. Quantum Kernels for Parity-Structured Classification: A Hybrid Pipeline
 *Tushar Pandey*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.05625)
 
-### 816. Harnessing a 256-qubit Neutral Atom Simulator for Graph Classification
+### 818. Harnessing a 256-qubit Neutral Atom Simulator for Graph Classification
 *Edoardo Giusto, Gabriele Iurlaro, Bartolomeo Montrucchio, Alberto Scionti, Olivier Terzo, Chiara Vercellino, +2 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.04737)
 
-### 817. Double Descent in Quantum Kernel Ridge Regression
+### 819. Double Descent in Quantum Kernel Ridge Regression
 *Kensuke Kamisoyama, Lento Nagano, Koji Terashi*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2604.17202)
 
-### 818. Optimal algorithmic complexity of inference in quantum kernel methods
+### 820. Optimal algorithmic complexity of inference in quantum kernel methods
 *Elies Gil-Fuster, Seongwook Shin, Sofiene Jerbi, Jens Eisert, Maximilian J. Kramer*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2604.15214)
 
-### 819. Noise-enhanced quantum kernels on analog quantum computers for estimating the non-Markovianity from sparse temporal data
+### 821. Noise-enhanced quantum kernels on analog quantum computers for estimating the non-Markovianity from sparse temporal data
 *Hsiang-Wei Huang, Shen-Liang Yang, Chuan-Chi Huang, Yueh-Nan Chen, Hong-Bin Chen*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2604.12476)
 
-### 820. SPATE: Spiking-Phase Adaptive Temporal Encoding for Quantum Machine Learning
+### 822. SPATE: Spiking-Phase Adaptive Temporal Encoding for Quantum Machine Learning
 *Nouhaila Innan, Rachmad Vidya Wicaksana Putra, Muhammad Shafique*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2604.11022)
 
-### 821. Virtual quantum neural networks
+### 823. Virtual quantum neural networks
 *Benchi Zhao, Xuanqiang Zhao, Yinan Li, Yingzhou Li, Giulio Chiribella*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.11327)
 
-### 822. Shadow models of a quantum model for cloud cover and the influence of finite sampling noise
+### 824. Shadow models of a quantum model for cloud cover and the influence of finite sampling noise
 *Hedwig Keller, Mierk Schwabe, Veronika Eyring*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.20076)
 
-### 823. Characterizing Arbitrary Lindbladian Dynamics with a Few Pauli Measurements
+### 825. Characterizing Arbitrary Lindbladian Dynamics with a Few Pauli Measurements
 *Taiqi Zhou, Weiyuan Gong*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.23044)
 
-### 824. Real-Time Detection of Charge Jumps in Superconducting Qubits with a Convolutional Neural Network
+### 826. Real-Time Detection of Charge Jumps in Superconducting Qubits with a Convolutional Neural Network
 *Daniel Gaytan-Villarreal, Peter Meiring, Daniel Baxter, Daniel Bowring, Grace Bratrud, Matteo Cremonesi, +3 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.14293)
 
-### 825. Multi-Stage Mamba-Based Architecture for Fast and Scalable Superconducting Qubit Readout
+### 827. Multi-Stage Mamba-Based Architecture for Fast and Scalable Superconducting Qubit Readout
 *Luca Otting, Xiaorang Guo, Emmanouil Giortamis, Benjamin Lienhard, Pramod Bhatotia, Martin Schulz*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.11668)
 
-### 826. Quantum Convolutional Neural Networks for Groundwater Heat Plume Prediction: A Surrogate Modeling Approach
+### 828. Quantum Convolutional Neural Networks for Groundwater Heat Plume Prediction: A Surrogate Modeling Approach
 *Danyal Maheshwari, Julia Pelzer, Miriam Schulte*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2606.23411)
 
-### 827. Quantum-classical physics-informed Kolmogorov-Arnold networks for PDEs
+### 829. Quantum-classical physics-informed Kolmogorov-Arnold networks for PDEs
 *Xiang Rao, Yuxuan Shen*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2606.20326)
 
-### 828. Mitigating Bias in Low-SNR Financial Reinforcement Learning via Quantum Representations
+### 830. Mitigating Bias in Low-SNR Financial Reinforcement Learning via Quantum Representations
 *Zeyu Liu, Xuanzhi Feng, Sing Kwong Lai, Yuanchen Gao, Xiaoyi Pang, Hualei Zhang, +3 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2606.10448)
 
-### 829. Spectral Anatomy of Quantum Gaussian Process Kernels
+### 831. Spectral Anatomy of Quantum Gaussian Process Kernels
 *Jian Xu, Chao Li, Guang Lin, Yuning Qiu, Delu Zeng, John Paisley, +1 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2605.30952)
 
-### 830. Q-ANCHOR: Federated Quantum Learning with ZNE-guided Correction
+### 832. Q-ANCHOR: Federated Quantum Learning with ZNE-guided Correction
 *Hoang M. Ngo, Quan Nguyen, Wanli Xing, My T. Thai*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2605.30075)
 
-### 831. Neural Autoregressive Control Variates for the Quantum Monte Carlo Sign Problem
+### 833. Neural Autoregressive Control Variates for the Quantum Monte Carlo Sign Problem
 *Bei Qiao, Lei Wang*, 2026, arXiv (cond-mat.str-el), preprint
 [arxiv](https://arxiv.org/abs/2605.26814)
 
-### 832. Pretrained Model Representations as Acquisition Signals for Active Learning of MLIPs
+### 834. Pretrained Model Representations as Acquisition Signals for Active Learning of MLIPs
 *Eszter Varga-Umbrich, Shikha Surana, Paul Duckworth, Jules Tilly, Olivier Peltre, Zachary Weller-Davies*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2605.03964)
 
-### 833. Data-Driven Hamiltonian Reduction for Superconducting Qubits via Meta-Learning
+### 835. Data-Driven Hamiltonian Reduction for Superconducting Qubits via Meta-Learning
 *Arielle Sanford, Andrew T. Kamen, Frederic T. Chong, Andy J. Goldschmidt*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2604.24912)
 
-### 834. Quantum computation at the edge of chaos
+### 836. Quantum computation at the edge of chaos
 *Tomohiro Hashizume, Zhengjun Wang, Frank Schlawin, Dieter Jaksch*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2604.15441)
 
-### 835. Uncertainty Quantification for Quantum Computing
+### 837. Uncertainty Quantification for Quantum Computing
 *Ryan Bennink, Olena Burkovska, Konstantin Pieper, Jorge Ramirez, Elaine Wong*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2603.25039)
 
-### 836. Data-efficient surrogate modeling of spectral functions using Gaussian processes: An application to the $t$-$t'$-$t''$-$J$ model
+### 838. Data-efficient surrogate modeling of spectral functions using Gaussian processes: An application to the $t$-$t'$-$t''$-$J$ model
 *Sanket Jantre, Nathan M. Urban, Weiguo Yin, Niraj Aryal*, 2026, arXiv (cond-mat.str-el), preprint
 [arxiv](https://arxiv.org/abs/2603.13064)
 
-### 837. Efficient implementation of arbitrary Hermitian-preserving and trace-preserving maps
+### 839. Efficient implementation of arbitrary Hermitian-preserving and trace-preserving maps
 *Weizhou Cai, Zi-Jie Chen, Xuanqiang Zhao, Xin Wang, Guang-Can Guo, Luyan Sun, +1 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2602.05777)
 
-### 838. Towards Ultimate Accuracy in Quantum Multi-Class Classification: A Trace-Distance Binary Tree AdaBoost Classifier
+### 840. Towards Ultimate Accuracy in Quantum Multi-Class Classification: A Trace-Distance Binary Tree AdaBoost Classifier
 *Xin Wang, Yabo Wang, Rebing Wu*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2602.02120)
 
-### 839. Trainability-Oriented Hybrid Quantum Regression via Geometric Preconditioning and Curriculum Optimization
+### 841. Trainability-Oriented Hybrid Quantum Regression via Geometric Preconditioning and Curriculum Optimization
 *Qingyu Meng, Yangshuai Wang*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2601.11942)
 
-### 840. Architecture-Aware Reinforcement Learning for Communication-Efficient Distributed Quantum Circuit Compilation
+### 842. Architecture-Aware Reinforcement Learning for Communication-Efficient Distributed Quantum Circuit Compilation
 *Chien-Tung Kuo, Felix Burt, Samuel Yen-Chi Chen, Kin K. Leung, Kuan-Cheng Chen*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.06892)
 
-### 841. Graph Reinforcement Learning for Calibration-Aware Quantum Circuit Routing
+### 843. Graph Reinforcement Learning for Calibration-Aware Quantum Circuit Routing
 *Yash Vardhan Tomar, Dheeraj Peddireddy*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2606.12816)
 
-### 842. CO-MAP: A Reinforcement Learning Approach to the Qubit Allocation Problem
+### 844. CO-MAP: A Reinforcement Learning Approach to the Qubit Allocation Problem
 *Ankit Kulshrestha, Xiaoyuan Liu*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.13638)
 
-### 843. Rethinking How to Act: Action-Space Engineering for Reinforcement Learning-Based Circuit Routing in Distributed Quantum Systems
+### 845. Rethinking How to Act: Action-Space Engineering for Reinforcement Learning-Based Circuit Routing in Distributed Quantum Systems
 *Joost Van Veen, Luise Prielinger, Sebastian Feld*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.02389)
 
-### 844. Quantum circuit optimization using deep reinforcement learning: Applications across multiple gate sets
+### 846. Quantum circuit optimization using deep reinforcement learning: Applications across multiple gate sets
 *Khoa Dang Tao, Sumin Jin, Muhammad Raza, Changhyoup Lee*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.19103)
 
-### 845. QAP-Router: Tackling Qubit Routing as Dynamic Quadratic Assignment with Reinforcement Learning
+### 847. QAP-Router: Tackling Qubit Routing as Dynamic Quadratic Assignment with Reinforcement Learning
 *Kien X. Nguyen, Ankit Kulshrestha, Ilya Safro, Xiaoyuan Liu*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.12365)
 
-### 846. Advanced Scheduling Strategies for Distributed Quantum Computing Jobs
+### 848. Advanced Scheduling Strategies for Distributed Quantum Computing Jobs
 *Gongyu Ni, Davide Ferrari, Lester Ho, Michele Amoretti*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2602.24152)
 
-### 847. AlphaClifford: Efficient Clifford Synthesis and Transpilation with Model-based RL
+### 849. AlphaClifford: Efficient Clifford Synthesis and Transpilation with Model-based RL
 *Daniele Lizzio Bosco, Jacopo Cossio, Carla Piazza, Giuseppe Serra*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.18946)
 
-### 848. QFlowNet: Fast, Diverse, and Efficient Unitary Synthesis with Generative Flow Networks
+### 850. QFlowNet: Fast, Diverse, and Efficient Unitary Synthesis with Generative Flow Networks
 *Inhoe Koo, Hyunho Cha, Jungwoo Lee*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2603.03045)
 
-### 849. The phase diagram of fluid hydrogen near melting from machine-learned interatomic potentials trained on quantum Monte Carlo
+### 851. The phase diagram of fluid hydrogen near melting from machine-learned interatomic potentials trained on quantum Monte Carlo
 *Shubhang Goswami, Hongwei Niu, Ilnur Saitov, Mathieu Istas, Yubo Yang, Scott Jensen, +3 more*, 2026, arXiv (cond-mat.str-el), preprint
 [arxiv](https://arxiv.org/abs/2611.25178)
 
-### 850. Distilling Large-Scale Machine Learning Interatomic Potentials to Predict Long-Timescale Electrolyte Transport Properties
+### 852. Distilling Large-Scale Machine Learning Interatomic Potentials to Predict Long-Timescale Electrolyte Transport Properties
 *Ishan Amin, Yue Jian, Nitesh Kumar, Christine Zhang, Jianwei Lai, Casey S. Mezerkor, +6 more*, 2026, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.39513)
 
-### 851. Benchmarking Quantum Neural Networks Developed for MBHB Coalescence in the Context of LISA Space Mission
+### 853. Benchmarking Quantum Neural Networks Developed for MBHB Coalescence in the Context of LISA Space Mission
 *Maria-Catalina Isfan, Laurentiu-Ioan Caramete, Ana Caramete*, 2026, arXiv (astro-ph.CO), preprint
 [arxiv](https://arxiv.org/abs/2610.39980)
 
-### 852. Explainable quantum regression algorithm with encoded data structure
+### 854. Explainable quantum regression algorithm with encoded data structure
 *C. -C. Joseph Wang, F. Perkkola, I. Salmenperä, A. Meijer-van de Griend, J. K. Nurminen*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2604.15666)
 
-### 853. Quantum Error Correction and Detection for Quantum Machine Learning
+### 855. Quantum Error Correction and Detection for Quantum Machine Learning
 *Eromanga Adermann, Haiyue Kang, Martin Sevior, Muhammad Usman*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2601.07223)
 
-### 854. Efficient and Practical Black-Box Verification of Quantum Metric Learning Algorithms
+### 856. Efficient and Practical Black-Box Verification of Quantum Metric Learning Algorithms
 *Ahmed Shokry, Movahhed Sadeghi, Mahmut Kandemir*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2603.28687)
 
-### 855. Harnessing DEN models for quantum computing tasks on neutral atom QPUs
+### 857. Harnessing DEN models for quantum computing tasks on neutral atom QPUs
 *Chiara Vercellino, Giacomo Vitali, Paolo Viviani, Alberto Scionti, Olivier Terzo, Bartolomeo Montrucchio*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.03503)
 
-### 856. Research progress on quantum neural networks and quantum machine learning
+### 858. Research progress on quantum neural networks and quantum machine learning
 *Yifan Sun, Boyuan Sun, Jiameng Tian, Xiangdong Zhang*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.30724)
 
-### 857. The Virtuous Cycle of Quantum-Classical Machine Learning
+### 859. The Virtuous Cycle of Quantum-Classical Machine Learning
 *Nenad Tomašev, Jarrod R. McClean, Johannes Bausch*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.10563)
 
-### 858. Application a quantum machine learning algorithm to the applied problem of modeling the thermal regime of a servers
+### 860. Application a quantum machine learning algorithm to the applied problem of modeling the thermal regime of a servers
 *P. V. Buzin, M. A. Remnev*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2611.00303)
 
-### 859. Adaptive Policy-Guided Error Mitigation (APGEM): A Unified Learning-Based Framework for Noise Resilience in Quantum Machine Learning
+### 861. Adaptive Policy-Guided Error Mitigation (APGEM): A Unified Learning-Based Framework for Noise Resilience in Quantum Machine Learning
 *Bisma Majid, Shabir Ahmad Sofi, Mir Mohammad Yousuf*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2611.13815)
 
-### 860. Feedback Control and Neural-Network-Based Prediction of Quantum Entanglement in Fano-mirror cavity optomechanics
+### 862. Feedback Control and Neural-Network-Based Prediction of Quantum Entanglement in Fano-mirror cavity optomechanics
 *Ya-Feng Jiao, Ze-Yu Zhu, Jie Wang, Qing-Shou Tan, Wen-Qiang Fang, Le-Man Kuang, +1 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2611.15516)
 
-### 861. Homodyne versus heterodyne detection near Gaussian states: Fraction of the quantum Fisher information recovered
+### 863. Homodyne versus heterodyne detection near Gaussian states: Fraction of the quantum Fisher information recovered
 *Franciszek Grzywa, Sebastian Dolata, Karol Bartkiewicz*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.38671)
 
-### 862. Electronic-Structure-Informed Many-Body Encoding for Quantum Machine Learning
+### 864. Electronic-Structure-Informed Many-Body Encoding for Quantum Machine Learning
 *Liangnuo Zhang, Tanner Culpitt, Qiwei Yin, Linghua Zhu, Xiaosong Li*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.40840)
 
-### 863. Uncertainty-aware quantum machine learning based on Dempster-Shafer theory
+### 865. Uncertainty-aware quantum machine learning based on Dempster-Shafer theory
 *Marie Kempkes, Jakob Spiegelberg, Evert van Nieuwenburg, Vedran Dunjko*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2611.16903)
 
-### 864. Provable and scalable quantum Gaussian processes for quantum learning
+### 866. Provable and scalable quantum Gaussian processes for quantum learning
 *Jonas Jäger, Paolo Braccia, Pablo Bermejo, Manuel G. Algaba, Diego García-Martín, M. Cerezo*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.00099)
 
-### 865. Quantum Machine Learning for particle scattering entanglement classification
+### 867. Quantum Machine Learning for particle scattering entanglement classification
 *Hala Elhag, Yahui Chai*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2604.05986)
 
-### 866. Machine learning with minimal use of quantum computers: Provable advantages in Learning Under Quantum Privileged Information (LUQPI)
+### 868. Machine learning with minimal use of quantum computers: Provable advantages in Learning Under Quantum Privileged Information (LUQPI)
 *Vasily Bokov, Lisa Kohl, Sebastian Schmitt, Vedran Dunjko*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2601.22006)
 
-### 867. Memory-enhanced quantum extreme learning machines for characterizing non-Markovian dynamics
+### 869. Memory-enhanced quantum extreme learning machines for characterizing non-Markovian dynamics
 *Hajar Assil, Abderrahim El Allati, Gian Luca Giorgi*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2603.17182)
 
-### 868. Thermal-Drift Sampling: Generating Thermal Ensembles for Learning Many-Body Systems
+### 870. Thermal-Drift Sampling: Generating Thermal Ensembles for Learning Many-Body Systems
 *Jiyu Jiang, Mingrui Jing, Jizhe Lai, Xin Wang, Lei Zhang*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2602.05912)
 
-### 869. Neural Quantum States in Mixed Precision
+### 871. Neural Quantum States in Mixed Precision
 *Massimo Solinas, Agnes Valenti, Nawaf Bou-Rabee, Roeland Wiersema*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2601.20782)
 
-### 870. Quantum Attention by Overlap Interference: Predicting Classical and Many-Body Quantum Sequences
+### 872. Quantum Attention by Overlap Interference: Predicting Classical and Many-Body Quantum Sequences
 *Alessio Pecilli, Matteo Rosati*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2602.06699)
 
-### 871. Finite-size resource scaling for learning quantum phase transitions with fidelity-based support vector machines
+### 873. Finite-size resource scaling for learning quantum phase transitions with fidelity-based support vector machines
 *Aaqib Ali, Giovanni Scala, Cosmo Lupo, Antonio Mandarino*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2603.18211)
 
-### 872. Information in Many-body Eigenstates: A Question of Learnability
+### 874. Information in Many-body Eigenstates: A Question of Learnability
 *Maksymilian Kliczkowski, Jarosław Pawłowski, Masudul Haque*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.03043)
 
-### 873. Topological invariant of periodic many body wavefunction from charge pumping simulation
+### 875. Topological invariant of periodic many body wavefunction from charge pumping simulation
 *Haoxiang Chen, Yubing Qian, Weiluo Ren, Xiang Li, Ji Chen*, 2026, arXiv (cond-mat.str-el), preprint
 [arxiv](https://arxiv.org/abs/2604.08702)
 
-### 874. Scaling Quantum Machine Learning without Tricks: Full-Resolution and Diverse Image Generation
+### 876. Scaling Quantum Machine Learning without Tricks: Full-Resolution and Diverse Image Generation
 *Jonas Jäger, Florian J. Kiwit, Carlos A. Riofrío*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2603.00233)
 
-### 875. Quantum machine learning for the quantum lattice Boltzmann method: Trainability of variational quantum circuits for the nonlinear collision operator across multiple time steps
+### 877. Quantum machine learning for the quantum lattice Boltzmann method: Trainability of variational quantum circuits for the nonlinear collision operator across multiple time steps
 *Antonio David Bastida Zamora, Ljubomir Budinski, Pierre Sagaut, Valtteri Lahtinen*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2604.00620)
 
-### 876. Efficient State Preparation for Quantum Machine Learning
+### 878. Efficient State Preparation for Quantum Machine Learning
 *Chris Nakhl, Maxwell West, Muhammad Usman*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2601.09363)
 
-### 877. Symmetry Alone Is Not an Ansatz: Task-Aligned Interactions in Equivariant Quantum Circuits
+### 879. Symmetry Alone Is Not an Ansatz: Task-Aligned Interactions in Equivariant Quantum Circuits
 *Markus Baumann, Claudia Linnhoff-Popien, Jonas Stein*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2606.20316)
 
-### 878. How Quantum Circuits Actually Learn: A Causal Identification of Genuine Quantum Contributions
+### 880. How Quantum Circuits Actually Learn: A Causal Identification of Genuine Quantum Contributions
 *Cyrille Yetuyetu Kesiku, Begonya Garcia-Zapirain*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2603.16321)
 
-### 879. AI Agents for Variational Quantum Circuit Design
+### 881. AI Agents for Variational Quantum Circuit Design
 *Marco Knipfer, Alexander Roman, Konstantin T. Matchev, Katia Matcheva, Sergei Gleyzer*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2602.19387)
 
-### 880. Quantum machine learning interatomic potential: Application of variational quantum algorithm
+### 882. Quantum machine learning interatomic potential: Application of variational quantum algorithm
 *Kohei Numata, Wataru Mizukami, Kosuke Mitarai, Keisuke Fujii, Yutaka Imamura*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.27841)
 
-### 881. Quantum Machine Learning for Industrial Applications
+### 883. Quantum Machine Learning for Industrial Applications
 *Léo Monbroussou*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2606.14822)
 
-### 882. Hybrid Classical-Quantum Transfer Learning with Noisy Quantum Circuits
+### 884. Hybrid Classical-Quantum Transfer Learning with Noisy Quantum Circuits
 *D. Martín-Pérez, F. Rodríguez-Díaz, D. Gutiérrez-Avilés, A. Troncoso, F. Martínez-Álvarez*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2603.16973)
 
-### 883. Transpilation-Aware Runtime Prediction for Noisy Quantum Circuit Simulation
+### 885. Transpilation-Aware Runtime Prediction for Noisy Quantum Circuit Simulation
 *Davud Azizov, Javier Vela-Tambo, Tian Guo*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.12980)
 
-### 884. An architectural capacity ceiling, not a barren plateau: why a fixed-encoding variational quantum circuit cannot fit the Lorenz-63 attractor
+### 886. An architectural capacity ceiling, not a barren plateau: why a fixed-encoding variational quantum circuit cannot fit the Lorenz-63 attractor
 *Tushar Pandey*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2604.23743)
 
-### 885. Circuit Harmonic Matrices: A Spectral Framework for Quantum Machine Learning
+### 887. Circuit Harmonic Matrices: A Spectral Framework for Quantum Machine Learning
 *Kyle James Stuart Campbell, Luigi Del Debbio, Petros Wallden*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2604.04292)
 
-### 886. Investigation of Automated Design of Quantum Circuits for Imaginary Time Evolution Methods Using Deep Reinforcement Learning
+### 888. Investigation of Automated Design of Quantum Circuits for Imaginary Time Evolution Methods Using Deep Reinforcement Learning
 *Ryo Suzuki, Shohei Watabe*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2604.07951)
 
-### 887. Data informed Ansatz Selection for Variational Quantum Circuits
+### 889. Data informed Ansatz Selection for Variational Quantum Circuits
 *Manav Seksaria, Advith Desu, Anil Prabhakar*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2611.05079)
 
-### 888. Variational Quantum Circuit Parameterization of SchNet: A Simulator-Based Feasibility Study for Conservative Molecular Force Fields
+### 890. Variational Quantum Circuit Parameterization of SchNet: A Simulator-Based Feasibility Study for Conservative Molecular Force Fields
 *Hoang - Anh Nguyen, Nhu - Duc Dinh, Viet - Hung Tran, Tu - Uyen Le Tu, Tien - Lam Pham, Van - Duy Nguyen*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.19532)
 
-### 889. Quantum Machine Learning in Medical Imaging: A Primer for Radiologists
+### 891. Quantum Machine Learning in Medical Imaging: A Primer for Radiologists
 *Ruben Ortiz Cordero, Gaven K. Smart, Harshada Gothankar, Emilio Supsupin, Priya Bhosale, Mayur Virarkar*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.32762)
 
-### 890. Reachability Constraints in Variational Quantum Circuits: Optimization within Polynomial Group Module
+### 892. Reachability Constraints in Variational Quantum Circuits: Optimization within Polynomial Group Module
 *Yun-Tak Oh, Dongsoo Lee, Jungyoul Park, Kyung Chul Jeong, Panjin Kim*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2604.13735)
 
-### 891. Latent-Conditioned Parameterized Quantum Circuits as Universal Approximators for Distributions over Quantum States
+### 893. Latent-Conditioned Parameterized Quantum Circuits as Universal Approximators for Distributions over Quantum States
 *Quoc Hoan Tran, Koki Chinzei, Yasuhiro Endo, Hirotaka Oshima*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.28690)
 
-### 892. Beauty and charm jet identification with end-to-end training on a superconducting quantum processor
+### 894. Beauty and charm jet identification with end-to-end training on a superconducting quantum processor
 *Lucio Anderlini, Pietro Asinari, Gianluca Bertaina, Davide Calonico, Marco Coïsson, Alessio Gianelle, +6 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2611.16607)
 
-### 893. Quantum Random Features: A Spectral Framework for Quantum Machine Learning
+### 895. Quantum Random Features: A Spectral Framework for Quantum Machine Learning
 *Akitada Sakurai, Aoi Hayashi, William John Munro, Kae Nemoto*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2601.21746)
 
-### 894. Machine learning nonequilibrium phase transitions in charge-density wave insulators
+### 896. Machine learning nonequilibrium phase transitions in charge-density wave insulators
 *Yunhao Fan, Sheng Zhang, Gia-Wei Chern*, 2026, arXiv (cond-mat.str-el), preprint
 [arxiv](https://arxiv.org/abs/2601.07583)
 
-### 895. Errors that matter: Uncertainty-aware universal machine-learning potentials calibrated on experiments
+### 897. Errors that matter: Uncertainty-aware universal machine-learning potentials calibrated on experiments
 *Matthias Kellner, Teitur Hansen, Thomas Bligaard, Karsten Wedel Jacobsen, Michele Ceriotti*, 2026, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2604.24607)
 
-### 896. Acceleration of Atomistic NEGF: Algorithms, Parallelization, and Machine Learning
+### 898. Acceleration of Atomistic NEGF: Algorithms, Parallelization, and Machine Learning
 *Mathieu Luisier, Nicolas Vetsch, Alexander Maeder, Vincent Maillou, Anders Winka, Leonard Deuschle, +5 more*, 2026, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2602.03438)
 
-### 897. Machine Learning Phase Field Reconstruction in a Bose-Einstein Condensate
+### 899. Machine Learning Phase Field Reconstruction in a Bose-Einstein Condensate
 *Jackson Lee, Andrew J Millis*, 2026, arXiv (cond-mat.quant-gas), preprint
 [arxiv](https://arxiv.org/abs/2604.09528)
 
-### 898. Machine-learning modeling of magnetization dynamics in quasi-equilibrium and driven metallic spin systems
+### 900. Machine-learning modeling of magnetization dynamics in quasi-equilibrium and driven metallic spin systems
 *Gia-Wei Chern, Yunhao Fan, Sheng Zhang, Puhan Zhang*, 2026, arXiv (cond-mat.str-el), preprint
 [arxiv](https://arxiv.org/abs/2604.11513)
 
-### 899. Bayesian-optimized magnetic-field-gradient sensing with a spin-orbit-coupled Bose-Einstein condensate
+### 901. Bayesian-optimized magnetic-field-gradient sensing with a spin-orbit-coupled Bose-Einstein condensate
 *Shixiang Chen, Juan Wang, Yan Li*, 2026, arXiv (cond-mat.quant-gas), preprint
 [arxiv](https://arxiv.org/abs/2611.04719)
 
-### 900. Detecting Complex-Energy Braiding Topology in a Dissipative Atomic Simulator with Transformer-Based Geometric Tomography
+### 902. Detecting Complex-Energy Braiding Topology in a Dissipative Atomic Simulator with Transformer-Based Geometric Tomography
 *Yang Yue, Nan Li, Xin Zhang, Chenhao Wang, Zeming Fang, Zhonghua Ji, +5 more*, 2026, arXiv (cond-mat.quant-gas), preprint
 [arxiv](https://arxiv.org/abs/2603.25775)
 
-### 901. Machine-Learned Hamiltonians for Quantum Transport Simulation of Valence Change Memories
+### 903. Machine-Learned Hamiltonians for Quantum Transport Simulation of Valence Change Memories
 *Chen Hao Xia, Manasa Kaniselvan, Marko Mladenoivić, Mathieu Luisier*, 2026, arXiv (cond-mat.dis-nn), preprint
 [arxiv](https://arxiv.org/abs/2602.02125)
 
-### 902. Fermi-Dirac machines as quantizations of neurons
+### 904. Fermi-Dirac machines as quantizations of neurons
 *Alexander He, Nana Liu, Mark M. Wilde*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.24386)
 
-### 903. Machine-learning charge density for electronic materials and devices simulation
+### 905. Machine-learning charge density for electronic materials and devices simulation
 *Qingyun Zhang, Yang Hu, Aixia Zhang, Zehua Sun, Jiawei Yan, Xiaohao Zhou, +2 more*, 2026, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2611.17627)
 
-### 904. Observation of associative-memory retrieval and spin-glass phases on a photonic quantum simulator
+### 906. Observation of associative-memory retrieval and spin-glass phases on a photonic quantum simulator
 *Taira Giordani, Gennaro Zanfardino, Luca Leuzzi, Enrico Bonfissuto, Eugenio Caruccio, Gabriele Gasbarri, +6 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.22922)
 
-### 905. On-the-Fly Machine-Learned Force Fields for High-Fidelity Polymer Glass Transition Simulations
+### 907. On-the-Fly Machine-Learned Force Fields for High-Fidelity Polymer Glass Transition Simulations
 *Ashutosh Srivastava, Sakshi Agarwal, Shivank Shukla, Harikrishna Sahu, Rampi Ramprasad*, 2026, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2601.17137)
 
-### 906. Polarization Dynamics in Ferroelectrics: Insights Enabled by Machine Learning Molecular Dynamics
+### 908. Polarization Dynamics in Ferroelectrics: Insights Enabled by Machine Learning Molecular Dynamics
 *Dongyu Bai, Ri He, Junxian Liu, Liangzhi Kou*, 2026, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2603.18058)
 
-### 907. Advanced Quantum Annealing for the Bi-Objective Traveling Thief Problem: An $\varepsilon$-Constraint-based Approach
+### 909. Advanced Quantum Annealing for the Bi-Objective Traveling Thief Problem: An $\varepsilon$-Constraint-based Approach
 *Nguyen Hoang Viet, Nguyen Xuan Tung, Trinh Van Chien, Won-Joo Hwang*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2603.18038)
 
-### 908. Quantum Simulation of Protein Fragment Electronic Structure Using Moment-based Adaptive Variational Quantum Algorithms
+### 910. Quantum Simulation of Protein Fragment Electronic Structure Using Moment-based Adaptive Variational Quantum Algorithms
 *Biraja Ghoshal*, 2026, arXiv (q-bio.QM), preprint
 [arxiv](https://arxiv.org/abs/2601.00656)
 
-### 909. Heuristics for Shuttling Sequence Optimization for a Linear Segmented Trapped-Ion Quantum Computer
+### 911. Heuristics for Shuttling Sequence Optimization for a Linear Segmented Trapped-Ion Quantum Computer
 *J. Durandau, C. A. Brunet, F. Schmidt-Kaler, U. Poschinger, F. Mailhot, Y. Bérubé-Lauzière*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2603.05464)
 
-### 910. Where a Quantum Reservoir Works: A Transferable Operating Band
+### 912. Where a Quantum Reservoir Works: A Transferable Operating Band
 *Markus Baumann, Itamar Fink, Johannes Wittmann, Claudia Linnhoff-Popien, Jonas Stein*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2606.13284)
 
-### 911. Noise-Directed Adaptive Remapping for Integer Optimization: from qubits to (encoded) qudits
+### 913. Noise-Directed Adaptive Remapping for Integer Optimization: from qubits to (encoded) qudits
 *Stuart Hadfield, Filip B. Maciejewski, Davide Venturelli*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2606.28234)
 
-### 912. HyQBench: A Benchmark Suite for Hybrid CV-DV Quantum Computing
+### 914. HyQBench: A Benchmark Suite for Hybrid CV-DV Quantum Computing
 *Shubdeep Mohapatra, Yuan Liu, Eddy Z. Zhang, Huiyang Zhou*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2603.04398)
 
-### 913. Trainable Quantum Channels as Computational Primitives for Quantum Learning
+### 915. Trainable Quantum Channels as Computational Primitives for Quantum Learning
 *Jingwei Wen, Runqing Zhang, Xusheng Xu, Xiaoxiao Hu, Jize Han, Ling Qian, +3 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2606.15808)
 
-### 914. Neural optimization for quantum architectures: graph embedding problems with Distance Encoder Networks
+### 916. Neural optimization for quantum architectures: graph embedding problems with Distance Encoder Networks
 *Chiara Vercellino, Giacomo Vitali, Paolo Viviani, Alberto Scionti, Andrea Scarabosio, Olivier Terzo, +2 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.03565)
 
-### 915. Integrated Photonic Quantum Computing: From Silicon to Lithium Niobate
+### 917. Integrated Photonic Quantum Computing: From Silicon to Lithium Niobate
 *Hui Zhang, Yiming Ma, Yuancheng Zhan, Yuzhi Shi, Zhanshan Wang, Leong Chuan Kwek, +3 more*, 2026, arXiv (physics.optics), preprint
 [arxiv](https://arxiv.org/abs/2601.16484)
 
-### 916. Efficient foundation decoders for fault-tolerant quantum computing
+### 918. Efficient foundation decoders for fault-tolerant quantum computing
 *Ge Yan, Shanchuan Li, Shiyi Xiao, Pengyue Ma, Hanyan Cao, Feng Pan, +1 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2606.27119)
 
-### 917. Quantum Eigenvalue Transformation via Linear Combination of Hamiltonian Simulation: A Weyl Calculus Approach
+### 919. Quantum Eigenvalue Transformation via Linear Combination of Hamiltonian Simulation: A Weyl Calculus Approach
 *Hongkang Ni, Lexing Ying*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2606.29848)
 
-### 918. Computing eigenpairs of quantum many-body systems with Polfed.jl
+### 920. Computing eigenpairs of quantum many-body systems with Polfed.jl
 *Rok Pintar, Konrad Pawlik, Rafał Świętek, Miroslav Hopjan, Jan Šuntajs, Jakub Zakrzewski, +2 more*, 2026, arXiv (cond-mat.stat-mech), preprint
 [arxiv](https://arxiv.org/abs/2605.10191)
 
-### 919. Coherent Quantum Schrodinger Bridge: Two-Boundary Optimal Control for Quantum Algorithm Design
+### 921. Coherent Quantum Schrodinger Bridge: Two-Boundary Optimal Control for Quantum Algorithm Design
 *Masayuki Ohzeki*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.10550)
 
-### 920. Quantum computation of energy level degeneracy and thermodynamical properties of spin systems
+### 922. Quantum computation of energy level degeneracy and thermodynamical properties of spin systems
 *V. M. Tkachuk, M. I. Samar*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.35660)
 
-### 921. Digital Quantum Simulation of the Holstein-Primakoff Transformation on Noisy Qubits
+### 923. Digital Quantum Simulation of the Holstein-Primakoff Transformation on Noisy Qubits
 *Kelvin Yip, Alessandro Monteros, Sahel Ashhab, Lin Tian*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2602.17806)
 
-### 922. Optimal Effective Hamiltonian for Quantum Computing and Simulation
+### 924. Optimal Effective Hamiltonian for Quantum Computing and Simulation
 *Hao-Yu Guan, Xiao-Long Zhu, Yu-Hang Dang, Xiu-Hao Deng*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2602.03618)
 
-### 923. Quantum-Enhanced Vision Transformer for Flood Detection using Remote Sensing Imagery
+### 925. Quantum-Enhanced Vision Transformer for Flood Detection using Remote Sensing Imagery
 *Soumyajit Maity, Behzad Ghanbarian*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2603.13689)
 
-### 924. Quantum-Enhanced Adversarial Robustness in Artificial Intelligence
+### 926. Quantum-Enhanced Adversarial Robustness in Artificial Intelligence
 *Jaydip Sen*, 2026, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2605.28899)
 
-### 925. Solving nonlinear PDEs with Quantum Neural Networks: A variational approach to the Bratu Equation
+### 927. Solving nonlinear PDEs with Quantum Neural Networks: A variational approach to the Bratu Equation
 *Nikolaos Cheimarios*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2601.04372)
 
-### 926. Quantum Anomaly Detection in network traffic using Variational Quantum Classifiers
+### 928. Quantum Anomaly Detection in network traffic using Variational Quantum Classifiers
 *Mir H M Ilham, Hardique Dasore, Abdulrahman Ababneh, Hafidz A Kabira, Samyam Shrestha, Jeyasri Sundar, +2 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.34635)
 
-### 927. Noise-Aware Quantum Architecture Search Based on NSGA-II Algorithm
+### 929. Noise-Aware Quantum Architecture Search Based on NSGA-II Algorithm
 *Chenlu Li, Hui Zeng, Dazhi Ding*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2601.10965)
 
-### 928. The Pre-Optimization Structure of QAOA: Polynomial Equivalence of Average and Optimal Probabilities
+### 930. The Pre-Optimization Structure of QAOA: Polynomial Equivalence of Average and Optimal Probabilities
 *Guilherme Adamatti Bridi, Franklin de Lima Marquezino, Andris Ambainis*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.30511)
 
-### 929. Soft Mixture of Quantum Experts for Hybrid Quantum-Classical Learning
+### 931. Soft Mixture of Quantum Experts for Hybrid Quantum-Classical Learning
 *Valeria Repetto, Romina D'Aurizio, Piero Farinelli*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2611.24798)
 
-### 930. On the effects of emulated quantum layers on CNN performance and explainability for OCT and dementia imaging
+### 932. On the effects of emulated quantum layers on CNN performance and explainability for OCT and dementia imaging
 *Guillermo Rubiños Rodríguez, Martín Ottavianelli, Mateo Alonso, Gonzalo Blázquez Gil, Boris-Stephan Rauchmann, Pablo Díez-Valle, +1 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.21186)
 
-### 931. Empirical Evaluation of Quantum Kernel Methods for Classification: A Comparative Study with Classical Kernels
+### 933. Empirical Evaluation of Quantum Kernel Methods for Classification: A Comparative Study with Classical Kernels
 *Ronak Bhalgami*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.42029)
 
-### 932. Geometric and Quantum Kernel Methods for Predicting Skeletal Muscle Outcomes in chronic obstructive pulmonary disease
+### 934. Geometric and Quantum Kernel Methods for Predicting Skeletal Muscle Outcomes in chronic obstructive pulmonary disease
 *Azadeh Alavi, Hamidreza Khalili, Stanley H. Chan, Fatemeh Kouchmeshki, Muhammad Usman, Ross Vlahos*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2601.00921)
 
-### 933. Kernel-based optimization of measurement operators for quantum reservoir computers
+### 935. Kernel-based optimization of measurement operators for quantum reservoir computers
 *Markus Gross, Hans-Martin Rieser*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2602.14677)
 
-### 934. The Maximum von Neumann Entropy Principle: Theory and Applications in Machine Learning
+### 936. The Maximum von Neumann Entropy Principle: Theory and Applications in Machine Learning
 *Youqi Wu, Farzan Farnia*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2602.02117)
 
-### 935. Matched but Not Better: An Equivalence-Tested Benchmark of Quantum Machine Learning on Six Clinical Datasets and the QML-Health-READY Reporting Framework
+### 937. Matched but Not Better: An Equivalence-Tested Benchmark of Quantum Machine Learning on Six Clinical Datasets and the QML-Health-READY Reporting Framework
 *Mohammed Siraj B, Gousia Habib, Ruban S*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2611.05442)
 
-### 936. Benchmarking Classical and Quantum Machine Learning for Intrusion Detection Across Multiple Datasets
+### 938. Benchmarking Classical and Quantum Machine Learning for Intrusion Detection Across Multiple Datasets
 *Taha M. Mahmoud, Naima Kaabouch*, 2026, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2610.33119)
 
-### 937. Engineered Learning Problems on Noisy Quantum Processors
+### 939. Engineered Learning Problems on Noisy Quantum Processors
 *Esteban Payares, Nadia Milazzo, Ghada Ben Slama, Thomas Cope*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.41848)
 
-### 938. Quantum Evolution Kernel for Node-Attributed Graphs
+### 940. Quantum Evolution Kernel for Node-Attributed Graphs
 *Manuel Padovani, Alessandra Di Pierro, Claudia Daffara*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.36984)
 
-### 939. Hardware-Aware Quantum Support Vector Machines
+### 941. Hardware-Aware Quantum Support Vector Machines
 *Adil Mubashir Chaudhry, Ali Raza Haider, Hanzla Khan, Muhammad Faryad*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2604.07856)
 
-### 940. An Empirical Evaluation of Quantum Kernel Stability in Network Intrusion Detection
+### 942. An Empirical Evaluation of Quantum Kernel Stability in Network Intrusion Detection
 *Sreejonty Chakraborty, Adrita Rahman Tory, Muhammad Aminur Rahaman, Khondokar Fida Hasan*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2611.12219)
 
-### 941. Quantum vs. Classical Machine Learning: A Benchmark Study for Financial Prediction
+### 943. Quantum vs. Classical Machine Learning: A Benchmark Study for Financial Prediction
 *Rehan Ahmad, Muhammad Kashif, Nouhaila Innan, Muhammad Shafique*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2601.03802)
 
-### 942. Efficient training of photonic quantum generative models
+### 944. Efficient training of photonic quantum generative models
 *Felix Gottlieb, Chayma Faraji, Rawad Mezher, Brian Ventura, Shane Mansfield, Alexia Salavrakos*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2603.08793)
 
-### 943. Communication-Efficient Private Federated Reinforcement Learning with Post-Quantum Authentication for Vehicular Networks
+### 945. Communication-Efficient Private Federated Reinforcement Learning with Post-Quantum Authentication for Vehicular Networks
 *Hojat Allah Salehi, Devrim Aras, Md Jueal Mia, M. Hadi Amini, Imtiaz Karim, Mashrur Chowdhury, +1 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2610.41055)
 
-### 944. Recurrent Bipartite Graph Neural Networks for QC-MDPC Error Decoding in McEliece Cryptosystems
+### 946. Recurrent Bipartite Graph Neural Networks for QC-MDPC Error Decoding in McEliece Cryptosystems
 *Parth Rajeshkumar Tandel, Elisabeth Fink*, 2026, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2610.38479)
 
-### 945. Cyber-Secure Wearable, Ultra-Low-Power Networked Sensors for Soldier Health Monitoring: Insights from the CAPSARII project
+### 947. Cyber-Secure Wearable, Ultra-Low-Power Networked Sensors for Soldier Health Monitoring: Insights from the CAPSARII project
 *Luciano Bozzi, Christian Celidonio, Umberto Nuzzi, Massimo Biagini, Stefano Cherubin, Asbjørn Djupdal, +6 more*, 2026, arXiv (cs.ET), preprint
 [arxiv](https://arxiv.org/abs/2611.20187)
 
-### 946. The Provenance-Privacy Paradox: Can Private Cloud Compute (PCC) Prove That Apple Reference Images Are Not Used for Learning?
+### 948. The Provenance-Privacy Paradox: Can Private Cloud Compute (PCC) Prove That Apple Reference Images Are Not Used for Learning?
 *Mohammad I. Husain, Viet Nguyen*, 2026, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2611.21590)
 
-### 947. Beyond Error Mitigation: Using Boosting for Noisy Quantum Machine Learning
+### 949. Beyond Error Mitigation: Using Boosting for Noisy Quantum Machine Learning
 *Anastasiia Lukianenko, Yash J. Patel, Nurbolat Kenbayev, Vedran Dunjko*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2611.25752)
 
-### 948. Quantum Recurrent Unit: An Effective and Parameter-Efficient Quantum Neural Network Architecture for NISQ Devices
+### 950. Quantum Recurrent Unit: An Effective and Parameter-Efficient Quantum Neural Network Architecture for NISQ Devices
 *Tzong-Daw Wu, Hsi-Sheng Goan*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2601.18164)
 
-### 949. Noise-regularized training of quantum circuit Born machines under a finite shot budget
+### 951. Noise-regularized training of quantum circuit Born machines under a finite shot budget
 *Hoang M. Ngo, Quan Nguyen, Jung Taek Seo, Wanli Xing, My T. Thai*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2611.06630)
 
-### 950. Rotation-Invariant Machine Learning for Highly Symmetric Molecular Configurations
+### 952. Rotation-Invariant Machine Learning for Highly Symmetric Molecular Configurations
 *Logan Bolton, Tomas Karella, Nicholas Lubbers, Nathaniel Philip Gorski, Emily Shinkle, Alice Elisabeth Anastasia Allen, +2 more*, 2026, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2611.21308)
 
-### 951. Restoring quantum neural network trainability through reusable calibration
+### 953. Restoring quantum neural network trainability through reusable calibration
 *Ruizhe Shen, Xianquan Yan, Kenji Kawaguchi, Ching Hua Lee*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2611.21748)
 
-### 952. Latent Style-based Quantum Wasserstein GAN for Drug Design
+### 954. Latent Style-based Quantum Wasserstein GAN for Drug Design
 *Julien Baglio, Yacine Haddad, Richard Polifka*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2603.22399)
 
-### 953. The Price of an Explanation: What Demanding Verifiable Artifacts Costs, and What It Buys Back
+### 955. The Price of an Explanation: What Demanding Verifiable Artifacts Costs, and What It Buys Back
 *Edgar A. Duéñez-Guzmán, Eduardo Dueñez, Edgar Said Hernandez Sanchez, Suzanne Sadedin*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2611.25896)
 
-### 954. Scaling classical hardware for accurate real-time quantum error correction
+### 956. Scaling classical hardware for accurate real-time quantum error correction
 *Chenyang Jin, Susanne F. Yelin, Andi Gu*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2611.26447)
 
-### 955. Towards Self-Organizing Channel Coding in 6G-Enabled IoT Networks: Trends, Cognitive Architectures, and Open Challenges
+### 957. Towards Self-Organizing Channel Coding in 6G-Enabled IoT Networks: Trends, Cognitive Architectures, and Open Challenges
 *M. Moazam Azeem, Adil Raja, Ayaz Ahmad*, 2026, arXiv (cs.ET), preprint
 [arxiv](https://arxiv.org/abs/2611.19169)
 
-### 956. Revisiting Quantum Code Generation: Where Should Domain Knowledge Live?
+### 958. Revisiting Quantum Code Generation: Where Should Domain Knowledge Live?
 *Oscar Novo, Oscar Bastidas-Jossa, Alberto Calvo, Antonio Peris, Carlos Kuchkovsky*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2603.22184)
 
-### 957. Machine-learned syndrome post-selection for reliable quantum error correction
+### 959. Machine-learned syndrome post-selection for reliable quantum error correction
 *Tobias Haug, Askery Canabarro, Leandro Aolita*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.19563)
 
-### 958. MDQEC-QAS: Meta-Decoding for Quantum Error Correction with Hardware-Aware VQC Search and Confidence-Gated Recovery
+### 960. MDQEC-QAS: Meta-Decoding for Quantum Error Correction with Hardware-Aware VQC Search and Confidence-Gated Recovery
 *Prashant Kumar Choudhary, Nouhaila Innan, Muhammad Shafique, Rajeev Singh*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.10707)
 
-### 959. LiftDiff: Guided Discrete Diffusion for Quantum Code Construction
+### 961. LiftDiff: Guided Discrete Diffusion for Quantum Code Construction
 *Yotam Peled, Eliya Nachmani*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.25213)
 
-### 960. Performance of Krotov, PRONTO and PINN for optimal control of quantum gates
+### 962. Performance of Krotov, PRONTO and PINN for optimal control of quantum gates
 *Martín D. Jiménez, Murilo D. Forlevesi, Emanuel F. de Lima, Leonardo K. Castelano*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.23276)
 
-### 961. Generative learning of time series with holographic quantum circuit sampling
+### 963. Generative learning of time series with holographic quantum circuit sampling
 *Bingzhi Zhang, Matthew W. Lee, Tom Finke, Quntao Zhuang*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.15083)
 
-### 962. Quantum Circuit Generation via test-time learning with large language models
+### 964. Quantum Circuit Generation via test-time learning with large language models
 *Adriano Macarone-Palmieri, Rosario Lo Franco*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2602.03466)
 
-### 963. TATVA: A Reinforcement Learning Framework for Quantum Circuit Synthesis
+### 965. TATVA: A Reinforcement Learning Framework for Quantum Circuit Synthesis
 *Om Bhamare, Aryan Jadhav, Manas Shinde, Prithvi Shinde*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.00945)
 
-### 964. Testing hardware quantum machine learning claims with a null circuit: fill prediction on Binance futures with 129 qubits of an IBM Heron processor
+### 966. Testing hardware quantum machine learning claims with a null circuit: fill prediction on Binance futures with 129 qubits of an IBM Heron processor
 *Muhammad Faryad*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.41268)
 
-### 965. Parity Supervision as a Driver of Generalization in Quantum Generative Modeling
+### 967. Parity Supervision as a Driver of Generalization in Quantum Generative Modeling
 *Markus Baumann, Daniel Hein, Steffen Udluft, Tobias Rohe, Claudia Linnhoff-Popien, Jonas Stein*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.10258)
 
-### 966. GENIE: learned quantum circuits as embedding impurity solvers, and why compactness, not correlation strength, decides when they work
+### 968. GENIE: learned quantum circuits as embedding impurity solvers, and why compactness, not correlation strength, decides when they work
 *Awadhoot Vijay Loharkar, Arcesio Castañeda Medina*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.41957)
 
-### 967. DistributedEstimator: Distributed Training of Quantum Neural Networks via Circuit Cutting
+### 969. DistributedEstimator: Distributed Training of Quantum Neural Networks via Circuit Cutting
 *Prabhjot Singh, Adel N. Toosi, Rajkumar Buyya*, 2026, arXiv (cs.DC), preprint
 [arxiv](https://arxiv.org/abs/2602.16233)
 
-### 968. QASM-Eval: A Dataset to Train and Evaluate LLMs on OpenQASM-3 Beyond Quantum Circuits
+### 970. QASM-Eval: A Dataset to Train and Evaluate LLMs on OpenQASM-3 Beyond Quantum Circuits
 *Zhenxiao Fu, Lei Jiang, Fan Chen*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2605.30358)
 
-### 969. HQNN-CL: Regime-Aware Hybrid Quantum Neural Network with Continual Learning for Financial Forecasting
+### 971. HQNN-CL: Regime-Aware Hybrid Quantum Neural Network with Continual Learning for Financial Forecasting
 *Muhammad Atif Saeed, Akhtar Jamil, Subhan Ullah*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2611.02091)
 
-### 970. Quantum Circuits in Diffusion Models: A Fair-Comparison Study and a Mechanistic Analysis of Angle-Embedding Failures
+### 972. Quantum Circuits in Diffusion Models: A Fair-Comparison Study and a Mechanistic Analysis of Angle-Embedding Failures
 *Jaeuk Kim, Sanghoon Yoo*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2607.09108)
 
-### 971. Quantum-Grassmann-Plucker Token Mixing for Deep Learning-Based Post-Disaster Damage Assessment
+### 973. Quantum-Grassmann-Plucker Token Mixing for Deep Learning-Based Post-Disaster Damage Assessment
 *Kooroush Farahkhah, Umut Lagap, Taha Rezaei, Saman Ghaffarian*, 2026, arXiv (cs.CV), preprint
 [arxiv](https://arxiv.org/abs/2608.30633)
 
-### 972. Who Earns the Safety? Intervention-Aware Quantum Predictive Control with Safety Attribution
+### 974. Who Earns the Safety? Intervention-Aware Quantum Predictive Control with Safety Attribution
 *Yifan Wang*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2606.09778)
 
-### 973. Trainability-Simulability Tradeoff in Parameterized IQP-based Reinforcement Learning Policies
+### 975. Trainability-Simulability Tradeoff in Parameterized IQP-based Reinforcement Learning Policies
 *André Sequeira*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2611.10793)
 
-### 974. Domain Generalization with Quantum Enhancement for Medical Image Classification: A Lightweight Approach for Cross-Center Deployment
+### 976. Domain Generalization with Quantum Enhancement for Medical Image Classification: A Lightweight Approach for Cross-Center Deployment
 *Jingsong Xia, Siqi Wang*, 2026, arXiv (cs.CV), preprint
 [arxiv](https://arxiv.org/abs/2601.17862)
 
-### 975. Structured Hamiltonian Learning for Multiqubit Conditional Phase Gates
+### 977. Structured Hamiltonian Learning for Multiqubit Conditional Phase Gates
 *Xiu-Hao Deng*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.27629)
 
-### 976. Quantifying Quanvolutional Neural Networks Robustness for Speech in Healthcare Applications
+### 978. Quantifying Quanvolutional Neural Networks Robustness for Speech in Healthcare Applications
 *Ha Tran, Bipasha Kashyap, Pubudu N. Pathirana*, 2026, arXiv (cs.SD), preprint
 [arxiv](https://arxiv.org/abs/2601.02432)
 
-### 977. Architecture Shape Governs QNN Trainability: Jacobian Null Space Growth and Parameter Efficiency
+### 979. Architecture Shape Governs QNN Trainability: Jacobian Null Space Growth and Parameter Efficiency
 *Michael Poppel, David Bucher, Maximilian Zorn, Markus Baumann, Sebastian Wölckert, Claudia Linnhoff-Popien, +2 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.05942)
 
-### 978. Structured Scaling of AI Discovery Across Diverse Scientific Domains
+### 980. Structured Scaling of AI Discovery Across Diverse Scientific Domains
 *Haotian Ye, Haowei Lin, Jingyi Tang, Yizhen Luo, Rahul Thapa, Caiyin Yang, +6 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2604.19341)
 
-### 979. A rigorous hybridization of variational quantum eigensolver with classical neural network
+### 981. A rigorous hybridization of variational quantum eigensolver with classical neural network
 *Minwoo James Kim, Kyoung Keun Park, Kyungmin Lee, Jeongho Bang, Taehyun Kim*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2602.17295)
 
-### 980. Emergence Transformer: Dynamical Temporal Attention Matters
+### 982. Emergence Transformer: Dynamical Temporal Attention Matters
 *Zihan Zhou, Bo-Wei Qin, Kai Du, Wei Lin*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2604.19816)
 
-### 981. Benchmarking Large Language Models on Repairing Qiskit Programs using Bugs4Q
+### 983. Benchmarking Large Language Models on Repairing Qiskit Programs using Bugs4Q
 *Saumya Brahmbhatt, Mitali Hukkeri, Dongchan Kim, M. V. Panduranga Rao, Lei Zhang*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2607.09007)
 
-### 982. QTestBench: A Test Framework for Evaluating LLM-Generated Quantum Code
+### 984. QTestBench: A Test Framework for Evaluating LLM-Generated Quantum Code
 *Meriem Terki, Nouhaila Innan, Minghao Shao, Muhammad Kashif, Alberto Marchisio, Muhammad Shafique*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2610.13811)
 
-### 983. Autonomous Code Migration for Quantum Programming Languages: A Case Study with QED-C Benchmarks
+### 985. Autonomous Code Migration for Quantum Programming Languages: A Case Study with QED-C Benchmarks
 *W. Michael Brown, Thien Nguyen, Avimita Chatterjee, Thomas Lubinski*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.12187)
 
-### 984. Beyond Rules: LLM-Powered Linting for Quantum Programs
+### 986. Beyond Rules: LLM-Powered Linting for Quantum Programs
 *Pietro Cassieri, Giuseppe Scanniello, Seung Yeob Shin, Fabrizio Pastore, Domenico Bianculli*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2605.03943)
 
-### 985. A Protocol-Guided LLM Agent for Quantum Program Synthesis and Execution
+### 987. A Protocol-Guided LLM Agent for Quantum Program Synthesis and Execution
 *Ming-Kang Ho, Tai-Yue Li*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.20258)
 
-### 986. Large Language Models for Quantum Code Translation: An Exploratory Study
+### 988. Large Language Models for Quantum Code Translation: An Exploratory Study
 *Xiyuan Li, Yuechen Li, Jianjun Zhao*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2610.34841)
 
-### 987. KQFuzz: Knowledge-Guided Fuzzing for Quantum Libraries via Large Language Models
+### 989. KQFuzz: Knowledge-Guided Fuzzing for Quantum Libraries via Large Language Models
 *Fuyuan Xia, Qixin Zhang, Chenhao Ying, Haojin Zhu, Shuai Wang, Yuan Luo, +2 more*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2607.25647)
 
-### 988. QuanBench+: A Unified Multi-Framework Benchmark for LLM-Based Quantum Code Generation
+### 990. QuanBench+: A Unified Multi-Framework Benchmark for LLM-Based Quantum Code Generation
 *Ali Slim, Haydar Hamieh, Jawad Kotaich, Yehya Ghosn, Mahdi Chehimi, Ammar Mohanna, +2 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2604.08570)
 
-### 989. Adaptive Hamiltonian Identification via Quantum Reinforcement Learning under Non-Stationary Dynamics
+### 991. Adaptive Hamiltonian Identification via Quantum Reinforcement Learning under Non-Stationary Dynamics
 *Jawaher Kaldari, Saif Al-Kuwari*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2611.26241)
 
-### 990. AI-enhanced tuning of quantum dot Hamiltonians toward Majorana modes
+### 992. AI-enhanced tuning of quantum dot Hamiltonians toward Majorana modes
 *Mateusz Krawczyk, Jarosław Pawłowski*, 2026, arXiv (cond-mat.mes-hall), preprint
 [arxiv](https://arxiv.org/abs/2601.02149)
 
-### 991. Digital Quantum Reservoir Computing for ATM Time Series Prediction
+### 993. Digital Quantum Reservoir Computing for ATM Time Series Prediction
 *Chiara Vercellino, Giacomo Vitali, Valeria Zaffaroni, Francesca Cibrario, Emanuele Dri, Paolo Viviani, +2 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2606.04686)
 
-### 992. A Quantum Reservoir for Neurodynamical Forecasting
+### 994. A Quantum Reservoir for Neurodynamical Forecasting
 *Annemarie Wolff, Kathleen Hamilton, Kahn Rhrissorrakrai, Laxmi Parida, Filippo Utro, Guillaume Dumas*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.00139)
 
-### 993. Learning Temporal Patterns in Financial Time Series: A Comparative Study of Quantum LSTM and Quantum Reservoir Computing
+### 995. Learning Temporal Patterns in Financial Time Series: A Comparative Study of Quantum LSTM and Quantum Reservoir Computing
 *Danyal Maheshwari, Gerhard Hellstern, Martin Zaefferer, Martin Braun, Tanja Döhler*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.02656)
 
-### 994. Multivariate quantum reservoir computing with discrete and continuous variable systems
+### 996. Multivariate quantum reservoir computing with discrete and continuous variable systems
 *Tobias Fellner, Jonas Merklinger, Christian Holm*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2604.08427)
 
-### 995. Data re-uploading in Quantum Reservoir Computing
+### 997. Data re-uploading in Quantum Reservoir Computing
 *Saud Čindrak, Kaito Kobayashi, Lara Giebeler, Kathy Lüdge*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2611.17913)
 
-### 996. Recurrent Quantum Feature Maps for Reservoir Computing
+### 998. Recurrent Quantum Feature Maps for Reservoir Computing
 *Utkarsh Singh, Aaron Z. Goldberg, Christoph Simon, Khabat Heshami*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2604.03469)
 
-### 997. A Quantum Reservoir Computing Approach to Quantum Stock Movement Forecasting in Quantum-Invested Markets
+### 999. A Quantum Reservoir Computing Approach to Quantum Stock Movement Forecasting in Quantum-Invested Markets
 *Wendy Otieno, Alexandre Zagoskin, Alexander G. Balanov, Juan Totero Gongora, Sergey E. Savel'ev*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2602.13094)
 
-### 998. Efficient time-series prediction on NISQ devices via time-delayed quantum extreme learning machine
+### 1000. Efficient time-series prediction on NISQ devices via time-delayed quantum extreme learning machine
 *Mio Kawanabe, Saud Cindrak, Kathy Ludge, Jun-ichi Shirakashi, Tetsuo Shibuya, Hiroshi Imai*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2602.21544)
 
-### 999. Benchmarking memory and nonlinear processing capacity of quantum recurrent neural networks for time series prediction
+### 1001. Benchmarking memory and nonlinear processing capacity of quantum recurrent neural networks for time series prediction
 *José Daniel Viqueira, Andrés Gómez, David Mera*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2611.21552)
 
-### 1000. Quantum Recurrent Architectures for Financial Time Series Prediction
+### 1002. Quantum Recurrent Architectures for Financial Time Series Prediction
 *Danyal Maheshwari, Gerhard Hellstern, Martin Zaefferer, Martin Braun, Tanja Döhler*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2611.15298)
 
-### 1001. Systematic Experiment Tracking in Quantum Software: A Case Study of Reservoir Computing with Error Mitigation
+### 1003. Systematic Experiment Tracking in Quantum Software: A Case Study of Reservoir Computing with Error Mitigation
 *Otso Kinanen, Valter Uotila, Vlad Stirbu*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.24264)
 
-### 1002. Tree Tensor Network Reservoir Computing: Hierarchical Ensemble with Invariant Phase Boundaries
+### 1004. Tree Tensor Network Reservoir Computing: Hierarchical Ensemble with Invariant Phase Boundaries
 *Daiki Sasaki, Chih-Chieh Chen, Tomah Sogabe*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.24127)
 
-### 1003. Hybrid Quantum-Classical Machine Learning Algorithms for Multi-Output Time-Series Forecasting at Utility Scale
+### 1005. Hybrid Quantum-Classical Machine Learning Algorithms for Multi-Output Time-Series Forecasting at Utility Scale
 *Mackenson Polché, Varun Puram, Aditi Lal, Weronika Golletz, Joan Étude Arrow, Vardaan Sahgal, +3 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.24252)
 
-### 1004. Quantum extreme learning for forecasting experimental chaotic electronic circuits
+### 1006. Quantum extreme learning for forecasting experimental chaotic electronic circuits
 *Mohammad Sharifian, Qingyu Li, Chiranjib Mukhopadhyay, Abolfazl Bayat, Ludovico Minati*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.13388)
 
-### 1005. Quantum Key Distribution Secured Federated Learning for Channel Estimation and Radar Spectrum Sensing in 6G Networks
+### 1007. Quantum Key Distribution Secured Federated Learning for Channel Estimation and Radar Spectrum Sensing in 6G Networks
 *Ferhat Ozgur Catak, Murat Kuzlu, Jungwon Seo, Umit Cali*, 2026, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2603.15649)
 
-### 1006. QML for Quantum Sensing under Measurement-Induced Information Loss
+### 1008. QML for Quantum Sensing under Measurement-Induced Information Loss
 *Sounak Bhowmik, Himanshu Thapliyal*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.23934)
 
-### 1007. Machine Learning-Based Characterisation of the Non-Markovian Dynamics of a Nitrogen-Vacancy Centre
+### 1009. Machine Learning-Based Characterisation of the Non-Markovian Dynamics of a Nitrogen-Vacancy Centre
 *Tom Lannon, Mauro Paternostro, John Martin Gregg, Amit Kumar*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2608.27632)
 
-### 1008. Fast Single Nitrogen-Vacancy Center Ramsey Characterization using a Physics-Informed Neural Network
+### 1010. Fast Single Nitrogen-Vacancy Center Ramsey Characterization using a Physics-Informed Neural Network
 *Chao Shang, Gregory D. Fuchs*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2603.14144)
 
-### 1009. Lie Group Diffusion Models for Hardware-Aware Quantum Circuit Synthesis
+### 1011. Lie Group Diffusion Models for Hardware-Aware Quantum Circuit Synthesis
 *Jyotirmai Singh*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2606.29636)
 
-### 1010. From Characterization To Construction: Generative Quantum Circuit Synthesis from Gate Set Tomography Data
+### 1012. From Characterization To Construction: Generative Quantum Circuit Synthesis from Gate Set Tomography Data
 *King Yiu Yu, Aritra Sarkar, Erbing Hua, Maximilian Rimbach-Russ, Ryoichi Ishihara, Sebastian Feld*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2605.01367)
 
-### 1011. Bridging Quantum Computing Paradigms toward Semiconductor Yield: A Controlled CV-versus-DV Comparison on Wafer-Map Defect Classification
+### 1013. Bridging Quantum Computing Paradigms toward Semiconductor Yield: A Controlled CV-versus-DV Comparison on Wafer-Map Defect Classification
 *Yeonhong Kim, Jonghyeok Im, Monu Nath Baitha, Kyoungsik Kim*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.00961)
 
-### 1012. CNet: A Complex-Valued Deep Learning Framework with Wirtinger Autodifferentiation and FFT--Hadamard Convolution
+### 1014. CNet: A Complex-Valued Deep Learning Framework with Wirtinger Autodifferentiation and FFT--Hadamard Convolution
 *Marcel Crasmaru*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2610.08592)
 
-### 1013. Quantum machine learning for efficient reduced order modelling of turbulent flows
+### 1015. Quantum machine learning for efficient reduced order modelling of turbulent flows
 *Han Li, Yutong Lou, Dunhui Xiao*, 2025, arXiv (physics.flu-dyn), preprint
 [arxiv](https://arxiv.org/abs/2511.18552)
 
-### 1014. Learning quantum many-body data locally: A provably scalable framework
+### 1016. Learning quantum many-body data locally: A provably scalable framework
 *Koki Chinzei, Quoc Hoan Tran, Norifumi Matsumoto, Yasuhiro Endo, Hirotaka Oshima*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2509.13705)
 
-### 1015. Adaptive Conformal Prediction for Quantum Machine Learning
+### 1017. Adaptive Conformal Prediction for Quantum Machine Learning
 *Douglas Spencer, Samual Nicholls, Michele Caprio*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2511.18225)
 
-### 1016. Learning to Measure Quantum Neural Networks
+### 1018. Learning to Measure Quantum Neural Networks
 *Samuel Yen-Chi Chen, Huan-Hsin Tseng, Hsin-Yi Lin, Shinjae Yoo*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2501.05663)
 
-### 1017. Robust Iterative Learning Hidden Quantum Markov Models
+### 1019. Robust Iterative Learning Hidden Quantum Markov Models
 *Ning Ning*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2510.23237)
 
-### 1018. QAISim: A Toolkit for Modeling and Simulation of AI in Quantum Cloud Computing Environments
+### 1020. QAISim: A Toolkit for Modeling and Simulation of AI in Quantum Cloud Computing Environments
 *Irwindeep Singh, Sukhpal Singh Gill, Jinzhao Sun, Jan Mol*, 2025, arXiv (cs.DC), preprint
 [arxiv](https://arxiv.org/abs/2512.17918)
 
-### 1019. Neural Decoders for Universal Quantum Algorithms
+### 1021. Neural Decoders for Universal Quantum Algorithms
 *J. Pablo Bonilla Ataides, Andi Gu, Susanne F. Yelin, Mikhail D. Lukin*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2509.11370)
 
-### 1020. A Symmetry-Integrated Approach to Surface Code Decoding
+### 1022. A Symmetry-Integrated Approach to Surface Code Decoding
 *Hoshitaro Ohnishi, Hideo Mukai*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2509.10164)
 
-### 1021. Qubit-centric Transformer for Surface Code Decoding
+### 1023. Qubit-centric Transformer for Surface Code Decoding
 *Seong-Joon Park, Hee-Youl Kwak, Yongjune Kim*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2510.11593)
 
-### 1022. Architectural mechanisms of a universal fault-tolerant quantum computer
+### 1024. Architectural mechanisms of a universal fault-tolerant quantum computer
 *Dolev Bluvstein, Alexandra A. Geim, Sophie H. Li, Simon J. Evered, J. Pablo Bonilla Ataides, Gefen Baranes, +6 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.20661)
 
-### 1023. LUNA: LUT-Based Neural Architecture for Fast and Low-Cost Qubit Readout
+### 1025. LUNA: LUT-Based Neural Architecture for Fast and Low-Cost Qubit Readout
 *M. A. Farooq, G. Di Guglielmo, A. Rajagopala, N. Tran, V. A. Chhabria, A. Arora*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2512.07808)
 
-### 1024. Lyapunov-Aware Quantum-Inspired Reinforcement Learning for Continuous-Time Vehicle Control: A Feasibility Study
+### 1026. Lyapunov-Aware Quantum-Inspired Reinforcement Learning for Continuous-Time Vehicle Control: A Feasibility Study
 *Nutkritta Kraipatthanapong, Natthaphat Thathong, Pannita Suksawas, Thanunnut Klunklin, Kritin Vongthonglua, Krit Attahakul, +1 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2510.18852)
 
-### 1025. Quantum Noise Tomography with Physics-Informed Neural Networks
+### 1027. Quantum Noise Tomography with Physics-Informed Neural Networks
 *Antonin Sulc*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2509.11911)
 
-### 1026. Quantum Phase Space Tomography for Electromagnetic Biomaterial Imaging
+### 1028. Quantum Phase Space Tomography for Electromagnetic Biomaterial Imaging
 *Alessandro Settimi*, 2025, arXiv (physics.optics), preprint
 [arxiv](https://arxiv.org/abs/2509.00534)
 
-### 1027. Variational decision diagrams for quantum-inspired machine learning applications
+### 1029. Variational decision diagrams for quantum-inspired machine learning applications
 *Vladimir Vargas-Calderón, Santiago Acevedo-Mancera, Herbert Vinck-Posada*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2502.04271)
 
-### 1028. Transformer-Based Neural Networks Backflow for Strongly Correlated Electronic Structure
+### 1030. Transformer-Based Neural Networks Backflow for Strongly Correlated Electronic Structure
 *Huan Ma, Bowen Kan, Honghui Shang, Jinlong Yang*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2509.25720)
 
-### 1029. Accurate Ab-initio Neural-network Solutions to Large-Scale Electronic Structure Problems
+### 1031. Accurate Ab-initio Neural-network Solutions to Large-Scale Electronic Structure Problems
 *Michael Scherbela, Nicholas Gao, Philipp Grohs, Stephan Günnemann*, 2025, arXiv (physics.comp-ph), preprint
 [arxiv](https://arxiv.org/abs/2504.06087)
 
-### 1030. Quantum Algorithm Software for Condensed Matter Physics
+### 1032. Quantum Algorithm Software for Condensed Matter Physics
 *T. Farajollahpour*, 2025, arXiv (cond-mat.str-el), preprint
 [arxiv](https://arxiv.org/abs/2506.09308)
 
-### 1031. Bayesian perspectives for quantum states and application to ab initio quantum chemistry
+### 1033. Bayesian perspectives for quantum states and application to ab initio quantum chemistry
 *Yannic Rath, Massimo Bortone, George H. Booth*, 2025, arXiv (cond-mat.str-el), preprint
 [arxiv](https://arxiv.org/abs/2508.21729)
 
-### 1032. Machine learning applications in cold atom quantum simulators
+### 1034. Machine learning applications in cold atom quantum simulators
 *Henning Schlömer, Annabelle Bohrdt*, 2025, arXiv (cond-mat.quant-gas), preprint
 [arxiv](https://arxiv.org/abs/2509.08011)
 
-### 1033. Enhancing Machine Learning for Imbalanced Medical Data: A Quantum-Inspired Approach to Synthetic Oversampling (QI-SMOTE)
+### 1035. Enhancing Machine Learning for Imbalanced Medical Data: A Quantum-Inspired Approach to Synthetic Oversampling (QI-SMOTE)
 *Vikas Kashtriya, Pardeep Singh*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2509.02863)
 
-### 1034. Quantum-Informed Contrastive Learning with Dynamic Mixup Augmentation for Class-Imbalanced Expert Systems
+### 1036. Quantum-Informed Contrastive Learning with Dynamic Mixup Augmentation for Class-Imbalanced Expert Systems
 *Md Abrar Jahin, Adiba Abid, M. F. Mridha*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2506.13987)
 
-### 1035. Fault-Tolerant Qudit Gate Optimization in Solid-State Quantum Memory
+### 1037. Fault-Tolerant Qudit Gate Optimization in Solid-State Quantum Memory
 *William Boone Samuels*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2503.03578)
 
-### 1036. Large Language Models Can Help Mitigate Barren Plateaus in Quantum Neural Networks
+### 1038. Large Language Models Can Help Mitigate Barren Plateaus in Quantum Neural Networks
 *Jun Zhuang, Chaowen Guan*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2502.13166)
 
-### 1037. Geometric Optimization on Lie Groups: A Lie-Theoretic Explanation of Barren Plateau Mitigation for Variational Quantum Algorithms
+### 1039. Geometric Optimization on Lie Groups: A Lie-Theoretic Explanation of Barren Plateau Mitigation for Variational Quantum Algorithms
 *Zhehao Yi, Rahul Bhadani*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2512.02078)
 
-### 1038. Multivariate unbounded quantum regression via log-ratio probabilities mitigating barren plateaus
+### 1040. Multivariate unbounded quantum regression via log-ratio probabilities mitigating barren plateaus
 *Jaemin Seo*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.20135)
 
-### 1039. TAPAS: Datasets for Learning the Learning with Errors Problem
+### 1041. TAPAS: Datasets for Learning the Learning with Errors Problem
 *Eshika Saxena, Alberto Alfarano, François Charton, Emily Wenger, Kristin Lauter*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2510.08797)
 
-### 1040. NoMod: A Non-modular Attack on Module Learning With Errors
+### 1042. NoMod: A Non-modular Attack on Module Learning With Errors
 *Cristian Bassotto, Ermes Franch, Marina Krček, Stjepan Picek*, 2025, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2510.02162)
 
-### 1041. VLWE: Variety-based Learning with Errors for Vector Encryption through Algebraic Geometry
+### 1043. VLWE: Variety-based Learning with Errors for Vector Encryption through Algebraic Geometry
 *Dongfang Zhao*, 2025, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2502.07284)
 
-### 1042. Side Channel Analysis in Homomorphic Encryption
+### 1044. Side Channel Analysis in Homomorphic Encryption
 *Baraq Ghaleb, William J Buchanan*, 2025, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2505.11058)
 
-### 1043. Machine Learning Approach towards Quantum Error Mitigation for Accurate Molecular Energetics
+### 1045. Machine Learning Approach towards Quantum Error Mitigation for Accurate Molecular Energetics
 *Srushti Patil, Dibyendu Mondal, Rahul Maitra*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2504.07077)
 
-### 1044. Scalable Quantum Error Mitigation with Neighbor-Informed Learning
+### 1046. Scalable Quantum Error Mitigation with Neighbor-Informed Learning
 *Zhenyu Chen, Bin Cheng, Minbo Gao, Xiaodie Lin, Ruiqi Zhang, Zhaohui Wei, +1 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2512.12578)
 
-### 1045. Compilation, Optimization, Error Mitigation, and Machine Learning in Quantum Algorithms
+### 1047. Compilation, Optimization, Error Mitigation, and Machine Learning in Quantum Algorithms
 *Shuangbao Paul Wang, Jianzhou Mao, Eric Sakk*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.15760)
 
-### 1046. Personalized Improvement of Standard Readout Error Mitigation using Low-Depth Circuits and Machine Learning
+### 1048. Personalized Improvement of Standard Readout Error Mitigation using Low-Depth Circuits and Machine Learning
 *Melody Lee*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.03920)
 
-### 1047. A scalable and real-time neural decoder for topological quantum codes
+### 1049. A scalable and real-time neural decoder for topological quantum codes
 *Andrew W. Senior, Thomas Edlich, Francisco J. H. Heras, Lei M. Zhang, Oscar Higgott, James S. Spencer, +6 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2512.07737)
 
-### 1048. Machine Learning Decoding of Circuit-Level Noise for Bivariate Bicycle Codes
+### 1050. Machine Learning Decoding of Circuit-Level Noise for Bivariate Bicycle Codes
 *John Blue, Harshil Avlani, Zhiyang He, Liu Ziyin, Isaac L. Chuang*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2504.13043)
 
-### 1049. Fully convolutional 3D neural network decoders for surface codes with syndrome circuit noise
+### 1051. Fully convolutional 3D neural network decoders for surface codes with syndrome circuit noise
 *Spiro Gicev, Lloyd C. L. Hollenberg, Muhammad Usman*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.16113)
 
-### 1050. Generative Decoding for Quantum Error-correcting Codes
+### 1052. Generative Decoding for Quantum Error-correcting Codes
 *Hanyan Cao, Feng Pan, Dongyang Feng, Yijia Wang, Pan Zhang*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2503.21374)
 
-### 1051. Accelerating Inference for Multilayer Neural Networks with Quantum Computers
+### 1053. Accelerating Inference for Multilayer Neural Networks with Quantum Computers
 *Arthur G. Rattew, Po-Wei Huang, Naixu Guo, Lirandë Pira, Patrick Rebentrost*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2510.07195)
 
-### 1052. Quantum-Embedded Dynamic Security Control using Hybrid Deep Reinforcement Learning
+### 1054. Quantum-Embedded Dynamic Security Control using Hybrid Deep Reinforcement Learning
 *Amin Masoumi, Mert Korkali*, 2025, arXiv (eess.SY), preprint
 [arxiv](https://arxiv.org/abs/2512.04095)
 
-### 1053. Efficient Preparation of Quantum States via Randomized Truncation
+### 1055. Efficient Preparation of Quantum States via Randomized Truncation
 *Yue Wang, Xiao-Ming Zhang, Xiao Yuan, Qi Zhao*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2510.12247)
 
-### 1054. Fast and Robust Remote Two-Qubit Gates on Distributed Qubits
+### 1056. Fast and Robust Remote Two-Qubit Gates on Distributed Qubits
 *Yunan Li, Xi Zhang, Weixin Zhang, Ruonan Guo, Yu Zhang, Xinsheng Tan, +1 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2511.01418)
 
-### 1055. Machine-Learning-Assisted Photonic Device Development: A Multiscale Approach from Theory to Characterization
+### 1057. Machine-Learning-Assisted Photonic Device Development: A Multiscale Approach from Theory to Characterization
 *Yuheng Chen, Alexander Montes McNeil, Taehyuk Park, Blake A. Wilson, Vaishnavi Iyer, Michael Bezick, +6 more*, 2025, arXiv (physics.optics), preprint
 [arxiv](https://arxiv.org/abs/2506.20056)
 
-### 1056. A review of quantum machine learning and quantum-inspired applied methods to computational fluid dynamics
+### 1058. A review of quantum machine learning and quantum-inspired applied methods to computational fluid dynamics
 *Cesar A. Amaral, Vinícius L. Oliveira, Juan P. L. C. Salazar, Eduardo I. Duzzioni*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2510.14099)
 
-### 1057. Local surrogates for quantum machine learning
+### 1059. Local surrogates for quantum machine learning
 *Sreeraj Rajindran Nair, Christopher Ferrie*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.09425)
 
-### 1058. Quantum Neural Ordinary and Partial Differential Equations
+### 1060. Quantum Neural Ordinary and Partial Differential Equations
 *Yu Cao, Shi Jin, Nana Liu*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2508.18326)
 
-### 1059. HMAE: Self-Supervised Few-Shot Learning for Quantum Spin Systems
+### 1061. HMAE: Self-Supervised Few-Shot Learning for Quantum Spin Systems
 *Ibne Farabi Shihab, Sanjeda Akter, Anuj Sharma*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2505.03140)
 
-### 1060. DistMLIP: A Distributed Inference Platform for Machine Learning Interatomic Potentials
+### 1062. DistMLIP: A Distributed Inference Platform for Machine Learning Interatomic Potentials
 *Kevin Han, Bowen Deng, Amir Barati Farimani, Gerbrand Ceder*, 2025, arXiv (cs.DC), preprint
 [arxiv](https://arxiv.org/abs/2506.02023)
 
-### 1061. Equivariant Machine Learning Interatomic Potentials with Global Charge Redistribution
+### 1063. Equivariant Machine Learning Interatomic Potentials with Global Charge Redistribution
 *Moin Uddin Maruf, Sungmin Kim, Zeeshan Ahmad*, 2025, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2503.17949)
 
-### 1062. Unsupervised Machine Learning for Experimental Detection of Quantum-Many-Body Phase Transitions
+### 1064. Unsupervised Machine Learning for Experimental Detection of Quantum-Many-Body Phase Transitions
 *Ron Ziv, David Wei, Antonio Rubio-Abadal, Daniel Adler, Anna Keselman, Eran Lustig, +4 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2512.01091)
 
-### 1063. Quantum circuit complexity and unsupervised machine learning of topological order
+### 1065. Quantum circuit complexity and unsupervised machine learning of topological order
 *Yanming Che, Clemens Gneiting, Xiaoguang Wang, Franco Nori*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2508.04486)
 
-### 1064. Physics-Informed Generative Machine Learning for Accelerated Quantum-centric Supercomputing
+### 1066. Physics-Informed Generative Machine Learning for Accelerated Quantum-centric Supercomputing
 *Chayan Patra, Dibyendu Mondal, Sonaldeep Halder, Dipanjali Halder, Mostafizur Rahaman Laskar, Richa Goel, +1 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2512.06858)
 
-### 1065. Meta-learning of Gibbs states for many-body Hamiltonians with applications to Quantum Boltzmann Machines
+### 1067. Meta-learning of Gibbs states for many-body Hamiltonians with applications to Quantum Boltzmann Machines
 *Ruchira V Bhat, Rahul Bhowmick, Avinash Singh, Krishna Kumar Sabapathy*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2507.16373)
 
-### 1066. Improving thermal state preparation of Sachdev-Ye-Kitaev model with reinforcement learning on quantum hardware
+### 1068. Improving thermal state preparation of Sachdev-Ye-Kitaev model with reinforcement learning on quantum hardware
 *Akash Kundu*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2501.11454)
 
-### 1067. Detecting Entanglement in High-Spin Quantum Systems via a Stacking Ensemble of Machine Learning Models
+### 1069. Detecting Entanglement in High-Spin Quantum Systems via a Stacking Ensemble of Machine Learning Models
 *M. Y. Abd-Rabbou, Amr M. Abdallah, Ahmed A. Zahia, Ashraf A. Gouda, Cong-Feng Qiao*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2507.12775)
 
-### 1068. Edge of Many-Body Quantum Chaos in Quantum Reservoir Computing
+### 1070. Edge of Many-Body Quantum Chaos in Quantum Reservoir Computing
 *Kaito Kobayashi, Yukitoshi Motome*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.17547)
 
-### 1069. Quantum Computing and AI: Perspectives on Advanced Automation in Science and Engineering
+### 1071. Quantum Computing and AI: Perspectives on Advanced Automation in Science and Engineering
 *Tadashi Kadowaki*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2505.10012)
 
-### 1070. Entangled Threats: A Unified Kill Chain Model for Quantum Machine Learning Security
+### 1072. Entangled Threats: A Unified Kill Chain Model for Quantum Machine Learning Security
 *Pascal Debus, Maximilian Wendlinger, Kilian Tscharke, Daniel Herr, Cedric Brügmann, Daniel Ohl de Mello, +4 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2507.08623)
 
-### 1071. A Hybrid Classical-Quantum Fine Tuned BERT for Text Classification
+### 1073. A Hybrid Classical-Quantum Fine Tuned BERT for Text Classification
 *Abu Kaisar Mohammad Masum, Naveed Mahmud, M. Hassan Najafi, Sercan Aygun*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2511.17677)
 
-### 1072. Influence of Data Dimensionality Reduction Methods on the Effectiveness of Quantum Machine Learning Models
+### 1074. Influence of Data Dimensionality Reduction Methods on the Effectiveness of Quantum Machine Learning Models
 *Aakash Ravindra Shinde, Jukka K. Nurminen*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2511.03320)
 
-### 1073. Efficient Gaussian State Preparation in Quantum Circuits
+### 1075. Efficient Gaussian State Preparation in Quantum Circuits
 *Yichen Xie, Nadav Ben-Ami*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2507.20317)
 
-### 1074. AutoQML: A Framework for Automated Quantum Machine Learning
+### 1076. AutoQML: A Framework for Automated Quantum Machine Learning
 *Marco Roth, David A. Kreplin, Daniel Basilewitsch, João F. Bravo, Dennis Klau, Milan Marinov, +4 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2502.21025)
 
-### 1075. SimQFL: A Quantum Federated Learning Simulator with Real-Time Visualization
+### 1077. SimQFL: A Quantum Federated Learning Simulator with Real-Time Visualization
 *Ratun Rahman, Atit Pokharel, Md Raihan Uddin, Dinh C. Nguyen*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2508.12477)
 
-### 1076. Fault Attacks on ML-based Quantum Control and Error Correction
+### 1078. Fault Attacks on ML-based Quantum Control and Error Correction
 *Anthony Etim, Jakub Szefer*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2512.20077)
 
-### 1077. Taming quantum systems: A tutorial for using shortcuts-to-adiabaticity, quantum optimal control, and reinforcement learning
+### 1079. Taming quantum systems: A tutorial for using shortcuts-to-adiabaticity, quantum optimal control, and reinforcement learning
 *Callum W. Duncan, Pablo M. Poggi, Marin Bukov, Nikolaj Thomas Zinner, Steve Campbell*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2501.16436)
 
-### 1078. Hardware Co-Designed Optimal Control for Programmable Atomic Quantum Processors via Reinforcement Learning
+### 1080. Hardware Co-Designed Optimal Control for Programmable Atomic Quantum Processors via Reinforcement Learning
 *Qian Ding, Dirk Englund*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2504.11737)
 
-### 1079. Robust Quantum Control using Reinforcement Learning from Demonstration
+### 1081. Robust Quantum Control using Reinforcement Learning from Demonstration
 *Shengyong Li, Yidian Fan, Xiang Li, Xinhui Ruan, Qianchuan Zhao, Zhihui Peng, +3 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2503.21085)
 
-### 1080. Achieving fast and robust perfect entangling gates via reinforcement learning
+### 1082. Achieving fast and robust perfect entangling gates via reinforcement learning
 *Leander Grech, Matthias G. Krauss, Mirko Consiglio, Tony J. G. Apollaro, Christiane P. Koch, Simon Hirlaender, +1 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2511.07076)
 
-### 1081. Reinforcement Learning for Optimizing Large Qubit Array based Quantum Sensor Circuits
+### 1083. Reinforcement Learning for Optimizing Large Qubit Array based Quantum Sensor Circuits
 *Laxmisha Ashok Attisara, Sathish Kumar*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2508.21253)
 
-### 1082. Quantum-Inspired Multi Agent Reinforcement Learning for Exploration Exploitation Optimization in UAV-Assisted 6G Network Deployment
+### 1084. Quantum-Inspired Multi Agent Reinforcement Learning for Exploration Exploitation Optimization in UAV-Assisted 6G Network Deployment
 *Mazyar Taghavi, Javad Vahidi*, 2025, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2512.20624)
 
-### 1083. Reinforcement Learning for Quantum Network Control with Application-Driven Objectives
+### 1085. Reinforcement Learning for Quantum Network Control with Application-Driven Objectives
 *Guo Xian Yau, Alexandra Burushkina, Francisco Ferreira da Silva, Subhransu Maji, Philip S. Thomas, Gayane Vardoyan*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2509.10634)
 
-### 1084. A Bit of Freedom Goes a Long Way: Classical and Quantum Algorithms for Reinforcement Learning under a Generative Model
+### 1086. A Bit of Freedom Goes a Long Way: Classical and Quantum Algorithms for Reinforcement Learning under a Generative Model
 *Andris Ambainis, Joao F. Doriguello, Debbie Lim*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2507.22854)
 
-### 1085. Reinforcement Learning for Optimal Control of Spin Magnetometers
+### 1087. Reinforcement Learning for Optimal Control of Spin Magnetometers
 *Logan W. Cooke, Stefanie Czischek*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.21475)
 
-### 1086. Machine Learning for Estimation and Control of Quantum Systems
+### 1088. Machine Learning for Estimation and Control of Quantum Systems
 *Hailan Ma, Bo Qi, Ian R. Petersen, Re-Bing Wu, Herschel Rabitz, Daoyi Dong*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2503.03164)
 
-### 1087. Reinforcement Learning Control of Quantum Error Correction
+### 1089. Reinforcement Learning Control of Quantum Error Correction
 *Volodymyr Sivak, Alexis Morvan, Michael Broughton, Rodrigo G. Cortiñas, Johannes Bausch, Andrew W. Senior, +6 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2511.08493)
 
-### 1088. Q-Policy: Quantum-Enhanced Policy Evaluation for Scalable Reinforcement Learning
+### 1090. Q-Policy: Quantum-Enhanced Policy Evaluation for Scalable Reinforcement Learning
 *Kalyan Cherukuri, Aarav Lala, Yash Yardi*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2505.11862)
 
-### 1089. Quantum Reinforcement Learning-Guided Diffusion Model for Image Synthesis via Hybrid Quantum-Classical Generative Model Architectures
+### 1091. Quantum Reinforcement Learning-Guided Diffusion Model for Image Synthesis via Hybrid Quantum-Classical Generative Model Architectures
 *Chi-Sheng Chen, En-Jui Kuo*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2509.14163)
 
-### 1090. Optimizing the Charging of Open Quantum Batteries using Long Short-Term Memory-Driven Reinforcement Learning
+### 1092. Optimizing the Charging of Open Quantum Batteries using Long Short-Term Memory-Driven Reinforcement Learning
 *Shadab Zakavati, Shahriar Salimi, Behrouz Arash*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2504.19840)
 
-### 1091. Neural Network Architectures for Scalable Quantum State Tomography: Benchmarking and Memristor-Based Acceleration
+### 1093. Neural Network Architectures for Scalable Quantum State Tomography: Benchmarking and Memristor-Based Acceleration
 *Erbing Hua, Steven van Ommen, King Yiu Yu, Jim van Leeuven, Rajendra Bishnoi, Heba Abunahla, +3 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2507.23007)
 
-### 1092. Physics-Informed Neural Networks with Adaptive Constraints for Multi-Qubit Quantum Tomography
+### 1094. Physics-Informed Neural Networks with Adaptive Constraints for Multi-Qubit Quantum Tomography
 *Changchun Feng, Laifa Tao, Lin Chen*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2512.14543)
 
-### 1093. Physics-inspired neural networks as quasi inverse of quantum channels
+### 1095. Physics-inspired neural networks as quasi inverse of quantum channels
 *Sameen Aziz, Muhammad Faryad*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.11716)
 
-### 1094. Learning quantum tomography from incomplete measurements
+### 1096. Learning quantum tomography from incomplete measurements
 *Mateusz Krawczyk, Pavel Baláž, Katarzyna Roszak, Jarosław Pawłowski*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.19428)
 
-### 1095. Machine Learning for Quantum State Tomography: Robust Covariance Matrix Estimation for Squeezed Vacuum States with Thermal Noise
+### 1097. Machine Learning for Quantum State Tomography: Robust Covariance Matrix Estimation for Squeezed Vacuum States with Thermal Noise
 *Juan Camilo Rodrıguez, Hsien-Yi Hsieh, Hua-Li Chen, Ole Steuernagel, Chien-Ming Wu, Ray-Kuang Lee*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2509.21720)
 
-### 1096. Quantum phase classification via partial tomography-based quantum hypothesis testing
+### 1098. Quantum phase classification via partial tomography-based quantum hypothesis testing
 *Akira Tanji, Hiroshi Yano, Naoki Yamamoto*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2504.04101)
 
-### 1097. Geometric Latent Space Tomography with Metric-Preserving Autoencoders
+### 1099. Geometric Latent Space Tomography with Metric-Preserving Autoencoders
 *S. M. Yousuf Iqbal Tomal, Abdullah Al Shafin*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2512.15801)
 
-### 1098. Sequence-Model-Guided Measurement Selection for Quantum State Learning
+### 1100. Sequence-Model-Guided Measurement Selection for Quantum State Learning
 *Jiaxin Huang, Yan Zhu, Giulio Chiribella, Ya-Dong Wu*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2507.09891)
 
-### 1099. Hamiltonian Learning via Inverse Physics-Informed Neural Networks
+### 1101. Hamiltonian Learning via Inverse Physics-Informed Neural Networks
 *Jie Liu, Xin Wang*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.10379)
 
-### 1100. Computed tomography of propagating microwave photons
+### 1102. Computed tomography of propagating microwave photons
 *Qi-Ming Chen, Aarne Keränen, Aashish Sah, Mikko Möttönen*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.20318)
 
-### 1101. Designing Shadow Tomography Protocols by Natural Language Processing
+### 1103. Designing Shadow Tomography Protocols by Natural Language Processing
 *Yadong Wu, Pengfei Zhang, Ce Wang, Juan Yao, Yi-Zhuang You*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2509.12782)
 
-### 1102. Hybrid Quantum--Classical Machine Learning Potential with Variational Quantum Circuits
+### 1104. Hybrid Quantum--Classical Machine Learning Potential with Variational Quantum Circuits
 *Soohaeng Yoo Willow, D. ChangMo Yang, Chang Woo Myung*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2508.04098)
 
-### 1103. Stochastic Entanglement Configuration for Constructive Entanglement Topologies in Quantum Machine Learning with Application to Cardiac MRI
+### 1105. Stochastic Entanglement Configuration for Constructive Entanglement Topologies in Quantum Machine Learning with Application to Cardiac MRI
 *Mehri Mehrnia, Mohammed S. M. Elbaz*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2507.11401)
 
-### 1104. Learning Encodings by Maximizing State Distinguishability: Variational Quantum Error Correction
+### 1106. Learning Encodings by Maximizing State Distinguishability: Variational Quantum Error Correction
 *Nico Meyer, Christopher Mutschler, Andreas Maier, Daniel D. Scherer*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.11552)
 
-### 1105. Machine learning assisted tracking of magnetic objects using quantum diamond magnetometry
+### 1107. Machine learning assisted tracking of magnetic objects using quantum diamond magnetometry
 *Fernando Meneses, Christopher T. -K. Lew, Anand Sivamalai, Andy Sayers, Brant C. Gibson, Andrew D. Greentree, +2 more*, 2025, arXiv (physics.app-ph), preprint
 [arxiv](https://arxiv.org/abs/2502.14683)
 
-### 1106. Quantum Data Encoding and Variational Algorithms: A Framework for Hybrid Quantum Classical Machine Learning
+### 1108. Quantum Data Encoding and Variational Algorithms: A Framework for Hybrid Quantum Classical Machine Learning
 *Bhavna Bose, Saurav Verma*, 2025, arXiv (cs.CE), preprint
 [arxiv](https://arxiv.org/abs/2502.11951)
 
-### 1107. Transfer Learning Analysis of Variational Quantum Circuits
+### 1109. Transfer Learning Analysis of Variational Quantum Circuits
 *Huan-Hsin Tseng, Hsin-Yi Lin, Samuel Yen-Chi Chen, Shinjae Yoo*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2501.01507)
 
-### 1108. Hybrid quantum tensor networks for aeroelastic applications
+### 1110. Hybrid quantum tensor networks for aeroelastic applications
 *M. Lautaro Hickmann, Pedro Alves, David Quero, Friedhelm Schwenker, Hans-Martin Rieser*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2508.05169)
 
-### 1109. Quantum Reinforcement Learning by Adaptive Non-local Observables
+### 1111. Quantum Reinforcement Learning by Adaptive Non-local Observables
 *Hsin-Yi Lin, Samuel Yen-Chi Chen, Huan-Hsin Tseng, Shinjae Yoo*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2507.19629)
 
-### 1110. Breaking Through Barren Plateaus: Reinforcement Learning Initializations for Deep Variational Quantum Circuits
+### 1112. Breaking Through Barren Plateaus: Reinforcement Learning Initializations for Deep Variational Quantum Circuits
 *Yifeng Peng, Xinyi Li, Zhemin Zhang, Samuel Yen-Chi Chen, Zhiding Liang, Ying Wang*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2508.18514)
 
-### 1111. Learning Variational Quantum Circuit Parameters with Classical Artificial Intelligence for Quantum Phase Transition Detection
+### 1113. Learning Variational Quantum Circuit Parameters with Classical Artificial Intelligence for Quantum Phase Transition Detection
 *Xin Li, Zhang-Qi Yin*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.06678)
 
-### 1112. Evaluating Angle and Amplitude Encoding Strategies for Variational Quantum Machine Learning: their impact on model's accuracy
+### 1114. Evaluating Angle and Amplitude Encoding Strategies for Variational Quantum Machine Learning: their impact on model's accuracy
 *Antonio Tudisco, Andrea Marchesin, Maurizio Zamboni, Mariagrazia Graziano, Giovanna Turvani*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2508.00768)
 
-### 1113. Parametrized Quantum Circuit Learning for Quantum Chemical Applications
+### 1115. Parametrized Quantum Circuit Learning for Quantum Chemical Applications
 *Grier M. Jones, Viki Kumar Prasad, Ulrich Fekl, Hans-Arno Jacobsen*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2507.08183)
 
-### 1114. An ab initio foundation model of wavefunctions that accurately describes chemical bond breaking
+### 1116. An ab initio foundation model of wavefunctions that accurately describes chemical bond breaking
 *Adam Foster, Zeno Schätzle, P. Bernát Szabó, Lixue Cheng, Jonas Köhler, Gino Cassella, +4 more*, 2025, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.19960)
 
-### 1115. Universal quantum phase classification on quantum computers from machine learning
+### 1117. Universal quantum phase classification on quantum computers from machine learning
 *Weicheng Ye, Shuwei Liu, Shiyu Zhou, Yijian Zou*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2508.04774)
 
-### 1116. Thermometry of simulated Bose--Einstein condensates using machine learning
+### 1118. Thermometry of simulated Bose--Einstein condensates using machine learning
 *Jack Griffiths, Steven A. Wrathmall, Simon A. Gardiner*, 2025, arXiv (cond-mat.quant-gas), preprint
 [arxiv](https://arxiv.org/abs/2506.16925)
 
-### 1117. Structured Quantum Baths with Memory: A QuTiP Framework for Spectral Diagnostics and Machine Learning Inference
+### 1119. Structured Quantum Baths with Memory: A QuTiP Framework for Spectral Diagnostics and Machine Learning Inference
 *Ridwan Sakidja*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2508.17514)
 
-### 1118. Learning phases with Quantum Monte Carlo simulation cell
+### 1120. Learning phases with Quantum Monte Carlo simulation cell
 *Amrita Ghosh, Mugdha Sarkar, Ying-Jer Kao, Pochung Chen*, 2025, arXiv (cond-mat.str-el), preprint
 [arxiv](https://arxiv.org/abs/2503.23098)
 
-### 1119. Machine Learning Enables Optimization of Diamond for Quantum Applications
+### 1121. Machine Learning Enables Optimization of Diamond for Quantum Applications
 *Dane W. deQuilettes, Eden Price, Linh M. Pham, Arthur Kurlej, Swaroop Vattam, Alexander Melville, +6 more*, 2025, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2510.22121)
 
-### 1120. Towards Routine Condensed Phase Simulations with Delta-Learned Coupled Cluster Accuracy: Application to Liquid Water
+### 1122. Towards Routine Condensed Phase Simulations with Delta-Learned Coupled Cluster Accuracy: Application to Liquid Water
 *Niamh O'Neill, Benjamin X. Shi, William Baldwin, William C. Witt, Gábor Csányi, Julian D. Gale, +2 more*, 2025, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2508.13391)
 
-### 1121. Demonstrating Real Advantage of Machine-Learning-Enhanced Monte Carlo for Combinatorial Optimization
+### 1123. Demonstrating Real Advantage of Machine-Learning-Enhanced Monte Carlo for Combinatorial Optimization
 *Luca Maria Del Bono, Federico Ricci-Tersenghi, Francesco Zamponi*, 2025, arXiv (cond-mat.dis-nn), preprint
 [arxiv](https://arxiv.org/abs/2510.19544)
 
-### 1122. Quantum Alternating Direction Method of Multipliers for Semidefinite Programming
+### 1124. Quantum Alternating Direction Method of Multipliers for Semidefinite Programming
 *Hantao Nie, Dong An, Zaiwen Wen*, 2025, arXiv (math.OC), preprint
 [arxiv](https://arxiv.org/abs/2510.10056)
 
-### 1123. Benchmarking of Quantum and Classical Computing in Large-Scale Dynamic Portfolio Optimization Under Market Frictions
+### 1125. Benchmarking of Quantum and Classical Computing in Large-Scale Dynamic Portfolio Optimization Under Market Frictions
 *Ying Chen, Thorsten Koch, Hanqiu Peng, Hongrui Zhang*, 2025, arXiv (math.OC), preprint
 [arxiv](https://arxiv.org/abs/2502.05226)
 
-### 1124. A Quantum Model for Constrained Markowitz Modern Portfolio Using Slack Variables to Process Mixed-Binary Optimization under QAOA
+### 1126. A Quantum Model for Constrained Markowitz Modern Portfolio Using Slack Variables to Process Mixed-Binary Optimization under QAOA
 *Pablo Thomassin, Guillaume Guerard, Sonia Djebali, Vincent Marc Lambert*, 2025, arXiv (math.OC), preprint
 [arxiv](https://arxiv.org/abs/2601.03278)
 
-### 1125. Path Matters: Industrial Data Meet Quantum Optimization
+### 1127. Path Matters: Industrial Data Meet Quantum Optimization
 *Lukas Schmidbauer, Carlos A. Riofrío, Florian Heinrich, Vanessa Junk, Ulrich Schwenk, Thomas Husslein, +1 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2504.16607)
 
-### 1126. End-to-End Quantum Algorithm for Topology Optimization in Structural Mechanics
+### 1128. End-to-End Quantum Algorithm for Topology Optimization in Structural Mechanics
 *Leonhard Hölscher, Oliver Ahrend, Lukas Karch, Carlotta L'Estocq, Marc Marfany Andreu, Tobias Stollenwerk, +2 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2510.07280)
 
-### 1127. A Noise-Aware Scalable Subspace Classical Optimizer for the Quantum Approximate Optimization Algorithm
+### 1129. A Noise-Aware Scalable Subspace Classical Optimizer for the Quantum Approximate Optimization Algorithm
 *Kwassi Joseph Dzahini, Jeffrey M. Larson, Matt Menickelly, Stefan M. Wild*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2507.10992)
 
-### 1128. Quantum Computing in the Computational Landscape of Power Electronics: Vision and Reality
+### 1130. Quantum Computing in the Computational Landscape of Power Electronics: Vision and Reality
 *Nikolaos G. Paterakis, Petros Karamanakos, Corey O'Meara, Georgios Papafotiou*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2507.02577)
 
-### 1129. Genetic Transformer-Assisted Quantum Neural Networks for Optimal Circuit Design
+### 1131. Genetic Transformer-Assisted Quantum Neural Networks for Optimal Circuit Design
 *Haiyan Wang*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.09205)
 
-### 1130. A Survey of Quantum Transformers: Architectures, Challenges and Outlooks
+### 1132. A Survey of Quantum Transformers: Architectures, Challenges and Outlooks
 *Hui Zhang, Qinglin Zhao, Mengchu Zhou, Li Feng, Dusit Niyato, Shenggen Zheng, +1 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2504.03192)
 
-### 1131. Scalable Quantum Computational Science: A Perspective from Block-Encodings and Polynomial Transformations
+### 1133. Scalable Quantum Computational Science: A Perspective from Block-Encodings and Polynomial Transformations
 *Kevin J. Joven, Elin Ranjan Das, Joel Bierman, Aishwarya Majumdar, Masoud Hakimi Heris, Yuan Liu*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2511.16738)
 
-### 1132. A Full Stack Framework for High Performance Quantum-Classical Computing
+### 1134. A Full Stack Framework for High Performance Quantum-Classical Computing
 *Xin Zhan, K. Grace Johnson, Aniello Esposito, Barbara Chapman, Marco Fiorentino, Kirk M. Bresniker, +2 more*, 2025, arXiv (cs.DC), preprint
 [arxiv](https://arxiv.org/abs/2510.20128)
 
-### 1133. Optimal Compilation Strategies for QFT Circuits in Neutral-Atom Quantum Computing
+### 1135. Optimal Compilation Strategies for QFT Circuits in Neutral-Atom Quantum Computing
 *Dingchao Gao, Yongming Li, Shenggang Ying, Sanjiang Li*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.15116)
 
-### 1134. The Application of Quantum Fourier Transform in Cosmic Microwave Background Data Analysis
+### 1136. The Application of Quantum Fourier Transform in Cosmic Microwave Background Data Analysis
 *Farida Farsian, Tiziana Trombetti, Carlo Burigana, Francesco Schilliró, Andrea Bulgarelli, Vincenzo Cardone, +6 more*, 2025, arXiv (astro-ph.IM), preprint
 [arxiv](https://arxiv.org/abs/2505.15855)
 
-### 1135. The Art of Optimizing T-Depth for Quantum Error Correction in Large-Scale Quantum Computing
+### 1137. The Art of Optimizing T-Depth for Quantum Error Correction in Large-Scale Quantum Computing
 *Avimita Chatterjee, Archisman Ghosh, Swaroop Ghosh*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2503.06045)
 
-### 1136. Toward Quantum Utility in Finance: A Robust Data-Driven Algorithm for Asset Clustering
+### 1138. Toward Quantum Utility in Finance: A Robust Data-Driven Algorithm for Asset Clustering
 *Shivam Sharma, Supreeth Mysore Venkatesh, Pushkin Kachroo*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2509.07766)
 
-### 1137. Resource-Efficient Hadamard Test Tailored Variational Framework for Nonlinear Dynamics on Quantum Computers
+### 1139. Resource-Efficient Hadamard Test Tailored Variational Framework for Nonlinear Dynamics on Quantum Computers
 *Eleftherios Mastorakis, Muhammad Umer, Milena Guevara-Bertsch, Juris Ulmanis, Felix Rohde, Dimitris G. Angelakis*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2507.19250)
 
-### 1138. Diffusion-Enhanced Optimization of Variational Quantum Eigensolver for General Hamiltonians
+### 1140. Diffusion-Enhanced Optimization of Variational Quantum Eigensolver for General Hamiltonians
 *Shikun Zhang, Zheng Qin, Yongyou Zhang, Yang Zhou, Rui Li, Chunxiao Du, +1 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2501.05666)
 
-### 1139. Generative flow-based warm start of the variational quantum eigensolver
+### 1141. Generative flow-based warm start of the variational quantum eigensolver
 *Hang Zou, Martin Rahm, Anton Frisk Kockum, Simon Olsson*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2507.01726)
 
-### 1140. A Game-Theoretic Quantum Algorithm for Solving Magic Squares
+### 1142. A Game-Theoretic Quantum Algorithm for Solving Magic Squares
 *Sarah Chehade, Andrea Delgado, Elaine Wong*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2505.13366)
 
-### 1141. Gate Freezing Method for Gradient-Free Variational Quantum Algorithms in Circuit Optimization
+### 1143. Gate Freezing Method for Gradient-Free Variational Quantum Algorithms in Circuit Optimization
 *Joona Pankkonen, Lauri Ylinen, Matti Raasakka, Andrea Marchesin, Ilkka Tittonen*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2507.07742)
 
-### 1142. Exploring new variational quantum circuit ansatzes for solving $SU(2)$ matrix models
+### 1144. Exploring new variational quantum circuit ansatzes for solving $SU(2)$ matrix models
 *H. L. Dao*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2503.13368)
 
-### 1143. Enhancing Hybrid Methods in Parameterized Quantum Circuit Optimization
+### 1145. Enhancing Hybrid Methods in Parameterized Quantum Circuit Optimization
 *Joona V. Pankkonen, Matti Raasakka, Andrea Marchesin, Ilkka Tittonen*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2510.08142)
 
-### 1144. QAS-QTNs: Curriculum Reinforcement Learning-Driven Quantum Architecture Search for Quantum Tensor Networks
+### 1146. QAS-QTNs: Curriculum Reinforcement Learning-Driven Quantum Architecture Search for Quantum Tensor Networks
 *Siddhant Dutta, Nouhaila Innan, Sadok Ben Yahia, Muhammad Shafique*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2507.12013)
 
-### 1145. TensorHyper-VQC: A Tensor-Train-Guided Hypernetwork for Robust and Scalable Variational Quantum Computing
+### 1147. TensorHyper-VQC: A Tensor-Train-Guided Hypernetwork for Robust and Scalable Variational Quantum Computing
 *Jun Qi, Chao-Han Huck Yang, Pin-Yu Chen, Min-Hsiu Hsieh*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2508.01116)
 
-### 1146. Adiabatic Encoding of Pre-trained MPS Classifiers into Quantum Circuits
+### 1148. Adiabatic Encoding of Pre-trained MPS Classifiers into Quantum Circuits
 *Keisuke Murota*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2504.09250)
 
-### 1147. The effect of the number of parameters and the number of local feature patches on loss landscapes in distributed quantum neural networks
+### 1149. The effect of the number of parameters and the number of local feature patches on loss landscapes in distributed quantum neural networks
 *Yoshiaki Kawase*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2504.19239)
 
-### 1148. QMetric: Benchmarking Quantum Neural Networks Across Circuits, Features, and Training Dimensions
+### 1150. QMetric: Benchmarking Quantum Neural Networks Across Circuits, Features, and Training Dimensions
 *Silvie Illésová, Tomasz Rybotycki, Martin Beseda*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.23765)
 
-### 1149. Inductive Graph Representation Learning with Quantum Graph Neural Networks
+### 1151. Inductive Graph Representation Learning with Quantum Graph Neural Networks
 *Arthur M. Faria, Ignacio F. Graña, Savvas Varsamopoulos*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2503.24111)
 
-### 1150. Next-Generation Quantum Neural Networks: Enhancing Efficiency, Security, and Privacy
+### 1152. Next-Generation Quantum Neural Networks: Enhancing Efficiency, Security, and Privacy
 *Nouhaila Innan, Muhammad Kashif, Alberto Marchisio, Mohamed Bennai, Muhammad Shafique*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2507.20537)
 
-### 1151. NRQNN: The Role of Observable Selection in Noise-Resilient Quantum Neural Networks
+### 1153. NRQNN: The Role of Observable Selection in Noise-Resilient Quantum Neural Networks
 *Muhammad Kashif, Muhammad Shafique*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2502.12637)
 
-### 1152. Pitfalls when tackling the exponential concentration of parameterized quantum models
+### 1154. Pitfalls when tackling the exponential concentration of parameterized quantum models
 *Reyhaneh Aghaei Saem, Behrang Tafreshi, Zoë Holmes, Supanut Thanasilp*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2507.22054)
 
-### 1153. QSeer: A Quantum-Inspired Graph Neural Network for Parameter Initialization in Quantum Approximate Optimization Algorithm Circuits
+### 1155. QSeer: A Quantum-Inspired Graph Neural Network for Parameter Initialization in Quantum Approximate Optimization Algorithm Circuits
 *Lei Jiang, Chi Zhang, Fan Chen*, 2025, arXiv (cs.ET), preprint
 [arxiv](https://arxiv.org/abs/2505.06810)
 
-### 1154. Investigating the Lottery Ticket Hypothesis for Variational Quantum Circuits
+### 1156. Investigating the Lottery Ticket Hypothesis for Variational Quantum Circuits
 *Michael Kölle, Leonhard Klingert, Julian Schönberger, Philipp Altmann, Tobias Rohe, Claudia Linnhoff-Popien*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2509.11190)
 
-### 1155. Supervised Quantum Machine Learning: A Future Outlook from Qubits to Enterprise Applications
+### 1157. Supervised Quantum Machine Learning: A Future Outlook from Qubits to Enterprise Applications
 *Srikanth Thudumu, Jason Fisher, Hung Du*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2505.24765)
 
-### 1156. The Enduring Dominance of Deep Neural Networks: A Critical Analysis of the Fundamental Limitations of Quantum Machine Learning and Spiking Neural Networks
+### 1158. The Enduring Dominance of Deep Neural Networks: A Critical Analysis of the Fundamental Limitations of Quantum Machine Learning and Spiking Neural Networks
 *Takehiro Ishikawa*, 2025, arXiv (cs.NE), preprint
 [arxiv](https://arxiv.org/abs/2510.08591)
 
-### 1157. QLook:Quantum-Driven Viewport Prediction for Virtual Reality
+### 1159. QLook:Quantum-Driven Viewport Prediction for Virtual Reality
 *Niusha Sabri Kadijani, Yoga Suhas Kuruba Manjunath, Xiaodan Bi, Lian Zhao*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2509.14290)
 
-### 1158. Double descent in quantum kernel methods
+### 1160. Double descent in quantum kernel methods
 *Marie Kempkes, Aroosa Ijaz, Elies Gil-Fuster, Carlos Bravo-Prieto, Jakob Spiegelberg, Evert van Nieuwenburg, +1 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2501.10077)
 
-### 1159. Position: Quantum Kernel Machines Should Move Beyond Scalar-Valued Kernels to Realize Their Potential
+### 1161. Position: Quantum Kernel Machines Should Move Beyond Scalar-Valued Kernels to Realize Their Potential
 *Hachem Kadri, Joachim Tomasi, Yuka Hashimoto, Sandrine Anthoine*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.03779)
 
-### 1160. Application of quantum machine learning using quantum kernel algorithms on multiclass neuron M type classification
+### 1162. Application of quantum machine learning using quantum kernel algorithms on multiclass neuron M type classification
 *Xavier Vasques, Hanhee Paik, Laura Cif*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2502.06281)
 
-### 1161. Flexible Genetic Algorithm for Quantum Support Vector Machines
+### 1163. Flexible Genetic Algorithm for Quantum Support Vector Machines
 *Nguyen Minh Duc, Vu Tuan Hai, Le Bin Ho, Tran Nguyen Lan*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2511.19160)
 
-### 1162. Enhanced Prediction of CAR T-Cell Cytotoxicity with Quantum-Kernel Methods
+### 1164. Enhanced Prediction of CAR T-Cell Cytotoxicity with Quantum-Kernel Methods
 *Filippo Utro, Meltem Tolunay, Kahn Rhrissorrakrai, Tanvi P. Gujarati, Jie Shi, Sara Capponi, +3 more*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2507.22710)
 
-### 1163. Q2SAR: A Quantum Multiple Kernel Learning Approach for Drug Discovery
+### 1165. Q2SAR: A Quantum Multiple Kernel Learning Approach for Drug Discovery
 *Alejandro Giraldo, Daniel Ruiz, Mariano Caruso, Javier Mancilla, Guido Bellomo*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.14920)
 
-### 1164. Quantum Multi-view Kernel Learning with Local Information
+### 1166. Quantum Multi-view Kernel Learning with Local Information
 *Jing Li, Yanqi Song, Sujuan Qin, Fei Gao*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2505.16484)
 
-### 1165. Emotion Recognition in Older Adults with Quantum Machine Learning and Wearable Sensors
+### 1167. Emotion Recognition in Older Adults with Quantum Machine Learning and Wearable Sensors
 *Md. Saif Hassan Onim, Travis S. Humble, Himanshu Thapliyal*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2507.08175)
 
-### 1166. A Geometric-Aware Perspective and Beyond: Hybrid Quantum-Classical Machine Learning Methods
+### 1168. A Geometric-Aware Perspective and Beyond: Hybrid Quantum-Classical Machine Learning Methods
 *Azadeh Alavia, Hossein Akhoundib, Fatemeh Kouchmeshkib, Mojtaba Mahmoodianc, Sanduni Jayasinghec, Yongli Rena, +1 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2504.06328)
 
-### 1167. Typical Machine Learning Datasets as Low-Depth Quantum Circuits
+### 1169. Typical Machine Learning Datasets as Low-Depth Quantum Circuits
 *Florian J. Kiwit, Bernhard Jobst, Andre Luckow, Frank Pollmann, Carlos A. Riofrío*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2505.03399)
 
-### 1168. Maritime object classification with SAR imagery using quantum kernel methods
+### 1170. Maritime object classification with SAR imagery using quantum kernel methods
 *John Tanner, Nicholas Davies, Pascal Jahan Elahi, Casey R. Myers, Du Huynh, Wei Liu, +2 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2512.11367)
 
-### 1169. Benign Overfitting with Quantum Kernels
+### 1171. Benign Overfitting with Quantum Kernels
 *Joachim Tomasi, Sandrine Anthoine, Hachem Kadri*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2503.17020)
 
-### 1170. A Versatile Variational Quantum Kernel Framework for Non-Trivial Classification
+### 1172. A Versatile Variational Quantum Kernel Framework for Non-Trivial Classification
 *Jiang Yuhan, Matthew Otten*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2511.10831)
 
-### 1171. Concentration-Free Quantum Kernel Learning in the Rydberg Blockade
+### 1173. Concentration-Free Quantum Kernel Learning in the Rydberg Blockade
 *Ayana Sarkar, Martin Schnee, Sangeeth Das Kallullathil, Roya Radgohar, Mojde Fadaie, Victor Drouin-Touchette, +1 more*, 2025, arXiv (cond-mat.str-el), preprint
 [arxiv](https://arxiv.org/abs/2508.10819)
 
-### 1172. On the similarity of bandwidth-tuned quantum kernels and classical kernels
+### 1174. On the similarity of bandwidth-tuned quantum kernels and classical kernels
 *Roberto Flórez-Ablan, Marco Roth, Jan Schnabel*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2503.05602)
 
-### 1173. Engineering Trustworthy Machine-Learning Operations with Zero-Knowledge Proofs
+### 1175. Engineering Trustworthy Machine-Learning Operations with Zero-Knowledge Proofs
 *Filippo Scaramuzza, Giovanni Quattrocchi, Damian A. Tamburri*, 2025, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2505.20136)
 
-### 1174. Adaptive Federated Learning with Functional Encryption: A Comparison of Classical and Quantum-safe Options
+### 1176. Adaptive Federated Learning with Functional Encryption: A Comparison of Classical and Quantum-safe Options
 *Enrico Sorbera, Federica Zanetti, Giacomo Brandi, Alessandro Tomasi, Roberto Doriguzzi-Corin, Silvio Ranise*, 2025, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2504.00563)
 
-### 1175. Quantum Computing and Cybersecurity in Accounting and Finance: Current and Future Challenges and the Opportunities for Securing Accounting and Finance Systems in the Post-Quantum World
+### 1177. Quantum Computing and Cybersecurity in Accounting and Finance: Current and Future Challenges and the Opportunities for Securing Accounting and Finance Systems in the Post-Quantum World
 *Huma Habib Shadan, Sardar Islam*, 2025, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2506.12096)
 
-### 1176. Quantum Vanguard: Server Optimized Privacy Fortified Federated Intelligence for Future Vehicles
+### 1178. Quantum Vanguard: Server Optimized Privacy Fortified Federated Intelligence for Future Vehicles
 *Dev Gurung, Shiva Raj Pokhrel*, 2025, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2512.02301)
 
-### 1177. Rational Points and Zeta Functions of Humbert Surfaces with Square Discriminant
+### 1179. Rational Points and Zeta Functions of Humbert Surfaces with Square Discriminant
 *Elira Shaska, Jorge Mello, Sajad Salami, Tony Shaska*, 2025, arXiv (math.NT), preprint
 [arxiv](https://arxiv.org/abs/2504.19268)
 
-### 1178. Cryptographic Backdoor for Neural Networks: Boon and Bane
+### 1180. Cryptographic Backdoor for Neural Networks: Boon and Bane
 *Anh Tu Ngo, Anupam Chattopadhyay, Subhamoy Maitra*, 2025, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2509.20714)
 
-### 1179. Passive Hack-Back Strategies for Cyber Attribution: Covert Vectors in Denied Environment
+### 1181. Passive Hack-Back Strategies for Cyber Attribution: Covert Vectors in Denied Environment
 *Abraham Itzhak Weinberg*, 2025, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2508.16637)
 
-### 1180. FIDESlib: A Fully-Fledged Open-Source FHE Library for Efficient CKKS on GPUs
+### 1182. FIDESlib: A Fully-Fledged Open-Source FHE Library for Efficient CKKS on GPUs
 *Carlos Agulló-Domingo, Óscar Vera-López, Seyda Guzelhan, Lohit Daksha, Aymane El Jerari, Kaustubh Shivdikar, +4 more*, 2025, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2507.04775)
 
-### 1181. Blockchain Meets Adaptive Honeypots: A Trust-Aware Approach to Next-Gen IoT Security
+### 1183. Blockchain Meets Adaptive Honeypots: A Trust-Aware Approach to Next-Gen IoT Security
 *Yazan Otoum, Arghavan Asad, Amiya Nayak*, 2025, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2504.16226)
 
-### 1182. Variational Quantum Machine Learning with Quantum Error Detection
+### 1184. Variational Quantum Machine Learning with Quantum Error Detection
 *Eromanga Adermann, Hajime Suzuki, Muhammad Usman*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2504.06775)
 
-### 1183. Quantum Error Mitigation with Attention Graph Transformers for Burgers Equation Solvers on NISQ Hardware
+### 1185. Quantum Error Mitigation with Attention Graph Transformers for Burgers Equation Solvers on NISQ Hardware
 *Seyed Mohamad Ali Tousi, Adib Bazgir, Yuwen Zhang, G. N. DeSouza*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2512.23817)
 
-### 1184. Machine Learning for Quantum Noise Reduction
+### 1186. Machine Learning for Quantum Noise Reduction
 *Karan Kendre*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2509.16242)
 
-### 1185. Addressing the Current Challenges of Quantum Machine Learning through Multi-Chip Ensembles
+### 1187. Addressing the Current Challenges of Quantum Machine Learning through Multi-Chip Ensembles
 *Junghoon Justin Park, Jiook Cha, Samuel Yen-Chi Chen, Huan-Hsin Tseng, Shinjae Yoo*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2505.08782)
 
-### 1186. Quantum Machine Learning for Optimizing Entanglement Distribution in Quantum Sensor Circuits
+### 1188. Quantum Machine Learning for Optimizing Entanglement Distribution in Quantum Sensor Circuits
 *Laxmisha Ashok Attisara, Sathish Kumar*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2508.21252)
 
-### 1187. Machine-Learning-Enhanced Optimization of Noise-Resilient Variational Quantum Eigensolvers
+### 1189. Machine-Learning-Enhanced Optimization of Noise-Resilient Variational Quantum Eigensolvers
 *Kim A. Nicoli, Luca J. Wagner, Lena Funcke*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2501.17689)
 
-### 1188. Qiboml: towards the orchestration of quantum-classical machine learning
+### 1190. Qiboml: towards the orchestration of quantum-classical machine learning
 *Matteo Robbiati, Andrea Papaluca, Andrea Pasquale, Edoardo Pedicillo, Renato M. S. Farias, Alejandro Sopena, +6 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2510.11773)
 
-### 1189. DifGa: Differentiable Error Mitigation for Multi-Mode Gaussian and Non-Gaussian Noise in Quantum Photonic Circuits
+### 1191. DifGa: Differentiable Error Mitigation for Multi-Mode Gaussian and Non-Gaussian Noise in Quantum Photonic Circuits
 *Dennis Delali Kwesi Wayo, Rodrigo Alves Dias, Leonardo Goliatt, Sven Groppe*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2512.23776)
 
-### 1190. Performance Analysis and Noise Impact of a Novel Quantum KNN Algorithm for Machine Learning
+### 1192. Performance Analysis and Noise Impact of a Novel Quantum KNN Algorithm for Machine Learning
 *Asif Akhtab Ronggon, Md. Saifur Rahman*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2505.06441)
 
-### 1191. Machine-Learning-Enhanced Entanglement Detection Under Noisy Quantum Measurements
+### 1193. Machine-Learning-Enhanced Entanglement Detection Under Noisy Quantum Measurements
 *Mahmoud Mahdian, Ali Babapour-Azar, Zahra Mousavi, Rashed Khanjani-Shiraz*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2507.05476)
 
-### 1192. The effect of Quantum Time Crystal Computing to Quantum Machine Learning methods
+### 1194. The effect of Quantum Time Crystal Computing to Quantum Machine Learning methods
 *Hikaru Wakaura, Andriyan B. Suksmono*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.12788)
 
-### 1193. Understanding and Mitigating Distribution Shifts For Machine Learning Force Fields
+### 1195. Understanding and Mitigating Distribution Shifts For Machine Learning Force Fields
 *Tobias Kreiman, Aditi S. Krishnapriyan*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2503.08674)
 
-### 1194. Quantum Doeblin Coefficients: Interpretations and Applications
+### 1196. Quantum Doeblin Coefficients: Interpretations and Applications
 *Ian George, Christoph Hirche, Theshani Nuradha, Mark M. Wilde*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2503.22823)
 
-### 1195. Data-Efficient Quantum Noise Modeling via Machine Learning
+### 1197. Data-Efficient Quantum Noise Modeling via Machine Learning
 *Yanjun Ji, Marco Roth, David A. Kreplin, Ilia Polian, Frank K. Wilhelm*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2509.12933)
 
-### 1196. Exploiting biased noise in variational quantum models
+### 1198. Exploiting biased noise in variational quantum models
 *Connor van Rossum, Sally Shrapnel, Riddhi Gupta*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2510.24050)
 
-### 1197. Design Automation in Quantum Error Correction
+### 1199. Design Automation in Quantum Error Correction
 *Archisman Ghosh, Avimita Chatterjee, Swaroop Ghosh*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2507.12253)
 
-### 1198. Noise tolerance via reinforcement: Learning a reinforced quantum dynamics
+### 1200. Noise tolerance via reinforcement: Learning a reinforced quantum dynamics
 *Abolfazl Ramezanpour*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.12418)
 
-### 1199. Information-Computation Gaps in Quantum Learning via Low-Degree Likelihood
+### 1201. Information-Computation Gaps in Quantum Learning via Low-Degree Likelihood
 *Sitan Chen, Weiyuan Gong, Jonas Haferkamp, Yihui Quek*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2505.22743)
 
-### 1200. Benchmarking MedMNIST dataset on real quantum hardware
+### 1202. Benchmarking MedMNIST dataset on real quantum hardware
 *Gurinder Singh, Hongni Jin, Kenneth M. Merz*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2502.13056)
 
-### 1201. A Heisenberg-esque Uncertainty Principle for Simultaneous (Machine) Learning and Error Assessment?
+### 1203. A Heisenberg-esque Uncertainty Principle for Simultaneous (Machine) Learning and Error Assessment?
 *Xiao-Li Meng*, 2025, arXiv (math.ST), preprint
 [arxiv](https://arxiv.org/abs/2501.01475)
 
-### 1202. Efficient and Universal Neural-Network Decoder for Stabilizer-Based Quantum Error Correction
+### 1204. Efficient and Universal Neural-Network Decoder for Stabilizer-Based Quantum Error Correction
 *Gengyuan Hu, Wanli Ouyang, Chao-Yang Lu, Chen Lin, Han-Sen Zhong*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2502.19971)
 
-### 1203. Fooling the Decoder: An Adversarial Attack on Quantum Error Correction
+### 1205. Fooling the Decoder: An Adversarial Attack on Quantum Error Correction
 *Jerome Lenssen, Alexandru Paler*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2504.19651)
 
-### 1204. Probing and Enhancing the Robustness of GNN-based QEC Decoders with Reinforcement Learning
+### 1206. Probing and Enhancing the Robustness of GNN-based QEC Decoders with Reinforcement Learning
 *Ryota Ikeda*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2508.03783)
 
-### 1205. Comparative Analysis of Quantum Support Vector Machines and Variational Quantum Classifiers for B-cell Epitope Prediction in Vaccine Design
+### 1207. Comparative Analysis of Quantum Support Vector Machines and Variational Quantum Classifiers for B-cell Epitope Prediction in Vaccine Design
 *Chi-Chuan Hwang, Cheng-Fang Su, Yi-Ang Hong*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2504.10073)
 
-### 1206. Group-Theoretic Reinforcement Learning of Dynamical Decoupling Sequences
+### 1208. Group-Theoretic Reinforcement Learning of Dynamical Decoupling Sequences
 *Charles Marrder, Shuo Sun, Murray J. Holland*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2512.13890)
 
-### 1207. Comparative Analysis of Autonomous and Systematic Control Strategies for Hole-Doped Hubbard Clusters: Reinforcement Learning versus Physics-Guided Design
+### 1209. Comparative Analysis of Autonomous and Systematic Control Strategies for Hole-Doped Hubbard Clusters: Reinforcement Learning versus Physics-Guided Design
 *Shivanshu Dwivedi, Kalum Palandage*, 2025, arXiv (cond-mat.str-el), preprint
 [arxiv](https://arxiv.org/abs/2512.06095)
 
-### 1208. Reinforcement Learning to Initialize Newton-Raphson for AC Power Flow with Quantum Annealing-Based Environment Updates
+### 1210. Reinforcement Learning to Initialize Newton-Raphson for AC Power Flow with Quantum Annealing-Based Environment Updates
 *Zeynab Kaseb, Matthias Moller, Lindsay Spoor, Jerry J. Guo, Yu Xiang, Peter Palensky, +1 more*, 2025, arXiv (eess.SY), preprint
 [arxiv](https://arxiv.org/abs/2511.20237)
 
-### 1209. Navigating the Quantum Resource Landscape of Entropy Vector Space Using Machine Learning and Optimization
+### 1211. Navigating the Quantum Resource Landscape of Entropy Vector Space Using Machine Learning and Optimization
 *Nothando Khumalo, Aman Mehta, William Munizzi, Prineha Narang*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2511.16724)
 
-### 1210. Autonomous Floquet Engineering of Bosonic Codes via Reinforcement Learning
+### 1212. Autonomous Floquet Engineering of Bosonic Codes via Reinforcement Learning
 *Zheping Wu, Lingzhen Guo, Haobin Shi, Wei-Wei Zhang*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2510.22227)
 
-### 1211. Leveraging Quantum-Based Architectures for Robust Diagnostics
+### 1213. Leveraging Quantum-Based Architectures for Robust Diagnostics
 *Shabnam Sodagari, Tommy Long*, 2025, arXiv (cs.CV), preprint
 [arxiv](https://arxiv.org/abs/2511.12386)
 
-### 1212. Supervised Machine Learning for Predicting Open Quantum System Dynamics and Detecting Non-Markovian Memory Effects
+### 1214. Supervised Machine Learning for Predicting Open Quantum System Dynamics and Detecting Non-Markovian Memory Effects
 *Ali Abu-Nada, Subhashish Banerjee*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2509.22758)
 
-### 1213. Melting of heavy quarkonia in QGP using deep neural networks
+### 1215. Melting of heavy quarkonia in QGP using deep neural networks
 *Mohammad Yousuf Jamal, Fu-Peng Li, Long-Gang Pang, Guang-You Qin*, 2025, arXiv (hep-ph), preprint
 [arxiv](https://arxiv.org/abs/2509.14970)
 
-### 1214. Quantum Machine Learning for Cybersecurity: A Taxonomy and Future Directions
+### 1216. Quantum Machine Learning for Cybersecurity: A Taxonomy and Future Directions
 *Siva Sai, Ishika Goyal, Shubham Sharma, Sri Harshita Manuri, Vinay Chamola, Rajkumar Buyya*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2512.15286)
 
-### 1215. Reusability Report: Optimizing T-count in General Quantum Circuits with AlphaTensor-Quantum
+### 1217. Reusability Report: Optimizing T-count in General Quantum Circuits with AlphaTensor-Quantum
 *Remmy Zen, Maximilian Nägele, Florian Marquardt*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2511.09951)
 
-### 1216. Non-Abelian Quantum Signal Processing: A Composite Pulse for Fast Analytic Control of Hybrid Oscillator-Qubit Processors
+### 1218. Non-Abelian Quantum Signal Processing: A Composite Pulse for Fast Analytic Control of Hybrid Oscillator-Qubit Processors
 *Shraddha Singh, Baptiste Royer, Steven M. Girvin*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2504.19992)
 
-### 1217. Large-scale characterization of Single-Hole Transistors in 22-nm FDSOI CMOS Technology
+### 1219. Large-scale characterization of Single-Hole Transistors in 22-nm FDSOI CMOS Technology
 *Thomas H. Swift, Alberto Gomez-Saiz, Virginia N. Ciriano-Tejel, David F. Wise, Grayson M. Noah, John J. L. Morton, +2 more*, 2025, arXiv (cond-mat.mes-hall), preprint
 [arxiv](https://arxiv.org/abs/2507.21306)
 
-### 1218. Quantum circuits as a game: A reinforcement learning agent for quantum compilation and its application to reconfigurable neutral atom arrays
+### 1220. Quantum circuits as a game: A reinforcement learning agent for quantum compilation and its application to reconfigurable neutral atom arrays
 *Kouhei Nakaji, Jonathan Wurtz, Haozhe Huang, Luis Mantilla Calderón, Karthik Panicker, Elica Kyoseva, +1 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.05536)
 
-### 1219. F2: Offline Reinforcement Learning for Hamiltonian Simulation via Free-Fermionic Subroutine Compilation
+### 1221. F2: Offline Reinforcement Learning for Hamiltonian Simulation via Free-Fermionic Subroutine Compilation
 *Ethan Decker, Christopher Watson, Junyu Zhou, Yuhao Liu, Chenxu Liu, Ang Li, +2 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2512.08023)
 
-### 1220. Noise-Adaptive Quantum Circuit Mapping for Multi-Chip NISQ Systems via Deep Reinforcement Learning
+### 1222. Noise-Adaptive Quantum Circuit Mapping for Multi-Chip NISQ Systems via Deep Reinforcement Learning
 *Atiye Zeynali, Zahra Bakhshi*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2511.18079)
 
-### 1221. Learning-Optimized Qubit Mapping and Reuse to Minimize Inter-Core Communication in Modular Quantum Architectures
+### 1223. Learning-Optimized Qubit Mapping and Reuse to Minimize Inter-Core Communication in Modular Quantum Architectures
 *Sokea Sang, Leanghok Hour, Youngsun Han*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.09323)
 
-### 1222. Unitary Synthesis with AlphaZero via Dynamic Circuits
+### 1224. Unitary Synthesis with AlphaZero via Dynamic Circuits
 *Xavier Valcarce, Bastien Grivet, Nicolas Sangouard*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2508.21217)
 
-### 1223. QASER: Breaking the Depth vs. Accuracy Trade-Off for Quantum Architecture Search
+### 1225. QASER: Breaking the Depth vs. Accuracy Trade-Off for Quantum Architecture Search
 *Ioana Moflic, Alexandru Paler, Akash Kundu*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2511.16272)
 
-### 1224. Learning AC Power Flow Solutions using a Data-Dependent Variational Quantum Circuit
+### 1226. Learning AC Power Flow Solutions using a Data-Dependent Variational Quantum Circuit
 *Thinh Viet Le, Md Obaidur Rahman, Vassilis Kekatos*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2509.03495)
 
-### 1225. FedHK-MVFC: Federated Heat Kernel Multi-View Clustering
+### 1227. FedHK-MVFC: Federated Heat Kernel Multi-View Clustering
 *Kristina P. Sinaga*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2509.15844)
 
-### 1226. Prospects for quantum advantage in machine learning from the representability of functions
+### 1228. Prospects for quantum advantage in machine learning from the representability of functions
 *Sergi Masot-Llima, Elies Gil-Fuster, Carlos Bravo-Prieto, Jens Eisert, Tommaso Guaita*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2512.15661)
 
-### 1227. Quantum-enhanced causal discovery for a small number of samples
+### 1229. Quantum-enhanced causal discovery for a small number of samples
 *Yu Terada, Ken Arai, Yu Tanaka, Yota Maeda, Hiroshi Ueno, Hiroyuki Tezuka*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2501.05007)
 
-### 1228. MBFormer: A General Transformer-based Learning Paradigm for Many-body Interactions in Real Materials
+### 1230. MBFormer: A General Transformer-based Learning Paradigm for Many-body Interactions in Real Materials
 *Bowen Hou, Xian Xu, Jinyuan Wu, Diana Y. Qiu*, 2025, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2507.05480)
 
-### 1229. Machine Learned Force Fields: Fundamentals, its reach, and challenges
+### 1231. Machine Learned Force Fields: Fundamentals, its reach, and challenges
 *Carlos A. Vital, Román J. Armenta-Rico, Huziel E. Sauceda*, 2025, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2503.05845)
 
-### 1230. Surface Stability Modeling with Universal Machine Learning Interatomic Potentials: A Comprehensive Cleavage Energy Benchmarking Study
+### 1232. Surface Stability Modeling with Universal Machine Learning Interatomic Potentials: A Comprehensive Cleavage Energy Benchmarking Study
 *Ardavan Mehdizadeh, Peter Schindler*, 2025, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2508.21663)
 
-### 1231. Dynamic Estimation Loss Control in Variational Quantum Sensing via Online Conformal Inference
+### 1233. Dynamic Estimation Loss Control in Variational Quantum Sensing via Online Conformal Inference
 *Ivana Nikoloska, Hamdi Joudeh, Ruud van Sloun, Osvaldo Simeone*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2505.23389)
 
-### 1232. Inverse Physics-informed neural networks procedure for detecting noise in open quantum systems
+### 1234. Inverse Physics-informed neural networks procedure for detecting noise in open quantum systems
 *Gubio G. de Lima, Iann Cunha, Leonardo Kleber Castelano*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2507.12552)
 
-### 1233. Introduction to Quantum Machine Learning and Quantum Architecture Search
+### 1235. Introduction to Quantum Machine Learning and Quantum Architecture Search
 *Samuel Yen-Chi Chen, Zhiding Liang*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2504.16131)
 
-### 1234. Quantum Machine Learning Playground
+### 1236. Quantum Machine Learning Playground
 *Pascal Debus, Sebastian Issel, Kilian Tscharke*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2507.17931)
 
-### 1235. Quantum Processing Unit (QPU) processing time Prediction with Machine Learning
+### 1237. Quantum Processing Unit (QPU) processing time Prediction with Machine Learning
 *Lucy Xing, Sanjay Vishwakarma, David Kremer, Francisco Martin-Fernandez, Ismael Faro, Juan Cruz-Benito*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2510.20630)
 
-### 1236. Improving Quantum Machine Learning via Heat-Bath Algorithmic Cooling
+### 1238. Improving Quantum Machine Learning via Heat-Bath Algorithmic Cooling
 *Nayeli A. Rodríguez-Briones, Daniel K. Park*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2501.02687)
 
-### 1237. Learning to Program Quantum Measurements for Machine Learning
+### 1239. Learning to Program Quantum Measurements for Machine Learning
 *Samuel Yen-Chi Chen, Huan-Hsin Tseng, Hsin-Yi Lin, Shinjae Yoo*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2505.13525)
 
-### 1238. Quantum Machine Learning: A Hands-on Tutorial for Machine Learning Practitioners and Researchers
+### 1240. Quantum Machine Learning: A Hands-on Tutorial for Machine Learning Practitioners and Researchers
 *Yuxuan Du, Xinbiao Wang, Naixu Guo, Zhan Yu, Yang Qian, Kaining Zhang, +3 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2502.01146)
 
-### 1239. On Quantum Perceptron Learning via Quantum Search
+### 1241. On Quantum Perceptron Learning via Quantum Search
 *Xiaoyu Sun, Mathieu Roget, Giuseppe Di Molfetta, Hachem Kadri*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2503.17308)
 
-### 1240. Advances in Machine Learning: Where Can Quantum Techniques Help?
+### 1242. Advances in Machine Learning: Where Can Quantum Techniques Help?
 *Samarth Kashyap, Rohit K Ramakrishnan, Kumari Jyoti, Apoorva D Patel*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2507.08379)
 
-### 1241. Estimating quantum relative entropies on quantum computers
+### 1243. Estimating quantum relative entropies on quantum computers
 *Yuchen Lu, Kun Fang*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2501.07292)
 
-### 1242. Quantum Machine Learning for Image Classification: A Hybrid Model of Residual Network with Quantum Support Vector Machine
+### 1244. Quantum Machine Learning for Image Classification: A Hybrid Model of Residual Network with Quantum Support Vector Machine
 *Md. Farhan Shahriyar, Gazi Tanbhir, Abdullah Md Raihan Chy*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2510.23659)
 
-### 1243. Hyperspectral image segmentation with a machine learning model trained using quantum annealer
+### 1245. Hyperspectral image segmentation with a machine learning model trained using quantum annealer
 *Dawid Mazur, Tomasz Rybotycki, Piotr Gawron*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2503.01400)
 
-### 1244. Fundamentals of quantum Boltzmann machine learning with visible and hidden units
+### 1246. Fundamentals of quantum Boltzmann machine learning with visible and hidden units
 *Mark M. Wilde*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2512.19819)
 
-### 1245. DeepQuantum: A PyTorch-based Software Platform for Quantum Machine Learning and Photonic Quantum Computing
+### 1247. DeepQuantum: A PyTorch-based Software Platform for Quantum Machine Learning and Photonic Quantum Computing
 *Jun-Jie He, Ke-Ming Hu, Yu-Ze Zhu, Guan-Ju Yan, Shu-Yi Liang, Xiang Zhao, +6 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2512.18995)
 
-### 1246. A Hybrid Quantum Solver for Gaussian Process Regression
+### 1248. A Hybrid Quantum Solver for Gaussian Process Regression
 *Kerem Bükrü, Steffen Leger, M. Lautaro Hickmann, Hans-Martin Rieser, Ralf Sturm, Tjark Siefkes*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2510.15486)
 
-### 1247. Quantum Boltzmann Machines for Sample-Efficient Reinforcement Learning
+### 1249. Quantum Boltzmann Machines for Sample-Efficient Reinforcement Learning
 *Thore Gerlach, Michael Schenk, Verena Kain*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2511.04856)
 
-### 1248. Iterative Quantum Feature Maps
+### 1250. Iterative Quantum Feature Maps
 *Nasa Matsumoto, Quoc Hoan Tran, Koki Chinzei, Yasuhiro Endo, Hirotaka Oshima*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.19461)
 
-### 1249. Accelerating the drive towards energy-efficient generative AI with quantum computing algorithms
+### 1251. Accelerating the drive towards energy-efficient generative AI with quantum computing algorithms
 *Frederik F. Flöther, Jan Mikolon, Maria Longobardi*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2508.20720)
 
-### 1250. Q-SafeML: Safety Assessment of Quantum Machine Learning via Quantum Distance Metrics
+### 1252. Q-SafeML: Safety Assessment of Quantum Machine Learning via Quantum Distance Metrics
 *Oliver Dunn, Koorosh Aslansefat, Yiannis Papadopoulos*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2509.04536)
 
-### 1251. General Machine Learning Algorithm for Quantum Teleportation
+### 1253. General Machine Learning Algorithm for Quantum Teleportation
 *Allison Brattley, Tomas Opatrny, Kunal K. Das*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2511.18318)
 
-### 1252. Bridging quantum and classical computing for partial differential equations through multifidelity machine learning
+### 1254. Bridging quantum and classical computing for partial differential equations through multifidelity machine learning
 *Bruno Jacob, Amanda A. Howard, Panos Stinis*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2512.05241)
 
-### 1253. QSVM-QNN: Quantum Support Vector Machine Based Quantum Neural Network Learning Algorithm for Brain-Computer Interfacing Systems
+### 1255. QSVM-QNN: Quantum Support Vector Machine Based Quantum Neural Network Learning Algorithm for Brain-Computer Interfacing Systems
 *Bikash K. Behera, Saif Al-Kuwari, Ahmed Farouk*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2505.14192)
 
-### 1254. Optimistic Online Learning in Symmetric Cone Games
+### 1256. Optimistic Online Learning in Symmetric Cone Games
 *Anas Barakat, Wayne Lin, John Lazarsfeld, Antonios Varvitsiotis*, 2025, arXiv (math.OC), preprint
 [arxiv](https://arxiv.org/abs/2504.03592)
 
-### 1255. Quantum Machine Learning for Secondary Frequency Control
+### 1257. Quantum Machine Learning for Secondary Frequency Control
 *Younes Ghazagh Jahed, Alireza Khatiri*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2512.02065)
 
-### 1256. Hybrid Quantum-Classical Machine Learning with PennyLane: A Comprehensive Guide for Computational Research
+### 1258. Hybrid Quantum-Classical Machine Learning with PennyLane: A Comprehensive Guide for Computational Research
 *Sidney Shapiro*, 2025, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2511.14786)
 
-### 1257. Reducing QPU Calls in Variational Quantum Algorithms via Classical Offloading of Gradient Computation
+### 1259. Reducing QPU Calls in Variational Quantum Algorithms via Classical Offloading of Gradient Computation
 *Rahul Bhowmick, Harsh Wadhwa, Avinash Singh, Tania Sidana, Quoc Hoan Tran, Krishna Kumar Sabapathy*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2503.16361)
 
-### 1258. The Quantum Control Hierarchy: When Physics-Informed Design Meets Machine Learning
+### 1260. The Quantum Control Hierarchy: When Physics-Informed Design Meets Machine Learning
 *Atta ur Rahman, M. Y. Abd-Rabbou, Cong-feng Qiao*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2509.12832)
 
-### 1259. Hybrid Quantum-Classical Policy Gradient for Adaptive Control of Cyber-Physical Systems: A Comparative Study of VQC vs. MLP
+### 1261. Hybrid Quantum-Classical Policy Gradient for Adaptive Control of Cyber-Physical Systems: A Comparative Study of VQC vs. MLP
 *Aueaphum Aueawatthanaphisut, Nyi Wunna Tun*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2510.06010)
 
-### 1260. Efficient Preparation of Fermionic Superfluids in an Optical Dipole Trap through Reinforcement Learning
+### 1262. Efficient Preparation of Fermionic Superfluids in an Optical Dipole Trap through Reinforcement Learning
 *Yueyang Min, Ziliang Li, Yi Zhong, Jia-An Xuan, Jian Lin, Lei Feng, +1 more*, 2025, arXiv (cond-mat.quant-gas), preprint
 [arxiv](https://arxiv.org/abs/2507.12152)
 
-### 1261. Quantum-Inspired Reinforcement Learning in the Presence of Epistemic Ambivalence
+### 1263. Quantum-Inspired Reinforcement Learning in the Presence of Epistemic Ambivalence
 *Alireza Habibi, Saeed Ghoorchian, Setareh Maghsudi*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2503.04219)
 
-### 1262. Optimizing the non-Clifford-count in unitary synthesis using Reinforcement Learning
+### 1264. Optimizing the non-Clifford-count in unitary synthesis using Reinforcement Learning
 *David Kremer, Ali Javadi-Abhari, Priyanka Mukhopadhyay*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2509.21709)
 
-### 1263. Learning to Restore Heisenberg Limit in Noisy Quantum Sensing via Quantum Digital Twin
+### 1265. Learning to Restore Heisenberg Limit in Noisy Quantum Sensing via Quantum Digital Twin
 *Hang Xu, Tailong Xiao, Jingzheng Huang, Jianping Fan, Guihua Zeng*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2508.11198)
 
-### 1264. Reinforcement Learning and Metaheuristics for Feynman Integral Reduction
+### 1266. Reinforcement Learning and Metaheuristics for Feynman Integral Reduction
 *Mao Zeng*, 2025, arXiv (hep-ph), preprint
 [arxiv](https://arxiv.org/abs/2504.16045)
 
-### 1265. Quantum-Inspired DRL Approach with LSTM and OU Noise for Cut Order Planning Optimization
+### 1267. Quantum-Inspired DRL Approach with LSTM and OU Noise for Cut Order Planning Optimization
 *Yulison Herry Chrisnanto, Julian Evan Chrisnanto*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2508.16611)
 
-### 1266. Quantum-Driven State-Reduction for Reliable UAV Trajectory Optimization in Low-Altitude Networks
+### 1268. Quantum-Driven State-Reduction for Reliable UAV Trajectory Optimization in Low-Altitude Networks
 *Zeeshan Kaleem, Muhammad Afaq, Chau Yuen, Octavia A. Dobre, John M. Cioffi*, 2025, arXiv (eess.SY), preprint
 [arxiv](https://arxiv.org/abs/2510.17861)
 
-### 1267. Learning to stabilize nonequilibrium phases of matter with active feedback using partial information
+### 1269. Learning to stabilize nonequilibrium phases of matter with active feedback using partial information
 *Giovanni Cemin, Markus Schmitt, Marin Bukov*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2508.06612)
 
-### 1268. Dynamic Portfolio Optimization via Augmented DDPG with Quantum Price Levels-Based Trading Strategy
+### 1270. Dynamic Portfolio Optimization via Augmented DDPG with Quantum Price Levels-Based Trading Strategy
 *Runsheng Lin, Zihan Xing, Mingze Ma, Raymond S. T. Lee*, 2025, arXiv (cs.CE), preprint
 [arxiv](https://arxiv.org/abs/2501.08528)
 
-### 1269. RAPID Quantum Detection and Demodulation of Covert Communications: Breaking the Noise Limit with Solid-State Spin Sensors
+### 1271. RAPID Quantum Detection and Demodulation of Covert Communications: Breaking the Noise Limit with Solid-State Spin Sensors
 *Amirhossein Taherpour, Abbas Taherpour, Tamer Khattab*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2509.08171)
 
-### 1270. Machine-Learning-Assisted Pulse Design for State Preparation in a Noisy Environment
+### 1272. Machine-Learning-Assisted Pulse Design for State Preparation in a Noisy Environment
 *Zhao-Wei Wang, Hong-Yang Ma, Yun-An Yan, Lian-Ao Wu, Zhao-Ming Wang*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2508.20377)
 
-### 1271. Challenges in Applying Variational Quantum Algorithms to Dynamic Satellite Network Routing
+### 1273. Challenges in Applying Variational Quantum Algorithms to Dynamic Satellite Network Routing
 *Phuc Hao Do, Tran Duc Le*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2508.04288)
 
-### 1272. Vehicle-to-Grid Integration: Ensuring Grid Stability, Strengthening Cybersecurity, and Advancing Energy Market Dynamics
+### 1274. Vehicle-to-Grid Integration: Ensuring Grid Stability, Strengthening Cybersecurity, and Advancing Energy Market Dynamics
 *Bilal Ahmad, Jianguo Ding, Tayyab Ali, Doreen Sebastain Sarwatt, Ramsha Arshad, Adamu Gaston Philipo, +1 more*, 2025, arXiv (cs.OH), preprint
 [arxiv](https://arxiv.org/abs/2509.13393)
 
-### 1273. Conditioning in Generative Quantum Denoising Diffusion Models
+### 1275. Conditioning in Generative Quantum Denoising Diffusion Models
 *Daniel Quinn, Lorenzo Buffoni, Stefano Gherardini, Gabriele De Chiara*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2509.17569)
 
-### 1274. Rydberg Vision via frugal Quantum Image Fingerprinting
+### 1276. Rydberg Vision via frugal Quantum Image Fingerprinting
 *Vikrant Sharma, Neel Kanth Kundu*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2512.18451)
 
-### 1275. Capturing reduced-order quantum many-body dynamics out of equilibrium via neural ordinary differential equations
+### 1277. Capturing reduced-order quantum many-body dynamics out of equilibrium via neural ordinary differential equations
 *Patrick Egenlauf, Iva Březinová, Sabine Andergassen, Miriam Klopotek*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2512.13913)
 
-### 1276. Grokking as an entanglement transition in tensor network machine learning
+### 1278. Grokking as an entanglement transition in tensor network machine learning
 *Domenico Pomarico, Alfonso Monaco, Giuseppe Magnifico, Antonio Lacalamita, Ester Pantaleo, Loredana Bellantuono, +6 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2503.10483)
 
-### 1277. Dynamical learning and quantum memory with non-Hermitian many-body systems
+### 1279. Dynamical learning and quantum memory with non-Hermitian many-body systems
 *Moein N. Ivaki, Austin J. Szuminsky, Achilleas Lazarides, Alexandre Zagoskin, Gerard McCaul, Tapio Ala-Nissila*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.07676)
 
-### 1278. Many-Body Neural Network Wavefunction for a Non-Hermitian Ising Chain
+### 1280. Many-Body Neural Network Wavefunction for a Non-Hermitian Ising Chain
 *Lavoisier Wah, Remmy Zen, Flore K. Kunst*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.11222)
 
-### 1279. Towards Heisenberg limit without critical slowing down via quantum reinforcement learning
+### 1281. Towards Heisenberg limit without critical slowing down via quantum reinforcement learning
 *Hang Xu, Tailong Xiao, Jingzheng Huang, Ming He, Jianping Fan, Guihua Zeng*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2503.02210)
 
-### 1280. Distinguishing Ordered Phases using Machine Learning and Classical Shadows
+### 1282. Distinguishing Ordered Phases using Machine Learning and Classical Shadows
 *Leandro Morais, Tiago Pernambuco, Rodrigo G. Pereira, Askery Canabarro, Diogo O. Soares-Pinto, Rafael Chaves*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2501.17837)
 
-### 1281. Running Quantum Computers in Discovery Mode
+### 1283. Running Quantum Computers in Discovery Mode
 *Aydin Deger, Benedikt Placke, G. J. Sreejith, Alessio Lerose, S. L. Sondhi*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2507.01013)
 
-### 1282. Quantum Phase Classification of Rydberg Atom Systems Using Resource-Efficient Variational Quantum Circuits and Classical Shadows
+### 1284. Quantum Phase Classification of Rydberg Atom Systems Using Resource-Efficient Variational Quantum Circuits and Classical Shadows
 *Hemish Ahuja, Samradh Bhardwaj, Kirti Dhir, Roman Bagdasarian, Ziwoong Jang*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2510.23489)
 
-### 1283. Robust and Efficient Quantum Reservoir Computing with Discrete Time Crystal
+### 1285. Robust and Efficient Quantum Reservoir Computing with Discrete Time Crystal
 *Da Zhang, Xin Li, Yibin Guo, Haifeng Yu, Yirong Jin, Zhang-Qi Yin*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2508.15230)
 
-### 1284. Learning Minimal Representations of Fermionic Ground States
+### 1286. Learning Minimal Representations of Fermionic Ground States
 *Felix Frohnert, Emiel Koridon, Stefano Polla*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2512.11767)
 
-### 1285. Leveraging Machine Learning Force Fields (MLFFs) to Simulate Large Atomistic Systems for Fidelity Improvement of Superconducting Qubits and Sensors
+### 1287. Leveraging Machine Learning Force Fields (MLFFs) to Simulate Large Atomistic Systems for Fidelity Improvement of Superconducting Qubits and Sensors
 *Søren Smidstrup, Shela Aboud, Ricardo Borges, Anders Blom, Pankaj Aggarwal, Robert Freeman, +1 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2509.12509)
 
-### 1286. Hamiltonian Learning of Triplon Excitations in an Artificial Nanoscale Molecular Quantum Magnet
+### 1288. Hamiltonian Learning of Triplon Excitations in an Artificial Nanoscale Molecular Quantum Magnet
 *Rouven Koch, Robert Drost, Peter Liljeroth, Jose L. Lado*, 2025, arXiv (cond-mat.mes-hall), preprint
 [arxiv](https://arxiv.org/abs/2504.20711)
 
-### 1287. A Hidden Quantum Markov model framework for Entanglement and Topological Order in the AKLT Chain
+### 1289. A Hidden Quantum Markov model framework for Entanglement and Topological Order in the AKLT Chain
 *Abdessatar Souissi, Amenallah Andolsi*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2512.18642)
 
-### 1288. Towards Quantum Enhanced Adversarial Robustness with Rydberg Reservoir Learning
+### 1290. Towards Quantum Enhanced Adversarial Robustness with Rydberg Reservoir Learning
 *Shehbaz Tariq, Muhammad Talha, Symeon Chatzinotas, Hyundong Shin*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2510.13473)
 
-### 1289. High-Accuracy Temporal Prediction via Experimental Quantum Reservoir Computing in Correlated Spins
+### 1291. High-Accuracy Temporal Prediction via Experimental Quantum Reservoir Computing in Correlated Spins
 *Yanjun Hou, Juncheng Hua, Ze Wu, Wei Xia, Yuquan Chen, Xiaopeng Li, +3 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2508.12383)
 
-### 1290. Equivalence between exponential concentration in quantum machine learning kernels and barren plateaus in variational algorithms
+### 1292. Equivalence between exponential concentration in quantum machine learning kernels and barren plateaus in variational algorithms
 *Pranav Kairon, Jonas Jäger, Roman V. Krems*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2501.07433)
 
-### 1291. Formal Verification of Variational Quantum Circuits
+### 1293. Formal Verification of Variational Quantum Circuits
 *Nicola Assolini, Luca Marzari, Isabella Mastroeni, Alessandra di Pierro*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2507.10635)
 
-### 1292. Quantum Architecture Search for Solving Quantum Machine Learning Tasks
+### 1294. Quantum Architecture Search for Solving Quantum Machine Learning Tasks
 *Michael Kölle, Simon Salfer, Tobias Rohe, Philipp Altmann, Claudia Linnhoff-Popien*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2509.11198)
 
-### 1293. A Transferable Machine Learning Approach to Predict Quantum Circuit Parameters for Electronic Structure Problems
+### 1295. A Transferable Machine Learning Approach to Predict Quantum Circuit Parameters for Electronic Structure Problems
 *Davide Bincoletto, Korbinian Stein, Jonas Motyl, Jakob S. Kottmann*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2511.03726)
 
-### 1294. Quantum negative sampling strategy for knowledge graph embedding with variational circuit
+### 1296. Quantum negative sampling strategy for knowledge graph embedding with variational circuit
 *Pulak Ranjan Giri, Mori Kurokawa, Kazuhiro Saito*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2502.17973)
 
-### 1295. Evaluating Parameter-Based Training Performance of Neural Networks and Variational Quantum Circuits
+### 1297. Evaluating Parameter-Based Training Performance of Neural Networks and Variational Quantum Circuits
 *Michael Kölle, Alexander Feist, Jonas Stein, Sebastian Wölckert, Claudia Linnhoff-Popien*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2504.07273)
 
-### 1296. Quality Diversity for Variational Quantum Circuit Optimization
+### 1298. Quality Diversity for Variational Quantum Circuit Optimization
 *Maximilian Zorn, Jonas Stein, Maximilian Balthasar Mansky, Philipp Altmann, Michael Kölle, Claudia Linnhoff-Popien*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2504.08459)
 
-### 1297. Machine Unlearning in the Era of Quantum Machine Learning: An Empirical Study
+### 1299. Machine Unlearning in the Era of Quantum Machine Learning: An Empirical Study
 *Carla Crivoi, Radu Tudor Ionescu*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2512.19253)
 
-### 1298. Improving Variational Quantum Circuit Optimization via Hybrid Algorithms and Random Axis Initialization
+### 1300. Improving Variational Quantum Circuit Optimization via Hybrid Algorithms and Random Axis Initialization
 *Joona V. Pankkonen, Lauri Ylinen, Matti Raasakka, Ilkka Tittonen*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2503.20728)
 
-### 1299. Quantum Machine Learning for State Tomography Using Classical Data
+### 1301. Quantum Machine Learning for State Tomography Using Classical Data
 *Shabnam Jabeen, Dmytro Kurdydyk, Aadi Palnitkar, Mihir Talati, Jeffrey Yan, Jinghong Yang*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2507.01246)
 
-### 1300. VQC-MLPNet: An Unconventional Hybrid Quantum-Classical Architecture for Scalable and Robust Quantum Machine Learning
+### 1302. VQC-MLPNet: An Unconventional Hybrid Quantum-Classical Architecture for Scalable and Robust Quantum Machine Learning
 *Jun Qi, Chao-Han Yang, Pin-Yu Chen, Min-Hsiu Hsieh*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.10275)
 
-### 1301. Superposed parameterised quantum circuits
+### 1303. Superposed parameterised quantum circuits
 *Viktoria Patapovich, Maniraman Periyasamy, Mo Kordzanganeh, Alexey Melnikov*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.08749)
 
-### 1302. Adversarial Threats in Quantum Machine Learning: A Survey of Attacks and Defenses
+### 1304. Adversarial Threats in Quantum Machine Learning: A Survey of Attacks and Defenses
 *Archisman Ghosh, Satwik Kundu, Swaroop Ghosh*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.21842)
 
-### 1303. Quantum Long Short-term Memory with Differentiable Architecture Search
+### 1305. Quantum Long Short-term Memory with Differentiable Architecture Search
 *Samuel Yen-Chi Chen, Prayag Tiwari*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2508.14955)
 
-### 1304. Spectral Bias in Variational Quantum Machine Learning
+### 1306. Spectral Bias in Variational Quantum Machine Learning
 *Callum Duffy, Marcin Jastrzebski*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.22555)
 
-### 1305. SQUASH: A SWAP-Based Quantum Attack to Sabotage Hybrid Quantum Neural Networks
+### 1307. SQUASH: A SWAP-Based Quantum Attack to Sabotage Hybrid Quantum Neural Networks
 *Rahul Kumar, Wenqi Wei, Ying Mao, Junaid Farooq, Ying Wang, Juntao Chen*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.24081)
 
-### 1306. Partitioned Hybrid Quantum Fourier Neural Operators for Scientific Quantum Machine Learning
+### 1308. Partitioned Hybrid Quantum Fourier Neural Operators for Scientific Quantum Machine Learning
 *Paolo Marcandelli, Yuanchun He, Stefano Mariani, Martina Siena, Stefano Markidis*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2507.08746)
 
-### 1307. Quantum-Assisted Machine Learning Models for Enhanced Weather Prediction
+### 1309. Quantum-Assisted Machine Learning Models for Enhanced Weather Prediction
 *Saiyam Sakhuja, Shivanshu Siyanwal, Abhishek Tiwari, Britant, Savita Kashyap*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2503.23408)
 
-### 1308. Adversarially Robust Quantum Transfer Learning
+### 1310. Adversarially Robust Quantum Transfer Learning
 *Amena Khatun, Muhammad Usman*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2510.16301)
 
-### 1309. Adaptive Non-local Observable on Quantum Neural Networks
+### 1311. Adaptive Non-local Observable on Quantum Neural Networks
 *Hsin-Yi Lin, Huan-Hsin Tseng, Samuel Yen-Chi Chen, Shinjae Yoo*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2504.13414)
 
-### 1310. Devanagari Digit Recognition using Quantum Machine Learning
+### 1312. Devanagari Digit Recognition using Quantum Machine Learning
 *Sahaj Raj Malla*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.09069)
 
-### 1311. Fast and Noise-aware Machine Learning Variational Quantum Eigensolver Optimiser
+### 1313. Fast and Noise-aware Machine Learning Variational Quantum Eigensolver Optimiser
 *Akib Karim, Shaobo Zhang, Muhammad Usman*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2503.20210)
 
-### 1312. Quantum-centric machine learning for molecular dynamics
+### 1314. Quantum-centric machine learning for molecular dynamics
 *Yanxian Tao, Lingyun Wan, Xiongzhi Zeng, Yingdi Jin, Jie Liu, Zhenyu Li, +1 more*, 2025, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2511.07771)
 
-### 1313. A short review on qudit quantum machine learning
+### 1315. A short review on qudit quantum machine learning
 *Tiago de Souza Farias, Lucas Friedrich, Jonas Maziero*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2505.05158)
 
-### 1314. Learning to Maximize Quantum Neural Network Expressivity via Effective Rank
+### 1316. Learning to Maximize Quantum Neural Network Expressivity via Effective Rank
 *Juan Yao*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.15375)
 
-### 1315. Multi-channel convolutional neural quantum embedding
+### 1317. Multi-channel convolutional neural quantum embedding
 *Yujin Kim, Changjae Im, Taehyun Kim, Tak Hur, Daniel K. Park*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2509.22355)
 
-### 1316. Q-Fusion: Diffusing Quantum Circuits
+### 1318. Q-Fusion: Diffusing Quantum Circuits
 *Collin Beaudoin, Swaroop Ghosh*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2504.20794)
 
-### 1317. Graph-Based Bayesian Optimization for Quantum Circuit Architecture Search with Uncertainty Calibrated Surrogates
+### 1319. Graph-Based Bayesian Optimization for Quantum Circuit Architecture Search with Uncertainty Calibrated Surrogates
 *Prashant Kumar Choudhary, Nouhaila Innan, Muhammad Shafique, Rajeev Singh*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2512.09586)
 
-### 1318. Cross-Problem Parameter Transfer in Quantum Approximate Optimization Algorithm: A Machine Learning Approach
+### 1320. Cross-Problem Parameter Transfer in Quantum Approximate Optimization Algorithm: A Machine Learning Approach
 *Kien X. Nguyen, Bao Bach, Ilya Safro*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2504.10733)
 
-### 1319. Representation Learning with Parameterised Quantum Circuits for Advancing Speech Emotion Recognition
+### 1321. Representation Learning with Parameterised Quantum Circuits for Advancing Speech Emotion Recognition
 *Thejan Rajapakshe, Rajib Rana, Farina Riaz, Sara Khalifa, Björn W. Schuller*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2501.12050)
 
-### 1320. Train on classical, deploy on quantum: scaling generative quantum machine learning to a thousand qubits
+### 1322. Train on classical, deploy on quantum: scaling generative quantum machine learning to a thousand qubits
 *Erik Recio-Armengol, Shahnawaz Ahmed, Joseph Bowles*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2503.02934)
 
-### 1321. Special-Unitary Parameterization for Trainable Variational Quantum Circuits
+### 1323. Special-Unitary Parameterization for Trainable Variational Quantum Circuits
 *Kuan-Cheng Chen, Huan-Hsin Tseng, Samuel Yen-Chi Chen, Chen-Yu Liu, Kin K. Leung*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2507.05535)
 
-### 1322. Sculpting Quantum Landscapes: Fubini-Study Metric Conditioning for Geometry Aware Learning in Parameterized Quantum Circuits
+### 1324. Sculpting Quantum Landscapes: Fubini-Study Metric Conditioning for Geometry Aware Learning in Parameterized Quantum Circuits
 *Marwan Ait Haddou, Mohamed Bennai*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2506.21940)
 
-### 1323. From Simulation to Experiment: Benchmarking Machine-Learning Models for Quantum-Dot State Recognition
+### 1325. From Simulation to Experiment: Benchmarking Machine-Learning Models for Quantum-Dot State Recognition
 *Valeria Díaz Moreno, Ryan P Khalili, Daniel Schug, Patrick J. Walsh, Donovan L. Buterakos, Justyna P. Zwolak*, 2025, arXiv (cs.CV), preprint
 [arxiv](https://arxiv.org/abs/2511.22451)
 
-### 1324. Evolved Quantum Boltzmann Machines
+### 1326. Evolved Quantum Boltzmann Machines
 *Michele Minervini, Dhrumil Patel, Mark M. Wilde*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2501.03367)
 
-### 1325. Hierarchical quantum embedding by machine learning for large molecular assemblies
+### 1327. Hierarchical quantum embedding by machine learning for large molecular assemblies
 *Moritz Bensberg, Marco Eckhoff, Raphael T. Husistein, Matthew S. Teynor, Valentina Sora, William Bro-Jørgensen, +6 more*, 2025, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2503.03928)
 
-### 1326. Machine-Learning-enabled ab initio study of quantum phase transitions in SrTiO$\_3$
+### 1328. Machine-Learning-enabled ab initio study of quantum phase transitions in SrTiO$\_3$
 *Jonathan Schmidt, Nicola A. Spaldin*, 2025, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2508.10735)
 
-### 1327. QDFlow: A Python package for physics simulations of quantum dot devices
+### 1329. QDFlow: A Python package for physics simulations of quantum dot devices
 *Donovan L. Buterakos, Sandesh S. Kalantre, Joshua Ziegler, Jacob M. Taylor, Justyna P. Zwolak*, 2025, arXiv (cond-mat.mes-hall), preprint
 [arxiv](https://arxiv.org/abs/2509.13298)
 
-### 1328. High-performance and reliable probabilistic Ising machine based on simulated quantum annealing
+### 1330. High-performance and reliable probabilistic Ising machine based on simulated quantum annealing
 *Eleonora Raimondo, Esteban Garzón, Yixin Shao, Andrea Grimaldi, Stefano Chiappini, Riccardo Tomasello, +6 more*, 2025, arXiv (cond-mat.mes-hall), preprint
 [arxiv](https://arxiv.org/abs/2503.13015)
 
-### 1329. Connecting phases of matter to the flatness of the loss landscape in analog variational quantum algorithms
+### 1331. Connecting phases of matter to the flatness of the loss landscape in analog variational quantum algorithms
 *Kasidit Srimahajariyapong, Supanut Thanasilp, Thiparat Chotibut*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.13865)
 
-### 1330. Multiphoton quantum simulation of the generalized Hopfield memory model
+### 1332. Multiphoton quantum simulation of the generalized Hopfield memory model
 *Gennaro Zanfardino, Stefano Paesani, Luca Leuzzi, Raffaele Santagati, Fabio Sciarrino, Fabrizio Illuminati, +2 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2504.00111)
 
-### 1331. A comprehensive framework to simulate real-time chemical dynamics on a fault-tolerant quantum computer
+### 1333. A comprehensive framework to simulate real-time chemical dynamics on a fault-tolerant quantum computer
 *Felipe H. da Jornada, Matteo Lostaglio, Sam Pallister, Burak Şahinoğlu, Karthik I. Seetharam*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2504.06348)
 
-### 1332. Quantum-inspired Embeddings Projection and Similarity Metrics for Representation Learning
+### 1334. Quantum-inspired Embeddings Projection and Similarity Metrics for Representation Learning
 *Ivan Kankeu, Stefan Gerd Fritsch, Gunnar Schönhoff, Elie Mounzer, Paul Lukowicz, Maximilian Kiefer-Emmanouilidis*, 2025, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2501.04591)
 
-### 1333. A Joint Quantum Computing, Neural Network and Embedding Theory Approach for the Derivation of the Universal Functional
+### 1335. A Joint Quantum Computing, Neural Network and Embedding Theory Approach for the Derivation of the Universal Functional
 *Martin J. Uttendorfer, Daniel Barragan-Yani, Matthias Sperl, Marc Landmann*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2512.13138)
 
-### 1334. Efficient tensor-network simulations of weakly-measured quantum circuits
+### 1336. Efficient tensor-network simulations of weakly-measured quantum circuits
 *Darren Pereira, Leonardo Banchi*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2510.07211)
 
-### 1335. Deep Learning Accelerated First-Principles Quantum Transport Simulations at Nonequilibrium State
+### 1337. Deep Learning Accelerated First-Principles Quantum Transport Simulations at Nonequilibrium State
 *Zili Tang, Xiaoxin Xie, Guanwen Yao, Ligong Zhang, Xiaoyan Liu, Xing Zhang, +1 more*, 2025, arXiv (cond-mat.mes-hall), preprint
 [arxiv](https://arxiv.org/abs/2510.16878)
 
-### 1336. Phase-Space Framework for Noisy Intermediate-Scale Quantum Optical Neural Networks
+### 1338. Phase-Space Framework for Noisy Intermediate-Scale Quantum Optical Neural Networks
 *Stanisław Świerczewski, Wouter Verstraelen, Piotr Deuar, Barbara Piętka, Timothy C. H. Liew, Michał Matuszewski, +1 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2507.07684)
 
-### 1337. Optimizing thermoelectric performance of graphene antidot lattices via quantum transport and machine-learning molecular dynamics simulations
+### 1339. Optimizing thermoelectric performance of graphene antidot lattices via quantum transport and machine-learning molecular dynamics simulations
 *Yang Xiao, Yuqi Liu, Zihan Tan Bohan Zhang, Ke Xu, Zheyong Fan, Shunda Chen, +2 more*, 2025, arXiv (cond-mat.mes-hall), preprint
 [arxiv](https://arxiv.org/abs/2504.17450)
 
-### 1338. Structural and transport properties of LiTFSI/G3 electrolyte with machine-learned molecular dynamics
+### 1340. Structural and transport properties of LiTFSI/G3 electrolyte with machine-learned molecular dynamics
 *Chenyang Cao, Liyi Bai, Shuo Cao, Ye Su, Yanzhou Wang, Zheyong Fan, +1 more*, 2025, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2503.20243)
 
-### 1339. Boosting Classification with Quantum-Inspired Augmentations
+### 1341. Boosting Classification with Quantum-Inspired Augmentations
 *Matthias Tschöpe, Vitor Fortes Rey, Sogo Pierre Sanon, Paul Lukowicz, Nikolaos Palaiodimopoulos, Maximilian Kiefer-Emmanouilidis*, 2025, arXiv (cs.CV), preprint
 [arxiv](https://arxiv.org/abs/2506.22241)
 
-### 1340. Benchmarking a Tunable Quantum Neural Network on Trapped-Ion and Superconducting Hardware
+### 1342. Benchmarking a Tunable Quantum Neural Network on Trapped-Ion and Superconducting Hardware
 *Djamil Lakhdar-Hamina, Xingxin Liu, Richard Barney, Sarah H. Miller, Alaina M. Green, Norbert M. Linke, +1 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2507.21222)
 
-### 1341. Self-learning Monte Carlo Method: A Review
+### 1343. Self-learning Monte Carlo Method: A Review
 *Gaopei Pan, Chuang Chen, Zi Yang Meng*, 2025, arXiv (cond-mat.str-el), preprint
 [arxiv](https://arxiv.org/abs/2507.12554)
 
-### 1342. Machine Learning-Enhanced Characterisation of Structured Spectral Densities: Leveraging the Reaction Coordinate Mapping
+### 1344. Machine Learning-Enhanced Characterisation of Structured Spectral Densities: Leveraging the Reaction Coordinate Mapping
 *Jessica Barr, Alessandro Ferraro, Mauro Paternostro, Giorgio Zicari*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2501.07485)
 
-### 1343. Machine Learning Phonon Spectra for Fast and Accurate Optical Lineshapes of Defects
+### 1345. Machine Learning Phonon Spectra for Fast and Accurate Optical Lineshapes of Defects
 *Mark E. Turiansky, John L. Lyons, Noam Bernstein*, 2025, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2508.09113)
 
-### 1344. QUAV: Quantum-Assisted Path Planning and Optimization for UAV Navigation with Obstacle Avoidance
+### 1346. QUAV: Quantum-Assisted Path Planning and Optimization for UAV Navigation with Obstacle Avoidance
 *Nouhaila Innan, Muhammad Kashif, Alberto Marchisio, Yung-Sze Gan, Frederic Barbaresco, Muhammad Shafique*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2508.21361)
 
-### 1345. SSR: A Swapping-Sweeping-and-Rewriting Optimizer for Quantum Circuit Transformation
+### 1347. SSR: A Swapping-Sweeping-and-Rewriting Optimizer for Quantum Circuit Transformation
 *Yunqi Huang, Xiangzhen Zhou, Fanxu Meng, Pengcheng Zhu, Yu Luo, Zhenlong Du*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2503.03227)
 
-### 1346. Efficient Quantum Circuit Compilation for Near-Term Quantum Advantage
+### 1348. Efficient Quantum Circuit Compilation for Near-Term Quantum Advantage
 *Yuchen Guo, Shuo Yang*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2501.07387)
 
-### 1347. Quantum Spectral Clustering: Comparing Parameterized and Neuromorphic Quantum Kernels
+### 1349. Quantum Spectral Clustering: Comparing Parameterized and Neuromorphic Quantum Kernels
 *Donovan Slabbert, Dean Brand, Francesco Petruccione*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2507.07018)
 
-### 1348. Generative quantum combinatorial optimization by means of a novel conditional generative quantum eigensolver
+### 1350. Generative quantum combinatorial optimization by means of a novel conditional generative quantum eigensolver
 *Shunya Minami, Kouhei Nakaji, Yohichi Suzuki, Alán Aspuru-Guzik, Tadashi Kadowaki*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2501.16986)
 
-### 1349. Quantum algorithms for Uhlmann transformation
+### 1351. Quantum algorithms for Uhlmann transformation
 *Takeru Utsumi, Yoshifumi Nakata, Qisheng Wang, Ryuji Takagi*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2509.03619)
 
-### 1350. Optimization via Quantum Preconditioning
+### 1352. Optimization via Quantum Preconditioning
 *Maxime Dupont, Tina Oberoi, Bhuvanesh Sundar*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2502.18570)
 
-### 1351. QRTlib: A Library for Fast Quantum Real Transforms
+### 1353. QRTlib: A Library for Fast Quantum Real Transforms
 *Armin Ahmadkhaniha, Lu Chen, Jake Doliskani, Zhifu Sun*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2510.16625)
 
-### 1352. Experimental quantum reservoir computing with a circuit quantum electrodynamics system
+### 1354. Experimental quantum reservoir computing with a circuit quantum electrodynamics system
 *Baptiste Carles, Julien Dudas, Léo Balembois, Julie Grollier, Danijela Marković*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.22016)
 
-### 1353. Digital Zero-Noise Extrapolation with Quantum Circuit Unoptimization
+### 1355. Digital Zero-Noise Extrapolation with Quantum Circuit Unoptimization
 *Elijah Pelofske, Vincent Russo*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2503.06341)
 
-### 1354. Single-Qudit Quantum Neural Networks for Multiclass Classification
+### 1356. Single-Qudit Quantum Neural Networks for Multiclass Classification
 *Leandro C. Souza, Renato Portugal*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2503.09269)
 
-### 1355. Towards solving industrial integer linear programs with Decoded Quantum Interferometry
+### 1357. Towards solving industrial integer linear programs with Decoded Quantum Interferometry
 *Francesc Sabater, Ouns El Harzli, Geert-Jan Besjes, Marvin Erdmann, Johannes Klepsch, Jonas Hiltrop, +3 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2509.08328)
 
-### 1356. Pre-stack and post-stack seismic inversion using quantum computing
+### 1358. Pre-stack and post-stack seismic inversion using quantum computing
 *Divakar Vashisth, Rodney Lessard, Tapan Mukerji*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2502.03808)
 
-### 1357. Quantum singular value transformation without block encodings: Near-optimal complexity with minimal ancilla
+### 1359. Quantum singular value transformation without block encodings: Near-optimal complexity with minimal ancilla
 *Shantanav Chakraborty, Soumyabrata Hazra, Tongyang Li, Changpeng Shao, Xinzhao Wang, Yuxin Zhang*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2504.02385)
 
-### 1358. SCOOP: A Quantum-Computing Framework for Constrained Combinatorial Optimization
+### 1360. SCOOP: A Quantum-Computing Framework for Constrained Combinatorial Optimization
 *Prashanti Priya Angara, Emily Martins, Ulrike Stege, Hausi Müller*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2504.10897)
 
-### 1359. Resource quantification for programming low-depth quantum circuits
+### 1361. Resource quantification for programming low-depth quantum circuits
 *Entong He, Yuxiang Yang*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2509.09642)
 
-### 1360. Quantifying Quantum Steering with Limited Resources: A Semi-supervised Machine Learning Approach
+### 1362. Quantifying Quantum Steering with Limited Resources: A Semi-supervised Machine Learning Approach
 *Yansa Lu, Zhihua Chen, Zhihao Ma, Shao-Ming Fei*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2501.10747)
 
-### 1361. Interfacing Quantum Computing Systems with High-Performance Computing Systems: An Overview
+### 1363. Interfacing Quantum Computing Systems with High-Performance Computing Systems: An Overview
 *Konstantinos Rallis, Ioannis Liliopoulos, Georgios D. Varsamis, Evangelos Tsipas, Ioannis G. Karafyllidis, Georgios Ch. Sirakoulis, +1 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2509.06205)
 
-### 1362. Quantum Annealing Hyperparameter Analysis for Optimal Sensor Placement in Production Environments
+### 1364. Quantum Annealing Hyperparameter Analysis for Optimal Sensor Placement in Production Environments
 *Nico Kraus, Marvin Erdmann, Alexander Kuzmany, Daniel Porawski, Jonas Stein*, 2025, arXiv (cs.ET), preprint
 [arxiv](https://arxiv.org/abs/2507.16584)
 
-### 1363. Hamiltonian simulation with explicit formulas for Digital-Analog Quantum Computing
+### 1365. Hamiltonian simulation with explicit formulas for Digital-Analog Quantum Computing
 *Mikel Garcia-de-Andoin, Thorge Müller, Gonzalo Camacho*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2511.11404)
 
-### 1364. Quantum Circuit for Non-Unitary Linear Transformation of Basis Sets
+### 1366. Quantum Circuit for Non-Unitary Linear Transformation of Basis Sets
 *Guorui Zhu, Joel Bierman, Jianfeng Lu, Yingzhou Li*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2502.08962)
 
-### 1365. Quantum Resource Comparison for Two Leading Surface Code Lattice Surgery Approaches
+### 1367. Quantum Resource Comparison for Two Leading Surface Code Lattice Surgery Approaches
 *Tyler LeBlond, Ryan S. Bennink*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.08182)
 
-### 1366. Coherent Optical Quantum Computing-Aided Resource Optimization for Transportation Digital Twin Construction
+### 1368. Coherent Optical Quantum Computing-Aided Resource Optimization for Transportation Digital Twin Construction
 *Huixiang Zhang, Mahzabeen Emu*, 2025, arXiv (cs.OH), preprint
 [arxiv](https://arxiv.org/abs/2511.09760)
 
-### 1367. Transformation-free generation of a quasi-diabatic representation from the state-average orbital-optimized variational quantum eigensolver
+### 1369. Transformation-free generation of a quasi-diabatic representation from the state-average orbital-optimized variational quantum eigensolver
 *Silvie Illésová, Martin Beseda, Saad Yalouz, Benjamin Lasorne, Bruno Senjean*, 2025, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2502.18194)
 
-### 1368. LogosQ: A High-Performance and Type-Safe Quantum Computing Library in Rust
+### 1370. LogosQ: A High-Performance and Type-Safe Quantum Computing Library in Rust
 *Shiwen An, Jiayi Wang, Konstantinos Slavakis*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2512.23183)
 
-### 1369. QAOA-GPT: Efficient Generation of Adaptive and Regular Quantum Approximate Optimization Algorithm Circuits
+### 1371. QAOA-GPT: Efficient Generation of Adaptive and Regular Quantum Approximate Optimization Algorithm Circuits
 *Ilya Tyagin, Marwa H. Farag, Kyle Sherbert, Karunya Shirali, Yuri Alexeev, Ilya Safro*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2504.16350)
 
-### 1370. Linear Optics to Scalable Photonic Quantum Computing
+### 1372. Linear Optics to Scalable Photonic Quantum Computing
 *Dennis Delali Kwesi Wayo, Leonardo Goliatt, Darvish Ganji*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2501.02513)
 
-### 1371. IterTestQ: Assembly-Level, Cross-Platform Testing of Quantum Computing Platforms
+### 1373. IterTestQ: Assembly-Level, Cross-Platform Testing of Quantum Computing Platforms
 *Matteo Paltenghi, Michael Pradel*, 2025, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2503.17322)
 
-### 1372. Optimized Quantum Circuit Partitioning Across Multiple Quantum Processors
+### 1374. Optimized Quantum Circuit Partitioning Across Multiple Quantum Processors
 *Eneet Kaur, Hassan Shapourian, Jiapeng Zhao, Michael Kilzer, Ramana Kompella, Reza Nejabati*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2501.14947)
 
-### 1373. Optimizing Quantum Circuits via ZX Diagrams using Reinforcement Learning and Graph Neural Networks
+### 1375. Optimizing Quantum Circuits via ZX Diagrams using Reinforcement Learning and Graph Neural Networks
 *Alexander Mattick, Maniraman Periyasamy, Christian Ufrecht, Abhishek Y. Dubey, Christopher Mutschler, Axel Plinge, +1 more*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2504.03429)
 
-### 1374. Visualizing the state space and transformations of higher order quantum logics via toric geometry
+### 1376. Visualizing the state space and transformations of higher order quantum logics via toric geometry
 *Steven Bleiler, Shanyan Chen, Emma O'Neil, J. Eliot Reich, Julia Rezvani, Elijah Whitham-Powell, +4 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2510.01455)
 
-### 1375. Measurement incompatibility and quantum steering via linear programming
+### 1377. Measurement incompatibility and quantum steering via linear programming
 *Lucas E. A. Porto, Sébastien Designolle, Sebastian Pokutta, Marco Túlio Quintino*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.03045)
 
-### 1376. Quantum-Assisted Barrier Sequential Quadratic Programming for Nonlinear Optimal Control
+### 1378. Quantum-Assisted Barrier Sequential Quadratic Programming for Nonlinear Optimal Control
 *Nahid Binandeh Dehaghani, Rafal Wisniewski, A. Pedro Aguiar*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2510.18116)
 
-### 1377. Power flow and optimal power flow using quantum and digital annealers: a computational scalability analysis
+### 1379. Power flow and optimal power flow using quantum and digital annealers: a computational scalability analysis
 *Zeynab Kaseb, Matthias Moller, Pedro P. Vergara, Peter Palensky*, 2025, arXiv (eess.SY), preprint
 [arxiv](https://arxiv.org/abs/2505.15978)
 
-### 1378. Quantum Computing from Graphs
+### 1380. Quantum Computing from Graphs
 *Andrey Boris Khesin*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2501.17959)
 
-### 1379. Bridging Classical and Quantum Computing for Next-Generation Language Models
+### 1381. Bridging Classical and Quantum Computing for Next-Generation Language Models
 *Yi Pan, Hanqi Jiang, Junhao Chen, Yiwei Li, Huaqin Zhao, Lin Zhao, +3 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2508.07026)
 
-### 1380. Low-Level and NUMA-Aware Optimization for High-Performance Quantum Simulation
+### 1382. Low-Level and NUMA-Aware Optimization for High-Performance Quantum Simulation
 *Ali Rezaei, Luc Jaulmes, Maria Bahna, Oliver Thomson Brown, Antonio Barbalace*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.09198)
 
-### 1381. Optimal statistical ensembles for quantum thermal state preparation within the quantum singular value transformation framework
+### 1383. Optimal statistical ensembles for quantum thermal state preparation within the quantum singular value transformation framework
 *Yasushi Yoneta*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2505.06216)
 
-### 1382. Quantum Optimization in Wireless Communication Systems: Principles and Applications
+### 1384. Quantum Optimization in Wireless Communication Systems: Principles and Applications
 *Ioannis Krikidis, Valentin Gilbert*, 2025, arXiv (cs.IT), preprint
 [arxiv](https://arxiv.org/abs/2512.02468)
 
-### 1383. Kernpiler: Compiler Optimization for Quantum Hamiltonian Simulation with Partial Trotterization
+### 1385. Kernpiler: Compiler Optimization for Quantum Hamiltonian Simulation with Partial Trotterization
 *Ethan Decker, Lucas Goetz, Evan McKinney, Erik Gustafson, Junyu Zhou, Yuhao Liu, +6 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2504.07214)
 
-### 1384. Towards secondary structure prediction of longer mRNA sequences using a quantum-centric optimization scheme
+### 1386. Towards secondary structure prediction of longer mRNA sequences using a quantum-centric optimization scheme
 *Vaibhaw Kumar, Dimitris Alevras, Mihir Metkar, Eline Welling, Chris Cade, Ido Niesen, +6 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2505.05782)
 
-### 1385. A mathematical model for a universal digital quantum computer with an application to the Grover-Rudolph algorithm
+### 1387. A mathematical model for a universal digital quantum computer with an application to the Grover-Rudolph algorithm
 *Antonio Falcó, Daniela Falcó--Pomares, Hermann G. Matthies*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2503.13388)
 
-### 1386. Cobble: Compiling Block Encodings for Quantum Computational Linear Algebra
+### 1388. Cobble: Compiling Block Encodings for Quantum Computational Linear Algebra
 *Charles Yuan*, 2025, arXiv (cs.PL), preprint
 [arxiv](https://arxiv.org/abs/2511.01736)
 
-### 1387. Quantum Optimal Control with Geodesic Pulse Engineering
+### 1389. Quantum Optimal Control with Geodesic Pulse Engineering
 *Dylan Lewis, Roeland Wiersema, Sougato Bose*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2508.16029)
 
-### 1388. Enhanced fill probability estimates in institutional algorithmic bond trading using statistical learning algorithms with quantum computers
+### 1390. Enhanced fill probability estimates in institutional algorithmic bond trading using statistical learning algorithms with quantum computers
 *Axel Ciceri, Austin Cottrell, Joshua Freeland, Daniel Fry, Hirotoshi Hirai, Philip Intallura, +6 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2509.17715)
 
-### 1389. Integrating Quantum-Classical Attention in Patch Transformers for Enhanced Time Series Forecasting
+### 1391. Integrating Quantum-Classical Attention in Patch Transformers for Enhanced Time Series Forecasting
 *Sanjay Chakraborty, Fredrik Heintz*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2504.00068)
 
-### 1390. QUADRO: A Hybrid Quantum Optimization Framework for Drone Delivery
+### 1392. QUADRO: A Hybrid Quantum Optimization Framework for Drone Delivery
 *James B. Holliday, Darren Blount, Hoang Quan Nguyen, Samee U. Khan, Khoa Luu*, 2025, arXiv (cs.ET), preprint
 [arxiv](https://arxiv.org/abs/2503.24301)
 
-### 1391. i-QLS: Quantum-supported Algorithm for Least Squares Optimization in Non-Linear Regression
+### 1393. i-QLS: Quantum-supported Algorithm for Least Squares Optimization in Non-Linear Regression
 *Supreeth Mysore Venkatesh, Antonio Macaluso, Diego Arenas, Matthias Klusch, Andreas Dengel*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2505.02788)
 
-### 1392. Quantum Circuit Structure Optimization for Quantum Reinforcement Learning
+### 1394. Quantum Circuit Structure Optimization for Quantum Reinforcement Learning
 *Seok Bin Son, Joongheon Kim*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2507.00589)
 
-### 1393. Quantum Singular Value Transformation for Solving the Time-Dependent Maxwell's Equations
+### 1395. Quantum Singular Value Transformation for Solving the Time-Dependent Maxwell's Equations
 *Gal G. Shaviner, Ziv Chen, Steven H. Frankel*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2507.09686)
 
-### 1394. Simulation of Atomic Layer Deposition with a Quantum Computer
+### 1396. Simulation of Atomic Layer Deposition with a Quantum Computer
 *Evgeny Plekhanov, Georgia Prokopiou, Michal Krompiec, Viktor Radovic, Pierre Desjardins, Pluton Pullumbi, +1 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2504.03055)
 
-### 1395. Exact gradient for general cost functions in variational quantum algorithms
+### 1397. Exact gradient for general cost functions in variational quantum algorithms
 *Jesus Urbaneja, Le Bin Ho*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2509.17822)
 
-### 1396. Multi-set variational quantum dynamics algorithm for simulating nonadiabatic dynamics on quantum computers
+### 1398. Multi-set variational quantum dynamics algorithm for simulating nonadiabatic dynamics on quantum computers
 *Jingjing Li, Weitang Li, Xiaoxiao Xiao, Limin Liu, Zhendong Li, Jiajun Ren, +1 more*, 2025, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2503.07388)
 
-### 1397. Classical algorithms for measurement-adaptive Gaussian circuits
+### 1399. Classical algorithms for measurement-adaptive Gaussian circuits
 *Changhun Oh, Youngrong Lim*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2509.00746)
 
-### 1398. Q-MAML: Quantum Model-Agnostic Meta-Learning for Variational Quantum Algorithms
+### 1400. Q-MAML: Quantum Model-Agnostic Meta-Learning for Variational Quantum Algorithms
 *Junyong Lee, JeiHee Cho, Shiho Kim*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2501.05906)
 
-### 1399. Variational quantum-neural hybrid imaginary time evolution
+### 1401. Variational quantum-neural hybrid imaginary time evolution
 *Hiroki Kuji, Tetsuro Nikuni, Yuta Shingu*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2503.22570)
 
-### 1400. Efficient protocol to estimate the Quantum Fisher Information Matrix for Commuting-Block Circuits
+### 1402. Efficient protocol to estimate the Quantum Fisher Information Matrix for Commuting-Block Circuits
 *Rafael Gómez-Lurbe*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2505.09818)
 
-### 1401. Quantum Circuit Design using a Progressive Widening Enhanced Monte Carlo Tree Search
+### 1403. Quantum Circuit Design using a Progressive Widening Enhanced Monte Carlo Tree Search
 *Vincenzo Lipardi, Domenica Dibenedetto, Georgios Stamoulis, Mark H. M. Winands*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2502.03962)
 
-### 1402. Reinforcement learning of quantum circuit architectures for molecular potential energy curves
+### 1404. Reinforcement learning of quantum circuit architectures for molecular potential energy curves
 *Maureen Krumtünger, Alissa Wilms, Paul K. Faehrmann, Jens Eisert, Jakob Kottmann, Paolo Andrea Erdman, +1 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2511.16559)
 
-### 1403. Escaping Barren Plateau: Co-Exploration of Quantum Circuit Parameters and Architectures
+### 1405. Escaping Barren Plateau: Co-Exploration of Quantum Circuit Parameters and Architectures
 *Yipei Liu, Yuhong Song, Jinyang Li, Qiang Guan, Cheng-chang Lu, Youzuo Lin, +1 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2501.13275)
 
-### 1404. Efficient Online Quantum Circuit Learning with No Upfront Training
+### 1406. Efficient Online Quantum Circuit Learning with No Upfront Training
 *Tom O'Leary, Piotr Czarnik, Elijah Pelofske, Andrew T. Sornborger, Michael McKerns, Lukasz Cincio*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2501.04636)
 
-### 1405. QuGStep: Refining Step Size Selection in Gradient Estimation for Variational Quantum Algorithms
+### 1407. QuGStep: Refining Step Size Selection in Gradient Estimation for Variational Quantum Algorithms
 *Senwei Liang, Linghua Zhu, Xiaosong Li, Chao Yang*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2503.14366)
 
-### 1406. On the convergence of the variational quantum eigensolver and quantum optimal control
+### 1408. On the convergence of the variational quantum eigensolver and quantum optimal control
 *Marco Wiedmann, Daniel Burgarth, Gunther Dirr, Thomas Schulte-Herbrüggen, Emanuel Malvetti, Christian Arenz*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2509.05295)
 
-### 1407. Exploring critical states of the quantum Rabi model via Hamiltonian variational ansätze
+### 1409. Exploring critical states of the quantum Rabi model via Hamiltonian variational ansätze
 *Mei Peng, Xu-Dan Xie, Dan-Bo Zhang*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2507.13964)
 
-### 1408. Blockwise Optimization for Projective Variational Quantum Dynamics (BLOP-VQD): Algorithm and Implementation for Lattice Systems
+### 1410. Blockwise Optimization for Projective Variational Quantum Dynamics (BLOP-VQD): Algorithm and Implementation for Lattice Systems
 *Harshdeep Singh, Sonjoy Majumder, Sabyashachi Mishra*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2503.18279)
 
-### 1409. Robust Variational Ground-State Solvers via Dissipative Quantum Feedback Models
+### 1411. Robust Variational Ground-State Solvers via Dissipative Quantum Feedback Models
 *Yunyan Lee, Ian R. Petersen, Daoyi Dong*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2507.19977)
 
-### 1410. Ground State Energy of He molecule Using a Four-Qubit Photonic Processor with the Variational Quantum Eigensolver
+### 1412. Ground State Energy of He molecule Using a Four-Qubit Photonic Processor with the Variational Quantum Eigensolver
 *Badie Ghavami, Forouzan Mirmasoudi*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2504.07568)
 
-### 1411. Subspace Variational Quantum Simulation: Fidelity Lower Bounds as Measures of Training Success
+### 1413. Subspace Variational Quantum Simulation: Fidelity Lower Bounds as Measures of Training Success
 *Seung Park, Dongkeun Lee, Jeongho Bang, Hoon Ryu, Kyunghyun Baek*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2509.06360)
 
-### 1412. Quantum-Based Self-Attention Mechanism for Hardware-Aware Differentiable Quantum Architecture Search
+### 1414. Quantum-Based Self-Attention Mechanism for Hardware-Aware Differentiable Quantum Architecture Search
 *Yuxiang Liu, Sixuan Li, Fanxu Meng, Zaichen Zhang, Xutao Yu*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2512.02476)
 
-### 1413. Topology-Driven Quantum Architecture Search Framework
+### 1415. Topology-Driven Quantum Architecture Search Framework
 *Junjian Su, Jiacheng Fan, Shengyao Wu, Guanghui Li, Sujuan Qin, Fei Gao*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2502.14265)
 
-### 1414. Variational Quantum Algorithm for Unitary Dilation
+### 1416. Variational Quantum Algorithm for Unitary Dilation
 *S. X. Li, Keren Li, J. B. You, Y. -H. Chen, Clemens Gneiting, Franco Nori, +1 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2510.19157)
 
-### 1415. Quantum natural gradient with thermal-state initialization
+### 1417. Quantum natural gradient with thermal-state initialization
 *Michele Minervini, Dhrumil Patel, Mark M. Wilde*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2502.19487)
 
-### 1416. Distributed quantum architecture search using multi-agent reinforcement learning
+### 1418. Distributed quantum architecture search using multi-agent reinforcement learning
 *Mikhail Sergeev, Georgii Paradezhenko, Daniil Rabinovich, Vladimir V. Palyulin*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2511.22708)
 
-### 1417. Quantum Optimization with Classical Chaos
+### 1419. Quantum Optimization with Classical Chaos
 *Malick A. Gaye, Omar Shehab, Paraj Titum, Gregory Quiroz*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2510.01334)
 
-### 1418. Unlocking the power of global quantum gates with machine learning
+### 1420. Unlocking the power of global quantum gates with machine learning
 *Vinit Singh, Bin Yan*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2502.02405)
 
-### 1419. A unifying account of warm start guarantees for patches of quantum landscapes
+### 1421. A unifying account of warm start guarantees for patches of quantum landscapes
 *Hela Mhiri, Ricard Puig, Sacha Lerch, Manuel S. Rudolph, Thiparat Chotibut, Supanut Thanasilp, +1 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2502.07889)
 
-### 1420. Adaptive Graph Shrinking for Quantum Optimization of Constrained Combinatorial Problems
+### 1422. Adaptive Graph Shrinking for Quantum Optimization of Constrained Combinatorial Problems
 *Monit Sharma, Hoong Chuin Lau*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.14250)
 
-### 1421. Transferring linearly fixed QAOA angles: performance and real device results
+### 1423. Transferring linearly fixed QAOA angles: performance and real device results
 *Ryo Sakai, Hiromichi Matsuyama, Wai-Hong Tam, Yu Yamashiro*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2504.12632)
 
-### 1422. Preparation Circuits for Matrix Product States by Classical Variational Disentanglement
+### 1424. Preparation Circuits for Matrix Product States by Classical Variational Disentanglement
 *Refik Mansuroglu, Norbert Schuch*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2504.21298)
 
-### 1423. Resource-efficient Variational Compilation of Block-Encodings
+### 1425. Resource-efficient Variational Compilation of Block-Encodings
 *Leon Rullkötter, Sebastian Weber, Vamshi Mohan Katukuri, Christian Tutschku, Bharadwaj Chowdary Mummaneni*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2507.17658)
 
-### 1424. Kernel-based dequantization of variational QML without Random Fourier Features
+### 1426. Kernel-based dequantization of variational QML without Random Fourier Features
 *Ryan Sweke, Seongwook Shin, Elies Gil-Fuster*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2503.23931)
 
-### 1425. Hybrid VQE-CVQE algorithm using diabatic state preparation
+### 1427. Hybrid VQE-CVQE algorithm using diabatic state preparation
 *John P. T. Stenger, C. Stephen Hellberg, Daniel Gunlycke*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2512.04801)
 
-### 1426. Benchmarking Lie-Algebraic Pretraining and Non-Variational QWOA for the MaxCut Problem
+### 1428. Benchmarking Lie-Algebraic Pretraining and Non-Variational QWOA for the MaxCut Problem
 *Matthaus Zering, Jolyon Joyce, Tal Gurfinkel, Jingbo Wang*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2512.22856)
 
-### 1427. Thompson Sampling via Fine-Tuning of LLMs
+### 1429. Thompson Sampling via Fine-Tuning of LLMs
 *Nicolas Menet, Aleksandar Terzić, Michael Hersche, Andreas Krause, Abbas Rahimi*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2510.13328)
 
-### 1428. New perspectives on quantum kernels through the lens of entangled tensor kernels
+### 1430. New perspectives on quantum kernels through the lens of entangled tensor kernels
 *Seongwook Shin, Ryan Sweke, Hyunseok Jeong*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2503.20683)
 
-### 1429. Quantum-assisted Gaussian process regression using random Fourier features
+### 1431. Quantum-assisted Gaussian process regression using random Fourier features
 *Cristian A. Galvis-Florez, Ahmad Farooq, Simo Särkkä*, 2025, arXiv (stat.CO), preprint
 [arxiv](https://arxiv.org/abs/2507.22629)
 
-### 1430. Quantum Spectral Reasoning: A Non-Neural Architecture for Interpretable Machine Learning
+### 1432. Quantum Spectral Reasoning: A Non-Neural Architecture for Interpretable Machine Learning
 *Andrew Kiruluta*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2508.03170)
 
-### 1431. Robust Decentralized Quantum Kernel Learning for Noisy and Adversarial Environment
+### 1433. Robust Decentralized Quantum Kernel Learning for Noisy and Adversarial Environment
 *Wenxuan Ma, Kuan-Cheng Chen, Shang Yu, Mengxiang Liu, Ruilong Deng*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2504.13782)
 
-### 1432. Quantum Kernel Methods: Convergence Theory, Separation Bounds and Applications to Marketing Analytics
+### 1434. Quantum Kernel Methods: Convergence Theory, Separation Bounds and Applications to Marketing Analytics
 *Laura Sáez-Ortuño, Santiago Forgas-Coll, Massimiliano Ferrara*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2510.11744)
 
-### 1433. Exploring an implementation of quantum learning pipeline for support vector machines
+### 1435. Exploring an implementation of quantum learning pipeline for support vector machines
 *Mario Bifulco, Luca Roversi*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2509.04983)
 
-### 1434. Predicting fermionic densities using a Projected Quantum Kernel method
+### 1436. Predicting fermionic densities using a Projected Quantum Kernel method
 *Francesco Perciavalle, Francesco Plastina, Michele Pisarra, Nicola Lo Gullo*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2504.14002)
 
-### 1435. Classical and quantum kernel fusion for two-sample testing
+### 1437. Classical and quantum kernel fusion for two-sample testing
 *Yu Terada, Yugo Ogio, Ken Arai, Hiroyuki Tezuka, Yu Tanaka*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2511.20941)
 
-### 1436. On Dequantization of Supervised Quantum Machine Learning via Random Fourier Features
+### 1438. On Dequantization of Supervised Quantum Machine Learning via Random Fourier Features
 *Mehrad Sahebi, Alice Barthe, Yudai Suzuki, Zoë Holmes, Michele Grossi*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2505.15902)
 
-### 1437. Quantum Hybrid Support Vector Machines for Stress Detection in Older Adults
+### 1439. Quantum Hybrid Support Vector Machines for Stress Detection in Older Adults
 *Md Saif Hassan Onim, Travis S. Humble, Himanshu Thapliyal*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2501.04831)
 
-### 1438. Quantum-Hybrid Support Vector Machines for Anomaly Detection in Industrial Control Systems
+### 1440. Quantum-Hybrid Support Vector Machines for Anomaly Detection in Industrial Control Systems
 *Tyler Cultice, Md. Saif Hassan Onim, Annarita Giani, Himanshu Thapliyal*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.17824)
 
-### 1439. Assessing Projected Quantum Kernels for the Classification of IoT Data
+### 1441. Assessing Projected Quantum Kernels for the Classification of IoT Data
 *Francesco D'Amore, Luca Mariani, Carlo Mastroianni, Francesco Plastina, Luca Salatino, Jacopo Settino, +1 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2505.14593)
 
-### 1440. Hardware-Aware Quantum Kernel Design Based on Graph Neural Networks
+### 1442. Hardware-Aware Quantum Kernel Design Based on Graph Neural Networks
 *Fanxu Meng, Yuxiang Liu, Lu Wang, Sixuan Li, Xutao Yu, Zaichen Zhang*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.21161)
 
-### 1441. Quantum advantage without exponential concentration: Trainable kernels for symmetry-structured data
+### 1443. Quantum advantage without exponential concentration: Trainable kernels for symmetry-structured data
 *Laura J. Henderson, Kerstin Beer, Salini Karuvade, Riddhi Gupta, Angela White, Sally Shrapnel*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2509.14337)
 
-### 1442. Neutrino Telescope Event Classification on Quantum Computers
+### 1444. Neutrino Telescope Event Classification on Quantum Computers
 *Pablo Rodriguez-Grasa, Pavel Zhelnin, Carlos A. Argüelles, Mikel Sanz*, 2025, arXiv (hep-ex), preprint
 [arxiv](https://arxiv.org/abs/2506.16530)
 
-### 1443. Quantum machine learning framework for longitudinal biomedical studies
+### 1445. Quantum machine learning framework for longitudinal biomedical studies
 *Maria Demidik, Filippo Utro, Alexey Galda, Karl Jansen, Daniel Blankenberg, Laxmi Parida*, 2025, arXiv (q-bio.QM), preprint
 [arxiv](https://arxiv.org/abs/2504.18392)
 
-### 1444. Entanglement Detection with Quantum-inspired Kernels and SVMs
+### 1446. Entanglement Detection with Quantum-inspired Kernels and SVMs
 *Ana Martínez-Sabiote, Michalis Skotiniotis, Jara J. Bermejo-Vega, Daniel Manzano, Carlos Cano*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2508.17909)
 
-### 1445. Quantum Algorithms for Causal Estimands
+### 1447. Quantum Algorithms for Causal Estimands
 *Rishi Goel, Casey R. Myers, Sally Shrapnel*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2505.12873)
 
-### 1446. A Triple-Hybrid Quantum Support Vector Machine Using Classical, Quantum Gate-based and Quantum Annealing-based Computing
+### 1448. A Triple-Hybrid Quantum Support Vector Machine Using Classical, Quantum Gate-based and Quantum Annealing-based Computing
 *Juan C. Boschero, Ward van der Schoot, Niels M. P. Neumann*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2511.05237)
 
-### 1447. Kernel Trace Distance: Quantum Statistical Metric between Measures through RKHS Density Operators
+### 1449. Kernel Trace Distance: Quantum Statistical Metric between Measures through RKHS Density Operators
 *Arturo Castellanos, Anna Korba, Pavlo Mozharovskyi, Hicham Janati*, 2025, arXiv (stat.ML), preprint
 [arxiv](https://arxiv.org/abs/2507.06055)
 
-### 1448. Quantum-inspired probability metrics define a complete, universal space for statistical learning
+### 1450. Quantum-inspired probability metrics define a complete, universal space for statistical learning
 *Logan S. McCarty*, 2025, arXiv (stat.ML), preprint
 [arxiv](https://arxiv.org/abs/2508.21086)
 
-### 1449. Quantum Advantage in Learning Quantum Dynamics via Fourier coefficient extraction
+### 1451. Quantum Advantage in Learning Quantum Dynamics via Fourier coefficient extraction
 *Alice Barthe, Mahtab Yaghubi Rad, Michele Grossi, Vedran Dunjko*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.17089)
 
-### 1450. Modeling Quantum Autoencoder Trainable Kernel for IoT Anomaly Detection
+### 1452. Modeling Quantum Autoencoder Trainable Kernel for IoT Anomaly Detection
 *Swathi Chandrasekhar, Shiva Raj Pokhrel, Swati Kumari, Navneet Singh*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2511.21932)
 
-### 1451. Quantum Computing Methods for Malware Detection
+### 1453. Quantum Computing Methods for Malware Detection
 *Eliška Krátká, Aurél Gábor Gábris*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2510.06803)
 
-### 1452. Scalable Machine Learning Analysis of Parker Solar Probe Solar Wind Data
+### 1454. Scalable Machine Learning Analysis of Parker Solar Probe Solar Wind Data
 *Daniela Martin, Connor O'Brien, Valmir P Moraes Filho, Jinsu Hong, Jasmine R. Kobayashi, Evangelia Samara, +1 more*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2510.21066)
 
-### 1453. Can a Quantum Support Vector Machine algorithm be utilized to identify Key Biomarkers from Multi-Omics data of COVID19 patients?
+### 1455. Can a Quantum Support Vector Machine algorithm be utilized to identify Key Biomarkers from Multi-Omics data of COVID19 patients?
 *Junggu Choi, Chansu Yu, Kyle L. Jung, Suan-Sin Foo, Weiqiang Chen, Suzy AA Comhair, +3 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2505.00037)
 
-### 1454. A quantum annealing approach to graph node embedding
+### 1456. A quantum annealing approach to graph node embedding
 *Hristo N. Djidjev*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2503.06332)
 
-### 1455. Kernel $k$-Medoids as General Vector Quantization
+### 1457. Kernel $k$-Medoids as General Vector Quantization
 *Thore Gerlach, Sascha Mücke, Christian Bauckhage*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2506.04786)
 
-### 1456. Provable Quantum Algorithm Advantage for Gaussian Process Quadrature
+### 1458. Provable Quantum Algorithm Advantage for Gaussian Process Quadrature
 *Cristian A. Galvis-Florez, Ahmad Farooq, Simo Särkkä*, 2025, arXiv (stat.CO), preprint
 [arxiv](https://arxiv.org/abs/2502.14467)
 
-### 1457. Physics-Informed Support Vector Kernels via Green-Function Analogies and Jackson-Chebyshev Spectral Design
+### 1459. Physics-Informed Support Vector Kernels via Green-Function Analogies and Jackson-Chebyshev Spectral Design
 *Nan-Hong Kuo, Renata Wong*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2502.11153)
 
-### 1458. Quantum Autoencoder: An efficient approach to quantum feature map generation
+### 1460. Quantum Autoencoder: An efficient approach to quantum feature map generation
 *Shengxin Zhuang, Yusen Wu, Xavier F. Cadet, Du Q. Huynh, Wei Liu, Philippe Charton, +3 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2509.19157)
 
-### 1459. Quantum QSAR for drug discovery
+### 1461. Quantum QSAR for drug discovery
 *Alejandro Giraldo, Daniel Ruiz, Mariano Caruso, Guido Bellomo*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2505.04648)
 
-### 1460. Quasiparticle Interference Kernel Extraction with Variational Autoencoders via Latent Alignment
+### 1462. Quasiparticle Interference Kernel Extraction with Variational Autoencoders via Latent Alignment
 *Yingshuai Ji, Haomin Zhuang, Matthew Toole, James McKenzie, Xiaolong Liu, Xiangliang Zhang*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2506.05325)
 
-### 1461. Quantum Deep Learning for Massive MIMO User Scheduling
+### 1463. Quantum Deep Learning for Massive MIMO User Scheduling
 *Xingyu Huang, Ruining Fan, Mouli Chakraborty, Avishek Nag, Anshu Mukherjee*, 2025, arXiv (eess.SP), preprint
 [arxiv](https://arxiv.org/abs/2508.03327)
 
-### 1462. From Betti Numbers to Persistence Diagrams: A Hybrid Quantum Algorithm for Topological Data Analysis
+### 1464. From Betti Numbers to Persistence Diagrams: A Hybrid Quantum Algorithm for Topological Data Analysis
 *Dong Liu*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2512.02081)
 
-### 1463. Automating quantum feature map design via large language models
+### 1465. Automating quantum feature map design via large language models
 *Kenya Sakka, Kosuke Mitarai, Keisuke Fujii*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2504.07396)
 
-### 1464. Analysis of Photonic Circuit Losses with Machine Learning Techniques
+### 1466. Analysis of Photonic Circuit Losses with Machine Learning Techniques
 *Adrian Nugraha Utama, Simon Chun Kiat Goh, Li Hongyu, Wang Xiangyu, Zhou Yanyan, Victor Leong, +1 more*, 2025, arXiv (physics.optics), preprint
 [arxiv](https://arxiv.org/abs/2506.17999)
 
-### 1465. HyperNQ: A Hypergraph Neural Network Decoder for Quantum LDPC Codes
+### 1467. HyperNQ: A Hypergraph Neural Network Decoder for Quantum LDPC Codes
 *Ameya S. Bhave, Navnil Choudhury, Kanad Basu*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2511.01741)
 
-### 1466. Language Model for Large-Text Transmission in Noisy Quantum Communications
+### 1468. Language Model for Large-Text Transmission in Noisy Quantum Communications
 *Yuqi Li, Zhouhang Shi, Haitao Ma, Li Shen, Jinge Bao, Yunlong Xiao*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2504.20842)
 
-### 1467. Tensor networks for quantum computing
+### 1469. Tensor networks for quantum computing
 *Aleksandr Berezutskii, Minzhao Liu, Atithi Acharya, Roman Ellerbrock, Johnnie Gray, Reza Haghshenas, +6 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2503.08626)
 
-### 1468. Quantum State Preparation for Medical Data: Comprehensive Methods, Implementation Challenges, and Clinical Prospects
+### 1470. Quantum State Preparation for Medical Data: Comprehensive Methods, Implementation Challenges, and Clinical Prospects
 *Nikhil Kumar Rajput, Riya Bansal*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2508.05063)
 
-### 1469. Characterizing Non-Markovian Dynamics of Open Quantum Systems
+### 1471. Characterizing Non-Markovian Dynamics of Open Quantum Systems
 *Sohail Reddy*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2503.22147)
 
-### 1470. Digital quantum simulation of many-body systems: Making the most of intermediate-scale, noisy quantum computers
+### 1472. Digital quantum simulation of many-body systems: Making the most of intermediate-scale, noisy quantum computers
 *Alexander Miessen*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2508.21504)
 
-### 1471. Quantum Reservoir Computing for Realized Volatility Forecasting
+### 1473. Quantum Reservoir Computing for Realized Volatility Forecasting
 *Qingyu Li, Chiranjib Mukhopadhyay, Abolfazl Bayat, Ali Habibnia*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2505.13933)
 
-### 1472. Demonstrating Coherent Quantum Routers for Bucket-Brigade Quantum Random Access Memory on a Superconducting Processor
+### 1474. Demonstrating Coherent Quantum Routers for Bucket-Brigade Quantum Random Access Memory on a Superconducting Processor
 *Sheng Zhang, Yun-Jie Wang, Peng Wang, Ren-Ze Zhao, Xiao-Yan Yang, Ze-An Zhao, +6 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2505.13958)
 
-### 1473. Assumption-free fidelity bounds for hardware noise characterization
+### 1475. Assumption-free fidelity bounds for hardware noise characterization
 *Nicolo Colombo*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2504.07010)
 
-### 1474. Expedited Noise Spectroscopy of Transmon Qubits
+### 1476. Expedited Noise Spectroscopy of Transmon Qubits
 *Bhavesh Gupta, Vismay Joshi, Udit Kandpal, Prabha Mandayam, Nicolas Gheeraert, Siddharth Dhomkar*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2502.00679)
 
-### 1475. NEURODNAAI: Neural pipeline approaches for the advancing dna-based information storage as a sustainable digital medium using deep learning framework
+### 1477. NEURODNAAI: Neural pipeline approaches for the advancing dna-based information storage as a sustainable digital medium using deep learning framework
 *Rakesh Thakur, Lavanya Singh, Yashika, Manomay Bundawala, Aruna Kumar*, 2025, arXiv (cs.ET), preprint
 [arxiv](https://arxiv.org/abs/2510.02417)
 
-### 1476. Comprehensive Survey of QML: From Data Analysis to Algorithmic Advancements
+### 1478. Comprehensive Survey of QML: From Data Analysis to Algorithmic Advancements
 *Sahil Tomar, Rajeshwar Tripathi, Sandeep Kumar*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2501.09528)
 
-### 1477. DeQompile: quantum circuit decompilation using genetic programming for explainable quantum architecture search
+### 1479. DeQompile: quantum circuit decompilation using genetic programming for explainable quantum architecture search
 *Shubing Xie, Aritra Sarkar, Sebastian Feld*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2504.08310)
 
-### 1478. Foundation Neural-Networks Quantum States as a Unified Ansatz for Multiple Hamiltonians
+### 1480. Foundation Neural-Networks Quantum States as a Unified Ansatz for Multiple Hamiltonians
 *Riccardo Rende, Luciano Loris Viteritti, Federico Becca, Antonello Scardicchio, Alessandro Laio, Giuseppe Carleo*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2502.09488)
 
-### 1479. Utilizing Quantum Fingerprints in Plant Cells to Evaluate Plant productivity
+### 1481. Utilizing Quantum Fingerprints in Plant Cells to Evaluate Plant productivity
 *Umadini Ranasinghe, Abigail L. Stressinger, Guangpeng Xu, Yasmin Sarhan, Fred Harrington, James Berry, +1 more*, 2025, arXiv (physics.bio-ph), preprint
 [arxiv](https://arxiv.org/abs/2502.21275)
 
-### 1480. Localization-landscape generalized Mott-Berezinskiĭ formula
+### 1482. Localization-landscape generalized Mott-Berezinskiĭ formula
 *Gabriel Hayoun, Ilya A. Gruzberg, Marcel Filoche*, 2025, arXiv (cond-mat.dis-nn), preprint
 [arxiv](https://arxiv.org/abs/2512.23240)
 
-### 1481. Quantum generative modeling for financial time series with temporal correlations
+### 1483. Quantum generative modeling for financial time series with temporal correlations
 *David Dechant, Eliot Schwander, Lucas van Drooge, Charles Moussa, Diego Garlaschelli, Vedran Dunjko, +1 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2507.22035)
 
-### 1482. A scalable advantage in multi-photon quantum machine learning
+### 1484. A scalable advantage in multi-photon quantum machine learning
 *Yong Wang, Zhenghao Yin, Tobias Haug, Ciro Pentangelo, Simone Piacentini, Andrea Crespi, +3 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2511.21951)
 
-### 1483. Linear-Size QAC0 Channels: Learning, Testing and Hardness
+### 1485. Linear-Size QAC0 Channels: Learning, Testing and Hardness
 *Yangjing Dong, Fengning Ou, Penghui Yao*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2510.00593)
 
-### 1484. Enhancing Gradient Variance and Differential Privacy in Quantum Federated Learning
+### 1486. Enhancing Gradient Variance and Differential Privacy in Quantum Federated Learning
 *Duc-Thien Phan, Minh-Duong Nguyen, Quoc-Viet Pham, Huilong Pi*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2509.05377)
 
-### 1485. Enhancing Network Anomaly Detection with Quantum GANs and Successive Data Injection for Multivariate Time Series
+### 1487. Enhancing Network Anomaly Detection with Quantum GANs and Successive Data Injection for Multivariate Time Series
 *Wajdi Hammami, Soumaya Cherkaoui, Shengrui Wang*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2505.11631)
 
-### 1486. Quantum-Accelerated Deep Reinforcement Learning for Frequency Regulation Enhancement
+### 1488. Quantum-Accelerated Deep Reinforcement Learning for Frequency Regulation Enhancement
 *Amin Masoumi, Mert Korkali*, 2025, arXiv (eess.SY), preprint
 [arxiv](https://arxiv.org/abs/2512.04439)
 
-### 1487. QDNA-ID Quantum Device Native Authentication
+### 1489. QDNA-ID Quantum Device Native Authentication
 *Osamah N. Neamah*, 2025, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2511.17692)
 
-### 1488. Learning measurement-induced phase transitions using attention
+### 1490. Learning measurement-induced phase transitions using attention
 *Hyejin Kim, Abhishek Kumar, Yiqing Zhou, Yichen Xu, Romain Vasseur, Eun-Ah Kim*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2508.15895)
 
-### 1489. Hybrid Quantum-Classical Model for Image Classification
+### 1491. Hybrid Quantum-Classical Model for Image Classification
 *Muhammad Adnan Shahzad*, 2025, arXiv (cs.CV), preprint
 [arxiv](https://arxiv.org/abs/2509.13353)
 
-### 1490. Efficient Fidelity Estimation with Few Local Pauli Measurements
+### 1492. Efficient Fidelity Estimation with Few Local Pauli Measurements
 *Mingyu Sun, Gabriel Waite, Michael Bremner, Christopher Ferrie*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2510.08155)
 
-### 1491. Quantum Temporal Fusion Transformer
+### 1493. Quantum Temporal Fusion Transformer
 *Krishnakanta Barik, Goutam Paul*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2508.04048)
 
-### 1492. End-to-End Analysis of Charge Stability Diagrams with Transformers
+### 1494. End-to-End Analysis of Charge Stability Diagrams with Transformers
 *Rahul Marchand, Lucas Schorling, Cornelius Carlsson, Jonas Schuff, Barnaby van Straaten, Taylor L. Patti, +5 more*, 2025, arXiv (cond-mat.mes-hall), preprint
 [arxiv](https://arxiv.org/abs/2508.15710)
 
-### 1493. Quantum Neural Network Architectures for Multivariate Time-Series Forecasting
+### 1495. Quantum Neural Network Architectures for Multivariate Time-Series Forecasting
 *Sandra Ranilla-Cortina, Diego A. Aranda, Jorge Ballesteros, Jesus Bonilla, Nerea Monrio, Elías F. Combarro, +1 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2510.21168)
 
-### 1494. Bridging Brains and Machines: A Unified Frontier in Neuroscience, Artificial Intelligence, and Neuromorphic Systems
+### 1496. Bridging Brains and Machines: A Unified Frontier in Neuroscience, Artificial Intelligence, and Neuromorphic Systems
 *Sohan Shankar, Yi Pan, Hanqi Jiang, Zhengliang Liu, Mohammad R. Darbandi, Agustin Lorenzo, +6 more*, 2025, arXiv (q-bio.NC), preprint
 [arxiv](https://arxiv.org/abs/2507.10722)
 
-### 1495. Taxonomy of migration scenarios for Qiskit refactoring using LLMs
+### 1497. Taxonomy of migration scenarios for Qiskit refactoring using LLMs
 *José Manuel Suárez, Luís Mariano Bibbó, Joaquín Bogado, Alejandro Fernandez*, 2025, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2506.07135)
 
-### 1496. LLM-Powered Quantum Code Transpilation
+### 1498. LLM-Powered Quantum Code Transpilation
 *Nazanin Siavash, Armin Moin*, 2025, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2507.12480)
 
-### 1497. Quantum Program Linting with LLMs: Emerging Results from a Comparative Study
+### 1499. Quantum Program Linting with LLMs: Emerging Results from a Comparative Study
 *Seung Yeob Shin, Fabrizio Pastore, Domenico Bianculli*, 2025, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2504.05204)
 
-### 1498. Architecture for a Trustworthy Quantum Chatbot
+### 1500. Architecture for a Trustworthy Quantum Chatbot
 *Yaiza Aragonés-Soria, Manuel Oriol*, 2025, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2503.04875)
 
-### 1499. A PennyLane-Centric Dataset to Enhance LLM-based Quantum Code Generation using RAG
+### 1501. A PennyLane-Centric Dataset to Enhance LLM-based Quantum Code Generation using RAG
 *Abdul Basit, Nouhaila Innan, Muhammad Haider Asif, Minghao Shao, Muhammad Kashif, Alberto Marchisio, +1 more*, 2025, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2503.02497)
 
-### 1500. Learning thermodynamic master equations for open quantum systems
+### 1502. Learning thermodynamic master equations for open quantum systems
 *Peter Sentz, Stanley Nicholson, Yujin Cho, Sohail Reddy, Brendan Keith, Stefanie Günther*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.01882)
 
-### 1501. Noise-resistant adaptive Hamiltonian learning
+### 1503. Noise-resistant adaptive Hamiltonian learning
 *Wenxuan Wang*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2501.08017)
 
-### 1502. Learning transitions in classical Ising models and deformed toric codes
+### 1504. Learning transitions in classical Ising models and deformed toric codes
 *Malte Pütz, Samuel J. Garratt, Hidetoshi Nishimori, Simon Trebst, Guo-Yi Zhu*, 2025, arXiv (cond-mat.stat-mech), preprint
 [arxiv](https://arxiv.org/abs/2504.12385)
 
-### 1503. Separating Ansatz Discovery from Deployment on Larger Problems: Reinforcement Learning for Modular Circuit Design
+### 1505. Separating Ansatz Discovery from Deployment on Larger Problems: Reinforcement Learning for Modular Circuit Design
 *Gloria Turati, Simone Foderà, Riccardo Nembrini, Maurizio Ferrari Dacrema, Paolo Cremonesi*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2507.16001)
 
-### 1504. Neural-network-based design and implementation of fast and robust quantum gates
+### 1506. Neural-network-based design and implementation of fast and robust quantum gates
 *Marko Kuzmanović, Ilya Moskalenko, Yu-Han Chang, Ognjen Stanisavljević, Christopher Warren, Emil Hogedal, +6 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2505.02054)
 
-### 1505. Hybrid Photonic-Quantum Reservoir Computing For Time-Series Prediction
+### 1507. Hybrid Photonic-Quantum Reservoir Computing For Time-Series Prediction
 *Oishik Kar, Aswath Babu H*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2511.09218)
 
-### 1506. Quantum reservoir computing in Jaynes-Cummings models: Nonlinear memory and time-series prediction
+### 1508. Quantum reservoir computing in Jaynes-Cummings models: Nonlinear memory and time-series prediction
 *Sreetama Das, Gian Luca Giorgi, Roberta Zambrini*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2510.00171)
 
-### 1507. Quantum reservoir computing for predicting and characterizing chaotic maps
+### 1509. Quantum reservoir computing for predicting and characterizing chaotic maps
 *Qingyu Li, Chiranjib Mukhopadhyay, Ludovico Minati, Abolfazl Bayat*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2509.12071)
 
-### 1508. Quantum Reservoir Computing for Corrosion Prediction in Aerospace: A Hybrid Approach for Enhanced Material Degradation Forecasting
+### 1510. Quantum Reservoir Computing for Corrosion Prediction in Aerospace: A Hybrid Approach for Enhanced Material Degradation Forecasting
 *Akshat Tandon, James Brown, Kenny Heitritter, Tarini Hardikar, Kanav Setia, Rene Boettcher, +2 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2505.22837)
 
-### 1509. Level Generation with Quantum Reservoir Computing
+### 1511. Level Generation with Quantum Reservoir Computing
 *João S. Ferreira, Pierre Fromholz, Hari Shaji, James R. Wootton*, 2025, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2505.13287)
 
-### 1510. The Role of Entanglement in Quantum Reservoir Computing with Coupled Kerr Nonlinear Oscillators
+### 1512. The Role of Entanglement in Quantum Reservoir Computing with Coupled Kerr Nonlinear Oscillators
 *Ali Karimi, Hadi Zadeh-Haghighi, Youssef Kora, Christoph Simon*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2508.11175)
 
-### 1511. Forecasting Low-Dimensional Navier-Stokes equations via Multi-Dimensional Hybrid Quantum Reservoir Computing
+### 1513. Forecasting Low-Dimensional Navier-Stokes equations via Multi-Dimensional Hybrid Quantum Reservoir Computing
 *L. Salatino, L. Mariani, A. Giordano, F. D'Amore, C. Mastroianni, L. Pontieri, +6 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2509.04006)
 
-### 1512. Quantum Next-Generation Reservoir Computing and Its Quantum Optical Implementation
+### 1514. Quantum Next-Generation Reservoir Computing and Its Quantum Optical Implementation
 *Longhan Wang, Peijie Sun, Ling-Jun Kong, Yifan Sun, Xiangdong Zhang*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2502.16938)
 
-### 1513. Time-series forecasting with multiphoton quantum states and integrated photonics
+### 1515. Time-series forecasting with multiphoton quantum states and integrated photonics
 *Rosario Di Bartolo, Simone Piacentini, Francesco Ceccarelli, Giacomo Corrielli, Roberto Osellame, Valeria Cimini, +1 more*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2512.02928)
 
-### 1514. Predicting three-dimensional chaotic systems with four qubit quantum systems
+### 1516. Predicting three-dimensional chaotic systems with four qubit quantum systems
 *Joel Steinegger, Christoph Räth*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2501.15191)
 
-### 1515. Sustained Performance and Energy Accounting for Nonlinear Forecasting Across Classical and Simulated Quantum Models
+### 1517. Sustained Performance and Energy Accounting for Nonlinear Forecasting Across Classical and Simulated Quantum Models
 *Avyay Kodali, Priyanshi Singh, Pranay Pandey, Krishna Bhatia, Shalini Devendrababu, Srinjoy Ganguly*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2510.25183)
 
-### 1516. The Efficiency Frontier: Classical Shadows versus Direct Quantum Measurement
+### 1518. The Efficiency Frontier: Classical Shadows versus Direct Quantum Measurement
 *Shuowei Ma, Junyu Liu*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2509.06218)
 
-### 1517. Scalable bayesian shadow tomography for quantum property estimation with set transformers
+### 1519. Scalable bayesian shadow tomography for quantum property estimation with set transformers
 *Hyunho Cha, Wonjung Kim, Jungwoo Lee*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2509.18674)
 
-### 1518. A Study on Stabilizer Rényi Entropy Estimation using Machine Learning
+### 1520. A Study on Stabilizer Rényi Entropy Estimation using Machine Learning
 *Vincenzo Lipardi, Domenica Dibenedetto, Georgios Stamoulis, Mark H. M. Winands*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2509.16799)
 
-### 1519. Variational Quantum Integrated Sensing and Communication
+### 1521. Variational Quantum Integrated Sensing and Communication
 *Ivana Nikoloska, Osvaldo Simeone*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2511.16597)
 
-### 1520. Adaptive Bayesian Single-Shot Quantum Sensing
+### 1522. Adaptive Bayesian Single-Shot Quantum Sensing
 *Ivana Nikoloska, Ruud Van Sloun, Osvaldo Simeone*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2507.16477)
 
-### 1521. End-to-end Optimization of Single-Shot Quantum Machine Learning for Bayesian Inference
+### 1523. End-to-end Optimization of Single-Shot Quantum Machine Learning for Bayesian Inference
 *Theodoros Ilias, Fangjun Hu, Marti Vives, Hakan E. Türeci*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2512.20492)
 
-### 1522. Stochastic Quantum Spiking Neural Networks with Quantum Memory and Local Learning
+### 1524. Stochastic Quantum Spiking Neural Networks with Quantum Memory and Local Learning
 *Jiechen Chen, Bipin Rajendran, Osvaldo Simeone*, 2025, arXiv (cs.NE), preprint
 [arxiv](https://arxiv.org/abs/2506.21324)
 
-### 1523. QCA-MolGAN: Quantum Circuit Associative Molecular GAN with Multi-Agent Reinforcement Learning
+### 1525. QCA-MolGAN: Quantum Circuit Associative Molecular GAN with Multi-Agent Reinforcement Learning
 *Aaron Mark Thomas, Yu-Cheng Chen, Hubert Okadome Valencia, Sharu Theresa Jose, Ronin Wu*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2509.05051)
 
-### 1524. Quantum Generative Models for Computational Fluid Dynamics: A First Exploration of Latent Space Learning in Lattice Boltzmann Simulations
+### 1526. Quantum Generative Models for Computational Fluid Dynamics: A First Exploration of Latent Space Learning in Lattice Boltzmann Simulations
 *Achraf Hsain, Fouad Mohammed Abbou*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2512.22672)
 
-### 1525. Synthesis of discrete-continuous quantum circuits with multimodal diffusion models
+### 1527. Synthesis of discrete-continuous quantum circuits with multimodal diffusion models
 *Florian Fürrutter, Zohim Chandani, Ikko Hamamura, Hans J. Briegel, Gorka Muñoz-Gil*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2506.01666)
 
-### 1526. UDiTQC: U-Net-Style Diffusion Transformer for Quantum Circuit Synthesis
+### 1528. UDiTQC: U-Net-Style Diffusion Transformer for Quantum Circuit Synthesis
 *Zhiwei Chen, Hao Tang*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2501.16380)
 
-### 1527. Noisy HQNNs: A Comprehensive Analysis of Noise Robustness in Hybrid Quantum Neural Networks
+### 1529. Noisy HQNNs: A Comprehensive Analysis of Noise Robustness in Hybrid Quantum Neural Networks
 *Tasnim Ahmed, Alberto Marchisio, Muhammad Kashif, Muhammad Shafique*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2505.03378)
 
-### 1528. Quantum Neural Networks: A Comparative Analysis and Noise Robustness Evaluation
+### 1530. Quantum Neural Networks: A Comparative Analysis and Noise Robustness Evaluation
 *Tasnim Ahmed, Muhammad Kashif, Alberto Marchisio, Muhammad Shafique*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2501.14412)
 
-### 1529. Quantum Data Learning of Topological-to-Ferromagnetic Phase Transitions in the 2+1D Toric Code Loop Gas Model
+### 1531. Quantum Data Learning of Topological-to-Ferromagnetic Phase Transitions in the 2+1D Toric Code Loop Gas Model
 *Shamminuj Aktar, Rishabh Bhardwaj, Andreas Bärtschi, Tanmoy Bhattacharya, Stephan Eidenbenz*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2511.16851)
 
-### 1530. Learning by Confusion: The Phase Diagram of the Holstein Model
+### 1532. Learning by Confusion: The Phase Diagram of the Holstein Model
 *George Issa, Owen Bradley, Ehsan Khatami, Richard Scalettar*, 2025, arXiv (cond-mat.str-el), preprint
 [arxiv](https://arxiv.org/abs/2501.04681)
 
-### 1531. Machine Learning Applications of Quantum Computing: A Review
+### 1533. Machine Learning Applications of Quantum Computing: A Review
 *Thien Nguyen, Tuomo Sipola, Jari Hautamäki*, 2024, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2406.13262)
 
-### 1532. Uncovering Quantum Many-body Scars with Quantum Machine Learning
+### 1534. Uncovering Quantum Many-body Scars with Quantum Machine Learning
 *Jiajin Feng, Bingzhi Zhang, Zhi-Cheng Yang, Quntao Zhuang*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2409.07405)
 
-### 1533. A Quick Introduction to Quantum Machine Learning for Non-Practitioners
+### 1535. A Quick Introduction to Quantum Machine Learning for Non-Practitioners
 *Ethan N. Evans, Dominic Byrne, Matthew G. Cook*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2402.14694)
 
-### 1534. Machine Learning and Quantum Intelligence for Health Data Scenarios
+### 1536. Machine Learning and Quantum Intelligence for Health Data Scenarios
 *Sanjeev Naguleswaran*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2410.21339)
 
-### 1535. Bootstrapping Classical Shadows for Neural Quantum State Tomography
+### 1537. Bootstrapping Classical Shadows for Neural Quantum State Tomography
 *Wirawat Kokaew, Bohdan Kulchytskyy, Shunji Matsuura, Pooya Ronagh*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2405.06864)
 
-### 1536. Neural Network Enhanced Single-Photon Fock State Tomography
+### 1538. Neural Network Enhanced Single-Photon Fock State Tomography
 *Hsien-Yi Hsieh, Yi-Ru Chen, Jingyu Ning, Hsun-Chung Wu, Hua Li Chen, Zi-Hao Shi, +4 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2405.02812)
 
-### 1537. Reinforcement Learning for Variational Quantum Circuits Design
+### 1539. Reinforcement Learning for Variational Quantum Circuits Design
 *Simone Foderà, Gloria Turati, Riccardo Nembrini, Maurizio Ferrari Dacrema, Paolo Cremonesi*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2409.05475)
 
-### 1538. Leveraging Pre-Trained Neural Networks to Enhance Machine Learning with Variational Quantum Circuits
+### 1540. Leveraging Pre-Trained Neural Networks to Enhance Machine Learning with Variational Quantum Circuits
 *Jun Qi, Chao-Han Yang, Samuel Yen-Chi Chen, Pin-Yu Chen, Hector Zenil, Jesper Tegner*, 2024, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2411.08552)
 
-### 1539. Retentive Neural Quantum States: Efficient Ansätze for Ab Initio Quantum Chemistry
+### 1541. Retentive Neural Quantum States: Efficient Ansätze for Ab Initio Quantum Chemistry
 *Oliver Knitter, Dan Zhao, James Stokes, Martin Ganahl, Stefan Leichenauer, Shravan Veerapaneni*, 2024, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2411.03900)
 
-### 1540. Stability-Aware Training of Machine Learning Force Fields with Differentiable Boltzmann Estimators
+### 1542. Stability-Aware Training of Machine Learning Force Fields with Differentiable Boltzmann Estimators
 *Sanjeev Raja, Ishan Amin, Fabian Pedregosa, Aditi S. Krishnapriyan*, 2024, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2402.13984)
 
-### 1541. Hybrid Quantum Deep Learning Model for Emotion Detection using raw EEG Signal Analysis
+### 1543. Hybrid Quantum Deep Learning Model for Emotion Detection using raw EEG Signal Analysis
 *Ali Asgar Chandanwala, Srutakirti Bhowmik, Parna Chaudhury, Sheena Christabel Pravin*, 2024, arXiv (eess.SP), preprint
 [arxiv](https://arxiv.org/abs/2411.17715)
 
-### 1542. QIXAI: A Quantum-Inspired Framework for Enhancing Classical and Quantum Model Transparency and Understanding
+### 1544. QIXAI: A Quantum-Inspired Framework for Enhancing Classical and Quantum Model Transparency and Understanding
 *John M. Willis*, 2024, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2410.16537)
 
-### 1543. Combinatorial Optimization with Quantum Computers
+### 1545. Combinatorial Optimization with Quantum Computers
 *Francisco Chicano, Gabiel Luque, Zakaria Abdelmoiz Dahi, Rodrigo Gil-Merino*, 2024, arXiv (cs.ET), preprint
 [arxiv](https://arxiv.org/abs/2412.15778)
 
-### 1544. Trained quantum neural networks are Gaussian processes
+### 1546. Trained quantum neural networks are Gaussian processes
 *Filippo Girardi, Giacomo De Palma*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2402.08726)
 
-### 1545. Quantum Machine Learning: Quantum Kernel Methods
+### 1547. Quantum Machine Learning: Quantum Kernel Methods
 *Sanjeev Naguleswaran*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2405.01780)
 
-### 1546. QUACK: Quantum Aligned Centroid Kernel
+### 1548. QUACK: Quantum Aligned Centroid Kernel
 *Kilian Tscharke, Sebastian Issel, Pascal Debus*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2405.00304)
 
-### 1547. A Kerr kernel quantum learning machine
+### 1549. A Kerr kernel quantum learning machine
 *Carolyn Wood, Sally Shrapnel, G J Milburn*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2404.01787)
 
-### 1548. Experimental Machine Learning with Classical and Quantum Data via NMR Quantum Kernels
+### 1550. Experimental Machine Learning with Classical and Quantum Data via NMR Quantum Kernels
 *Vivek Sabarad, Vishal Varma, T. S. Mahesh*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2412.09557)
 
-### 1549. New Reservoir Computing Kernel Based on Chaotic Chua Circuit and Investigating Application to Post-Quantum Cryptography
+### 1551. New Reservoir Computing Kernel Based on Chaotic Chua Circuit and Investigating Application to Post-Quantum Cryptography
 *Matthew John Cossins, Sendy Phang*, 2024, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2406.12948)
 
-### 1550. Cryptographic Hardness of Score Estimation
+### 1552. Cryptographic Hardness of Score Estimation
 *Min Jae Song*, 2024, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2404.03272)
 
-### 1551. Towards Fault-Tolerant Quantum Deep Learning: Designing and Analyzing Quantum ResNet and Transformer with Quantum Arithmetic and Linear Algebra Primitives
+### 1553. Towards Fault-Tolerant Quantum Deep Learning: Designing and Analyzing Quantum ResNet and Transformer with Quantum Arithmetic and Linear Algebra Primitives
 *Xiao-Fan Xu, Cheng Xue, Xi-Ning Zhuang, Yun-Jie Wang, Tai-Ping Sun, Yu Fang, +5 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2402.18940)
 
-### 1552. Quantum Circuit Optimization with AlphaTensor
+### 1554. Quantum Circuit Optimization with AlphaTensor
 *Francisco J. R. Ruiz, Tuomas Laakkonen, Johannes Bausch, Matej Balog, Mohammadamin Barekatain, Francisco J. H. Heras, +6 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2402.14396)
 
-### 1553. A predictive machine learning force field framework for liquid electrolyte development
+### 1555. A predictive machine learning force field framework for liquid electrolyte development
 *Sheng Gong, Yumin Zhang, Zhenliang Mu, Zhichen Pu, Hongyi Wang, Zhiao Yu, +6 more*, 2024, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2404.07181)
 
-### 1554. Natural gradient and parameter estimation for quantum Boltzmann machines
+### 1556. Natural gradient and parameter estimation for quantum Boltzmann machines
 *Dhrumil Patel, Mark M. Wilde*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2410.24058)
 
-### 1555. Quantum Machine Learning in Drug Discovery: Applications in Academia and Pharmaceutical Industries
+### 1557. Quantum Machine Learning in Drug Discovery: Applications in Academia and Pharmaceutical Industries
 *Anthony M. Smaldone, Yu Shee, Gregory W. Kyro, Chuzhi Xu, Nam P. Vu, Rishab Dutta, +5 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2409.15645)
 
-### 1556. Unified Deep Learning Framework for Many-Body Quantum Chemistry via Green's Functions
+### 1558. Unified Deep Learning Framework for Many-Body Quantum Chemistry via Green's Functions
 *Christian Venturella, Jiachen Li, Christopher Hillenbrand, Ximena Leyva Peralta, Jessica Liu, Tianyu Zhu*, 2024, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2407.20384)
 
-### 1557. Molecular Quantum Control Algorithm Design by Reinforcement Learning
+### 1559. Molecular Quantum Control Algorithm Design by Reinforcement Learning
 *Anastasia Pipi, Xuecheng Tao, Arianna Wu, Prineha Narang, David R. Leibrandt*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2410.11839)
 
-### 1558. Quantum-Accurate Machine Learning Potentials for Metal-Organic Frameworks using Temperature Driven Active Learning
+### 1560. Quantum-Accurate Machine Learning Potentials for Metal-Organic Frameworks using Temperature Driven Active Learning
 *Abhishek Sharma, Stefano Sanvito*, 2024, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2405.06465)
 
-### 1559. Scalable tomography of many-body quantum environments with low temporal entanglement
+### 1561. Scalable tomography of many-body quantum environments with low temporal entanglement
 *Ilia A. Luchnikov, Michael Sonner, Dmitry A. Abanin*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2406.18458)
 
-### 1560. Using matrix-product states for time-series machine learning
+### 1562. Using matrix-product states for time-series machine learning
 *Joshua B. Moore, Hugo P. Stackhouse, Ben D. Fulcher, Sahand Mahmoodian*, 2024, arXiv (stat.ML), preprint
 [arxiv](https://arxiv.org/abs/2412.15826)
 
-### 1561. Solving The Quantum Many-Body Hamiltonian Learning Problem with Neural Differential Equations
+### 1563. Solving The Quantum Many-Body Hamiltonian Learning Problem with Neural Differential Equations
 *Timothy Heightman, Edward Jiang, Antonio Acín*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2408.08639)
 
-### 1562. ShadowGPT: Learning to Solve Quantum Many-Body Problems from Randomized Measurements
+### 1564. ShadowGPT: Learning to Solve Quantum Many-Body Problems from Randomized Measurements
 *Jian Yao, Yi-Zhuang You*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2411.03285)
 
-### 1563. Controlling nonergodicity in quantum many-body systems by reinforcement learning
+### 1565. Controlling nonergodicity in quantum many-body systems by reinforcement learning
 *Li-Li Ye, Ying-Cheng Lai*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2408.11989)
 
-### 1564. Neural-network quantum states for many-body physics
+### 1566. Neural-network quantum states for many-body physics
 *Matija Medvidović, Javier Robledo Moreno*, 2024, arXiv (cond-mat.dis-nn), preprint
 [arxiv](https://arxiv.org/abs/2402.11014)
 
-### 1565. Exponential quantum advantages in learning quantum observables from classical data
+### 1567. Exponential quantum advantages in learning quantum observables from classical data
 *Riccardo Molteni, Casper Gyurik, Vedran Dunjko*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2405.02027)
 
-### 1566. Improve Variational Quantum Eigensolver by Many-Body Localization
+### 1568. Improve Variational Quantum Eigensolver by Many-Body Localization
 *Li Xin, Zhang-qi Yin*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2407.11589)
 
-### 1567. Ultra-low latency quantum-inspired machine learning predictors implemented on FPGA
+### 1569. Ultra-low latency quantum-inspired machine learning predictors implemented on FPGA
 *Lorenzo Borella, Alberto Coppi, Jacopo Pazzini, Andrea Stanco, Marco Trenti, Andrea Triossi, +1 more*, 2024, arXiv (hep-ex), preprint
 [arxiv](https://arxiv.org/abs/2409.16075)
 
-### 1568. Complexity Powered Machine Intelligent Classification of Quantum Many-Body Dynamics
+### 1570. Complexity Powered Machine Intelligent Classification of Quantum Many-Body Dynamics
 *Zhaoran Feng, Jiangzhi Chen, Ce Wang, Jie Ren*, 2024, arXiv (cond-mat.mes-hall), preprint
 [arxiv](https://arxiv.org/abs/2407.17266)
 
-### 1569. Quantum many-body solver using artificial neural networks and its applications to strongly correlated electron systems
+### 1571. Quantum many-body solver using artificial neural networks and its applications to strongly correlated electron systems
 *Yusuke Nomura, Masatoshi Imada*, 2024, arXiv (cond-mat.str-el), preprint
 [arxiv](https://arxiv.org/abs/2410.02633)
 
-### 1570. Multi-Excitation Projective Simulation with a Many-Body Physics Inspired Inductive Bias
+### 1572. Multi-Excitation Projective Simulation with a Many-Body Physics Inspired Inductive Bias
 *Philip A. LeMaitre, Marius Krumm, Hans J. Briegel*, 2024, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2402.10192)
 
-### 1571. Machine learning-based compression of quantum many body physics: PCA and autoencoder representation of the vertex function
+### 1573. Machine learning-based compression of quantum many body physics: PCA and autoencoder representation of the vertex function
 *Jiawei Zang, Matija Medvidović, Dominik Kiese, Domenico Di Sante, Anirvan M. Sengupta, Andrew J. Millis*, 2024, arXiv (cond-mat.str-el), preprint
 [arxiv](https://arxiv.org/abs/2403.15372)
 
-### 1572. Quantum Resonant Dimensionality Reduction and Its Application in Quantum Machine Learning
+### 1574. Quantum Resonant Dimensionality Reduction and Its Application in Quantum Machine Learning
 *Fan Yang, Furong Wang, Xusheng Xu, Pao Gao, Tao Xin, ShiJie Wei, +1 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2405.12625)
 
-### 1573. TriQXNet: Forecasting Dst Index from Solar Wind Data Using an Interpretable Parallel Classical-Quantum Framework with Uncertainty Quantification
+### 1575. TriQXNet: Forecasting Dst Index from Solar Wind Data Using an Interpretable Parallel Classical-Quantum Framework with Uncertainty Quantification
 *Md Abrar Jahin, M. F. Mridha, Zeyar Aung, Nilanjan Dey, R. Simon Sherratt*, 2024, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2407.06658)
 
-### 1574. Quantum Algorithms and Lower Bounds for Finite-Sum Optimization
+### 1576. Quantum Algorithms and Lower Bounds for Finite-Sum Optimization
 *Yexin Zhang, Chenyi Zhang, Cong Fang, Liwei Wang, Tongyang Li*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2406.03006)
 
-### 1575. Quantum Algorithm for Sparse Online Learning with Truncated Gradient Descent
+### 1577. Quantum Algorithm for Sparse Online Learning with Truncated Gradient Descent
 *Debbie Lim, Yixian Qiu, Patrick Rebentrost, Qisheng Wang*, 2024, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2411.03925)
 
-### 1576. Feature Importance and Explainability in Quantum Machine Learning
+### 1578. Feature Importance and Explainability in Quantum Machine Learning
 *Luke Power, Krishnendu Guha*, 2024, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2405.08917)
 
-### 1577. Quantum vs. Classical Machine Learning Algorithms for Software Defect Prediction: Challenges and Opportunities
+### 1579. Quantum vs. Classical Machine Learning Algorithms for Software Defect Prediction: Challenges and Opportunities
 *Md Nadim, Mohammad Hassan, Ashis Kumar Mandal, Chanchal K. Roy*, 2024, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2412.07698)
 
-### 1578. Computable Model-Independent Bounds for Adversarial Quantum Machine Learning
+### 1580. Computable Model-Independent Bounds for Adversarial Quantum Machine Learning
 *Bacui Li, Tansu Alpcan, Chandra Thapa, Udaya Parampalli*, 2024, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2411.06863)
 
-### 1579. QADQN: Quantum Attention Deep Q-Network for Financial Market Prediction
+### 1581. QADQN: Quantum Attention Deep Q-Network for Financial Market Prediction
 *Siddhant Dutta, Nouhaila Innan, Alberto Marchisio, Sadok Ben Yahia, Muhammad Shafique*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2408.03088)
 
-### 1580. Quantum Visual Feature Encoding Revisited
+### 1582. Quantum Visual Feature Encoding Revisited
 *Xuan-Bac Nguyen, Hoang-Quan Nguyen, Hugh Churchill, Samee U. Khan, Khoa Luu*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2405.19725)
 
-### 1581. Quantum Clustering for Cybersecurity
+### 1583. Quantum Clustering for Cybersecurity
 *Walid El Maouaki, Nouhaila Innan, Alberto Marchisio, Taoufik Said, Mohamed Bennai, Muhammad Shafique*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2408.02314)
 
-### 1582. Quantum machine learning algorithms for anomaly detection: A review
+### 1584. Quantum machine learning algorithms for anomaly detection: A review
 *Sebastiano Corli, Lorenzo Moro, Daniele Dragoni, Massimiliano Dispenza, Enrico Prati*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2408.11047)
 
-### 1583. Machine Learning for Quantum Computing Specialists
+### 1585. Machine Learning for Quantum Computing Specialists
 *Daniel Goldsmith, M M Hassan Mahmud*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2404.18555)
 
-### 1584. AlphaRouter: Quantum Circuit Routing with Reinforcement Learning and Tree Search
+### 1586. AlphaRouter: Quantum Circuit Routing with Reinforcement Learning and Tree Search
 *Wei Tang, Yiheng Duan, Yaroslav Kharkov, Rasool Fakoor, Eric Kessler, Yunong Shi*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2410.05115)
 
-### 1585. Non-Markovian Quantum Control via Model Maximum Likelihood Estimation and Reinforcement Learning
+### 1587. Non-Markovian Quantum Control via Model Maximum Likelihood Estimation and Reinforcement Learning
 *Tanmay Neema, Susmit Jha, Tuhin Sahai*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2402.05084)
 
-### 1586. Improving robustness of quantum feedback control with reinforcement learning
+### 1588. Improving robustness of quantum feedback control with reinforcement learning
 *Manuel Guatto, Gian Antonio Susto, Francesco Ticozzi*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2401.17190)
 
-### 1587. Artificially intelligent Maxwell's demon for optimal control of open quantum systems
+### 1589. Artificially intelligent Maxwell's demon for optimal control of open quantum systems
 *Paolo Andrea Erdman, Robert Czupryniak, Bibek Bhandari, Andrew N. Jordan, Frank Noé, Jens Eisert, +1 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2408.15328)
 
-### 1588. Quantum Computing and Neuromorphic Computing for Safe, Reliable, and explainable Multi-Agent Reinforcement Learning: Optimal Control in Autonomous Robotics
+### 1590. Quantum Computing and Neuromorphic Computing for Safe, Reliable, and explainable Multi-Agent Reinforcement Learning: Optimal Control in Autonomous Robotics
 *Mazyar Taghavi, Rahman Farnoosh*, 2024, arXiv (cs.ET), preprint
 [arxiv](https://arxiv.org/abs/2408.03884)
 
-### 1589. Dynamic Inhomogeneous Quantum Resource Scheduling with Reinforcement Learning
+### 1591. Dynamic Inhomogeneous Quantum Resource Scheduling with Reinforcement Learning
 *Linsen Li, Pratyush Anand, Kaiming He, Dirk Englund*, 2024, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2405.16380)
 
-### 1590. Automatic re-calibration of quantum devices by reinforcement learning
+### 1592. Automatic re-calibration of quantum devices by reinforcement learning
 *T. Crosta, L. Rebón, F. Vilariño, J. M. Matera, M. Bilkis*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2404.10726)
 
-### 1591. Application of machine learning to experimental design in quantum mechanics
+### 1593. Application of machine learning to experimental design in quantum mechanics
 *Federico Belliardo, Fabio Zoratti, Vittorio Giovannetti*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2403.10317)
 
-### 1592. Meta-learning assisted robust control of universal quantum gates with uncertainties
+### 1594. Meta-learning assisted robust control of universal quantum gates with uncertainties
 *Shihui Zhang, Zibo Miao, Yu Pan, Sibo Tao, Yu Chen*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2406.07225)
 
-### 1593. Tackling Decision Processes with Non-Cumulative Objectives using Reinforcement Learning
+### 1595. Tackling Decision Processes with Non-Cumulative Objectives using Reinforcement Learning
 *Maximilian Nägele, Jan Olle, Thomas Fösel, Remmy Zen, Florian Marquardt*, 2024, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2405.13609)
 
-### 1594. EO-GRAPE and EO-DRLPE: Open and Closed Loop Approaches for Energy Efficient Quantum Optimal Control
+### 1596. EO-GRAPE and EO-DRLPE: Open and Closed Loop Approaches for Energy Efficient Quantum Optimal Control
 *Sebastiaan Fauquenot, Aritra Sarkar, Sebastian Feld*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2411.06556)
 
-### 1595. Reinforcement Learning to Disentangle Multiqubit Quantum States from Partial Observations
+### 1597. Reinforcement Learning to Disentangle Multiqubit Quantum States from Partial Observations
 *Pavel Tashev, Stefan Petrov, Matthew T. Diaz, Friederike Metz, Alaina M. Green, Norbert M. Linke, +1 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2406.07884)
 
-### 1596. Reinforcement Learning for Infinite-Dimensional Systems
+### 1598. Reinforcement Learning for Infinite-Dimensional Systems
 *Wei Zhang, Jr-Shin Li*, 2024, arXiv (eess.SY), preprint
 [arxiv](https://arxiv.org/abs/2409.15737)
 
-### 1597. Enhancing Quantum Memory Lifetime with Measurement-Free Local Error Correction and Reinforcement Learning
+### 1599. Enhancing Quantum Memory Lifetime with Measurement-Free Local Error Correction and Reinforcement Learning
 *Mincheol Park, Nishad Maskara, Marcin Kalinowski, Mikhail D. Lukin*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2408.09524)
 
-### 1598. Quantum network tomography of Rydberg arrays by machine learning
+### 1600. Quantum network tomography of Rydberg arrays by machine learning
 *Kaustav Mukherjee, Johannes Schachenmayer, Shannon Whitlock, Sebastian Wüster*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2412.05742)
 
-### 1599. From Architectures to Applications: A Review of Neural Quantum States
+### 1601. From Architectures to Applications: A Review of Neural Quantum States
 *Hannah Lange, Anka Van de Walle, Atiye Abedinnia, Annabelle Bohrdt*, 2024, arXiv (cond-mat.dis-nn), preprint
 [arxiv](https://arxiv.org/abs/2402.09402)
 
-### 1600. Efficient learning of mixed-state tomography for photonic quantum walk
+### 1602. Efficient learning of mixed-state tomography for photonic quantum walk
 *Qin-Qin Wang, Shaojun Dong, Xiao-Wei Li, Xiao-Ye Xu, Chao Wang, Shuai Han, +4 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2411.03640)
 
-### 1601. Effective detection of quantum discord by using Convolutional Neural Networks
+### 1603. Effective detection of quantum discord by using Convolutional Neural Networks
 *Narjes Taghadomi, Azam Mani, Ali Fahim, Ali Bakoui, Mohammad Sadegh Salami*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2401.07405)
 
-### 1602. Emergence of global receptive fields capturing multipartite quantum correlations
+### 1604. Emergence of global receptive fields capturing multipartite quantum correlations
 *Oleg M. Sotnikov, Ilia A. Iakovlev, Evgeniy O. Kiktenko, Mikhail I. Katsnelson, Aleksey K. Fedorov, Vladimir V. Mazurenko*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2408.13033)
 
-### 1603. Neural Quantum States in Variational Monte Carlo Method: A Brief Summary
+### 1605. Neural Quantum States in Variational Monte Carlo Method: A Brief Summary
 *Yuntai Song*, 2024, arXiv (cond-mat.str-el), preprint
 [arxiv](https://arxiv.org/abs/2406.01017)
 
-### 1604. Optimal depth and a novel approach to variational quantum process tomography
+### 1606. Optimal depth and a novel approach to variational quantum process tomography
 *Vladlen Galetsky, Pol Julià Farré, Soham Ghosh, Christian Deppe, Roberto Ferrara*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2404.16541)
 
-### 1605. Deep Neural Network-assisted improvement of quantum compressed sensing tomography
+### 1607. Deep Neural Network-assisted improvement of quantum compressed sensing tomography
 *Adriano Macarone-Palmieri, Leonardo Zambrano, Maciej Lewenstein, Antonio Acin, Donato Farina*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2405.10052)
 
-### 1606. Optical Quantum Mixed-State Reconstruction With Multiple Deep Learning Approaches
+### 1608. Optical Quantum Mixed-State Reconstruction With Multiple Deep Learning Approaches
 *Nhan Trong Luu, Tuyen Quang Nguyen, Duong Trung Luu, Thang Cong Truong*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2407.01734)
 
-### 1607. Polarization and Orbital Angular Momentum Encoded Quantum Toffoli Gate Enabled by Diffractive Neural Networks
+### 1609. Polarization and Orbital Angular Momentum Encoded Quantum Toffoli Gate Enabled by Diffractive Neural Networks
 *Qianke Wang, Dawei Lyu, Jun Liu, Jian Wang*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2411.17266)
 
-### 1608. Resource-efficient quantum correlation measurements via multicopy neural network methods
+### 1610. Resource-efficient quantum correlation measurements via multicopy neural network methods
 *Patrycja Tulewicz, Karol Bartkiewicz, Adam Miranowicz, Franco Nori*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2411.05745)
 
-### 1609. Experimental demonstration of reconstructing quantum states with generative models
+### 1611. Experimental demonstration of reconstructing quantum states with generative models
 *Xuegang Li, Wenjie Jiang, Ziyue Hua, Weiting Wang, Xiaoxuan Pan, Weizhou Cai, +6 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2407.15102)
 
-### 1610. Novel techniques for efficient quantum state tomography and quantum process tomography and their experimental implementation
+### 1612. Novel techniques for efficient quantum state tomography and quantum process tomography and their experimental implementation
 *Akshay Gaikwad*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2401.09941)
 
-### 1611. Readout of strongly coupled NV center-pair spin states with deep neural networks
+### 1613. Readout of strongly coupled NV center-pair spin states with deep neural networks
 *Matthew Joliffe, Vadim Vorobyov, Jörg Wrachtrup*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2412.19581)
 
-### 1612. Retrieving non-stabilizerness with Neural Networks
+### 1614. Retrieving non-stabilizerness with Neural Networks
 *Antonio Francesco Mello, Guglielmo Lami, Mario Collura*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2403.00919)
 
-### 1613. Holographic Classical Shadow Tomography
+### 1615. Holographic Classical Shadow Tomography
 *Shuhan Zhang, Xiaozhou Feng, Matteo Ippoliti, Yi-Zhuang You*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2406.11788)
 
-### 1614. A Study on Optimization Techniques for Variational Quantum Circuits in Reinforcement Learning
+### 1616. A Study on Optimization Techniques for Variational Quantum Circuits in Reinforcement Learning
 *Michael Kölle, Timo Witter, Tobias Rohe, Gerhard Stenzel, Philipp Altmann, Thomas Gabor*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2405.12354)
 
-### 1615. QuantumSEA: In-Time Sparse Exploration for Noise Adaptive Quantum Circuits
+### 1617. QuantumSEA: In-Time Sparse Exploration for Noise Adaptive Quantum Circuits
 *Tianlong Chen, Zhenyu Zhang, Hanrui Wang, Jiaqi Gu, Zirui Li, David Z. Pan, +3 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2401.05571)
 
-### 1616. Training-efficient density quantum machine learning
+### 1618. Training-efficient density quantum machine learning
 *Brian Coyle, Snehal Raj, Natansh Mathur, El Amine Cherrat, Nishant Jain, Skander Kazdaghli, +1 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2405.20237)
 
-### 1617. Active Learning with Variational Quantum Circuits for Quantum Process Tomography
+### 1619. Active Learning with Variational Quantum Circuits for Quantum Process Tomography
 *Jiaqi Yang, Xiaohua Xu, Wei Xie*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2412.20925)
 
-### 1618. Learning to Program Variational Quantum Circuits with Fast Weights
+### 1620. Learning to Program Variational Quantum Circuits with Fast Weights
 *Samuel Yen-Chi Chen*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2402.17760)
 
-### 1619. Reinforcement learning-assisted quantum architecture search for variational quantum algorithms
+### 1621. Reinforcement learning-assisted quantum architecture search for variational quantum algorithms
 *Akash Kundu*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2402.13754)
 
-### 1620. On the relation between trainability and dequantization of variational quantum learning models
+### 1622. On the relation between trainability and dequantization of variational quantum learning models
 *Elies Gil-Fuster, Casper Gyurik, Adrián Pérez-Salinas, Vedran Dunjko*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2406.07072)
 
-### 1621. Evolutionary Optimization for Designing Variational Quantum Circuits with High Model Capacity
+### 1623. Evolutionary Optimization for Designing Variational Quantum Circuits with High Model Capacity
 *Samuel Yen-Chi Chen*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2412.12484)
 
-### 1622. Differentiable Quantum Architecture Search in Asynchronous Quantum Reinforcement Learning
+### 1624. Differentiable Quantum Architecture Search in Asynchronous Quantum Reinforcement Learning
 *Samuel Yen-Chi Chen*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2407.18202)
 
-### 1623. Deep learning quantum Monte Carlo for solids
+### 1625. Deep learning quantum Monte Carlo for solids
 *Yubing Qian, Xiang Li, Zhe Li, Weiluo Ren, Ji Chen*, 2024, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2407.00707)
 
-### 1624. Deep learning optimal molecular scintillators for dark matter direct detection
+### 1626. Deep learning optimal molecular scintillators for dark matter direct detection
 *Cameron Cook, Carlos Blanco, Juri Smirnov*, 2024, arXiv (hep-ph), preprint
 [arxiv](https://arxiv.org/abs/2501.00091)
 
-### 1625. Learning to Classify Quantum Phases of Matter with a Few Measurements
+### 1627. Learning to Classify Quantum Phases of Matter with a Few Measurements
 *Mehran Khosrojerdi, Jason L. Pereira, Alessandro Cuccoli, Leonardo Banchi*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2409.05188)
 
-### 1626. Benchmarking digital quantum simulations above hundreds of qubits using quantum critical dynamics
+### 1628. Benchmarking digital quantum simulations above hundreds of qubits using quantum critical dynamics
 *Alexander Miessen, Daniel J. Egger, Ivano Tavernelli, Guglielmo Mazzola*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2404.08053)
 
-### 1627. Quantum-data-driven dynamical transition in quantum learning
+### 1629. Quantum-data-driven dynamical transition in quantum learning
 *Bingzhi Zhang, Junyu Liu, Liang Jiang, Quntao Zhuang*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2410.01955)
 
-### 1628. Learning local equivariant representations for quantum operators
+### 1630. Learning local equivariant representations for quantum operators
 *Zhanghao Zhouyin, Zixi Gan, MingKang Liu, Shishir Kumar Pandey, Linfeng Zhang, Qiangqiang Gu*, 2024, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2407.06053)
 
-### 1629. Fermionic Machine Learning
+### 1631. Fermionic Machine Learning
 *Jérémie Gince, Jean-Michel Pagé, Marco Armenta, Ayana Sarkar, Stefanos Kourtis*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2404.19032)
 
-### 1630. Quantum Boltzmann machine learning of ground-state energies
+### 1632. Quantum Boltzmann machine learning of ground-state energies
 *Dhrumil Patel, Daniel Koch, Saahil Patel, Mark M. Wilde*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2410.12935)
 
-### 1631. Automated quantum system modeling with machine learning
+### 1633. Automated quantum system modeling with machine learning
 *Kaustav Mukherjee, Johannes Schachenmayer, Shannon Whitlock, Sebastian Wüster*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2409.18822)
 
-### 1632. Multi-GPU-Enabled Hybrid Quantum-Classical Workflow in Quantum-HPC Middleware: Applications in Quantum Simulations
+### 1634. Multi-GPU-Enabled Hybrid Quantum-Classical Workflow in Quantum-HPC Middleware: Applications in Quantum Simulations
 *Kuan-Cheng Chen, Xiaoren Li, Xiaotian Xu, Yun-Yuan Wang, Chen-Yu Liu*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2403.05828)
 
-### 1633. Understanding solid nitrogen through machine learning simulation
+### 1635. Understanding solid nitrogen through machine learning simulation
 *Marcin Kirsz, Ciprian G. Pruteanu, Peter I. C. Cooke, Graeme J. Ackland*, 2024, arXiv (physics.comp-ph), preprint
 [arxiv](https://arxiv.org/abs/2405.05092)
 
-### 1634. T-Count Optimizing Genetic Algorithm for Quantum State Preparation
+### 1636. T-Count Optimizing Genetic Algorithm for Quantum State Preparation
 *Andrew Wright, Marco Lewis, Paolo Zuliani, Sadegh Soudjani*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2406.04004)
 
-### 1635. Quantum Computing in Intelligent Transportation Systems: A Survey
+### 1637. Quantum Computing in Intelligent Transportation Systems: A Survey
 *Yifan Zhuang, Talha Azfar, Yinhai Wang, Wei Sun, Xiaokun Cara Wang, Qianwen Vivian Guo, +1 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2406.00862)
 
-### 1636. Transformer neural networks and quantum simulators: a hybrid approach for simulating strongly correlated systems
+### 1638. Transformer neural networks and quantum simulators: a hybrid approach for simulating strongly correlated systems
 *Hannah Lange, Guillaume Bornet, Gabriel Emperauger, Cheng Chen, Thierry Lahaye, Stefan Kienle, +2 more*, 2024, arXiv (cond-mat.dis-nn), preprint
 [arxiv](https://arxiv.org/abs/2406.00091)
 
-### 1637. ECDQC: Efficient Compilation for Distributed Quantum Computing with Linear Layout
+### 1639. ECDQC: Efficient Compilation for Distributed Quantum Computing with Linear Layout
 *Kecheng Liu, Yidong Zhou, Haochen Luo, Lingjun Xiong, Yuchen Zhu, Eilis Casey, +3 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2410.23857)
 
-### 1638. Unveiling quantum phase transitions from traps in variational quantum algorithms
+### 1640. Unveiling quantum phase transitions from traps in variational quantum algorithms
 *Chenfeng Cao, Filippo Maria Gambetta, Ashley Montanaro, Raul A. Santos*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2405.08441)
 
-### 1639. Quantum Realization of the Finite Element Method
+### 1641. Quantum Realization of the Finite Element Method
 *Matthias Deiml, Daniel Peterseim*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2403.19512)
 
-### 1640. A comparison on constrain encoding methods for quantum approximate optimization algorithm
+### 1642. A comparison on constrain encoding methods for quantum approximate optimization algorithm
 *Yiwen Liu, Qingyue Jiao, Yidong Zhou, Zhiding Liang, Yiyu Shi, Ke Wan, +1 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2410.04030)
 
-### 1641. Optimizing Quantum Transformation Matrices: A Block Decomposition Approach for Efficient Gate Reduction
+### 1643. Optimizing Quantum Transformation Matrices: A Block Decomposition Approach for Efficient Gate Reduction
 *Lai Kin Man, Xin Wang*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2412.13915)
 
-### 1642. Qubit-efficient Variational Quantum Algorithms for Image Segmentation
+### 1644. Qubit-efficient Variational Quantum Algorithms for Image Segmentation
 *Supreeth Mysore Venkatesh, Antonio Macaluso, Marlon Nuske, Matthias Klusch, Andreas Dengel*, 2024, arXiv (cs.CV), preprint
 [arxiv](https://arxiv.org/abs/2405.14405)
 
-### 1643. Quantum Approximate Optimization Algorithm and Quantum-enhanced Markov Chain Monte Carlo: A Hybrid Approach to Data Assimilation in 4DVAR
+### 1645. Quantum Approximate Optimization Algorithm and Quantum-enhanced Markov Chain Monte Carlo: A Hybrid Approach to Data Assimilation in 4DVAR
 *Abhiram Sripat*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2410.03853)
 
-### 1644. QCEDA: Using Quantum Computers for EDA
+### 1646. QCEDA: Using Quantum Computers for EDA
 *Matthias Jung, Sven O. Krumke, Christof Schroth, Elisabeth Lobe, Wolfgang Mauerer*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2403.12998)
 
-### 1645. The Quantum Esscher Transform
+### 1647. The Quantum Esscher Transform
 *Yixian Qiu, Kelvin Koor, Patrick Rebentrost*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2401.07561)
 
-### 1646. Efficient Estimation and Sequential Optimization of Cost Functions in Variational Quantum Algorithms
+### 1648. Efficient Estimation and Sequential Optimization of Cost Functions in Variational Quantum Algorithms
 *Muhammad Umer, Eleftherios Mastorakis, Dimitris G. Angelakis*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2412.20972)
 
-### 1647. Variational Quantum Algorithm Landscape Reconstruction by Low-Rank Tensor Completion
+### 1649. Variational Quantum Algorithm Landscape Reconstruction by Low-Rank Tensor Completion
 *Tianyi Hao, Zichang He, Ruslan Shaydulin, Marco Pistoia, Swamit Tannu*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2405.10941)
 
-### 1648. A circuit-generated quantum subspace algorithm for the variational quantum eigensolver
+### 1650. A circuit-generated quantum subspace algorithm for the variational quantum eigensolver
 *Mark R. Hirsbrunner, J. Wayne Mullinax, Yizhi Shen, David B. Williams-Young, Katherine Klymko, Roel Van Beeumen, +1 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2404.06534)
 
-### 1649. Optimal complexity of parameterized quantum circuits
+### 1651. Optimal complexity of parameterized quantum circuits
 *Guilherme Ilário Correr, Pedro C. Azado, Diogo O. Soares-Pinto, Gabriel Carlo*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2405.19537)
 
-### 1650. On the dynamical Lie algebras of quantum approximate optimization algorithms
+### 1652. On the dynamical Lie algebras of quantum approximate optimization algorithms
 *Jonathan Allcock, Miklos Santha, Pei Yuan, Shengyu Zhang*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2407.12587)
 
-### 1651. A joint optimization approach of parameterized quantum circuits with a tensor network
+### 1653. A joint optimization approach of parameterized quantum circuits with a tensor network
 *Clara Ferreira Cores, Kaur Kristjuhan, Mark Nicholas Jones*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2402.12105)
 
-### 1652. Characterizing randomness in parameterized quantum circuits through expressibility and average entanglement
+### 1654. Characterizing randomness in parameterized quantum circuits through expressibility and average entanglement
 *Guilherme Ilário Correr, Ivan Medina, Pedro C. Azado, Alexandre Drinko, Diogo O. Soares-Pinto*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2405.02265)
 
-### 1653. Bayesian Parameterized Quantum Circuit Optimization (BPQCO): A task and hardware-dependent approach
+### 1655. Bayesian Parameterized Quantum Circuit Optimization (BPQCO): A task and hardware-dependent approach
 *Alexander Benítez-Buenache, Queralt Portell-Montserrat*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2404.11253)
 
-### 1654. Matrix product state ansatz for the variational quantum solution of the Heisenberg model on Kagome geometries
+### 1656. Matrix product state ansatz for the variational quantum solution of the Heisenberg model on Kagome geometries
 *Younes Javanmard, Ugne Liaubaite, Tobias J. Osborne, Xusheng Xu, Man-Hong Yung*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2401.02355)
 
-### 1655. Parameterized quantum circuits as universal generative models for continuous multivariate distributions
+### 1657. Parameterized quantum circuits as universal generative models for continuous multivariate distributions
 *Alice Barthe, Michele Grossi, Sofia Vallecorsa, Jordi Tura, Vedran Dunjko*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2402.09848)
 
-### 1656. Variational approach to photonic quantum circuits via the parameter shift rule
+### 1658. Variational approach to photonic quantum circuits via the parameter shift rule
 *Francesco Hoch, Giovanni Rodari, Taira Giordani, Paul Perret, Nicolò Spagnolo, Gonzalo Carvacho, +6 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2410.06966)
 
-### 1657. Adaptive variational quantum dynamics simulations with compressed circuits and fewer measurements
+### 1659. Adaptive variational quantum dynamics simulations with compressed circuits and fewer measurements
 *Feng Zhang, Cai-Zhuang Wang, Thomas Iadecola, Peter P. Orth, Yong-Xin Yao*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2408.06590)
 
-### 1658. Efficient quantum-enhanced classical simulation for patches of quantum landscapes
+### 1660. Efficient quantum-enhanced classical simulation for patches of quantum landscapes
 *Sacha Lerch, Ricard Puig, Manuel S. Rudolph, Armando Angrisani, Tyson Jones, M. Cerezo, +2 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2411.19896)
 
-### 1659. Performance analysis of a filtering variational quantum algorithm
+### 1661. Performance analysis of a filtering variational quantum algorithm
 *Gabriel Marin-Sanchez, David Amaro*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2404.08933)
 
-### 1660. Bee-yond the Plateau: Training QNNs with Swarm Algorithms
+### 1662. Bee-yond the Plateau: Training QNNs with Swarm Algorithms
 *Rubén Darío Guerrero*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2408.08836)
 
-### 1661. A Unified Theory of Quantum Neural Network Loss Landscapes
+### 1663. A Unified Theory of Quantum Neural Network Loss Landscapes
 *Eric R. Anschuetz*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2408.11901)
 
-### 1662. Quantum Neural Network Software Testing, Analysis, and Code Optimization for Advanced IoT Systems: Design, Implementation, and Visualization
+### 1664. Quantum Neural Network Software Testing, Analysis, and Code Optimization for Advanced IoT Systems: Design, Implementation, and Visualization
 *Soohyun Park, Joongheon Kim*, 2024, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2401.10914)
 
-### 1663. Optimizing Quantum Convolutional Neural Network Architectures for Arbitrary Data Dimension
+### 1665. Optimizing Quantum Convolutional Neural Network Architectures for Arbitrary Data Dimension
 *Changwon Lee, Israel F. Araujo, Dongha Kim, Junghan Lee, Siheon Park, Ju-Young Ryu, +1 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2403.19099)
 
-### 1664. Resource-efficient equivariant quantum convolutional neural networks
+### 1666. Resource-efficient equivariant quantum convolutional neural networks
 *Koki Chinzei, Quoc Hoan Tran, Yasuhiro Endo, Hirotaka Oshima*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2410.01252)
 
-### 1665. Advancing Hybrid Quantum Neural Network for Alternative Current Optimal Power Flow
+### 1667. Advancing Hybrid Quantum Neural Network for Alternative Current Optimal Power Flow
 *Ze Hu, Ziqing Zhu, Linghua Zhu, Xiang Wei, Siqi Bu, Ka Wing Chan*, 2024, arXiv (eess.SY), preprint
 [arxiv](https://arxiv.org/abs/2410.20275)
 
-### 1666. Adiabatic training for Variational Quantum Algorithms
+### 1668. Adiabatic training for Variational Quantum Algorithms
 *Ernesto Acosta, Carlos Cano Gutierrez, Guillermo Botella, Roberto Campos*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2410.18618)
 
-### 1667. Predicting quantum learnability from landscape fluctuation
+### 1669. Predicting quantum learnability from landscape fluctuation
 *Hao-Kai Zhang, Chenghong Zhu, Xin Wang*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2406.11805)
 
-### 1668. Fourier Series Guided Design of Quantum Convolutional Neural Networks for Enhanced Time Series Forecasting
+### 1670. Fourier Series Guided Design of Quantum Convolutional Neural Networks for Enhanced Time Series Forecasting
 *Sandra Leticia Juárez Osorio, Mayra Alejandra Rivera Ruiz, Andres Mendez-Vazquez, Eduardo Rodriguez-Tello*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2404.15377)
 
-### 1669. VQC-Based Reinforcement Learning with Data Re-uploading: Performance and Trainability
+### 1671. VQC-Based Reinforcement Learning with Data Re-uploading: Performance and Trainability
 *Rodrigo Coelho, André Sequeira, Luís Paulo Santos*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2401.11555)
 
-### 1670. Quantum Adversarial Learning for Kernel Methods
+### 1672. Quantum Adversarial Learning for Kernel Methods
 *Giuseppe Montalbano, Leonardo Banchi*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2404.05824)
 
-### 1671. Parametrized Energy-Efficient Quantum Kernels for Network Service Fault Diagnosis
+### 1673. Parametrized Energy-Efficient Quantum Kernels for Network Service Fault Diagnosis
 *Hiroshi Yamauchi, Tomah Sogabe, Rodney Van Meter*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2405.09724)
 
-### 1672. In Search of Quantum Advantage: Estimating the Number of Shots in Quantum Kernel Methods
+### 1674. In Search of Quantum Advantage: Estimating the Number of Shots in Quantum Kernel Methods
 *Artur Miroszewski, Marco Fellous Asiani, Jakub Mielczarek, Bertrand Le Saux, Jakub Nalepa*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2407.15776)
 
-### 1673. Satellite image classification with neural quantum kernels
+### 1675. Satellite image classification with neural quantum kernels
 *Pablo Rodriguez-Grasa, Robert Farzan-Rodriguez, Gabriele Novelli, Yue Ban, Mikel Sanz*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2409.20356)
 
-### 1674. Hybrid model of the kernel method for quantum computers
+### 1676. Hybrid model of the kernel method for quantum computers
 *Jhordan Silveira de Borba, Jonas Maziero*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2410.23315)
 
-### 1675. Quantum Machine Learning with Application to Progressive Supranuclear Palsy Network Classification
+### 1677. Quantum Machine Learning with Application to Progressive Supranuclear Palsy Network Classification
 *Papri Saha*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2407.06226)
 
-### 1676. Evaluating the Impact of Different Quantum Kernels on the Classification Performance of Support Vector Machine Algorithm: A Medical Dataset Application
+### 1678. Evaluating the Impact of Different Quantum Kernels on the Classification Performance of Support Vector Machine Algorithm: A Medical Dataset Application
 *Emine Akpinar, Sardar M. N. Islam, Murat Oduncuoglu*, 2024, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2407.09930)
 
-### 1677. Quadratic speed-ups in quantum kernelized binary classification
+### 1679. Quadratic speed-ups in quantum kernelized binary classification
 *Jungyun Lee, Daniel K. Park*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2403.17453)
 
-### 1678. CompressedMediQ: Hybrid Quantum Machine Learning Pipeline for High-Dimensional Neuroimaging Data
+### 1680. CompressedMediQ: Hybrid Quantum Machine Learning Pipeline for High-Dimensional Neuroimaging Data
 *Kuan-Cheng Chen, Yi-Tien Li, Tai-Yu Li, Chen-Yu Liu, Po-Heng Li, Cheng-Yu Chen*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2409.08584)
 
-### 1679. Quantum enhanced stratification of Breast Cancer: exploring quantum expressivity for real omics data
+### 1681. Quantum enhanced stratification of Breast Cancer: exploring quantum expressivity for real omics data
 *Valeria Repetto, Elia Giuseppe Ceroni, Giuseppe Buonaiuto, Romina D'Aurizio*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2409.14089)
 
-### 1680. Continuous-variable quantum kernel method on a programmable photonic quantum processor
+### 1682. Continuous-variable quantum kernel method on a programmable photonic quantum processor
 *Keitaro Anai, Shion Ikehara, Yoshichika Yano, Daichi Okuno, Shuntaro Takeda*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2405.01086)
 
-### 1681. Enhancing Quantum Machine Learning: The Power of Non-Linear Optical Reproducing Kernels
+### 1683. Enhancing Quantum Machine Learning: The Power of Non-Linear Optical Reproducing Kernels
 *Shahram Dehdashti, Prayag Tiwari, Kareem H. El Safty, Peter Bruza, Janis Notzel*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2407.13809)
 
-### 1682. Quantum delegated and federated learning via quantum homomorphic encryption
+### 1684. Quantum delegated and federated learning via quantum homomorphic encryption
 *Weikang Li, Dong-Ling Deng*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2409.19359)
 
-### 1683. Salsa Fresca: Angular Embeddings and Pre-Training for ML Attacks on Learning With Errors
+### 1685. Salsa Fresca: Angular Embeddings and Pre-Training for ML Attacks on Learning With Errors
 *Samuel Stevens, Emily Wenger, Cathy Li, Niklas Nolte, Eshika Saxena, François Charton, +1 more*, 2024, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2402.01082)
 
-### 1684. Barycentric and Pairwise Renyi Quantum Leakage
+### 1686. Barycentric and Pairwise Renyi Quantum Leakage
 *Farhad Farokhi*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2402.06156)
 
-### 1685. Counter Denial of Service for Next-Generation Networks within the Artificial Intelligence and Post-Quantum Era
+### 1687. Counter Denial of Service for Next-Generation Networks within the Artificial Intelligence and Post-Quantum Era
 *Saleh Darzi, Attila A. Yavuz*, 2024, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2408.04725)
 
-### 1686. Robust Zero Trust Architecture: Joint Blockchain based Federated learning and Anomaly Detection based Framework
+### 1688. Robust Zero Trust Architecture: Joint Blockchain based Federated learning and Anomaly Detection based Framework
 *Shiva Raj Pokhrel, Luxing Yang, Sutharshan Rajasegarar, Gang Li*, 2024, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2406.17172)
 
-### 1687. Making Hard Problems Easier with Custom Data Distributions and Loss Regularization: A Case Study in Modular Arithmetic
+### 1689. Making Hard Problems Easier with Custom Data Distributions and Loss Regularization: A Case Study in Modular Arithmetic
 *Eshika Saxena, Alberto Alfarano, François Charton, Zeyuan Allen-Zhu, Emily Wenger, Kristin Lauter*, 2024, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2410.03569)
 
-### 1688. Supersonic OT: Fast Unconditionally Secure Oblivious Transfer
+### 1690. Supersonic OT: Fast Unconditionally Secure Oblivious Transfer
 *Aydin Abadi, Yvo Desmedt*, 2024, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2406.15529)
 
-### 1689. Clifford Perturbation Approximation for Quantum Error Mitigation
+### 1691. Clifford Perturbation Approximation for Quantum Error Mitigation
 *Ruiqi Zhang, Yuguo Shao, Fuchuan Wei, Song Cheng, Zhaohui Wei, Zhengwei Liu*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2412.09518)
 
-### 1690. Diffusion-Inspired Quantum Noise Mitigation in Parameterized Quantum Circuits
+### 1692. Diffusion-Inspired Quantum Noise Mitigation in Parameterized Quantum Circuits
 *Hoang-Quan Nguyen, Xuan Bac Nguyen, Samuel Yen-Chi Chen, Hugh Churchill, Nicholas Borys, Samee U. Khan, +1 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2406.00843)
 
-### 1691. Method for noise-induced regularization in quantum neural networks
+### 1693. Method for noise-induced regularization in quantum neural networks
 *Viacheslav Kuzmin, Wilfrid Somogyi, Ekaterina Pankovets, Alexey Melnikov*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2410.19921)
 
-### 1692. Investigate the Performance of Distribution Loading with Conditional Quantum Generative Adversarial Network Algorithm on Quantum Hardware with Error Suppression
+### 1694. Investigate the Performance of Distribution Loading with Conditional Quantum Generative Adversarial Network Algorithm on Quantum Hardware with Error Suppression
 *Anh Pham, Andrew Vlasic*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2406.09341)
 
-### 1693. Low bit-flip rate probabilistic error cancellation
+### 1695. Low bit-flip rate probabilistic error cancellation
 *Mathys Rennela, Harold Ollivier*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2411.06422)
 
-### 1694. Mitigating exponential concentration in covariant quantum kernels for subspace and real-world data
+### 1696. Mitigating exponential concentration in covariant quantum kernels for subspace and real-world data
 *Gabriele Agliardi, Giorgio Cortiana, Anton Dekusar, Kumar Ghosh, Naeimeh Mohseni, Corey O'Meara, +3 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2412.07915)
 
-### 1695. Assessing Quantum Extreme Learning Machines for Software Testing in Practice
+### 1697. Assessing Quantum Extreme Learning Machines for Software Testing in Practice
 *Asmar Muqeet, Hassan Sartaj, Aitor Arrieta, Shaukat Ali, Paolo Arcaini, Maite Arratibel, +3 more*, 2024, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2410.15494)
 
-### 1696. Utilizing small quantum computers for machine learning and ground state energy approximation
+### 1698. Utilizing small quantum computers for machine learning and ground state energy approximation
 *Stian Bilek*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2403.14406)
 
-### 1697. A Comprehensive Review of Quantum Circuit Optimization: Current Trends and Future Directions
+### 1699. A Comprehensive Review of Quantum Circuit Optimization: Current Trends and Future Directions
 *Krishnageetha Karuppasamy, Varun Puram, Stevens Johnson, Johnson P Thomas*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2408.08941)
 
-### 1698. High-Level Surface Code Decoding via Parallel FFNNs on CIM Platforms
+### 1700. High-Level Surface Code Decoding via Parallel FFNNs on CIM Platforms
 *Hao Wang, Erjia Xiao, Wenbo Mu, Songhuan He, Zhongyi Ni, Lingfeng Zhang, +6 more*, 2024, arXiv (cs.AR), preprint
 [arxiv](https://arxiv.org/abs/2411.18090)
 
-### 1699. Phases of decodability in the surface code with unitary errors
+### 1701. Phases of decodability in the surface code with unitary errors
 *Yimu Bao, Sajant Anand*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2411.05785)
 
-### 1700. Machine Learning Message-Passing for the Scalable Decoding of QLDPC Codes
+### 1702. Machine Learning Message-Passing for the Scalable Decoding of QLDPC Codes
 *Arshpreet Singh Maan, Alexandru Paler*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2408.07038)
 
-### 1701. Reducing the error rate of a superconducting logical qubit using analog readout information
+### 1703. Reducing the error rate of a superconducting logical qubit using analog readout information
 *Hany Ali, Jorge Marques, Ophelia Crawford, Joonas Majaniemi, Marc Serra-Peralta, David Byfield, +4 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2403.00706)
 
-### 1702. Disentanglement in dephasing channel with machine learning
+### 1704. Disentanglement in dephasing channel with machine learning
 *Qihang Liu, Anran Qiao, Jung-Tsung Shen*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2410.21504)
 
-### 1703. Deep-learning-based continuous attacks on quantum key distribution protocols
+### 1705. Deep-learning-based continuous attacks on quantum key distribution protocols
 *Théo Lejeune, François Damanet*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2408.12571)
 
-### 1704. The generative quantum eigensolver (GQE) and its application for ground state search
+### 1706. The generative quantum eigensolver (GQE) and its application for ground state search
 *Kouhei Nakaji, Lasse Bjørn Kristensen, Ryota Kemmoku, Jorge A. Campos-Gonzalez-Angulo, Mohammad Ghazi Vakili, Haozhe Huang, +6 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2401.09253)
 
-### 1705. Modular Autonomous Virtualization System for Two-Dimensional Semiconductor Quantum Dot Arrays
+### 1707. Modular Autonomous Virtualization System for Two-Dimensional Semiconductor Quantum Dot Arrays
 *Anantha S. Rao, Donovan Buterakos, Barnaby van Straaten, Valentin John, Cécile X. Yu, Stefan D. Oosterhout, +5 more*, 2024, arXiv (cond-mat.mes-hall), preprint
 [arxiv](https://arxiv.org/abs/2411.12516)
 
-### 1706. Reinforcement learning with learned gadgets to tackle hard quantum problems on real hardware
+### 1708. Reinforcement learning with learned gadgets to tackle hard quantum problems on real hardware
 *Akash Kundu, Leopoldo Sarra*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2411.00230)
 
-### 1707. Quantum Compiling with Reinforcement Learning on a Superconducting Processor
+### 1709. Quantum Compiling with Reinforcement Learning on a Superconducting Processor
 *Z. T. Wang, Qiuhao Chen, Yuxuan Du, Z. H. Yang, Xiaoxia Cai, Kaixuan Huang, +6 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2406.12195)
 
-### 1708. Compiler for Distributed Quantum Computing: a Reinforcement Learning Approach
+### 1710. Compiler for Distributed Quantum Computing: a Reinforcement Learning Approach
 *Panagiotis Promponas, Akrit Mudvari, Luca Della Chiesa, Paul Polakos, Louis Samuel, Leandros Tassiulas*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2404.17077)
 
-### 1709. Attention-Based Deep Reinforcement Learning for Qubit Allocation in Modular Quantum Architectures
+### 1711. Attention-Based Deep Reinforcement Learning for Qubit Allocation in Modular Quantum Architectures
 *Enrico Russo, Maurizio Palesi, Davide Patti, Giuseppe Ascia, Vincenzo Catania*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2406.11452)
 
-### 1710. AI-Powered Algorithm-Centric Quantum Processor Topology Design
+### 1712. AI-Powered Algorithm-Centric Quantum Processor Topology Design
 *Tian Li, Xiao-Yue Xu, Chen Ding, Tian-Ci Tian, Wei-You Liao, Shuo Zhang, +1 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2412.13805)
 
-### 1711. Quantum Hardware-Enabled Molecular Dynamics via Transfer Learning
+### 1713. Quantum Hardware-Enabled Molecular Dynamics via Transfer Learning
 *Abid Khan, Prateek Vaish, Yaoqi Pang, Nikhil Kowshik, Michael S. Chen, Clay H. Batton, +5 more*, 2024, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2406.08554)
 
-### 1712. Accelerating Discovery of Metal-Insulator Transition Compounds Using Physics-Informed Machine Learning
+### 1714. Accelerating Discovery of Metal-Insulator Transition Compounds Using Physics-Informed Machine Learning
 *Alexandru B. Georgescu, Peiwen Ren, Harshul Bhatt, Christopher Karpovich, Bipasa Samanta, Elsa Olivetti, +1 more*, 2024, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2404.08653)
 
-### 1713. Lorentz-Equivariant Quantum Graph Neural Network for High-Energy Physics
+### 1715. Lorentz-Equivariant Quantum Graph Neural Network for High-Energy Physics
 *Md Abrar Jahin, Md. Akmol Masud, Md Wahiduzzaman Suva, M. F. Mridha, Nilanjan Dey*, 2024, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2411.01641)
 
-### 1714. A Tutorial on the Use of Physics-Informed Neural Networks to Compute the Spectrum of Quantum Systems
+### 1716. A Tutorial on the Use of Physics-Informed Neural Networks to Compute the Spectrum of Quantum Systems
 *Lorenzo Brevi, Antonio Mandarino, Enrico Prati*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2407.20669)
 
-### 1715. Comparing Algorithms for Loading Classical Datasets into Quantum Memory
+### 1717. Comparing Algorithms for Loading Classical Datasets into Quantum Memory
 *Andriy Miranskyy, Mushahid Khan, Udson Mendes*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2407.15745)
 
-### 1716. Exploring Quantum-Enhanced Machine Learning for Computer Vision: Applications and Insights on Noisy Intermediate-Scale Quantum Devices
+### 1718. Exploring Quantum-Enhanced Machine Learning for Computer Vision: Applications and Insights on Noisy Intermediate-Scale Quantum Devices
 *Purnachandra Mandadapu*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2404.02177)
 
-### 1717. Quantum Multi-Agent Reinforcement Learning for Aerial Ad-hoc Networks
+### 1719. Quantum Multi-Agent Reinforcement Learning for Aerial Ad-hoc Networks
 *Theodora-Augustina Drăgan, Akshat Tandon, Carsten Strobel, Jasper Simon Krauser, Jeanette Miriam Lorenz*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2404.17499)
 
-### 1718. PO-QA: A Framework for Portfolio Optimization using Quantum Algorithms
+### 1720. PO-QA: A Framework for Portfolio Optimization using Quantum Algorithms
 *Kamila Zaman, Alberto Marchisio, Muhammad Kashif, Muhammad Shafique*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2407.19857)
 
-### 1719. Hybrid Heuristic Algorithms for Adiabatic Quantum Machine Learning Models
+### 1721. Hybrid Heuristic Algorithms for Adiabatic Quantum Machine Learning Models
 *Bahram Alidaee, Haibo Wang, Lutfu Sua, Wade Liu*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2407.21062)
 
-### 1720. A comprehensive review of Quantum Machine Learning: from NISQ to Fault Tolerance
+### 1722. A comprehensive review of Quantum Machine Learning: from NISQ to Fault Tolerance
 *Yunfei Wang, Junyu Liu*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2401.11351)
 
-### 1721. Quantum Dynamics of Machine Learning
+### 1723. Quantum Dynamics of Machine Learning
 *Peng Wang, Maimaitiniyazi Maimaitiabudula*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2407.19890)
 
-### 1722. Learning Robust Observable to Address Noise in Quantum Machine Learning
+### 1724. Learning Robust Observable to Address Noise in Quantum Machine Learning
 *Bikram Khanal, Pablo Rivas*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2409.07632)
 
-### 1723. Machine Learning for Arbitrary Single-Qubit Rotations on an Embedded Device
+### 1725. Machine Learning for Arbitrary Single-Qubit Rotations on an Embedded Device
 *Madhav Narayan Bhat, Marco Russo, Luca P. Carloni, Giuseppe Di Guglielmo, Farah Fahim, Andy C. Y. Li, +1 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2411.13037)
 
-### 1724. Quantum Machine Learning: Performance and Security Implications in Real-World Applications
+### 1726. Quantum Machine Learning: Performance and Security Implications in Real-World Applications
 *Zhengping Jay Luo, Tyler Stewart, Mourya Narasareddygari, Rui Duan, Shangqing Zhao*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2408.04543)
 
-### 1725. Quantum Extreme Learning of molecular potential energy surfaces and force fields
+### 1727. Quantum Extreme Learning of molecular potential energy surfaces and force fields
 *Gabriele Lo Monaco, Marco Bertini, Salvatore Lorenzo, G. Massimo Palma*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2406.14607)
 
-### 1726. Quadratic Advantage with Quantum Randomized Smoothing Applied to Time-Series Analysis
+### 1728. Quadratic Advantage with Quantum Randomized Smoothing Applied to Time-Series Analysis
 *Nicola Franco, Marie Kempkes, Jakob Spiegelberg, Jeanette Miriam Lorenz*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2407.18021)
 
-### 1727. How quantum computing can enhance biomarker discovery
+### 1729. How quantum computing can enhance biomarker discovery
 *Frederik F. Flöther, Daniel Blankenberg, Maria Demidik, Karl Jansen, Raga Krishnakumar, Rajiv Krishnakumar, +4 more*, 2024, arXiv (q-bio.OT), preprint
 [arxiv](https://arxiv.org/abs/2411.10511)
 
-### 1728. Guided-SPSA: Simultaneous Perturbation Stochastic Approximation assisted by the Parameter Shift Rule
+### 1730. Guided-SPSA: Simultaneous Perturbation Stochastic Approximation assisted by the Parameter Shift Rule
 *Maniraman Periyasamy, Axel Plinge, Christopher Mutschler, Daniel D. Scherer, Wolfgang Mauerer*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2404.15751)
 
-### 1729. Distributed Quantum Approximate Optimization Algorithm on a Quantum-Centric Supercomputing Architecture
+### 1731. Distributed Quantum Approximate Optimization Algorithm on a Quantum-Centric Supercomputing Architecture
 *Seongmin Kim, Vincent R. Pascuzzi, Zhihao Xu, Tengfei Luo, Eungkyu Lee, In-Saeng Suh*, 2024, arXiv (cs.DC), preprint
 [arxiv](https://arxiv.org/abs/2407.20212)
 
-### 1730. Circumventing Traps in Analog Quantum Machine Learning Algorithms Through Co-Design
+### 1732. Circumventing Traps in Analog Quantum Machine Learning Algorithms Through Co-Design
 *Rodrigo Araiza Bravo, Jorge Garcia Ponce, Hong-ye Hu, Susanne F. Yelin*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2408.14697)
 
-### 1731. The Stabilizer Bootstrap of Quantum Machine Learning with up to 10000 qubits
+### 1733. The Stabilizer Bootstrap of Quantum Machine Learning with up to 10000 qubits
 *Yuqing Li, Jinglei Cheng, Xulong Tang, Youtao Zhang, Frederic T. Chong, Junyu Liu*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2412.11356)
 
-### 1732. Near-Optimal Quantum Algorithm for Minimizing the Maximal Loss
+### 1734. Near-Optimal Quantum Algorithm for Minimizing the Maximal Loss
 *Hao Wang, Chenyi Zhang, Tongyang Li*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2402.12745)
 
-### 1733. The Quantum Imitation Game: Reverse Engineering of Quantum Machine Learning Models
+### 1735. The Quantum Imitation Game: Reverse Engineering of Quantum Machine Learning Models
 *Archisman Ghosh, Swaroop Ghosh*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2407.07237)
 
-### 1734. Quantum Machine Learning for Anomaly Detection in Consumer Electronics
+### 1736. Quantum Machine Learning for Anomaly Detection in Consumer Electronics
 *Sounak Bhowmik, Himanshu Thapliyal*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2409.00294)
 
-### 1735. Scalable Quantum Algorithms for Noisy Quantum Computers
+### 1737. Scalable Quantum Algorithms for Noisy Quantum Computers
 *Julien Gacon*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2403.00940)
 
-### 1736. Sparks of Quantum Advantage and Rapid Retraining in Machine Learning
+### 1738. Sparks of Quantum Advantage and Rapid Retraining in Machine Learning
 *William Troy*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2407.16020)
 
-### 1737. Digital-Analog Quantum Machine Learning
+### 1739. Digital-Analog Quantum Machine Learning
 *Lucas Lamata*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2411.10744)
 
-### 1738. Early Detection of Coronary Heart Disease Using Hybrid Quantum Machine Learning Approach
+### 1740. Early Detection of Coronary Heart Disease Using Hybrid Quantum Machine Learning Approach
 *Mehroush Banday, Sherin Zafar, Parul Agarwal, M Afshar Alam, Abubeker K M*, 2024, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2409.10932)
 
-### 1739. Leveraging Machine Learning to Overcome Limitations in Quantum Algorithms
+### 1741. Leveraging Machine Learning to Overcome Limitations in Quantum Algorithms
 *Laia Coronas Sala, Parfait Atchade-Adelemou*, 2024, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2412.11405)
 
-### 1740. Applications of model-aware reinforcement learning in Bayesian quantum metrology
+### 1742. Applications of model-aware reinforcement learning in Bayesian quantum metrology
 *Federico Belliardo, Fabio Zoratti, Vittorio Giovannetti*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2403.05706)
 
-### 1741. An RNN-policy gradient approach for quantum architecture search
+### 1743. An RNN-policy gradient approach for quantum architecture search
 *Gang Wang, Bang-Hai Wang, Shao-Ming Fei*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2405.05892)
 
-### 1742. Bilevel Model for Electricity Market Mechanism Optimisation via Quantum Computing Enhanced Reinforcement Learning
+### 1744. Bilevel Model for Electricity Market Mechanism Optimisation via Quantum Computing Enhanced Reinforcement Learning
 *Shuyang Zhu, Ziqing Zhu*, 2024, arXiv (eess.SY), preprint
 [arxiv](https://arxiv.org/abs/2410.20968)
 
-### 1743. Domino-cooling Oscillator Networks with Deep Reinforcement Learning
+### 1745. Domino-cooling Oscillator Networks with Deep Reinforcement Learning
 *Sampreet Kalita, Amarendra K. Sarma*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2408.12271)
 
-### 1744. Quantum Reinforcement Learning-Based Two-Stage Unit Commitment Framework for Enhanced Power Systems Robustness
+### 1746. Quantum Reinforcement Learning-Based Two-Stage Unit Commitment Framework for Enhanced Power Systems Robustness
 *Xiang Wei, Ziqing Zhu, Linghua Zhu, Ze Hu, Xian Zhang, Guibin Wang, +2 more*, 2024, arXiv (eess.SY), preprint
 [arxiv](https://arxiv.org/abs/2410.21240)
 
-### 1745. Discovery of an exchange-only gate sequence for CNOT with record-low gate time using reinforcement learning
+### 1747. Discovery of an exchange-only gate sequence for CNOT with record-low gate time using reinforcement learning
 *Violeta N. Ivanova-Rohling, Niklas Rohling, Guido Burkard*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2402.10559)
 
-### 1746. Resource-Efficient and Self-Adaptive Quantum Search in a Quantum-Classical Hybrid System
+### 1748. Resource-Efficient and Self-Adaptive Quantum Search in a Quantum-Classical Hybrid System
 *Zihao Jiang, Zefan Du, Shaolun Ruan, Juntao Chen, Yong Wang, Long Cheng, +2 more*, 2024, arXiv (cs.DC), preprint
 [arxiv](https://arxiv.org/abs/2405.04490)
 
-### 1747. Precise large-scale chemical transformations on surfaces: deep learning meets scanning probe microscopy with interpretability
+### 1749. Precise large-scale chemical transformations on surfaces: deep learning meets scanning probe microscopy with interpretability
 *Nian Wu, Markus Aapro, Joakim S. Jestilä, Robert Drost, Miguel Martınez Garcıa, Tomas Torres, +6 more*, 2024, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2409.20014)
 
-### 1748. Preparing Spin Squeezed States via Adaptive Genetic Algorithm
+### 1750. Preparing Spin Squeezed States via Adaptive Genetic Algorithm
 *Yiming Zhao, Libo Chen, Yong Wang, Hongyang Ma, Xiaolong Zhao*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2410.15375)
 
-### 1749. Universal scaling laws in quantum-probabilistic machine learning by tensor network towards interpreting representation and generalization powers
+### 1751. Universal scaling laws in quantum-probabilistic machine learning by tensor network towards interpreting representation and generalization powers
 *Sheng-Chen Bai, Shi-Ju Ran*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2410.09703)
 
-### 1750. Adversarial Robustness Guarantees for Quantum Classifiers
+### 1752. Adversarial Robustness Guarantees for Quantum Classifiers
 *Neil Dowling, Maxwell T. West, Angus Southwell, Azar C. Nakhl, Martin Sevior, Muhammad Usman, +1 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2405.10360)
 
-### 1751. Fermi Machine -- Quantum Many-Body Solver Derived from Correspondence between Noninteracting and Strongly Correlated Fermions
+### 1753. Fermi Machine -- Quantum Many-Body Solver Derived from Correspondence between Noninteracting and Strongly Correlated Fermions
 *Masatoshi Imada*, 2024, arXiv (cond-mat.str-el), preprint
 [arxiv](https://arxiv.org/abs/2407.20546)
 
-### 1752. Machine-learning-inspired quantum control in many-body dynamics
+### 1754. Machine-learning-inspired quantum control in many-body dynamics
 *Meng-Yun Mao, Zheng Cheng, Liangsheng Li, Ning Wu, Wen-Long You*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2404.05940)
 
-### 1753. No-Free-Lunch Theories for Tensor-Network Machine Learning Models
+### 1755. No-Free-Lunch Theories for Tensor-Network Machine Learning Models
 *Jing-Chuan Wu, Qi Ye, Dong-Ling Deng, Li-Wei Yu*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2412.05674)
 
-### 1754. Federated Hierarchical Tensor Networks: a Collaborative Learning Quantum AI-Driven Framework for Healthcare
+### 1756. Federated Hierarchical Tensor Networks: a Collaborative Learning Quantum AI-Driven Framework for Healthcare
 *Amandeep Singh Bhatia, David E. Bernal Neira*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2405.07735)
 
-### 1755. Extending the atomic decomposition and many-body representation, a chemistry-motivated monomer-centered approach for machine learning potentials
+### 1757. Extending the atomic decomposition and many-body representation, a chemistry-motivated monomer-centered approach for machine learning potentials
 *Qi Yu, Ruitao Ma, Chen Qu, Riccardo Conte, Apurba Nandi, Priyanka Pandey, +3 more*, 2024, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2412.00522)
 
-### 1756. Dual-Capability Machine Learning Models for Quantum Hamiltonian Parameter Estimation and Dynamics Prediction
+### 1758. Dual-Capability Machine Learning Models for Quantum Hamiltonian Parameter Estimation and Dynamics Prediction
 *Zheng An, Jiahui Wu, Zidong Lin, Xiaobo Yang, Keren Li, Bei Zeng*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2405.13582)
 
-### 1757. Unsupervised Learning of Individual Kohn-Sham States: Interpretable Representations and Consequences for Downstream Predictions of Many-Body Effects
+### 1759. Unsupervised Learning of Individual Kohn-Sham States: Interpretable Representations and Consequences for Downstream Predictions of Many-Body Effects
 *Bowen Hou, Jinyuan Wu, Diana Y. Qiu*, 2024, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2404.14601)
 
-### 1758. FreeCG: Free the Design Space of Clebsch-Gordan Transform for Machine Learning Force Fields
+### 1760. FreeCG: Free the Design Space of Clebsch-Gordan Transform for Machine Learning Force Fields
 *Shihao Shao, Haoran Geng, Zun Wang, Qinghua Cui*, 2024, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2407.02263)
 
-### 1759. Machine learning of quantum channels on NISQ devices
+### 1761. Machine learning of quantum channels on NISQ devices
 *Giovanni Cemin, Marcel Cech, Erik Weiss, Stanislaw Soltan, Daniel Braun, Igor Lesanovsky, +1 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2405.12598)
 
-### 1760. Generative modeling assisted simulation of measurement-altered quantum criticality
+### 1762. Generative modeling assisted simulation of measurement-altered quantum criticality
 *Yuchen Zhu, Molei Tao, Yuebo Jin, Xie Chen*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2412.01513)
 
-### 1761. Hamiltonian-learning quantum magnets with non-local impurity tomography
+### 1763. Hamiltonian-learning quantum magnets with non-local impurity tomography
 *Greta Lupi, Jose L. Lado*, 2024, arXiv (cond-mat.mes-hall), preprint
 [arxiv](https://arxiv.org/abs/2412.07666)
 
-### 1762. Probing many-body Bell correlation depth with superconducting qubits
+### 1764. Probing many-body Bell correlation depth with superconducting qubits
 *Ke Wang, Weikang Li, Shibo Xu, Mengyao Hu, Jiachen Chen, Yaozu Wu, +6 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2406.17841)
 
-### 1763. Generalized convolutional many body distribution functional representations
+### 1765. Generalized convolutional many body distribution functional representations
 *Danish Khan, O. Anatole von Lilienfeld*, 2024, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2409.20471)
 
-### 1764. Quantum Equilibrium Propagation for efficient training of quantum systems based on Onsager reciprocity
+### 1766. Quantum Equilibrium Propagation for efficient training of quantum systems based on Onsager reciprocity
 *Clara C. Wanjura, Florian Marquardt*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2406.06482)
 
-### 1765. Discovering Factorization Surface of Quantum Spin Chains with Machine Learning
+### 1767. Discovering Factorization Surface of Quantum Spin Chains with Machine Learning
 *Nakul Aggarwal, Keshav Das Agarwal, Tanoy Kanti Konar, Leela Ganesh Chandra Lakkaraju, Aditi Sen De*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2404.10910)
 
-### 1766. Interpolating many-body wave functions for accelerated molecular dynamics on the near-exact electronic surface
+### 1768. Interpolating many-body wave functions for accelerated molecular dynamics on the near-exact electronic surface
 *Yannic Rath, George H. Booth*, 2024, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2402.11097)
 
-### 1767. A Knowledge Compilation Map for Quantum Information
+### 1769. A Knowledge Compilation Map for Quantum Information
 *Lieuwe Vinkhuijzen, Tim Coopmans, Alfons Laarman*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2401.01322)
 
-### 1768. Predicting Ground State Properties: Constant Sample Complexity and Deep Learning Algorithms
+### 1770. Predicting Ground State Properties: Constant Sample Complexity and Deep Learning Algorithms
 *Marc Wanner, Laura Lewis, Chiranjib Bhattacharyya, Devdatt Dubhashi, Alexandru Gheorghiu*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2405.18489)
 
-### 1769. Learning out-of-time-ordered correlators with classical kernel methods
+### 1771. Learning out-of-time-ordered correlators with classical kernel methods
 *John Tanner, Jason Pye, Jingbo Wang*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2409.01592)
 
-### 1770. Learning topological states from randomized measurements using variational tensor network tomography
+### 1772. Learning topological states from randomized measurements using variational tensor network tomography
 *Yanting Teng, Rhine Samajdar, Katherine Van Kirk, Frederik Wilde, Subir Sachdev, Jens Eisert, +2 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2406.00193)
 
-### 1771. Variational Quantum Circuits Enhanced Generative Adversarial Network
+### 1773. Variational Quantum Circuits Enhanced Generative Adversarial Network
 *Runqiu Shu, Xusheng Xu, Man-Hong Yung, Wei Cui*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2402.01791)
 
-### 1772. Quantum Machine Learning: An Interplay Between Quantum Computing and Machine Learning
+### 1774. Quantum Machine Learning: An Interplay Between Quantum Computing and Machine Learning
 *Jun Qi, Chao-Han Yang, Samuel Yen-Chi Chen, Pin-Yu Chen*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2411.09403)
 
-### 1773. Qubit-Wise Architecture Search Method for Variational Quantum Circuits
+### 1775. Qubit-Wise Architecture Search Method for Variational Quantum Circuits
 *Jialin Chen, Zhiqiang Cai, Ke Xu, Di Wu, Wei Cao*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2403.04268)
 
-### 1774. Quantum-enhanced learning with a controllable bosonic variational sensor network
+### 1776. Quantum-enhanced learning with a controllable bosonic variational sensor network
 *Pengcheng Liao, Bingzhi Zhang, Quntao Zhuang*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2404.18293)
 
-### 1775. QAdaPrune: Adaptive Parameter Pruning For Training Variational Quantum Circuits
+### 1777. QAdaPrune: Adaptive Parameter Pruning For Training Variational Quantum Circuits
 *Ankit Kulshrestha, Xiaoyuan Liu, Hayato Ushijima-Mwesigwa, Bao Bach, Ilya Safro*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2408.13352)
 
-### 1776. Programming Variational Quantum Circuits with Quantum-Train Agent
+### 1778. Programming Variational Quantum Circuits with Quantum-Train Agent
 *Chen-Yu Liu, Samuel Yen-Chi Chen, Kuan-Cheng Chen, Wei-Jia Huang, Yen-Jui Chang*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2412.01173)
 
-### 1777. A Comparative Analysis of Adversarial Robustness for Quantum and Classical Machine Learning Models
+### 1779. A Comparative Analysis of Adversarial Robustness for Quantum and Classical Machine Learning Models
 *Maximilian Wendlinger, Kilian Tscharke, Pascal Debus*, 2024, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2404.16154)
 
-### 1778. Prospects of Privacy Advantage in Quantum Machine Learning
+### 1780. Prospects of Privacy Advantage in Quantum Machine Learning
 *Jamie Heredge, Niraj Kumar, Dylan Herman, Shouvanik Chakrabarti, Romina Yalovetzky, Shree Hari Sureshbabu, +2 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2405.08801)
 
-### 1779. An Independent Implementation of Quantum Machine Learning Algorithms in Qiskit for Genomic Data
+### 1781. An Independent Implementation of Quantum Machine Learning Algorithms in Qiskit for Genomic Data
 *Navneet Singh, Shiva Raj Pokhrel*, 2024, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2405.09781)
 
-### 1780. Quantum machine learning with indefinite causal order
+### 1782. Quantum machine learning with indefinite causal order
 *Nannan Ma, P. Z. Zhao, Jiangbin Gong*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2403.03533)
 
-### 1781. Quantum Transfer Learning with Adversarial Robustness for Classification of High-Resolution Image Datasets
+### 1783. Quantum Transfer Learning with Adversarial Robustness for Classification of High-Resolution Image Datasets
 *Amena Khatun, Muhammad Usman*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2401.17009)
 
-### 1782. Optimizing Vehicular Networks with Variational Quantum Circuits-based Reinforcement Learning
+### 1784. Optimizing Vehicular Networks with Variational Quantum Circuits-based Reinforcement Learning
 *Zijiang Yan, Ramsundar Tanikella, Hina Tabassum*, 2024, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2405.18984)
 
-### 1783. Digital-analog quantum learning on Rydberg atom arrays
+### 1785. Digital-analog quantum learning on Rydberg atom arrays
 *Jonathan Z. Lu, Lucy Jiao, Kristina Wolinski, Milan Kornjača, Hong-Ye Hu, Sergio Cantu, +3 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2401.02940)
 
-### 1784. Variational quantum simulation: a case study for understanding warm starts
+### 1786. Variational quantum simulation: a case study for understanding warm starts
 *Ricard Puig, Marc Drudis, Supanut Thanasilp, Zoë Holmes*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2404.10044)
 
-### 1785. Machine-Learning Insights into the Entanglement-trainability Correlation of Parameterized Quantum Circuits
+### 1787. Machine-Learning Insights into the Entanglement-trainability Correlation of Parameterized Quantum Circuits
 *Shikun Zhang, Yang Zhou, Zheng Qin, Rui Li, Chunxiao Du, Zhisong Xiao, +1 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2406.01997)
 
-### 1786. Universal replication of chaotic characteristics by classical and quantum machine learning
+### 1788. Universal replication of chaotic characteristics by classical and quantum machine learning
 *Sheng-Chen Bai, Shi-Ju Ran*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2405.08484)
 
-### 1787. AltGraph: Redesigning Quantum Circuits Using Generative Graph Models for Efficient Optimization
+### 1789. AltGraph: Redesigning Quantum Circuits Using Generative Graph Models for Efficient Optimization
 *Collin Beaudoin, Koustubh Phalak, Swaroop Ghosh*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2403.12979)
 
-### 1788. A Comparative Analysis of Hybrid-Quantum Classical Neural Networks
+### 1790. A Comparative Analysis of Hybrid-Quantum Classical Neural Networks
 *Kamila Zaman, Tasnim Ahmed, Muhammad Abdullah Hanif, Alberto Marchisio, Muhammad Shafique*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2402.10540)
 
-### 1789. Fourier Analysis of Variational Quantum Circuits for Supervised Learning
+### 1791. Fourier Analysis of Variational Quantum Circuits for Supervised Learning
 *Marco Wiedmann, Maniraman Periyasamy, Daniel D. Scherer*, 2024, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2411.03450)
 
-### 1790. Efficient Learning for Linear Properties of Bounded-Gate Quantum Circuits
+### 1792. Efficient Learning for Linear Properties of Bounded-Gate Quantum Circuits
 *Yuxuan Du, Min-Hsiu Hsieh, Dacheng Tao*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2408.12199)
 
-### 1791. Geometric quantum machine learning of BQP$^A$ protocols and latent graph classifiers
+### 1793. Geometric quantum machine learning of BQP$^A$ protocols and latent graph classifiers
 *Chukwudubem Umeano, Vincent E. Elfving, Oleksandr Kyriienko*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2402.03871)
 
-### 1792. Variational Quantum Eigensolver: A Comparative Analysis of Classical and Quantum Optimizer Methods
+### 1794. Variational Quantum Eigensolver: A Comparative Analysis of Classical and Quantum Optimizer Methods
 *Duc-Truyen Le, Vu-Linh Nguyen, Cong-Ha Nguyen, Quoc-Hung Nguyen, Van-Duy Nguyen*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2412.19176)
 
-### 1793. Verifiable cloud-based variational quantum algorithms
+### 1795. Verifiable cloud-based variational quantum algorithms
 *Junhong Yang, Banghai Wang, Junyu Quan, Qin Li*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2408.13713)
 
-### 1794. Equivalence Checking of Parameterised Quantum Circuits
+### 1796. Equivalence Checking of Parameterised Quantum Circuits
 *Xin Hong, Wei-Jia Huang, Wei-Chen Chien, Yuan Feng, Min-Hsiu Hsieh, Sanjiang Li, +1 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2404.18456)
 
-### 1795. Geometric Quantum Machine Learning with Horizontal Quantum Gates
+### 1797. Geometric Quantum Machine Learning with Horizontal Quantum Gates
 *Roeland Wiersema, Alexander F. Kemper, Bojko N. Bakalov, Nathan Killoran*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2406.04418)
 
-### 1796. Noise-tolerant learnability of shallow quantum circuits from statistics and the cost of quantum pseudorandomness
+### 1798. Noise-tolerant learnability of shallow quantum circuits from statistics and the cost of quantum pseudorandomness
 *Chirag Wadhwa, Mina Doosti*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2405.12085)
 
-### 1797. Ground state-based quantum feature maps
+### 1799. Ground state-based quantum feature maps
 *Chukwudubem Umeano, Oleksandr Kyriienko*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2404.07174)
 
-### 1798. Lattice Boltzmann simulations for soft flowing matter
+### 1800. Lattice Boltzmann simulations for soft flowing matter
 *A. Tiribocchi, M. Durve, M. Lauricella, A. Montessori, J. M. Tucny, S. Succi*, 2024, arXiv (cond-mat.soft), preprint
 [arxiv](https://arxiv.org/abs/2405.14551)
 
-### 1799. Quantitative evaluation of nuclear quantum effects on the phase transitions in BaTiO3 using large-scale molecular dynamics simulations based on machine learning potentials
+### 1801. Quantitative evaluation of nuclear quantum effects on the phase transitions in BaTiO3 using large-scale molecular dynamics simulations based on machine learning potentials
 *Kansei Kanayama, Kazuaki Toyoura*, 2024, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2411.10973)
 
-### 1800. In silico design and prediction of metastable quaternary phases in Cu-Ni-Si-Cr alloys
+### 1802. In silico design and prediction of metastable quaternary phases in Cu-Ni-Si-Cr alloys
 *Ángel Díaz Carral, Simon Gravelle, Maria Fyta*, 2024, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2410.17879)
 
-### 1801. Provably Efficient Adiabatic Learning for Quantum-Classical Dynamics
+### 1803. Provably Efficient Adiabatic Learning for Quantum-Classical Dynamics
 *Changnan Peng, Jin-Peng Liu, Gia-Wei Chern, Di Luo*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2408.00276)
 
-### 1802. Deep Learning Accelerated Quantum Transport Simulations in Nanoelectronics: From Break Junctions to Field-Effect Transistors
+### 1804. Deep Learning Accelerated Quantum Transport Simulations in Nanoelectronics: From Break Junctions to Field-Effect Transistors
 *Jijie Zou, Zhanghao Zhouyin, Dongying Lin, Yike Huang, Linfeng Zhang, Shimin Hou, +1 more*, 2024, arXiv (cond-mat.mes-hall), preprint
 [arxiv](https://arxiv.org/abs/2411.08800)
 
-### 1803. Accelerating QM/MM simulations of electrochemical interfaces through machine learning of electronic charge densities
+### 1805. Accelerating QM/MM simulations of electrochemical interfaces through machine learning of electronic charge densities
 *Andrea Grisafi, Mathieu Salanne*, 2024, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2405.07370)
 
-### 1804. A Machine-Learning Accelerated Grand Canonical Sampling Framework for Nuclear Quantum Effects in Constant Potential Electrochemistry
+### 1806. A Machine-Learning Accelerated Grand Canonical Sampling Framework for Nuclear Quantum Effects in Constant Potential Electrochemistry
 *Menglin Sun, Bin Jin, Xiaolong Yang, Shenzhen Xu*, 2024, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2407.12458)
 
-### 1805. Multiscale Simulation and Machine Learning Facilitated Design of Two-Dimensional Nanomaterials-Based Tunnel Field-Effect Transistors: A Review
+### 1807. Multiscale Simulation and Machine Learning Facilitated Design of Two-Dimensional Nanomaterials-Based Tunnel Field-Effect Transistors: A Review
 *Chloe Isabella Tsang, Haihui Pu, Junhong Chen*, 2024, arXiv (physics.app-ph), preprint
 [arxiv](https://arxiv.org/abs/2409.18965)
 
-### 1806. Coarsening of chiral domains in itinerant electron magnets: A machine learning force field approach
+### 1808. Coarsening of chiral domains in itinerant electron magnets: A machine learning force field approach
 *Yunhao Fan, Sheng Zhang, Gia-Wei Chern*, 2024, arXiv (cond-mat.str-el), preprint
 [arxiv](https://arxiv.org/abs/2403.11705)
 
-### 1807. Unsupervised Quantum Anomaly Detection on Noisy Quantum Processors
+### 1809. Unsupervised Quantum Anomaly Detection on Noisy Quantum Processors
 *Daniel Pranjić, Florian Knäble, Philipp Kunst, Damian Kutzias, Dennis Klau, Christian Tutschku, +3 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2411.16970)
 
-### 1808. On-Demand Growth of Semiconductor Heterostructures Guided by Physics-Informed Machine Learning
+### 1810. On-Demand Growth of Semiconductor Heterostructures Guided by Physics-Informed Machine Learning
 *Chao Shen, Yuan Li, Wenkang Zhan, Shujie Pan, Fuxin Lin, Kaiyao Xin, +6 more*, 2024, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2408.03508)
 
-### 1809. Machine learning analysis of structural data to predict electronic properties in near-surface InAs quantum wells
+### 1811. Machine learning analysis of structural data to predict electronic properties in near-surface InAs quantum wells
 *Patrick J. Strohbeen, Abtin Abbaspour, Amara Keita, Tarek Nabih, Aliona Lejuste, Alisa Danilenko, +6 more*, 2024, arXiv (cond-mat.mes-hall), preprint
 [arxiv](https://arxiv.org/abs/2409.17321)
 
-### 1810. Neural network based deep learning analysis of semiconductor quantum dot qubits for automated control
+### 1812. Neural network based deep learning analysis of semiconductor quantum dot qubits for automated control
 *Jacob R. Taylor, Sankar Das Sarma*, 2024, arXiv (cond-mat.dis-nn), preprint
 [arxiv](https://arxiv.org/abs/2405.04524)
 
-### 1811. Machine-Learning Electron Dynamics with Moment Propagation Theory: Application to Optical Absorption Spectrum Computation using Real-Time TDDFT
+### 1813. Machine-Learning Electron Dynamics with Moment Propagation Theory: Application to Optical Absorption Spectrum Computation using Real-Time TDDFT
 *Nicholas J. Boyer, Christopher Shepard, Ruiyi Zhou, Jianhang Xu, Yosuke Kanai*, 2024, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2412.05260)
 
-### 1812. Self-learning path integral hybrid Monte Carlo with mixed ab initio and machine learning potentials for modeling nuclear quantum effects in water
+### 1814. Self-learning path integral hybrid Monte Carlo with mixed ab initio and machine learning potentials for modeling nuclear quantum effects in water
 *Bo Thomsen, Yuki Nagai, Keita Kobayashi, Ikutaro Hamada, Motoyuki Shiga*, 2024, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2411.10122)
 
-### 1813. Quantum Annealing-Based Algorithm for Efficient Coalition Formation Among LEO Satellites
+### 1815. Quantum Annealing-Based Algorithm for Efficient Coalition Formation Among LEO Satellites
 *Supreeth Mysore Venkatesh, Antonio Macaluso, Marlon Nuske, Matthias Klusch, Andreas Dengel*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2408.06007)
 
-### 1814. Graph Learning for Parameter Prediction of Quantum Approximate Optimization Algorithm
+### 1816. Graph Learning for Parameter Prediction of Quantum Approximate Optimization Algorithm
 *Zhiding Liang, Gang Liu, Zheyuan Liu, Jinglei Cheng, Tianyi Hao, Kecheng Liu, +5 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2403.03310)
 
-### 1815. Generalized quantum asymptotic equipartition
+### 1817. Generalized quantum asymptotic equipartition
 *Kun Fang, Hamza Fawzi, Omar Fawzi*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2411.04035)
 
-### 1816. Quantum circuit compilation with quantum computers
+### 1818. Quantum circuit compilation with quantum computers
 *Davide Rattacaso, Daniel Jaschke, Marco Ballarin, Ilaria Siloi, Simone Montangero*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2408.00077)
 
-### 1817. Performant near-term quantum combinatorial optimization
+### 1819. Performant near-term quantum combinatorial optimization
 *Titus D. Morris, Ananth Kaushik, Martin Roetteler, Phillip C. Lotshaw*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2404.16135)
 
-### 1818. Circuit Partitioning and Transmission Cost Optimization in Distributed Quantum Circuits
+### 1820. Circuit Partitioning and Transmission Cost Optimization in Distributed Quantum Circuits
 *Xinyu Chen, Zilu Chen, Pengcheng Zhu, Xueyun Cheng, Zhijin Guan*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2407.05953)
 
-### 1819. Universal quantum computation using quantum annealing with the transverse-field Ising Hamiltonian
+### 1821. Universal quantum computation using quantum annealing with the transverse-field Ising Hamiltonian
 *Takashi Imoto, Yuki Susa, Ryoji Miyazaki, Yuichiro Matsuzaki*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2402.19114)
 
-### 1820. Application of quantum annealing for scalable robotic assembly line optimization: a case study
+### 1822. Application of quantum annealing for scalable robotic assembly line optimization: a case study
 *Moritz Willmann, Marcel Albus, Jan Schnabel, Marco Roth*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2412.09239)
 
-### 1821. Feasibility of first principles molecular dynamics in fault-tolerant quantum computer by quantum phase estimation
+### 1823. Feasibility of first principles molecular dynamics in fault-tolerant quantum computer by quantum phase estimation
 *Ichio Kikuchi, Akihito Kikuchi*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2404.10001)
 
-### 1822. Unitary Basis Transformations in Mixed Quantum-Classical Dynamics
+### 1824. Unitary Basis Transformations in Mixed Quantum-Classical Dynamics
 *Ken Miyazaki, Alex Krotz, Roel Tempelaar*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2404.15614)
 
-### 1823. A time-parallel multiple-shooting method for large-scale quantum optimal control
+### 1825. A time-parallel multiple-shooting method for large-scale quantum optimal control
 *N. Anders Petersson, Stefanie Günther, Seung Whan Chung*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2407.13950)
 
-### 1824. Quantum Computing for Phonon Scattering Effects on Thermal Conductivity
+### 1826. Quantum Computing for Phonon Scattering Effects on Thermal Conductivity
 *Xiangjun Tan*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2407.15808)
 
-### 1825. Quantum Fourier Transform using Dynamic Circuits
+### 1827. Quantum Fourier Transform using Dynamic Circuits
 *Elisa Bäumer, Vinay Tripathi, Alireza Seif, Daniel Lidar, Derek S. Wang*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2403.09514)
 
-### 1826. Variational quantum state diagonalization with computational-basis probabilities
+### 1828. Variational quantum state diagonalization with computational-basis probabilities
 *Juan Yao*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2412.18257)
 
-### 1827. Two-Step QAOA: Enhancing Quantum Optimization by Decomposing K-hot Constraints in QUBO Formulations
+### 1829. Two-Step QAOA: Enhancing Quantum Optimization by Decomposing K-hot Constraints in QUBO Formulations
 *Yuichiro Minato*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2408.05383)
 
-### 1828. A novel design update framework for topology optimization with quantum annealing: Application to truss and continuum structures
+### 1830. A novel design update framework for topology optimization with quantum annealing: Application to truss and continuum structures
 *Naruethep Sukulthanasorn, Junsen Xiao, Koya Wagatsuma, Reika Nomura, Shuji Moriguchi, Kenjiro Terada*, 2024, arXiv (cs.CE), preprint
 [arxiv](https://arxiv.org/abs/2406.18833)
 
-### 1829. Formulation and evaluation of ocean dynamics problems as optimization problems for quantum annealing machines
+### 1831. Formulation and evaluation of ocean dynamics problems as optimization problems for quantum annealing machines
 *Takuro Matsuta, Ryo Furue*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2405.11782)
 
-### 1830. Implementing multi-controlled X gates using the quantum Fourier transform
+### 1832. Implementing multi-controlled X gates using the quantum Fourier transform
 *Vladimir V. Arsoski*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2407.18024)
 
-### 1831. Invested and Potential Magic Resources in Measurement-Based Quantum Computation
+### 1833. Invested and Potential Magic Resources in Measurement-Based Quantum Computation
 *Gongchu Li, Lei Chen, Si-Qi Zhang, Xu-Song Hong, Huaqing Xu, Yuancheng Liu, +5 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2408.01980)
 
-### 1832. Towards Classical Software Verification using Quantum Computers
+### 1834. Towards Classical Software Verification using Quantum Computers
 *Sebastian Issel, Kilian Tscharke, Pascal Debus*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2404.18502)
 
-### 1833. Estimate of the time required to perform a nonadiabatic holonomic quantum computation
+### 1835. Estimate of the time required to perform a nonadiabatic holonomic quantum computation
 *Ole Sönnerborn*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2404.05844)
 
-### 1834. Universal Matrix Multiplication on Quantum Computer
+### 1836. Universal Matrix Multiplication on Quantum Computer
 *Jiaqi Yao, Tianjian Huang, Zipeng Cai, Ding Liu*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2408.03085)
 
-### 1835. Vision Transformer Neural Quantum States for Impurity Models
+### 1837. Vision Transformer Neural Quantum States for Impurity Models
 *Xiaodong Cao, Zhicheng Zhong, Yi Lu*, 2024, arXiv (cond-mat.str-el), preprint
 [arxiv](https://arxiv.org/abs/2408.13050)
 
-### 1836. Variational Quantum Framework for Nonlinear PDE Constrained Optimization Using Carleman Linearization
+### 1838. Variational Quantum Framework for Nonlinear PDE Constrained Optimization Using Carleman Linearization
 *Abeynaya Gnanasekaran, Amit Surana, Hongyu Zhu*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2410.13688)
 
-### 1837. Protein Design by Integrating Machine Learning with Quantum Annealing and Quantum-inspired Optimization
+### 1839. Protein Design by Integrating Machine Learning with Quantum Annealing and Quantum-inspired Optimization
 *Veronica Panizza, Philipp Hauke, Cristian Micheletti, Pietro Faccioli*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2407.07177)
 
-### 1838. Transpiler-Architecture Co-Design to Curb Clifford Costs in Fault-Tolerant Quantum Computing
+### 1840. Transpiler-Architecture Co-Design to Curb Clifford Costs in Fault-Tolerant Quantum Computing
 *Meng Wang, Chenxu Liu, Samuel Stein, Yufei Ding, Poulami Das, Prashant J. Nair, +1 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2412.15434)
 
-### 1839. Optimizing Quantum Fourier Transformation (QFT) Kernels for Modern NISQ and FT Architectures
+### 1841. Optimizing Quantum Fourier Transformation (QFT) Kernels for Modern NISQ and FT Architectures
 *Yuwei Jin, Xiangyu Gao, Minghao Guo, Henry Chen, Fei Hua, Chi Zhang, +1 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2408.11226)
 
-### 1840. Automated Quantum Circuit Generation for Computing Inverse Hash Functions
+### 1842. Automated Quantum Circuit Generation for Computing Inverse Hash Functions
 *Elena R. Henderson, Jessie M. Henderson, William V. Oxford, Mitchell A. Thornton*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2404.17142)
 
-### 1841. A Brief Introduction to Quantum Network Control
+### 1843. A Brief Introduction to Quantum Network Control
 *Víctor Valls, Panagiotis Promponas, Leandros Tassiulas*, 2024, arXiv (math.OC), preprint
 [arxiv](https://arxiv.org/abs/2407.19899)
 
-### 1842. Matryoshka: Optimization of Dynamic Diverse Quantum Chemistry Systems via Elastic Parallelism Transformation
+### 1844. Matryoshka: Optimization of Dynamic Diverse Quantum Chemistry Systems via Elastic Parallelism Transformation
 *Tuowei Wang, Kun Li, Donglin Bai, Fusong Ju, Leo Xia, Ting Cao, +3 more*, 2024, arXiv (cs.DC), preprint
 [arxiv](https://arxiv.org/abs/2412.13203)
 
-### 1843. Quantum eigenvalue processing
+### 1845. Quantum eigenvalue processing
 *Guang Hao Low, Yuan Su*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2401.06240)
 
-### 1844. Localizing multipartite entanglement with local and global measurements
+### 1846. Localizing multipartite entanglement with local and global measurements
 *Christopher Vairogs, Samihr Hermes, Felix Leditzky*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2411.04080)
 
-### 1845. Using a Feedback-Based Quantum Algorithm to Analyze the Critical Properties of the ANNNI Model Without Classical Optimization
+### 1847. Using a Feedback-Based Quantum Algorithm to Analyze the Critical Properties of the ANNNI Model Without Classical Optimization
 *G. E. L. Pexe, L. A. M. Rattighieri, A. L. Malvezzi, F. F. Fanchini*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2406.17937)
 
-### 1846. Quantum Neural Networks for Solving Power System Transient Simulation Problem
+### 1848. Quantum Neural Networks for Solving Power System Transient Simulation Problem
 *Mohammadreza Soltaninia, Junpeng Zhan*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2405.11427)
 
-### 1847. Variational Quantum Generative Modeling by Sampling Expectation Values of Tunable Observables
+### 1849. Variational Quantum Generative Modeling by Sampling Expectation Values of Tunable Observables
 *Kevin Shen, Andrii Kurkin, Adrián Pérez-Salinas, Elvira Shishenina, Vedran Dunjko, Hao Wang*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2412.17039)
 
-### 1848. RH: An Architecture for Redesigning Quantum Circuits on Quantum Hardware Devices
+### 1850. RH: An Architecture for Redesigning Quantum Circuits on Quantum Hardware Devices
 *Runhong He, Ji Guan, Xin Hong, Guolong Cui, Shengbin Wang, Shenggang Ying*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2412.20893)
 
-### 1849. Analysis of Parameterized Quantum Circuits: on The Connection Between Expressibility and Types of Quantum Gates
+### 1851. Analysis of Parameterized Quantum Circuits: on The Connection Between Expressibility and Types of Quantum Gates
 *Yu Liu, Kentaro Baba, Kazuya Kaneko, Naoyuki Takeda, Junpei Koyama, Koichi Kimura*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2408.01036)
 
-### 1850. Expressibility, entangling power and quantum average causal effect for causally indefinite circuits
+### 1852. Expressibility, entangling power and quantum average causal effect for causally indefinite circuits
 *Pedro C. Azado, Guilherme I. Correr, Alexandre Drinko, Ivan Medina, Askery Canabarro, Diogo O. Soares-Pinto*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2411.08609)
 
-### 1851. The Dilemma of Random Parameter Initialization and Barren Plateaus in Variational Quantum Algorithms
+### 1853. The Dilemma of Random Parameter Initialization and Barren Plateaus in Variational Quantum Algorithms
 *Muhammad Kashif, Muhammad Shafique*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2412.06462)
 
-### 1852. A Novel Single-Layer Quantum Neural Network for Approximate SRBB-Based Unitary Synthesis
+### 1854. A Novel Single-Layer Quantum Neural Network for Approximate SRBB-Based Unitary Synthesis
 *Giacomo Belli, Marco Mordacci, Michele Amoretti*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2412.03083)
 
-### 1853. Benchmarking Variational Quantum Eigensolvers for Entanglement Detection in Many-Body Hamiltonian Ground States
+### 1855. Benchmarking Variational Quantum Eigensolvers for Entanglement Detection in Many-Body Hamiltonian Ground States
 *Alexandre Drinko, Guilherme I. Correr, Ivan Medina, Pedro C. Azado, Askery Canabarro, Diogo O. Soares-Pinto*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2407.04453)
 
-### 1854. Simulation of a Three-Nucleons System Transition on Quantum Circuits
+### 1856. Simulation of a Three-Nucleons System Transition on Quantum Circuits
 *Luca Nigro, Carlo Barbieri, Enrico Prati*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2408.01943)
 
-### 1855. Variational quantum Hamiltonian engineering
+### 1857. Variational quantum Hamiltonian engineering
 *Benchi Zhao, Keisuke Fujii*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2406.08998)
 
-### 1856. Enhancing Quantum Variational Algorithms with Zero Noise Extrapolation via Neural Networks
+### 1858. Enhancing Quantum Variational Algorithms with Zero Noise Extrapolation via Neural Networks
 *Subhasree Bhattacharjee, Soumyadip Sarkar, Kunal Das, Bikramjit Sarkar*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2403.07025)
 
-### 1857. Adaptive variational quantum computing approaches for Green's functions and nonlinear susceptibilities
+### 1859. Adaptive variational quantum computing approaches for Green's functions and nonlinear susceptibilities
 *Martin Mootz, Thomas Iadecola, Yong-Xin Yao*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2407.01313)
 
-### 1858. Solving non-native combinatorial optimization problems using hybrid quantum-classical algorithms
+### 1860. Solving non-native combinatorial optimization problems using hybrid quantum-classical algorithms
 *Jonathan Wurtz, Stefan Sack, Sheng-Tao Wang*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2403.03153)
 
-### 1859. Light Cone Cancellation for Variational Quantum Eigensolver in Solving Noisy Max-Cut
+### 1861. Light Cone Cancellation for Variational Quantum Eigensolver in Solving Noisy Max-Cut
 *Xinwei Lee, Xinjian Yan, Ningyi Xie, Yoshiyuki Saito, Leo Kurosawa, Nobuyoshi Asai, +2 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2404.19497)
 
-### 1860. Distributed quantum architecture search
+### 1862. Distributed quantum architecture search
 *Haozhen Situ, Zhimin He, Shenggen Zheng, Lvzhou Li*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2403.06214)
 
-### 1861. Simulating continuous-space systems with quantum-classical wave functions
+### 1863. Simulating continuous-space systems with quantum-classical wave functions
 *Friederike Metz, Gabriel Pescia, Giuseppe Carleo*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2409.06415)
 
-### 1862. L2O-$g^{\dagger}$: Learning to Optimize Parameterized Quantum Circuits with Fubini-Study Metric Tensor
+### 1864. L2O-$g^{\dagger}$: Learning to Optimize Parameterized Quantum Circuits with Fubini-Study Metric Tensor
 *Yu-Chao Huang, Hsi-Sheng Goan*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2407.14761)
 
-### 1863. Optimizing a parameterized controlled gate using Free Quaternion Selection
+### 1865. Optimizing a parameterized controlled gate using Free Quaternion Selection
 *Hiroyoshi Kurogi, Katsuhiro Endo, Yuki Sato, Michihiko Sugawara, Kaito Wada, Kenji Sugisaki, +3 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2409.13547)
 
-### 1864. Quantum state preparation for a velocity field based on the spherical Clebsch wave function
+### 1866. Quantum state preparation for a velocity field based on the spherical Clebsch wave function
 *Hao Su, Shiying Xiong, Yue Yang*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2406.04652)
 
-### 1865. Efficient Quantum Gradient and Higher-order Derivative Estimation via Generalized Hadamard Test
+### 1867. Efficient Quantum Gradient and Higher-order Derivative Estimation via Generalized Hadamard Test
 *Dantong Li, Dikshant Dulal, Mykhailo Ohorodnikov, Hanrui Wang, Yongshan Ding*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2408.05406)
 
-### 1866. A Photonic Parameter-shift Rule: Enabling Gradient Computation for Photonic Quantum Computers
+### 1868. A Photonic Parameter-shift Rule: Enabling Gradient Computation for Photonic Quantum Computers
 *Axel Pappalardo, Pierre-Emmanuel Emeriau, Giovanni de Felice, Brian Ventura, Hugo Jaunin, Richie Yeung, +2 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2410.02726)
 
-### 1867. Accelerating quantum imaginary-time evolution with random measurements
+### 1869. Accelerating quantum imaginary-time evolution with random measurements
 *Ioannis Kolotouros, David Joseph, Anand Kumar Narayanan*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2407.03123)
 
-### 1868. Beyond Quantum Annealing: Optimal control solutions to MaxCut problems
+### 1870. Beyond Quantum Annealing: Optimal control solutions to MaxCut problems
 *Giovanni Pecci, Ruiyi Wang, Pietro Torta, Glen Bigan Mbeng, Giuseppe Santoro*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2405.08630)
 
-### 1869. Quantum Diffusion Models for Few-Shot Learning
+### 1871. Quantum Diffusion Models for Few-Shot Learning
 *Ruhan Wang, Ye Wang, Jing Liu, Toshiaki Koike-Akino*, 2024, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2411.04217)
 
-### 1870. Neural quantum kernels: training quantum kernels with quantum neural networks
+### 1872. Neural quantum kernels: training quantum kernels with quantum neural networks
 *Pablo Rodriguez-Grasa, Yue Ban, Mikel Sanz*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2401.04642)
 
-### 1871. Quantum Policy Gradient in Reproducing Kernel Hilbert Space
+### 1873. Quantum Policy Gradient in Reproducing Kernel Hilbert Space
 *David M. Bossens, Kishor Bharti, Jayne Thompson*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2411.06650)
 
-### 1872. Neural auto-designer for enhanced quantum kernels
+### 1874. Neural auto-designer for enhanced quantum kernels
 *Cong Lei, Yuxuan Du, Peng Mi, Jun Yu, Tongliang Liu*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2401.11098)
 
-### 1873. Predicting Open-Hole Laminates Failure Using Support Vector Machines With Classical and Quantum Kernels
+### 1875. Predicting Open-Hole Laminates Failure Using Support Vector Machines With Classical and Quantum Kernels
 *Giorgio Tosti Balducci, Boyang Chen, Matthias Möller, Marc Gerritsma, Roeland De Breuker*, 2024, arXiv (cs.CE), preprint
 [arxiv](https://arxiv.org/abs/2405.02903)
 
-### 1874. Power Characterization of Noisy Quantum Kernels
+### 1876. Power Characterization of Noisy Quantum Kernels
 *Yabo Wang, Bo Qi, Xin Wang, Tongliang Liu, Daoyi Dong*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2401.17526)
 
-### 1875. Light-cone feature selection for quantum machine learning
+### 1877. Light-cone feature selection for quantum machine learning
 *Yudai Suzuki, Rei Sakuma, Hideaki Kawaguchi*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2403.18733)
 
-### 1876. Measurement-based quantum machine learning
+### 1878. Measurement-based quantum machine learning
 *Luis Mantilla Calderón, Robert Raussendorf, Polina Feldmann, Dmytro Bondarenko*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2405.08319)
 
-### 1877. Quantum Kernel-Based Long Short-term Memory for Climate Time-Series Forecasting
+### 1879. Quantum Kernel-Based Long Short-term Memory for Climate Time-Series Forecasting
 *Yu-Chao Hsu, Nan-Yow Chen, Tai-Yu Li, Po-Heng, Lee, Kuan-Cheng Chen*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2412.08851)
 
-### 1878. Experimental quantum-enhanced kernels on a photonic processor
+### 1880. Experimental quantum-enhanced kernels on a photonic processor
 *Zhenghao Yin, Iris Agresti, Giovanni de Felice, Douglas Brown, Alexis Toumi, Ciro Pentangelo, +6 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2407.20364)
 
-### 1879. Realizing Quantum Kernel Models at Scale with Matrix Product State Simulation
+### 1881. Realizing Quantum Kernel Models at Scale with Matrix Product State Simulation
 *Mekena Metcalf, Pablo Andrés-Martínez, Nathan Fitzpatrick*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2411.09336)
 
-### 1880. Quantum multi-output Gaussian Processes based Machine Learning for Line Parameter Estimation in Electrical Grids
+### 1882. Quantum multi-output Gaussian Processes based Machine Learning for Line Parameter Estimation in Electrical Grids
 *Priyanka Arkalgud Ganeshamurthy, Kumar Ghosh, Corey O'Meara, Giorgio Cortiana, Jan Schiefelbein-Lach, Antonello Monti*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2411.09123)
 
-### 1881. A linear photonic swap test circuit for quantum kernel estimation
+### 1883. A linear photonic swap test circuit for quantum kernel estimation
 *Alessio Baldazzi, Nicolò Leone, Matteo Sanna, Stefano Azzini, Lorenzo Pavesi*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2402.17923)
 
-### 1882. Large-scale quantum reservoir learning with an analog quantum computer
+### 1884. Large-scale quantum reservoir learning with an analog quantum computer
 *Milan Kornjača, Hong-Ye Hu, Chen Zhao, Jonathan Wurtz, Phillip Weinberg, Majd Hamdan, +6 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2407.02553)
 
-### 1883. Efficient Quantum One-Class Support Vector Machines for Anomaly Detection Using Randomized Measurements and Variable Subsampling
+### 1885. Efficient Quantum One-Class Support Vector Machines for Anomaly Detection Using Randomized Measurements and Variable Subsampling
 *Michael Kölle, Afrae Ahouzi, Pascal Debus, Elif Çetiner, Robert Müller, Daniëlle Schuman, +1 more*, 2024, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2407.20753)
 
-### 1884. Empirical Quantum Advantage Analysis of Quantum Kernel in Gene Expression Data
+### 1886. Empirical Quantum Advantage Analysis of Quantum Kernel in Gene Expression Data
 *Arpita Ghosh, MD Muhtasim Fuad, Seemanta Bhattacharjee*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2411.07276)
 
-### 1885. Quantum Active Learning for Structural Determination of Doped Nanoparticles -- a Case Study of 4Al@Si$\_{11}$
+### 1887. Quantum Active Learning for Structural Determination of Doped Nanoparticles -- a Case Study of 4Al@Si$\_{11}$
 *Maicon Pierre Lourenço, Mosayeb Naseri, Lizandra Barrios Herrera, Hadi Zadeh-Haghighi, Daya Gaur, Christoph Simon, +1 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2412.00504)
 
-### 1886. Anomaly Detection for Real-World Cyber-Physical Security using Quantum Hybrid Support Vector Machines
+### 1888. Anomaly Detection for Real-World Cyber-Physical Security using Quantum Hybrid Support Vector Machines
 *Tyler Cultice, Md. Saif Hassan Onim, Annarita Giani, Himanshu Thapliyal*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2409.04935)
 
-### 1887. The curse of random quantum data
+### 1889. The curse of random quantum data
 *Kaining Zhang, Junyu Liu, Liu Liu, Liang Jiang, Min-Hsiu Hsieh, Dacheng Tao*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2408.09937)
 
-### 1888. Self-Adaptive Quantum Kernel Principal Components Analysis for Compact Readout of Chemiresistive Sensor Arrays
+### 1890. Self-Adaptive Quantum Kernel Principal Components Analysis for Compact Readout of Chemiresistive Sensor Arrays
 *Zeheng Wang, Timothy van der Laan, Muhammad Usman*, 2024, arXiv (eess.SP), preprint
 [arxiv](https://arxiv.org/abs/2409.00115)
 
-### 1889. Learning symmetry-protected topological order from trapped-ion experiments
+### 1891. Learning symmetry-protected topological order from trapped-ion experiments
 *Nicolas Sadoune, Ivan Pogorelov, Claire L. Edmunds, Giuliano Giudici, Giacomo Giudice, Christian D. Marciniak, +3 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2408.05017)
 
-### 1890. Retrieving past quantum features with deep hybrid classical-quantum reservoir computing
+### 1892. Retrieving past quantum features with deep hybrid classical-quantum reservoir computing
 *Johannes Nokkala, Gian Luca Giorgi, Roberta Zambrini*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2401.16961)
 
-### 1891. Agnostic Process Tomography
+### 1893. Agnostic Process Tomography
 *Chirag Wadhwa, Laura Lewis, Elham Kashefi, Mina Doosti*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2410.11957)
 
-### 1892. Test-Time Training with Quantum Auto-Encoder: From Distribution Shift to Noisy Quantum Circuits
+### 1894. Test-Time Training with Quantum Auto-Encoder: From Distribution Shift to Noisy Quantum Circuits
 *Damien Jian, Yu-Chao Huang, Hsi-Sheng Goan*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2411.06828)
 
-### 1893. Quantum Information Processing, Sensing and Communications: Their Myths, Realities and Futures
+### 1895. Quantum Information Processing, Sensing and Communications: Their Myths, Realities and Futures
 *Lajos Hanzo, Zunaira Babar, Zhenyu Cai, Daryus Chandra, Ivan B. Djordjevic, Balint Koczor, +3 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2412.00987)
 
-### 1894. Hybrid Quantum-Classical Feature Extraction approach for Image Classification using Autoencoders and Quantum SVMs
+### 1896. Hybrid Quantum-Classical Feature Extraction approach for Image Classification using Autoencoders and Quantum SVMs
 *Donovan Slabbert, Francesco Petruccione*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2410.18814)
 
-### 1895. Quantum time dynamics mediated by the Yang-Baxter equation and artificial neural networks
+### 1897. Quantum time dynamics mediated by the Yang-Baxter equation and artificial neural networks
 *Sahil Gulania, Yuri Alexeev, Stephen K. Gray, Bo Peng, Niranjan Govind*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2401.17116)
 
-### 1896. Federated Quantum-Train with Batched Parameter Generation
+### 1898. Federated Quantum-Train with Batched Parameter Generation
 *Chen-Yu Liu, Samuel Yen-Chi Chen*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2409.02763)
 
-### 1897. Explicit quantum surrogates for quantum kernel models
+### 1899. Explicit quantum surrogates for quantum kernel models
 *Akimoto Nakayama, Hayata Morisaki, Kosuke Mitarai, Hiroshi Ueda, Keisuke Fujii*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2408.03000)
 
-### 1898. Dual frame optimization for informationally complete quantum measurements
+### 1900. Dual frame optimization for informationally complete quantum measurements
 *Laurin E. Fischer, Timothée Dao, Ivano Tavernelli, Francesco Tacchino*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2401.18071)
 
-### 1899. 5 Year Update to the Next Steps in Quantum Computing
+### 1901. 5 Year Update to the Next Steps in Quantum Computing
 *Kenneth Brown, Fred Chong, Kaitlin N. Smith, Tom Conte, Austin Adams, Aniket Dalvi, +2 more*, 2024, arXiv (cs.ET), preprint
 [arxiv](https://arxiv.org/abs/2403.08780)
 
-### 1900. Quantum Algorithm Exploration using Application-Oriented Performance Benchmarks
+### 1902. Quantum Algorithm Exploration using Application-Oriented Performance Benchmarks
 *Thomas Lubinski, Joshua J. Goings, Karl Mayer, Sonika Johri, Nithin Reddy, Aman Mehta, +6 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2402.08985)
 
-### 1901. Quantum encoder for fixed Hamming-weight subspaces
+### 1903. Quantum encoder for fixed Hamming-weight subspaces
 *Renato M. S. Farias, Thiago O. Maciel, Giancarlo Camilo, Ruge Lin, Sergi Ramos-Calderer, Leandro Aolita*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2405.20408)
 
-### 1902. Barren plateaus are amplified by the dimension of qudits
+### 1904. Barren plateaus are amplified by the dimension of qudits
 *Lucas Friedrich, Tiago de Souza Farias, Jonas Maziero*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2405.08190)
 
-### 1903. A Catalyst Framework for the Quantum Linear System Problem via the Proximal Point Algorithm
+### 1905. A Catalyst Framework for the Quantum Linear System Problem via the Proximal Point Algorithm
 *Junhyung Lyle Kim, Nai-Hui Chia, Anastasios Kyrillidis*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2406.13879)
 
-### 1904. Intrinsic Quantum Mpemba Effect in Markovian Systems and Quantum Circuits
+### 1906. Intrinsic Quantum Mpemba Effect in Markovian Systems and Quantum Circuits
 *Dongheng Qian, Huan Wang, Jing Wang*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2411.18417)
 
-### 1905. FARM: Enhancing Molecular Representations with Functional Group Awareness
+### 1907. FARM: Enhancing Molecular Representations with Functional Group Awareness
 *Thao Nguyen, Kuan-Hao Huang, Ge Liu, Martin D. Burke, Ying Diao, Heng Ji*, 2024, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2410.02082)
 
-### 1906. Learning quantum states prepared by shallow circuits in polynomial time
+### 1908. Learning quantum states prepared by shallow circuits in polynomial time
 *Zeph Landau, Yunchao Liu*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2410.23618)
 
-### 1907. Anti-Concentration for the Unitary Haar Measure and Applications to Random Quantum Circuits
+### 1909. Anti-Concentration for the Unitary Haar Measure and Applications to Random Quantum Circuits
 *Bill Fefferman, Soumik Ghosh, Wei Zhan*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2407.19561)
 
-### 1908. Practical learning of multi-time statistics in open quantum systems
+### 1910. Practical learning of multi-time statistics in open quantum systems
 *Gregory A. L. White, Lloyd C. L. Hollenberg, Charles D. Hill, Kavan Modi*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2412.17862)
 
-### 1909. Quantum Neural Network Training of a Repeater Node
+### 1911. Quantum Neural Network Training of a Repeater Node
 *Diego Fuentealba, Jack Dahn, James Steck, Elizabeth Behrman*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2408.04709)
 
-### 1910. The state hidden subgroup problem and an efficient algorithm for locating unentanglement
+### 1912. The state hidden subgroup problem and an efficient algorithm for locating unentanglement
 *Adam Bouland, Tudor Giurgica-Tiron, John Wright*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2410.12706)
 
-### 1911. Qiskit HumanEval: An Evaluation Benchmark For Quantum Code Generative Models
+### 1913. Qiskit HumanEval: An Evaluation Benchmark For Quantum Code Generative Models
 *Sanjay Vishwakarma, Francis Harkins, Siddharth Golecha, Vishal Sharathchandra Bajpe, Nicolas Dupuis, Luca Buratti, +4 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2406.14712)
 
-### 1912. Qiskit Code Assistant: Training LLMs for generating Quantum Computing Code
+### 1914. Qiskit Code Assistant: Training LLMs for generating Quantum Computing Code
 *Nicolas Dupuis, Luca Buratti, Sanjay Vishwakarma, Aitana Viudes Forrat, David Kremer, Ismael Faro, +2 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2405.19495)
 
-### 1913. Advantage of Quantum Neural Networks as Quantum Information Decoders
+### 1915. Advantage of Quantum Neural Networks as Quantum Information Decoders
 *Weishun Zhong, Oles Shtanko, Ramis Movassagh*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2401.06300)
 
-### 1914. Quantum feedback control with a transformer neural network architecture
+### 1916. Quantum feedback control with a transformer neural network architecture
 *Pranav Vaidhyanathan, Florian Marquardt, Mark T. Mitchison, Natalia Ares*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2411.19253)
 
-### 1915. Simulating Quantum Many-Body States with Neural-Network Exponential Ansatz
+### 1917. Simulating Quantum Many-Body States with Neural-Network Exponential Ansatz
 *Weillei Zeng, Jiaji Zhang, Lipeng Chen, Carlos L. Benavides-Riveros*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2411.07886)
 
-### 1916. Operator Learning Renormalization Group
+### 1918. Operator Learning Renormalization Group
 *Xiu-Zhe Luo, Di Luo, Roger G. Melko*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2403.03199)
 
-### 1917. Quantum reservoir computing on random regular graphs
+### 1919. Quantum reservoir computing on random regular graphs
 *Moein N. Ivaki, Achilleas Lazarides, Tapio Ala-Nissila*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2409.03665)
 
-### 1918. A quantum information theoretic analysis of reinforcement learning-assisted quantum architecture search
+### 1920. A quantum information theoretic analysis of reinforcement learning-assisted quantum architecture search
 *Abhishek Sadhu, Aritra Sarkar, Akash Kundu*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2404.06174)
 
-### 1919. Quantum Machine Learning Architecture Search via Deep Reinforcement Learning
+### 1921. Quantum Machine Learning Architecture Search via Deep Reinforcement Learning
 *Xin Dai, Tzu-Chieh Wei, Shinjae Yoo, Samuel Yen-Chi Chen*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2407.20147)
 
-### 1920. Unleashing the Expressive Power of Pulse-Based Quantum Neural Networks
+### 1922. Unleashing the Expressive Power of Pulse-Based Quantum Neural Networks
 *Han-Xiao Tao, Jiaqi Hu, Re-Bing Wu*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2402.02880)
 
-### 1921. Feedback-driven quantum reservoir computing for time-series analysis
+### 1923. Feedback-driven quantum reservoir computing for time-series analysis
 *Kaito Kobayashi, Keisuke Fujii, Naoki Yamamoto*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2406.15783)
 
-### 1922. Prediction of chaotic dynamics and extreme events: A recurrence-free quantum reservoir computing approach
+### 1924. Prediction of chaotic dynamics and extreme events: A recurrence-free quantum reservoir computing approach
 *Osama Ahmed, Felix Tennie, Luca Magri*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2405.03390)
 
-### 1923. Practical Few-Atom Quantum Reservoir Computing
+### 1925. Practical Few-Atom Quantum Reservoir Computing
 *Chuanzhou Zhu, Peter J. Ehlers, Hendra I. Nurdin, Daniel Soh*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2405.04799)
 
-### 1924. Stochastic Reservoir Computers
+### 1926. Stochastic Reservoir Computers
 *Peter J. Ehlers, Hendra I. Nurdin, Daniel Soh*, 2024, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2405.12382)
 
-### 1925. Memory-Augmented Hybrid Quantum Reservoir Computing
+### 1927. Memory-Augmented Hybrid Quantum Reservoir Computing
 *J. Settino, L. Salatino, L. Mariani, M. Channab, L. Bozzolo, S. Vallisa, +6 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2409.09886)
 
-### 1926. Optimal training of finitely-sampled quantum reservoir computers for forecasting of chaotic dynamics
+### 1928. Optimal training of finitely-sampled quantum reservoir computers for forecasting of chaotic dynamics
 *Osama Ahmed, Felix Tennie, Luca Magri*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2409.01394)
 
-### 1927. Minimalistic and Scalable Quantum Reservoir Computing Enhanced with Feedback
+### 1929. Minimalistic and Scalable Quantum Reservoir Computing Enhanced with Feedback
 *Chuanzhou Zhu, Peter J. Ehlers, Hendra I. Nurdin, Daniel Soh*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2412.17817)
 
-### 1928. QuantumReservoirPy: A Software Package for Time Series Prediction
+### 1930. QuantumReservoirPy: A Software Package for Time Series Prediction
 *Stanley Miao, Ola Tangen Kulseng, Alexander Stasik, Franz G. Fuchs*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2401.10683)
 
-### 1929. Time-multiplexed Reservoir Computing with Quantum-Dot Lasers: Does more complexity lead to better performance?
+### 1931. Time-multiplexed Reservoir Computing with Quantum-Dot Lasers: Does more complexity lead to better performance?
 *Huifang Dong, Lina Jaurigue, Kathy Lüdge*, 2024, arXiv (physics.comp-ph), preprint
 [arxiv](https://arxiv.org/abs/2411.02032)
 
-### 1930. Generating Quantum Reservoir State Representations with Random Matrices
+### 1932. Generating Quantum Reservoir State Representations with Random Matrices
 *Samuel Tovey, Tobias Fellner, Christian Holm, Michael Spannowsky*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2404.07278)
 
-### 1931. Predicting Chaotic Systems with Quantum Echo-state Networks
+### 1933. Predicting Chaotic Systems with Quantum Echo-state Networks
 *Erik Connerty, Ethan Evans, Gerasimos Angelatos, Vignesh Narayanan*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2412.07910)
 
-### 1932. Demonstration of Robust and Efficient Quantum Property Learning with Shallow Shadows
+### 1934. Demonstration of Robust and Efficient Quantum Property Learning with Shallow Shadows
 *Hong-Ye Hu, Andi Gu, Swarnadeep Majumder, Hang Ren, Yipei Zhang, Derek S. Wang, +4 more*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2402.17911)
 
-### 1933. Quantum Resources for Pure Thermal Shadows
+### 1935. Quantum Resources for Pure Thermal Shadows
 *Arnav Sharma, Kevin Obenland*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2409.05777)
 
-### 1934. Statistical inference for quantum singular models
+### 1936. Statistical inference for quantum singular models
 *Hiroshi Yano, Yota Maeda, Naoki Yamamoto*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2411.16396)
 
-### 1935. Robust Quantum Sensing with Multiparameter Decorrelation
+### 1937. Robust Quantum Sensing with Multiparameter Decorrelation
 *Shah Saad Alam, Victor E. Colussi, John Drew Wilson, Jarrod T. Reilly, Michael A. Perlin, Murray J. Holland*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2405.07907)
 
-### 1936. Quantum-Inspired Analysis of Neural Network Vulnerabilities: The Role of Conjugate Variables in System Attacks
+### 1938. Quantum-Inspired Analysis of Neural Network Vulnerabilities: The Role of Conjugate Variables in System Attacks
 *Jun-Jie Zhang, Deyu Meng*, 2024, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2402.10983)
 
-### 1937. Quantum Unitary Matrix Representation of Lattice Boltzmann Model for Low Reynolds Fluid Flow Simulation
+### 1939. Quantum Unitary Matrix Representation of Lattice Boltzmann Model for Low Reynolds Fluid Flow Simulation
 *E. Dinesh Kumar, Steven H. Frankel*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2405.08669)
 
-### 1938. When Quantum and Classical Models Disagree: Learning Beyond Minimum Norm Least Square
+### 1940. When Quantum and Classical Models Disagree: Learning Beyond Minimum Norm Least Square
 *Slimane Thabet, Léo Monbroussou, Eliott Z. Mamon, Jonas Landman*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2411.04940)
 
-### 1939. Benchmarking Quantum Convolutional Neural Networks for Classification and Data Compression Tasks
+### 1941. Benchmarking Quantum Convolutional Neural Networks for Classification and Data Compression Tasks
 *Jun Yong Khoo, Chee Kwan Gan, Wenjun Ding, Stefano Carrazza, Jun Ye, Jian Feng Kong*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2411.13468)
 
-### 1940. Quantum Convolutional Neural Networks are Effectively Classically Simulable
+### 1942. Quantum Convolutional Neural Networks are Effectively Classically Simulable
 *Pablo Bermejo, Paolo Braccia, Manuel S. Rudolph, Zoë Holmes, Lukasz Cincio, M. Cerezo*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2408.12739)
 
-### 1941. Quantum Adjoint Convolutional Layers for Effective Data Representation
+### 1943. Quantum Adjoint Convolutional Layers for Effective Data Representation
 *Ren-Xin Zhao, Shi Wang, Yaonan Wang*, 2024, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2404.17378)
 
-### 1942. Automation of Quantum Dot Measurement Analysis via Explainable Machine Learning
+### 1944. Automation of Quantum Dot Measurement Analysis via Explainable Machine Learning
 *Daniel Schug, Tyler J. Kovach, M. A. Wolfe, Jared Benson, Sanghyeok Park, J. P. Dodson, +3 more*, 2024, arXiv (cs.CV), preprint
 [arxiv](https://arxiv.org/abs/2402.13699)
 
-### 1943. High-dimensional reinforcement learning for optimization and control of ultracold quantum gases
+### 1945. High-dimensional reinforcement learning for optimization and control of ultracold quantum gases
 *Nicholas Milson, Arina Tashchilina, Tian Ooi, Anna Czarnecka, Zaheen F. Ahmad, Lindsay J. LeBlanc*, 2023, arXiv (cond-mat.quant-gas), preprint
 [arxiv](https://arxiv.org/abs/2308.05216)
 
-### 1944. Neural network assisted quantum state and process tomography using limited data sets
+### 1946. Neural network assisted quantum state and process tomography using limited data sets
 *Akshay Gaikwad, Omkar Bihani, Arvind, Kavita Dorai*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2304.04167)
 
-### 1945. Neural network based time-resolved state tomography of superconducting qubits
+### 1947. Neural network based time-resolved state tomography of superconducting qubits
 *Ziyang You, Jiheng Duan, Wenhui Huang, Libo Zhang, Song Liu, Youpeng Zhong, +1 more*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2312.07958)
 
-### 1946. Explaining Quantum Circuits with Shapley Values: Towards Explainable Quantum Machine Learning
+### 1948. Explaining Quantum Circuits with Shapley Values: Towards Explainable Quantum Machine Learning
 *Raoul Heese, Thore Gerlach, Sascha Mücke, Sabine Müller, Matthias Jakobs, Nico Piatkowski*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2301.09138)
 
-### 1947. Calculate electronic excited states using neural networks with effective core potential
+### 1949. Calculate electronic excited states using neural networks with effective core potential
 *JinDe Liu, Chenglong Qin, Xi He, Gang Jiang*, 2023, arXiv (physics.atom-ph), preprint
 [arxiv](https://arxiv.org/abs/2312.15216)
 
-### 1948. Generalizing Neural Wave Functions
+### 1950. Generalizing Neural Wave Functions
 *Nicholas Gao, Stephan Günnemann*, 2023, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2302.04168)
 
-### 1949. Entanglement Verification with Deep Semi-supervised Machine Learning
+### 1951. Entanglement Verification with Deep Semi-supervised Machine Learning
 *Lifeng Zhang, Zhihua Chen, Shao-Ming Fei*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2308.15391)
 
-### 1950. XpookyNet: Advancement in Quantum System Analysis through Convolutional Neural Networks for Detection of Entanglement
+### 1952. XpookyNet: Advancement in Quantum System Analysis through Convolutional Neural Networks for Detection of Entanglement
 *Ali Kookani, Yousef Mafi, Payman Kazemikhah, Hossein Aghababa, Kazim Fouladi, Masoud Barati*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2309.03890)
 
-### 1951. Accelerating Quantum Optimal Control of Multi-Qubit Systems with Symmetry-Based Hamiltonian Transformations
+### 1953. Accelerating Quantum Optimal Control of Multi-Qubit Systems with Symmetry-Based Hamiltonian Transformations
 *Xian Wang, Mahmut Sait Okyay, Anshuman Kumar, Bryan M. Wong*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2309.05884)
 
-### 1952. Gradients and frequency profiles of quantum re-uploading models
+### 1954. Gradients and frequency profiles of quantum re-uploading models
 *Alice Barthe, Adrián Pérez-Salinas*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2311.10822)
 
-### 1953. Hamiltonian variational ansatz without barren plateaus
+### 1955. Hamiltonian variational ansatz without barren plateaus
 *Chae-Yeun Park, Nathan Killoran*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2302.08529)
 
-### 1954. Alleviating Barren Plateaus in Parameterized Quantum Machine Learning Circuits: Investigating Advanced Parameter Initialization Strategies
+### 1956. Alleviating Barren Plateaus in Parameterized Quantum Machine Learning Circuits: Investigating Advanced Parameter Initialization Strategies
 *Muhammad Kashif, Muhammad Rashid, Saif Al-Kuwari, Muhammad Shafique*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2311.13218)
 
-### 1955. Hybrid Quantum Neural Network Structures for Image Multi-classification
+### 1957. Hybrid Quantum Neural Network Structures for Image Multi-classification
 *Mingrui Shi, Haozhen Situ, Cai Zhang*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2308.16005)
 
-### 1956. Enhancing Quantum Support Vector Machines through Variational Kernel Training
+### 1958. Enhancing Quantum Support Vector Machines through Variational Kernel Training
 *Nouhaila Innan, Muhammad Al-Zafar Khan, Biswaranjan Panda, Mohamed Bennai*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2305.06063)
 
-### 1957. Secure Communication Model For Quantum Federated Learning: A Post Quantum Cryptography (PQC) Framework
+### 1959. Secure Communication Model For Quantum Federated Learning: A Post Quantum Cryptography (PQC) Framework
 *Dev Gurung, Shiva Raj Pokhrel, Gang Li*, 2023, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2304.13413)
 
-### 1958. Case Study-Based Approach of Quantum Machine Learning in Cybersecurity: Quantum Support Vector Machine for Malware Classification and Protection
+### 1960. Case Study-Based Approach of Quantum Machine Learning in Cybersecurity: Quantum Support Vector Machine for Malware Classification and Protection
 *Mst Shapna Akter, Hossain Shahriar, Sheikh Iqbal Ahamed, Kishor Datta Gupta, Muhammad Rahman, Atef Mohamed, +3 more*, 2023, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2306.00284)
 
-### 1959. A Quantum Algorithm for Shapley Value Estimation
+### 1961. A Quantum Algorithm for Shapley Value Estimation
 *Iain Burge, Michel Barbeau, Joaquin Garcia-Alfaro*, 2023, arXiv (cs.ET), preprint
 [arxiv](https://arxiv.org/abs/2301.04727)
 
-### 1960. Post Quantum Secure Blockchain-based Federated Learning for Mobile Edge Computing
+### 1962. Post Quantum Secure Blockchain-based Federated Learning for Mobile Edge Computing
 *Rongxin Xu, Shiva Raj Pokhrel, Qiujun Lan, Gang Li*, 2023, arXiv (cs.DC), preprint
 [arxiv](https://arxiv.org/abs/2302.13258)
 
-### 1961. SALSA PICANTE: a machine learning attack on LWE with binary secrets
-*Cathy Li, Jana Sotáková, Emily Wenger, Mohamed Malhou, Evrard Garcelon, Francois Charton, +1 more*, 2023, arXiv (cs.CR), preprint
-[arxiv](https://arxiv.org/abs/2303.04178)
-
-### 1962. SCAR: Power Side-Channel Analysis at RTL-Level
+### 1963. SCAR: Power Side-Channel Analysis at RTL-Level
 *Amisha Srivastava, Sanjay Das, Navnil Choudhury, Rafail Psiakis, Pedro Henrique Silva, Debjit Pal, +1 more*, 2023, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2310.06257)
 
-### 1963. Security Impact Analysis of Degree of Field Extension in Lattice Attacks on Ring-LWE Problem
+### 1964. Security Impact Analysis of Degree of Field Extension in Lattice Attacks on Ring-LWE Problem
 *Yuri Lucas Direbieski, Hiroki Tanioka, Kenji Matsuura, Hironori Takeuchi, Masahiko Sano, Tetsushi Ueta*, 2023, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2305.15772)
 
-### 1964. Distributional PAC-Learning from Nisan's Natural Proofs
+### 1965. Distributional PAC-Learning from Nisan's Natural Proofs
 *Ari Karchmer*, 2023, arXiv (cs.CC), preprint
 [arxiv](https://arxiv.org/abs/2310.03641)
 
-### 1965. Digital Twin-based Anomaly Detection with Curriculum Learning in Cyber-physical Systems
+### 1966. Digital Twin-based Anomaly Detection with Curriculum Learning in Cyber-physical Systems
 *Qinghua Xu, Shaukat Ali, Tao Yue*, 2023, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2309.15995)
 
-### 1966. Machine Learning for Practical Quantum Error Mitigation
+### 1967. Machine Learning for Practical Quantum Error Mitigation
 *Haoran Liao, Derek S. Wang, Iskandar Sitdikov, Ciro Salcedo, Alireza Seif, Zlatko K. Minev*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2309.17368)
 
-### 1967. Reduction of finite sampling noise in quantum neural networks
+### 1968. Reduction of finite sampling noise in quantum neural networks
 *David A. Kreplin, Marco Roth*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2306.01639)
 
-### 1968. Data-driven decoding of quantum error correcting codes using graph neural networks
+### 1969. Data-driven decoding of quantum error correcting codes using graph neural networks
 *Moritz Lange, Pontus Havström, Basudha Srivastava, Isak Bengtsson, Valdemar Bergentall, Karl Hammar, +3 more*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2307.01241)
 
-### 1969. Learning to Decode the Surface Code with a Recurrent, Transformer-Based Neural Network
+### 1970. Learning to Decode the Surface Code with a Recurrent, Transformer-Based Neural Network
 *Johannes Bausch, Andrew W Senior, Francisco J H Heras, Thomas Edlich, Alex Davies, Michael Newman, +6 more*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2310.05900)
 
-### 1970. A Scalable, Fast and Programmable Neural Decoder for Fault-Tolerant Quantum Computation Using Surface Codes
+### 1971. A Scalable, Fast and Programmable Neural Decoder for Fault-Tolerant Quantum Computation Using Surface Codes
 *Mengyu Zhang, Xiangyu Ren, Guanglei Xi, Zhenxing Zhang, Qiaonian Yu, Fuming Liu, +3 more*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2305.15767)
 
-### 1971. Accurate machine learning force fields via experimental and simulation data fusion
+### 1972. Accurate machine learning force fields via experimental and simulation data fusion
 *Sebastien Röcken, Julija Zavadlav*, 2023, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2308.09142)
 
-### 1972. Synergy of machine learning with quantum computing and communication
+### 1973. Synergy of machine learning with quantum computing and communication
 *Debasmita Bhoumik, Susmita Sur-Kolay, Latesh Kumar K. J., Sundaraja Sitharama Iyengar*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2310.03434)
 
-### 1973. The state of quantum computing applications in health and medicine
+### 1974. The state of quantum computing applications in health and medicine
 *Frederik F. Flöther*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2301.09106)
 
-### 1974. Boltzmann machines and quantum many-body problems
+### 1975. Boltzmann machines and quantum many-body problems
 *Yusuke Nomura*, 2023, arXiv (cond-mat.str-el), preprint
 [arxiv](https://arxiv.org/abs/2306.16877)
 
-### 1975. Machine learning on quantum experimental data toward solving quantum many-body problems
+### 1976. Machine learning on quantum experimental data toward solving quantum many-body problems
 *Gyungmin Cho, Dohun Kim*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2310.19416)
 
-### 1976. Machine learning with tree tensor networks, CP rank constraints, and tensor dropout
+### 1977. Machine learning with tree tensor networks, CP rank constraints, and tensor dropout
 *Hao Chen, Thomas Barthel*, 2023, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2305.19440)
 
-### 1977. Preparation of Entangled Many-Body States with Machine Learning
+### 1978. Preparation of Entangled Many-Body States with Machine Learning
 *Donggyu Kim, Eun-Gook Moon*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2307.14627)
 
-### 1978. Learning unitaries with quantum statistical queries
+### 1979. Learning unitaries with quantum statistical queries
 *Armando Angrisani*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2310.02254)
 
-### 1979. Fundamental causal bounds of quantum random access memories
+### 1980. Fundamental causal bounds of quantum random access memories
 *Yunfei Wang, Yuri Alexeev, Liang Jiang, Frederic T. Chong, Junyu Liu*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2307.13460)
 
-### 1980. Tensor networks for interpretable and efficient quantum-inspired machine learning
+### 1981. Tensor networks for interpretable and efficient quantum-inspired machine learning
 *Shi-Ju Ran, Gang Su*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2311.11258)
 
-### 1981. What can we learn from quantum convolutional neural networks?
+### 1982. What can we learn from quantum convolutional neural networks?
 *Chukwudubem Umeano, Annie E. Paine, Vincent E. Elfving, Oleksandr Kyriienko*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2308.16664)
 
-### 1982. Non-equilibrium physics: from spin glasses to machine and neural learning
+### 1983. Non-equilibrium physics: from spin glasses to machine and neural learning
 *Weishun Zhong*, 2023, arXiv (cond-mat.dis-nn), preprint
 [arxiv](https://arxiv.org/abs/2308.01538)
 
-### 1983. Efficient Learning of Long-Range and Equivariant Quantum Systems
+### 1984. Efficient Learning of Long-Range and Equivariant Quantum Systems
 *Štěpán Šmíd, Roberto Bondesan*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2312.17019)
 
-### 1984. ANTN: Bridging Autoregressive Neural Networks and Tensor Networks for Quantum Many-Body Simulation
+### 1985. ANTN: Bridging Autoregressive Neural Networks and Tensor Networks for Quantum Many-Body Simulation
 *Zhuo Chen, Laker Newhouse, Eddie Chen, Di Luo, Marin Soljačić*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2304.01996)
 
-### 1985. Towards quantum enhanced adversarial robustness in machine learning
+### 1986. Towards quantum enhanced adversarial robustness in machine learning
 *Maxwell T. West, Shu-Lok Tsang, Jia S. Low, Charles D. Hill, Christopher Leckie, Lloyd C. L. Hollenberg, +2 more*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2306.12688)
 
-### 1986. Lecture notes on quantum computing
+### 1987. Lecture notes on quantum computing
 *Anton Frisk Kockum, Ariadna Soro, Laura García-Álvarez, Pontus Vikstål, Tom Douce, Göran Johansson, +1 more*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2311.08445)
 
-### 1987. Higher-order topological kernels via quantum computation
+### 1988. Higher-order topological kernels via quantum computation
 *Massimiliano Incudini, Francesco Martini, Alessandra Di Pierro*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2307.07383)
 
-### 1988. Advantage of Quantum Machine Learning from General Computational Advantages
+### 1989. Advantage of Quantum Machine Learning from General Computational Advantages
 *Hayata Yamasaki, Natsuto Isogai, Mio Murao*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2312.03057)
 
-### 1989. Training Quantum Boltzmann Machines with Coresets
+### 1990. Training Quantum Boltzmann Machines with Coresets
 *Joshua Viszlai, Teague Tomesh, Pranav Gokhale, Eric Anschuetz, Frederic T. Chong*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2307.14459)
 
-### 1990. Challenges for Reinforcement Learning in Quantum Circuit Design
+### 1991. Challenges for Reinforcement Learning in Quantum Circuit Design
 *Philipp Altmann, Jonas Stein, Michael Kölle, Adelina Bärligea, Thomas Gabor, Thomy Phan, +2 more*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2312.11337)
 
-### 1991. Towards provably efficient quantum algorithms for large-scale machine-learning models
+### 1992. Towards provably efficient quantum algorithms for large-scale machine-learning models
 *Junyu Liu, Minzhao Liu, Jin-Peng Liu, Ziyu Ye, Yunfei Wang, Yuri Alexeev, +2 more*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2303.03428)
 
-### 1992. Quantum Algorithms for the Pathwise Lasso
+### 1993. Quantum Algorithms for the Pathwise Lasso
 *Joao F. Doriguello, Debbie Lim, Chi Seng Pun, Patrick Rebentrost, Tushar Vaidya*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2312.14141)
 
-### 1993. Benefits of Open Quantum Systems for Quantum Machine Learning
+### 1994. Benefits of Open Quantum Systems for Quantum Machine Learning
 *María Laura Olivera-Atencio, Lucas Lamata, Jesús Casado-Pascual*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2308.02837)
 
-### 1994. Designing fast quantum gates using optimal control with a reinforcement-learning ansatz
+### 1995. Designing fast quantum gates using optimal control with a reinforcement-learning ansatz
 *Bijita Sarma, Michael J. Hartmann*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2312.16358)
 
-### 1995. Re-exploring Control Strategies in a Non-Markovian Open Quantum System by Reinforcement Learning
+### 1996. Re-exploring Control Strategies in a Non-Markovian Open Quantum System by Reinforcement Learning
 *Amine Jaouadi, Etienne Mangaud, Michèle Desouter-Lecomte*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2312.11853)
 
-### 1996. Model-aware reinforcement learning for high-performance Bayesian experimental design in quantum metrology
+### 1997. Model-aware reinforcement learning for high-performance Bayesian experimental design in quantum metrology
 *Federico Belliardo, Fabio Zoratti, Florian Marquardt, Vittorio Giovannetti*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2312.16985)
 
-### 1997. Model-free Quantum Gate Design and Calibration using Deep Reinforcement Learning
+### 1998. Model-free Quantum Gate Design and Calibration using Deep Reinforcement Learning
 *Omar Shindi, Qi Yu, Parth Girdhar, Daoyi Dong*, 2023, arXiv (eess.SY), preprint
 [arxiv](https://arxiv.org/abs/2302.02371)
 
-### 1998. Sample-efficient Model-based Reinforcement Learning for Quantum Control
+### 1999. Sample-efficient Model-based Reinforcement Learning for Quantum Control
 *Irtaza Khalid, Carrie A. Weidner, Edmond A. Jonckheere, Sophie G. Shermer, Frank C. Langbein*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2304.09718)
 
-### 1999. Reinforcement learning pulses for transmon qubit entangling gates
+### 2000. Reinforcement learning pulses for transmon qubit entangling gates
 *Ho Nam Nguyen, Felix Motzoi, Mekena Metcalf, K. Birgitta Whaley, Marin Bukov, Markus Schmitt*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2311.03684)
 
-### 2000. Learning Informative Latent Representation for Quantum State Tomography
+### 2001. Learning Informative Latent Representation for Quantum State Tomography
 *Hailan Ma, Zhenhong Sun, Daoyi Dong, Dong Gong*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2310.00518)
 
-### 2001. MORE: Measurement and Correlation Based Variational Quantum Circuit for Multi-classification
+### 2002. MORE: Measurement and Correlation Based Variational Quantum Circuit for Multi-classification
 *Jindi Wu, Tianjie Hu, Qun Li*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2307.11875)
 
-### 2002. On quantum backpropagation, information reuse, and cheating measurement collapse
+### 2003. On quantum backpropagation, information reuse, and cheating measurement collapse
 *Amira Abbas, Robbie King, Hsin-Yuan Huang, William J. Huggins, Ramis Movassagh, Dar Gilboa, +1 more*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2305.13362)
 
-### 2003. Provable learning of quantum states with graphical models
+### 2004. Provable learning of quantum states with graphical models
 *Liming Zhao, Naixu Guo, Ming-Xing Luo, Patrick Rebentrost*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2309.09235)
 
-### 2004. Correlation-pattern-based Continuous-variable Entanglement Detection through Neural Networks
+### 2005. Correlation-pattern-based Continuous-variable Entanglement Detection through Neural Networks
 *Xiaoting Gao, Mathieu Isoard, Fengxiao Sun, Carlos E. Lopetegui, Yu Xiang, Valentina Parigi, +2 more*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2310.20570)
 
-### 2005. Statistical learning on randomized data to verify quantum state approximate k-designs
+### 2006. Statistical learning on randomized data to verify quantum state approximate k-designs
 *Kaustav Mukherjee, Sarah Chehade, Lorenzo Versini, Karim Alaa El-Din, Florian Mintert, Rick Mukherjee*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2305.01465)
 
-### 2006. Toward Automated Quantum Variational Machine Learning
+### 2007. Toward Automated Quantum Variational Machine Learning
 *Omer Subasi*, 2023, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2312.01567)
 
-### 2007. Trainability and Expressivity of Hamming-Weight Preserving Quantum Circuits for Machine Learning
+### 2008. Trainability and Expressivity of Hamming-Weight Preserving Quantum Circuits for Machine Learning
 *Léo Monbroussou, Eliott Z. Mamon, Jonas Landman, Alex B. Grilo, Romain Kukla, Elham Kashefi*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2309.15547)
 
-### 2008. Pre-training Tensor-Train Networks Facilitates Machine Learning with Variational Quantum Circuits
+### 2009. Pre-training Tensor-Train Networks Facilitates Machine Learning with Variational Quantum Circuits
 *Jun Qi, Chao-Han Huck Yang, Pin-Yu Chen, Min-Hsiu Hsieh*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2306.03741)
 
-### 2009. Hierarchical Learning for Quantum ML: Novel Training Technique for Large-Scale Variational Quantum Circuits
+### 2010. Hierarchical Learning for Quantum ML: Novel Training Technique for Large-Scale Variational Quantum Circuits
 *Hrant Gharibyan, Vincent Su, Hayk Tepanyan*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2311.12929)
 
-### 2010. Variational quantum state discriminator for supervised machine learning
+### 2011. Variational quantum state discriminator for supervised machine learning
 *Dongkeun Lee, Kyunghyun Baek, Joonsuk Huh, Daniel K. Park*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2303.03588)
 
-### 2011. VQE-generated quantum circuit dataset for machine learning
+### 2012. VQE-generated quantum circuit dataset for machine learning
 *Akimoto Nakayama, Kosuke Mitarai, Leonardo Placidi, Takanori Sugimoto, Keisuke Fujii*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2302.09751)
 
-### 2012. On the average-case complexity of learning output distributions of quantum circuits
+### 2013. On the average-case complexity of learning output distributions of quantum circuits
 *Alexander Nietner, Marios Ioannou, Ryan Sweke, Richard Kueng, Jens Eisert, Marcel Hinsche, +1 more*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2305.05765)
 
-### 2013. Variational quantum algorithms for machine learning: theory and applications
+### 2014. Variational quantum algorithms for machine learning: theory and applications
 *Stefano Mangini*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2306.09984)
 
-### 2014. Quantum Natural Policy Gradients: Towards Sample-Efficient Reinforcement Learning
+### 2015. Quantum Natural Policy Gradients: Towards Sample-Efficient Reinforcement Learning
 *Nico Meyer, Daniel D. Scherer, Axel Plinge, Christopher Mutschler, Michael J. Hartmann*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2304.13571)
 
-### 2015. Expressive variational quantum circuits provide inherent privacy in federated learning
+### 2016. Expressive variational quantum circuits provide inherent privacy in federated learning
 *Niraj Kumar, Jamie Heredge, Changhao Li, Shaltiel Eloul, Shree Hari Sureshbabu, Marco Pistoia*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2309.13002)
 
-### 2016. Solving The Vehicle Routing Problem via Quantum Support Vector Machines
+### 2017. Solving The Vehicle Routing Problem via Quantum Support Vector Machines
 *Nishikanta Mohanty, Bikash K. Behera, Christopher Ferrie*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2308.04849)
 
-### 2017. QNEAT: Natural Evolution of Variational Quantum Circuit Architecture
+### 2018. QNEAT: Natural Evolution of Variational Quantum Circuit Architecture
 *Alessandro Giovagnoli, Yunpu Ma, Volker Tresp*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2304.06981)
 
-### 2018. Towards Transfer Learning for Large-Scale Image Classification Using Annealing-based Quantum Boltzmann Machines
+### 2019. Towards Transfer Learning for Large-Scale Image Classification Using Annealing-based Quantum Boltzmann Machines
 *Daniëlle Schuman, Leo Sünkel, Philipp Altmann, Jonas Stein, Christoph Roch, Thomas Gabor, +1 more*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2311.15966)
 
-### 2019. A Novel Spatial-Temporal Variational Quantum Circuit to Enable Deep Learning on NISQ Devices
+### 2020. A Novel Spatial-Temporal Variational Quantum Circuit to Enable Deep Learning on NISQ Devices
 *Jinyang Li, Zhepeng Wang, Zhirui Hu, Prasanna Date, Ang Li, Weiwen Jiang*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2307.09771)
 
-### 2020. A Novel Stochastic LSTM Model Inspired by Quantum Machine Learning
+### 2021. A Novel Stochastic LSTM Model Inspired by Quantum Machine Learning
 *Joseph Lindsay, Ramtin Zand*, 2023, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2305.10212)
 
-### 2021. Inverting the Kohn-Sham equations with physics-informed machine learning
+### 2022. Inverting the Kohn-Sham equations with physics-informed machine learning
 *Vincent Martinetto, Karan Shah, Attila Cangi, Aurora Pribram-Jones*, 2023, arXiv (physics.comp-ph), preprint
 [arxiv](https://arxiv.org/abs/2312.15301)
 
-### 2022. Data-driven estimation of transfer integrals in undoped cuprates
+### 2023. Data-driven estimation of transfer integrals in undoped cuprates
 *Denys Y. Kononenko, Ulrich K. Rößler, Jeroen van den Brink, Oleg Janson*, 2023, arXiv (cond-mat.str-el), preprint
 [arxiv](https://arxiv.org/abs/2303.14033)
 
-### 2023. Leveraging Machine Learning to Gain Insights on Quantum Thermodynamic Entropy
+### 2024. Leveraging Machine Learning to Gain Insights on Quantum Thermodynamic Entropy
 *Srinivasa Rao. P*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2305.06177)
 
-### 2024. Quantum-Noise-Driven Generative Diffusion Models
+### 2025. Quantum-Noise-Driven Generative Diffusion Models
 *Marco Parigi, Stefano Martina, Filippo Caruso*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2308.12013)
 
-### 2025. Inferring interpretable dynamical generators of local quantum observables from projective measurements through machine learning
+### 2026. Inferring interpretable dynamical generators of local quantum observables from projective measurements through machine learning
 *Giovanni Cemin, Francesco Carnazza, Sabine Andergassen, Georg Martius, Federico Carollo, Igor Lesanovsky*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2306.03935)
 
-### 2026. Hybrid quantum learning with data re-uploading on a small-scale superconducting quantum simulator
+### 2027. Hybrid quantum learning with data re-uploading on a small-scale superconducting quantum simulator
 *Aleksei Tolstobrov, Gleb Fedorov, Shtefan Sanduleanu, Shamil Kadyrmetov, Andrei Vasenin, Aleksey Bolgar, +6 more*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2305.02956)
 
-### 2027. Machine learning reveals features of spinon Fermi surface
+### 2028. Machine learning reveals features of spinon Fermi surface
 *Kevin Zhang, Shi Feng, Yuri D. Lensky, Nandini Trivedi, Eun-Ah Kim*, 2023, arXiv (cond-mat.str-el), preprint
 [arxiv](https://arxiv.org/abs/2306.03143)
 
-### 2028. A Modular Quantum Compilation Framework for Distributed Quantum Computing
+### 2029. A Modular Quantum Compilation Framework for Distributed Quantum Computing
 *Davide Ferrari, Stefano Carretta, Michele Amoretti*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2305.02969)
 
-### 2029. Quantum Architecture Search for Quantum Monte Carlo Integration via Conditional Parameterized Circuits with Application to Finance
+### 2030. Quantum Architecture Search for Quantum Monte Carlo Integration via Conditional Parameterized Circuits with Application to Finance
 *Mark-Oliver Wolf, Tom Ewen, Ivica Turkalj*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2304.08793)
 
-### 2030. Improving the convergence of an iterative algorithm for solving arbitrary linear equation systems using classical or quantum binary optimization
+### 2031. Improving the convergence of an iterative algorithm for solving arbitrary linear equation systems using classical or quantum binary optimization
 *Erick R. Castro, Eldues O. Martins, Roberto S. Sarthour, Alexandre M. Souza, Ivan S. Oliveira*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2309.09933)
 
-### 2031. Optimization strategies in WAHTOR algorithm for quantum computing empirical ansatz: a comparative study
+### 2032. Optimization strategies in WAHTOR algorithm for quantum computing empirical ansatz: a comparative study
 *Leonardo Ratini, Chiara Capecci, Leonardo Guidoni*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2306.11002)
 
-### 2032. Quantum Optimization Algorithms in Operations Research: Methods, Applications, and Implications
+### 2033. Quantum Optimization Algorithms in Operations Research: Methods, Applications, and Implications
 *Florian Klug*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2312.13636)
 
-### 2033. Quantum Ridgelet Transform: Winning Lottery Ticket of Neural Networks with Quantum Computation
+### 2034. Quantum Ridgelet Transform: Winning Lottery Ticket of Neural Networks with Quantum Computation
 *Hayata Yamasaki, Sathyawageeswar Subramanian, Satoshi Hayakawa, Sho Sonoda*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2301.11936)
 
-### 2034. Noisy Tensor Ring approximation for computing gradients of Variational Quantum Eigensolver for Combinatorial Optimization
+### 2035. Noisy Tensor Ring approximation for computing gradients of Variational Quantum Eigensolver for Combinatorial Optimization
 *Dheeraj Peddireddy, Utkarsh Priyam, Vaneet Aggarwal*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2307.03884)
 
-### 2035. Optimal quantum reservoir computing for market forecasting: An application to fight food price crises
+### 2036. Optimal quantum reservoir computing for market forecasting: An application to fight food price crises
 *L. Domingo, M. Grande, G. Carlo, F. Borondo, J. Borondo*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2401.03347)
 
-### 2036. Quafu-Qcover: Explore Combinatorial Optimization Problems on Cloud-based Quantum Computers
+### 2037. Quafu-Qcover: Explore Combinatorial Optimization Problems on Cloud-based Quantum Computers
 *BAQIS Quafu Group*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2305.17979)
 
-### 2037. Quantum computing for finance
+### 2038. Quantum computing for finance
 *Dylan Herman, Cody Googin, Xiaoyuan Liu, Yue Sun, Alexey Galda, Ilya Safro, +2 more*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2307.11230)
 
-### 2038. An Application of Pontryagin Neural Networks to Solve Optimal Quantum Control Problems
+### 2039. An Application of Pontryagin Neural Networks to Solve Optimal Quantum Control Problems
 *Nahid Binandeh Dehaghani, A. Pedro Aguiar*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2302.09143)
 
-### 2039. Optimizing Variational Quantum Algorithms with qBang: Efficiently Interweaving Metric and Momentum to Navigate Flat Energy Landscapes
+### 2040. Optimizing Variational Quantum Algorithms with qBang: Efficiently Interweaving Metric and Momentum to Navigate Flat Energy Landscapes
 *David Fitzek, Robert S. Jonsson, Werner Dobrautz, Christian Schäfer*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2304.13882)
 
-### 2040. Beyond MP2 initialization for unitary coupled cluster quantum circuits
+### 2041. Beyond MP2 initialization for unitary coupled cluster quantum circuits
 *Mark R. Hirsbrunner, Diana Chamaki, J. Wayne Mullinax, Norm M. Tubman*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2301.05666)
 
-### 2041. Random coordinate descent: a simple alternative for optimizing parameterized quantum circuits
+### 2042. Random coordinate descent: a simple alternative for optimizing parameterized quantum circuits
 *Zhiyan Ding, Taehee Ko, Jiahao Yao, Lin Lin, Xiantao Li*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2311.00088)
 
-### 2042. Crosstalk-Based Parameterized Quantum Circuit Approximation
+### 2043. Crosstalk-Based Parameterized Quantum Circuit Approximation
 *Mohannad Ibrahim, Nicholas T. Bronn, Gregory T. Byrd*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2305.04172)
 
-### 2043. Trainability Enhancement of Parameterized Quantum Circuits via Reduced-Domain Parameter Initialization
+### 2044. Trainability Enhancement of Parameterized Quantum Circuits via Reduced-Domain Parameter Initialization
 *Yabo Wang, Bo Qi, Chris Ferrie, Daoyi Dong*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2302.06858)
 
-### 2044. A Block-Ring connected Topology of Parameterized Quantum Circuits
+### 2045. A Block-Ring connected Topology of Parameterized Quantum Circuits
 *Wenjie Liu, Qingshan Wu*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2308.10791)
 
-### 2045. Information scrambling and entanglement in quantum approximate optimization algorithm circuits
+### 2046. Information scrambling and entanglement in quantum approximate optimization algorithm circuits
 *Chen Qian, Wei-Feng Zhuang, Rui-Cheng Guo, Meng-Jun Hu, Dong E. Liu*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2301.07445)
 
-### 2046. Here comes the SU(N): multivariate quantum gates and gradients
+### 2047. Here comes the SU(N): multivariate quantum gates and gradients
 *Roeland Wiersema, Dylan Lewis, David Wierichs, Juan Carrasquilla, Nathan Killoran*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2303.11355)
 
-### 2047. A novel approach for quantum financial simulation and quantum state preparation
+### 2048. A novel approach for quantum financial simulation and quantum state preparation
 *Yen-Jui Chang, Wei-Ting Wang, Hao-Yuan Chen, Shih-Wei Liao, Ching-Ray Chang*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2308.01844)
 
-### 2048. Large-scale sparse wavefunction circuit simulator for applications with the variational quantum eigensolver
+### 2049. Large-scale sparse wavefunction circuit simulator for applications with the variational quantum eigensolver
 *J. Wayne Mullinax, Norm M. Tubman*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2301.05726)
 
-### 2049. A fault-tolerant variational quantum algorithm with limited T-depth
+### 2050. A fault-tolerant variational quantum algorithm with limited T-depth
 *Hasan Sayginel, Francois Jamet, Abhishek Agarwal, Dan E. Browne, Ivan Rungger*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2303.04491)
 
-### 2050. Hierarchical Multigrid Ansatz for Variational Quantum Algorithms
+### 2051. Hierarchical Multigrid Ansatz for Variational Quantum Algorithms
 *Christo Meriwether Keller, Stephan Eidenbenz, Andreas Bärtschi, Daniel O'Malley, John Golden, Satyajayant Misra*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2312.15048)
 
-### 2051. Exploring Quantum Neural Networks for the Discovery and Implementation of Quantum Error-Correcting Codes
+### 2052. Exploring Quantum Neural Networks for the Discovery and Implementation of Quantum Error-Correcting Codes
 *A. Chalkiadakis, M. Theocharakis, G. D. Barmparis, G. P. Tsironis*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2304.06681)
 
-### 2052. EQuaTE: Efficient Quantum Train Engine for Dynamic Analysis via HCI-based Visual Feedback
+### 2053. EQuaTE: Efficient Quantum Train Engine for Dynamic Analysis via HCI-based Visual Feedback
 *Soohyun Park, Won Joon Yun, Chanyoung Park, Youn Kyu Lee, Soyi Jung, Hao Feng, +1 more*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2302.03853)
 
-### 2053. The Unified Effect of Data Encoding, Ansatz Expressibility and Entanglement on the Trainability of HQNNs
+### 2054. The Unified Effect of Data Encoding, Ansatz Expressibility and Entanglement on the Trainability of HQNNs
 *Muhammad Kashif, Saif Al-Kuwari*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2305.04504)
 
-### 2054. Microwave signal processing using an analog quantum reservoir computer
+### 2055. Microwave signal processing using an analog quantum reservoir computer
 *Alen Senanian, Sridhar Prabhu, Vladimir Kremenetski, Saswata Roy, Yingkang Cao, Jeremy Kline, +5 more*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2312.16166)
 
-### 2055. On the expressivity of embedding quantum kernels
+### 2056. On the expressivity of embedding quantum kernels
 *Elies Gil-Fuster, Jens Eisert, Vedran Dunjko*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2309.14419)
 
-### 2056. A Hyperparameter Study for Quantum Kernel Methods
+### 2057. A Hyperparameter Study for Quantum Kernel Methods
 *Sebastian Egginger, Alona Sakhnenko, Jeanette Miriam Lorenz*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2310.11891)
 
-### 2057. Parallel hybrid quantum-classical machine learning for kernelized time-series classification
+### 2058. Parallel hybrid quantum-classical machine learning for kernelized time-series classification
 *Jack S. Baker, Gilchan Park, Kwangmin Yu, Ara Ghukasyan, Oktay Goktas, Santosh Kumar Radha*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2305.05881)
 
-### 2058. sQUlearn -- A Python Library for Quantum Machine Learning
+### 2059. sQUlearn -- A Python Library for Quantum Machine Learning
 *David A. Kreplin, Moritz Willmann, Jan Schnabel, Frederic Rapp, Manuel Hagelüken, Marco Roth*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2311.08990)
 
-### 2059. Quantum-Classical Multiple Kernel Learning
+### 2060. Quantum-Classical Multiple Kernel Learning
 *Ara Ghukasyan, Jack S. Baker, Oktay Goktas, Juan Carrasquilla, Santosh Kumar Radha*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2305.17707)
 
-### 2060. MNISQ: A Large-Scale Quantum Circuit Dataset for Machine Learning on/for Quantum Computers in the NISQ era
+### 2061. MNISQ: A Large-Scale Quantum Circuit Dataset for Machine Learning on/for Quantum Computers in the NISQ era
 *Leonardo Placidi, Ryuichiro Hataya, Toshio Mori, Koki Aoyama, Hayata Morisaki, Kosuke Mitarai, +1 more*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2306.16627)
 
-### 2061. Quantum Multiple Kernel Learning in Financial Classification Tasks
+### 2062. Quantum Multiple Kernel Learning in Financial Classification Tasks
 *Shungo Miyabe, Brian Quanz, Noriaki Shimada, Abhijit Mitra, Takahiro Yamamoto, Vladimir Rastunkov, +6 more*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2312.00260)
 
-### 2062. Kernel Learning by quantum annealer
+### 2063. Kernel Learning by quantum annealer
 *Yasushi Hasegawa, Hiroki Oshiyama, Masayuki Ohzeki*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2304.10144)
 
-### 2063. A Unified Framework for Trace-induced Quantum Kernels
+### 2064. A Unified Framework for Trace-induced Quantum Kernels
 *Beng Yee Gan, Daniel Leykam, Supanut Thanasilp*, 2023, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2311.13552)
-
-### 2064. SALSA VERDE: a machine learning attack on Learning With Errors with sparse small secrets
-*Cathy Yuanchen Li, Emily Wenger, Zeyuan Allen-Zhu, Francois Charton, Kristin Lauter*, 2023, arXiv (cs.CR), preprint
-[arxiv](https://arxiv.org/abs/2306.11641)
 
 ### 2065. Maximal Information Leakage from Quantum Encoding of Classical Data
 *Farhad Farokhi*, 2023, arXiv (quant-ph), preprint

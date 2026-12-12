@@ -1,15 +1,24 @@
 """Cross-domain plugins (Phase 2) — the same discovery loop, many domains.
 
 A `Domain` bundles a `Simulator` (the in-silico oracle), a default candidate pool,
-and its objectives. Three real, keyless domains beyond the Phase-1 chemistry oracle:
+and its objectives. Four real, keyless domains:
 
   - optimization : classic BO benchmark functions (Ackley/Rastrigin/Sphere) over
                    numeric-vector candidates — a standard, domain-agnostic testbed.
   - biology      : peptide sequence design — heuristic hydrophobicity/charge/helix.
+  - cryptography : Learning-With-Errors attack configurations (`n=..,h=..,beta=..`) scored by
+                   how often one stated attack recovers the secret. The default oracle is the
+                   placeholder proxy in `discovery/lwe.py`; `architecture/27` says what the
+                   number is and is not. Nothing here is a hardness or security estimate.
   - chemistry    : the AISCI_SIM-selected chemistry oracle (`build_simulator(settings)`;
                    the stub when AISCI_SIM is unset, whether or not rdkit is installed)
-                   over the built-in molecule library. A non-chemistry oracle such as
-                   AISCI_SIM=lwe has no built-in pool, so `build_domains` raises for it.
+                   over the built-in molecule library.
+
+The AISCI_SIM-selected oracle is registered under the domain that owns its problem class
+(`_SIM_DOMAIN_HOME`): a chemistry or generic oracle takes the `chemistry` slot, and a
+cryptanalysis oracle (AISCI_SIM=lwe) takes the `cryptography` slot, in which case no
+`chemistry` domain is registered because no oracle present can score a molecule. An oracle
+whose problem class has no built-in pool raises ValueError.
 
 This realizes the "cross-domain core + per-domain plugin" design (architecture 00/08)
 and the Phase-2 "≥3 domains" criterion. New domains are added by registering a Simulator.
@@ -190,6 +199,9 @@ OBJECTIVE_INFO: dict[str, dict] = {
     "hydrophobicity": _info("Kyte-Doolittle mean, rescaled 0-1"),
     "charge": _info("closeness to net charge +2, 1/(1+|net-2|)"),
     "helix": _info("Chou-Fasman helix propensity mean, rescaled 0-1"),
+    # LWEAttackSimulator (the cryptography domain; AISCI_SIM=lwe for the same oracle in that slot)
+    "crack": _info("how often the configured attack recovered the secret at its budget, "
+                   "0-1 (not a hardness or security estimate)"),
 }
 
 
@@ -235,31 +247,86 @@ _PEPTIDE_LIBRARY = [
     "GLFDIVKKVV", "INLKALAALA", "FKKFKKFKKF", "ASDFGHKLPC",
 ]
 
+# LWE attack configurations, in the canonical spelling of `discovery/lwe.canonical_config` (q=3329,
+# secret=binary and beta=20 are the defaults and are left out). The pool sweeps the dimension n
+# against a sparse secret's Hamming weight h, at two attack-effort levels per n, and includes two
+# ternary-secret configurations. Under the placeholder proxy it spans a full crack/safe transition
+# (0.97 at n=32,h=2,beta=40 down to 0.00 from n=192,h=12 on), so a loop run over it has a real
+# landscape instead of a plateau; the brute-force baseline attack of `discovery/lwe_instance.py`
+# cracks only the small corner of it. These are toy dimensions: `discovery/margin.py` reports how
+# far they sit from any standardised parameter set, and in which direction.
+_LWE_LIBRARY = [
+    "n=32,h=1", "n=32,h=2,beta=40",
+    "n=48,h=2", "n=48,h=3,beta=35",
+    "n=64,h=2,beta=45", "n=64,h=4",
+    "n=96,h=3,beta=40", "n=96,h=6",
+    "n=128,h=4,beta=50", "n=128,h=8",
+    "n=192,h=6,beta=40", "n=192,h=12",
+    "n=256,h=8,beta=60", "n=400,h=40",
+    "n=64,h=3,secret=ternary", "n=128,h=6,secret=ternary,beta=50",
+]
+
+# Which domain owns each oracle problem class (`Simulator.domain`). The AISCI_SIM-selected oracle is
+# registered in its home slot; a class absent from this map has no built-in pool and raises.
+_SIM_DOMAIN_HOME = {
+    "chemistry": "chemistry",
+    "generic": "chemistry",          # the stub scores any string, so it stands in for chemistry
+    "cryptanalysis": "cryptography",
+}
+
+
+def default_pool(sim_domain: str) -> list | None:
+    """The built-in candidate pool for an oracle of this problem class, or None when none ships.
+
+    `build_domains` and `Copilot.discover` both read this, so an oracle for a new problem class
+    needs a pool in one place to become usable from both."""
+    if sim_domain in ("chemistry", "generic"):
+        from ..discovery.library import default_library
+        return default_library()
+    if sim_domain == "cryptanalysis":
+        return list(_LWE_LIBRARY)
+    return None
+
+
+def require_pool(settings, sim_domain: str) -> list:
+    """`default_pool(sim_domain)`, or ValueError naming the problem classes that do ship a pool.
+
+    One message for every caller that has no candidates of its own (the domain registry and
+    `Copilot.discover`), so a user who picks an unsupported oracle reads the same explanation
+    wherever they hit it."""
+    pool = default_pool(sim_domain)
+    if pool is None:
+        raise ValueError(
+            f"AISCI_SIM={getattr(settings, 'sim', '?')} is a {sim_domain} oracle with no built-in "
+            f"candidate pool; AISCI_SIM oracles with a built-in pool are "
+            f"{sorted(set(_SIM_DOMAIN_HOME))} (molecules and LWE attack configurations). The "
+            "optimization and biology domains ship pools too, but no AISCI_SIM oracle selects "
+            "them. Use a supported AISCI_SIM value, or pass your own candidates from Python.")
+    return pool
+
 
 def build_domains(settings=None) -> dict:
     """Registry of available domains (cross-domain core).
 
-    Raises ValueError when AISCI_SIM selects a non-chemistry oracle (e.g. lwe): the only
-    built-in pool for that slot is the molecule library, which such an oracle cannot score."""
+    The AISCI_SIM-selected oracle is registered in the slot that owns its problem class
+    (`_SIM_DOMAIN_HOME`). With AISCI_SIM=lwe it takes the `cryptography` slot and no `chemistry`
+    domain is registered, because no oracle present can score a molecule. Raises ValueError for an
+    oracle whose problem class has no built-in candidate pool."""
     from ..discovery.simulator import build_simulator
-    from ..discovery.library import default_library
+    from ..discovery.lwe import LWEAttackSimulator
     doms: dict[str, Domain] = {}
-    # chemistry: the AISCI_SIM-selected oracle (build_simulator; the stub by default, also when
-    # rdkit is installed) over the built-in molecule library. The stub is domain "generic" and
-    # scores any string, so it is accepted here; an oracle for another domain is not.
-    chem_sim = build_simulator(settings) if settings is not None else StubSimulator()
-    sim_domain = getattr(chem_sim, "domain", "chemistry")
-    if sim_domain not in ("chemistry", "generic"):
-        raise ValueError(
-            f"AISCI_SIM={getattr(settings, 'sim', '?')} is a {sim_domain} oracle with no built-in "
-            "candidate pool; campaign/federated/research ship molecule, benchmark and peptide pools "
-            "only. Use AISCI_SIM=stub|rdkit|shape|vina, or drive the oracle from Python with your "
-            "own candidates.")
-    # The stub's scores are hashes of the SMILES string, so do not call it property optimisation.
-    chem_desc = ("placeholder chemistry: random scores from a hash of each SMILES"
-                 if getattr(chem_sim, "kind", None) == "placeholder" else "molecular property optimization")
-    doms["chemistry"] = Domain("chemistry", chem_sim, default_library(),
-                               list(chem_sim.objectives()), chem_desc)
+    # The configured oracle (build_simulator; the stub by default, also when rdkit is installed).
+    # The stub is domain "generic" and scores any string, so it stands in for the chemistry slot.
+    sim = build_simulator(settings) if settings is not None else StubSimulator()
+    sim_domain = getattr(sim, "domain", "chemistry")
+    pool = require_pool(settings, sim_domain)
+    home = _SIM_DOMAIN_HOME[sim_domain]
+    # chemistry: only when the configured oracle can score the molecule library.
+    if home == "chemistry":
+        # The stub's scores are hashes of the SMILES string, so do not call it property optimisation.
+        chem_desc = ("placeholder chemistry: random scores from a hash of each SMILES"
+                     if getattr(sim, "kind", None) == "placeholder" else "molecular property optimization")
+        doms["chemistry"] = Domain("chemistry", sim, pool, list(sim.objectives()), chem_desc)
     # optimization benchmarks
     bs = BenchmarkSimulator(dim=4)
     doms["optimization"] = Domain("optimization", bs, _benchmark_library(4),
@@ -268,4 +335,15 @@ def build_domains(settings=None) -> dict:
     ps = PeptideSimulator()
     doms["biology"] = Domain("biology", ps, list(_PEPTIDE_LIBRARY), ps.objectives(),
                              "peptide sequence design")
+    # cryptography: the configured oracle when AISCI_SIM selects a cryptanalysis one (so an injected
+    # attack backend or estimator-backed difficulty_fn carries through), else the default keyless
+    # placeholder oracle. `measured` is False until an attack backend is wired, and the description
+    # has to say so: the default run screens a made-up curve, not an attack.
+    crypto_sim = sim if home == "cryptography" else LWEAttackSimulator()
+    crypto_desc = ("LWE attack configurations scored by a measured attack"
+                   if getattr(crypto_sim, "measured", False) else
+                   "placeholder cryptanalysis: crack proxy from a formula in the LWE parameters, "
+                   "no attack run")
+    doms["cryptography"] = Domain("cryptography", crypto_sim, list(_LWE_LIBRARY),
+                                  list(crypto_sim.objectives()), crypto_desc)
     return doms

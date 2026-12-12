@@ -486,7 +486,7 @@ CATEGORIES = {
     },
     "21_cryptography-security-ml": {
         "title": "Cryptography, Security & ML (incl. post-quantum)",
-        "why": "Machine-learning attacks on lattice problems and ciphers, side channels, vulnerability and malware detection, and verification of cryptographic protocols. The platform's `AISCI_SIM=lwe` simulator (phase0/aiscience/discovery/lwe.py) works on this problem class.",
+        "why": "Machine learning for the security of software and of AI systems themselves: vulnerability and malware detection, LLM agents in offensive and defensive security, prompt injection and poisoning, privacy attacks, and privacy-preserving computation. Cryptography proper -- the schemes, their parameters, their cryptanalysis and the migration to post-quantum ones -- is category 35.",
         "queries": [
             "machine learning attack learning with errors lattice",
             "transformer cryptanalysis lattice reduction",
@@ -496,6 +496,10 @@ CATEGORIES = {
             "large language model cybersecurity agent penetration testing",
             "machine learning malware detection adversarial",
             "formal verification neural network cryptographic protocol",
+            "prompt injection defense large language model agent",
+            "data poisoning backdoor attack machine learning model",
+            "membership inference privacy attack machine learning",
+            "secure multiparty computation private machine learning inference",
         ],
     },
     "22_immunology-infectious-disease": {
@@ -713,6 +717,50 @@ CATEGORIES = {
             "digital twin scientific user facility machine learning",
         ],
     },
+    "35_post-quantum-cryptography": {
+        "title": "Post-Quantum Cryptography, Cryptanalysis & Migration",
+        "why": "The mathematics behind modern encryption and what threatens it: lattice, code, "
+               "isogeny and hash-based schemes and their standardised parameter sets; classical, "
+               "quantum and machine-learning attack cost estimates; lattice reduction; "
+               "side-channel and fault resistance; and the defensive side — hybrid key exchange, "
+               "crypto agility and migration planning. Category 21 holds the separate literature "
+               "on machine learning for software and AI-system security. The platform's "
+               "`cryptography` domain (`aiscience boundary`, "
+               "phase0/aiscience/discovery/lwe.py) screens attack configurations on this problem "
+               "class, and phase0/aiscience/discovery/margin.py reports how far a measured "
+               "frontier sits from a standardised parameter set.",
+        "queries": [
+            # the schemes and their parameters
+            "post-quantum cryptography lattice-based key encapsulation parameter selection",
+            "module learning with errors Kyber ML-KEM security analysis",
+            "lattice-based signature Dilithium ML-DSA security analysis",
+            "hash-based signature SPHINCS stateless scheme analysis",
+            "code-based cryptography McEliece decoding attack",
+            "isogeny-based cryptography attack SIDH",
+            "NTRU lattice cryptosystem security estimate",
+            "fully homomorphic encryption parameter security sparse secret",
+            # attack cost: classical, quantum, machine-learning
+            "concrete hardness learning with errors lattice estimator attack cost",
+            "lattice reduction BKZ block size estimate security level",
+            "primal dual hybrid attack learning with errors sparse secret",
+            "quantum resource estimate Shor algorithm factoring elliptic curve",
+            "Grover search quantum attack symmetric cipher cost",
+            "machine learning attack learning with errors secret recovery transformer",
+            "neural network cryptanalysis block cipher differential distinguisher",
+            "deep learning side channel attack lattice cryptography key recovery",
+            "fault injection attack post-quantum signature implementation",
+            "large language model cryptanalysis automated attack discovery",
+            # the defensive side: mitigation, agility, migration
+            "masking countermeasure lattice cryptography implementation side channel",
+            "constant-time implementation post-quantum cryptography verification",
+            "formal verification post-quantum cryptographic implementation proof",
+            "hybrid key exchange post-quantum classical TLS deployment",
+            "cryptographic agility migration post-quantum inventory planning",
+            "harvest now decrypt later quantum threat timeline risk",
+            "post-quantum cryptography migration enterprise protocol transition",
+            "security margin parameter choice conservative post-quantum standard",
+        ],
+    },
 }
 
 
@@ -914,6 +962,56 @@ LANDMARKS = [
     ("Agentic AI for Scientific Discovery: A Survey of Progress, Challenges, and Future Directions",
      ["Mourad Gridach", "Jay Nanavati", "Khaldoun Zine El Abidine", "et al."],
      2025, "arXiv", "2503.08979", "", "11_overview-position"),
+    # --- 35 Post-quantum cryptography, cryptanalysis and migration ---
+    # The problem these schemes rest on, and how its concrete hardness is estimated.
+    ("On Lattices, Learning with Errors, Random Linear Codes, and Cryptography",
+     ["Oded Regev"],
+     2009, "Journal of the ACM", "", "10.1145/1568318.1568324", "35_post-quantum-cryptography"),
+    ("Classical Hardness of Learning with Errors",
+     ["Zvika Brakerski", "Adeline Langlois", "Chris Peikert", "Oded Regev", "Damien Stehlé"],
+     2013, "arXiv (STOC 2013)", "1306.0281", "", "35_post-quantum-cryptography"),
+    ("On the concrete hardness of Learning with Errors",
+     ["Martin R. Albrecht", "Rachel Player", "Sam Scott"],
+     2015, "Journal of Mathematical Cryptology", "", "10.1515/jmc-2015-0016",
+     "35_post-quantum-cryptography"),
+    ("BKZ 2.0: Better Lattice Security Estimates",
+     ["Yuanmi Chen", "Phong Q. Nguyen"],
+     2011, "ASIACRYPT", "", "10.1007/978-3-642-25385-0_1", "35_post-quantum-cryptography"),
+    # The standardised schemes.
+    ("CRYSTALS-Kyber: A CCA-secure Module-Lattice-Based KEM",
+     ["Joppe Bos", "Léo Ducas", "Eike Kiltz", "Tancrède Lepoint", "Vadim Lyubashevsky", "et al."],
+     2018, "IEEE EuroS&P", "", "10.1109/EuroSP.2018.00032", "35_post-quantum-cryptography"),
+    ("CRYSTALS-Dilithium: A Lattice-Based Digital Signature Scheme",
+     ["Léo Ducas", "Eike Kiltz", "Tancrède Lepoint", "Vadim Lyubashevsky", "Peter Schwabe", "et al."],
+     2018, "IACR TCHES", "", "10.46586/TCHES.V2018.I1.238-268", "35_post-quantum-cryptography"),
+    ("The SPHINCS+ Signature Framework",
+     ["Daniel J. Bernstein", "Andreas Hülsing", "Stefan Kölbl", "Ruben Niederhagen",
+      "Joost Rijneveld", "Peter Schwabe"],
+     2019, "ACM CCS", "", "10.1145/3319535.3363229", "35_post-quantum-cryptography"),
+    # Machine-learning attacks on LWE: the literature behind this platform's lwe oracle.
+    ("SALSA: Attacking Lattice Cryptography with Transformers",
+     ["Emily Wenger", "Mingjie Chen", "François Charton", "Kristin Lauter"],
+     2022, "arXiv (NeurIPS 2022)", "2207.04785", "", "35_post-quantum-cryptography"),
+    ("SALSA PICANTE: a machine learning attack on LWE with binary secrets",
+     ["Cathy Yuanchen Li", "Jana Sotáková", "Emily Wenger", "et al."],
+     2023, "arXiv (ACM CCS 2023)", "2303.04178", "", "35_post-quantum-cryptography"),
+    ("SALSA VERDE: a machine learning attack on Learning With Errors with sparse small secrets",
+     ["Cathy Yuanchen Li", "Emily Wenger", "Zeyuan Allen-Zhu", "François Charton",
+      "Kristin Lauter"],
+     2023, "arXiv (NeurIPS 2023)", "2306.11641", "", "35_post-quantum-cryptography"),
+    ("The cool and the cruel: separating hard parts of LWE secrets",
+     ["Niklas Nolte", "Mohamed Malhou", "Emily Wenger", "et al."],
+     2024, "arXiv", "2403.10328", "", "35_post-quantum-cryptography"),
+    # Where sparse secrets are actually deployed, and therefore where these attacks bite.
+    ("On the Feasibility and Impact of Standardising Sparse-secret LWE Parameter Sets for "
+     "Homomorphic Encryption",
+     ["Benjamin R. Curtis", "Rachel Player"],
+     2019, "ACM WAHC", "", "", "35_post-quantum-cryptography"),
+    # The defensive side: implementation countermeasures.
+    ("Masking Kyber: First- and Higher-Order Implementations",
+     ["Joppe W. Bos", "Marc Gourjon", "Joost Renes", "Tobias Schneider",
+      "Christine van Vredendaal"],
+     2021, "IACR TCHES", "", "", "35_post-quantum-cryptography"),
 ]
 
 
@@ -3410,6 +3508,7 @@ CATEGORY_GROUPS = {
     "19_quantum-computing-physics": "Application domain",
     "20_energy-batteries-sustainability": "Application domain",
     "21_cryptography-security-ml": "Application domain",
+    "35_post-quantum-cryptography": "Application domain",
     "22_immunology-infectious-disease": "Application domain",
     "23_robotics-embodied-automation": "Experiment and simulation",
     "24_protein-design-structural-biology": "Application domain",

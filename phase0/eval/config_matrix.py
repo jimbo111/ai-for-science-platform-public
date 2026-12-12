@@ -45,7 +45,23 @@ CONFIGS = [
     ("campaign:optimization",            {}, ["campaign", "optimization", "--rounds", "3"], {}),
     ("campaign:biology",                 {}, ["campaign", "biology", "--rounds", "3"], {}),
     ("campaign:chemistry",               {}, ["campaign", "chemistry", "--rounds", "3"], {}),
+    ("campaign:cryptography",            {}, ["campaign", "cryptography", "--rounds", "3"], {}),
     ("campaign:multi",                   {}, ["campaign", "optimization", "biology", "--rounds", "3"], {}),
+    ("boundary:proxy",                   {}, ["boundary", "--budget", "60", "--batch", "3"],
+     {"expect": ["boundary map @ threshold=0.50", "not a hardness estimate"]}),
+    ("boundary:baseline+margin",         {}, ["boundary", "--pool", "n=16,h=1;n=16,h=2;n=24,h=6",
+                                              "--budget", "40", "--batch", "2",
+                                              "--attack", "baseline", "--margin"],
+     {"expect": ["attack-reach margin", "not a security margin"]}),
+    ("boundary:sweep-gp",                {}, ["boundary", "--n", "16,24", "--h", "1-3",
+                                              "--beta", "5", "--budget", "60", "--batch", "3",
+                                              "--surrogate", "gp"], {}),
+    ("discover:lwe-oracle",              {"AISCI_SIM": "lwe"}, ["discover", "crack", "--rounds", "2",
+                                                                "--batch", "4"], {}),
+    # AISCI_SIM=lwe registers no chemistry domain, so the no-argument default must fall back to a
+    # domain that is registered rather than failing on a registry that is otherwise fine.
+    ("federated:lwe-oracle",             {"AISCI_SIM": "lwe"}, ["federated", "--rounds", "2",
+                                                                "--sites", "2"], {}),
     ("federated:default",                {}, ["federated", "--rounds", "3"], {"expect": ["Benjamini-Hochberg"]}),
     ("federated:online",                 {}, ["federated", "--rounds", "3", "--online"], {}),
     ("federated:arbitrary-dep",          {}, ["federated", "--rounds", "3", "--dependence", "arbitrary"],
@@ -65,6 +81,8 @@ INVALID = [
     ("reject:bad-fidelity",     {"AISCI_FIDELITY": "hi"}, ["discover", "--rounds", "2"], "unknown AISCI_FIDELITY"),
     ("reject:bad-surrogate",    {"AISCI_SURROGATE": "gpp"}, ["discover", "--rounds", "2"], "unknown AISCI_SURROGATE"),
     ("reject:verify-llm-without-llm", {"AISCI_VERIFY": "llm"}, ["ask", "x"], "AISCI_VERIFY=llm needs a real LLM"),
+    ("reject:half-specified-sweep", {}, ["boundary", "--n", "24,32"], "needs both --n and --h"),
+    ("reject:sweep-h-above-n",    {}, ["boundary", "--n", "8", "--h", "20"], "h > n"),
 ]
 
 

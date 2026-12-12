@@ -172,6 +172,11 @@ def _run_context(cop, cmd: str, args=None) -> str:
         add(lambda: f"hypotheses={_writer(cop.llm)}")
     elif cmd == "discover":
         add(lambda: f"oracle={_oracle_text(oracle_info(cop.simulator))}")
+    elif cmd == "boundary":
+        # the oracle is the LWE one whatever AISCI_SIM says, so name the tier that will run
+        add(lambda: f"oracle=lwe ({'placeholder crack formula, no attack run' if args.attack == 'proxy' else 'brute-force sparse-secret search'})")
+        add(lambda: f"FDR={_FDR_NAMES.get(args.dependence, args.dependence)} over the config pool, "
+                    f"q={args.q:g}")
     elif cmd == "campaign":
         add(lambda: _oracles_part(_domain_oracles(cop, getattr(args, "domains", None))))
         add(lambda: "FDR=Benjamini-Hochberg over the campaign's domains")
@@ -506,6 +511,68 @@ def _print_discovery(d, oracle: dict | None = None) -> None:
     for cv in d.caveats:
         print(f"  - {cv}")
     print(_NEXT_STEP if d.gate == "pending-human-review" else f"Gate: {d.gate}")
+
+
+def _boundary_pool(args) -> list[str]:
+    """The configs `boundary` will map: --pool verbatim, else the --n x --h sweep, else the
+    cryptography domain's built-in pool. A sweep drops h > n, which is not a valid LWE config."""
+    if args.pool:
+        return list(dict.fromkeys(args.pool))
+    if args.n is None and args.h is None:
+        from .platform.domains import _LWE_LIBRARY
+        if args.beta is None and args.secret is None:
+            return list(_LWE_LIBRARY)
+        raise ValueError("--beta and --secret describe a sweep; give --n and --h too (or --pool), "
+                         "since they cannot be applied to the built-in pool without changing "
+                         "which configs it holds")
+    if args.n is None or args.h is None:
+        raise ValueError("a sweep needs both --n and --h (e.g. --n 24,32,48 --h 1-5); "
+                         "give --pool for explicit configs")
+    tail = ""
+    if args.secret is not None:
+        tail += f",secret={args.secret}"
+    if args.beta is not None:
+        tail += f",beta={args.beta}"
+    pool = [f"n={n},h={h}{tail}" for n in args.n for h in args.h if h <= n]
+    if not pool:
+        raise ValueError(f"every config in the sweep has h > n (n: {args.n}, h: {args.h}), "
+                         "which is not a valid LWE configuration")
+    return pool
+
+
+def _print_boundary(result, args, pool: list[str]) -> None:
+    """The boundary map, then the gap report when --margin was given."""
+    # Two different causes, counted apart: a config the parser rejects, and two spellings of the
+    # same config that the canonicaliser collapses. Reporting a collapsed duplicate as "not valid"
+    # sends the reader looking for a typo that is not there.
+    from .discovery.lwe import canonical_config
+    canon = [canonical_config(c) for c in pool]
+    invalid = sum(1 for c in canon if c is None)
+    collapsed = len(pool) - invalid - len({c for c in canon if c is not None})
+    if invalid > 0:
+        print(f"note: {invalid} of {len(pool)} configs were not valid LWE configurations and were "
+              f"dropped", file=sys.stderr)
+    if collapsed > 0:
+        print(f"note: {collapsed} of {len(pool)} configs were duplicate spellings of another "
+              f"config and were merged", file=sys.stderr)
+    print(result.summary())
+    if result.stopped_early:
+        print(f"  stopped early: {result.evaluations} of the {args.budget} evaluations were enough")
+    if args.margin:
+        from .discovery.margin import attack_reach_margin
+        label = ("placeholder crack formula (no attack ran)" if args.attack == "proxy"
+                 else "brute-force sparse-secret search, budget 5000*beta")
+        print()
+        print(attack_reach_margin(result, attack=label).summary())
+    print()
+    print(_CAVEAT_BOUNDARY)
+
+
+_CAVEAT_BOUNDARY = _wrap(
+    "This is a measurement of one attack at one evaluation budget over the configurations in the "
+    "pool, on instances this code generated. It is not a hardness estimate and says nothing about "
+    "the security of any deployed scheme (architecture/11 A1). A configuration not reported as "
+    "crackable is unsupported at this budget, not safe.")
 
 
 def _molecule_name(candidate) -> str | None:
@@ -954,6 +1021,64 @@ def rate(text: str) -> float:
     return value
 
 
+def unit_interval(text: str) -> float:
+    """argparse type for boundary --threshold: a probability strictly between 0 and 1."""
+    try:
+        value = float(text)
+    except ValueError:
+        value = math.nan
+    if not 0.0 < value < 1.0:                           # also rejects nan and inf
+        raise argparse.ArgumentTypeError(
+            f"the threshold is a crack probability and must be between 0 and 1, exclusive, "
+            f"e.g. 0.5; got {text!r}")
+    return value
+
+
+def int_spec(text: str) -> list[int]:
+    """argparse type for boundary --n / --h: whole numbers >= 0 as a list, a range, or both.
+
+    '24,32,48' -> [24, 32, 48]; '1-5' -> [1, 2, 3, 4, 5]; '1-3,8' -> [1, 2, 3, 8]. Duplicates are
+    dropped and the result is sorted, so the pool a run builds does not depend on the spelling."""
+    out: set[int] = set()
+    for part in (p.strip() for p in text.split(",")):
+        if not part:
+            continue
+        lo_hi = part.split("-", 1) if not part.startswith("-") else [part]
+        try:
+            bounds = [int(b.strip()) for b in lo_hi]
+        except ValueError:
+            raise argparse.ArgumentTypeError(
+                f"expected whole numbers, a range, or both (e.g. 24,32,48 or 1-5); got {part!r}"
+            ) from None
+        if any(b < 0 for b in bounds):
+            raise argparse.ArgumentTypeError(f"must not be negative (got {part!r})")
+        if len(bounds) == 1:
+            out.add(bounds[0])
+            continue
+        lo, hi = bounds
+        if hi < lo:
+            raise argparse.ArgumentTypeError(f"range runs backwards (got {part!r})")
+        if hi - lo > 4096:
+            raise argparse.ArgumentTypeError(f"range is too wide, at most 4096 values (got {part!r})")
+        out.update(range(lo, hi + 1))
+    if not out:
+        raise argparse.ArgumentTypeError(f"expected at least one number; got {text!r}")
+    return sorted(out)
+
+
+def config_list(text: str) -> list[str]:
+    """argparse type for boundary --pool: ';'-separated LWE configs ('n=24,h=1;n=32,h=2').
+
+    Semicolons separate, because a config itself contains commas. Validity is the oracle's check:
+    `BoundaryMapper.map` drops a config `parse_config` rejects, and `boundary` says how many."""
+    items = [c.strip() for c in text.split(";") if c.strip()]
+    if not items:
+        raise argparse.ArgumentTypeError(
+            f"expected at least one config, semicolon-separated (e.g. 'n=24,h=1;n=32,h=2'); "
+            f"got {text!r}")
+    return items
+
+
 def domain_list(text: str) -> list[str]:
     """argparse type for research --domains: comma-separated names ('biology,chemistry').
     Blank items are dropped; nothing left is an error. Unknown names are the facade's check."""
@@ -1046,6 +1171,8 @@ _COMMANDS = {
            "first run: a few seconds for titles only, about 20 s with abstracts)",
     "hypothesize": "propose ranked, literature-grounded hypotheses for a goal",
     "discover": "run one in-silico screening loop on the configured simulator",
+    "boundary": "map where an attack on lattice cryptography stops working, and how far that "
+                "frontier sits from a standardised parameter set",
     "campaign": "screen several domains with significance, replication and safety gates",
     "research": "run a budgeted propose-test-replicate program with false-discovery control",
     "federated": "simulate N private sites pooling findings under a shared false-discovery limit",
@@ -1083,6 +1210,41 @@ def _parser() -> argparse.ArgumentParser:
                         "AISCI_DISCOVER_OBJECTIVE, else the simulator's first objective)")
     d.add_argument("--rounds", type=positive_int, default=5, help="screening rounds")
     d.add_argument("--batch", type=positive_int, default=8, help="candidates tested per round")
+    bd = command("boundary")
+    bd.add_argument("--attack", choices=("proxy", "baseline"), default="proxy",
+                    help="which tier runs: 'proxy' = the placeholder crack formula in the LWE "
+                         "parameters (no attack runs, so the frontier measures the formula); "
+                         "'baseline' = generate an instance and search sparse secrets under a "
+                         "budget of 5000*beta (a real attack, toy parameters only)")
+    bd.add_argument("--n", type=int_spec, default=None, metavar="N[,N|LO-HI]",
+                    help="LWE dimensions to sweep, e.g. 24,32,48 (default: the built-in pool)")
+    bd.add_argument("--h", type=int_spec, default=None, metavar="H[,H|LO-HI]",
+                    help="secret Hamming weights to sweep, e.g. 1-5 (default: the built-in pool)")
+    bd.add_argument("--beta", type=positive_int, default=None, metavar="B",
+                    help="attack-effort knob for every config in the sweep (2 to 120)")
+    bd.add_argument("--secret", choices=("binary", "ternary", "gaussian"), default=None,
+                    help="secret distribution for every config in the sweep (default: binary; the "
+                         "baseline attack scores gaussian 0.0, it does not handle it)")
+    bd.add_argument("--pool", type=config_list, default=None, metavar="CFG;CFG...",
+                    help="explicit configs, semicolon-separated ('n=24,h=1;n=32,h=2'); overrides "
+                         "--n/--h/--beta/--secret")
+    bd.add_argument("--budget", type=positive_int, default=240,
+                    help="evaluation budget, a hard bound on oracle calls")
+    bd.add_argument("--batch", type=positive_int, default=1, help="evaluations requested per round")
+    bd.add_argument("--threshold", type=unit_interval, default=0.5,
+                    help="crack probability that separates crackable from safe, strictly between "
+                         "0 and 1")
+    bd.add_argument("--surrogate", choices=("beta", "gp"), default="beta",
+                    help="'beta' = independent Beta posterior per config; 'gp' = a Gaussian "
+                         "process over (n, h) that also predicts untested configs")
+    bd.add_argument("--q", type=rate, default=0.1,
+                    help="false-discovery rate for Benjamini-Hochberg over the pool")
+    bd.add_argument("--dependence", choices=("independent", "arbitrary"), default="independent",
+                    help="'independent' = Benjamini-Hochberg; 'arbitrary' = Benjamini-Yekutieli, "
+                         "valid under any correlation and more conservative")
+    bd.add_argument("--margin", action="store_true",
+                    help="also report how far the measured frontier sits from each reference "
+                         "parameter set, in dimension and in secret weight")
     cm = command("campaign")
     cm.add_argument("domains", nargs="*",
                     help=f"domains to screen (default: all). Available: {_DOMAINS}")
@@ -1111,7 +1273,7 @@ def _parser() -> argparse.ArgumentParser:
                     help="also propose literature-grounded hypotheses (indexes the corpus)")
     fd = command("federated")
     fd.add_argument("domain", nargs="?", default=None,
-                    help=f"domain to federate (default: chemistry). Available: {_DOMAINS}")
+                    help=f"domain to federate (default: the first available). Available: {_DOMAINS}")
     fd.add_argument("--sites", type=positive_int, default=3, help="private sites to simulate")
     fd.add_argument("--objective", default=None, help="objective (default: the domain's first objective)")
     fd.add_argument("--rounds", type=positive_int, default=5, help="screening rounds per site")
@@ -1449,7 +1611,11 @@ def _run(args) -> int:
             print(f"note: only {len(result.site_results)} site(s) were formed: the pool has fewer "
                   f"candidates than the {args.sites} sites requested (each site gets at least one)",
                   file=sys.stderr)
-        name = args.domain or "chemistry"
+        # Same default Copilot.federated applied: chemistry when registered, else the first
+        # domain there (AISCI_SIM=lwe registers no chemistry slot).
+        from .platform.domains import build_domains
+        _reg = build_domains(cop.settings)
+        name = args.domain or ("chemistry" if "chemistry" in _reg else next(iter(_reg), ""))
         _print_federated(result, persisted=bool(args.ledger), policy=policy,
                          oracle=dict(_domain_oracles(cop, [name])).get(name), domain=name)
         _print_saved("federated", cop,
@@ -1477,6 +1643,20 @@ def _run(args) -> int:
         _print_discovery(cop.discover(args.objective, rounds=args.rounds, batch=args.batch),
                          oracle=oracle_info(cop.simulator))
         _print_saved("discover", cop)
+        return 0
+
+    if args.cmd == "boundary":
+        cop = Copilot(auto_index=False)                   # no corpus index needed
+        pool = _boundary_pool(args)
+        print(f"attack: {args.attack} | configs: {len(pool)} | budget: {args.budget} "
+              f"evaluations | threshold: {args.threshold:.2f} | surrogate: {args.surrogate}",
+              file=sys.stderr)
+        print(_run_context(cop, "boundary", args))
+        result = cop.boundary(pool, budget=args.budget, batch=args.batch,
+                              threshold=args.threshold, surrogate=args.surrogate,
+                              attack=args.attack, fdr_q=args.q, dependence=args.dependence)
+        _print_boundary(result, args, pool)
+        _print_saved("boundary", cop)
         return 0
 
     # ask / hypothesize: the arguments were checked by the parser and _run, before anything was
