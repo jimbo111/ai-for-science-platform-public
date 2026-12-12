@@ -28,7 +28,8 @@ variables; no external API is required.
     screening, AutoDock Vina, LWE), GP surrogates (`surrogate.py`), the statistical gate
     (`governance.py`), conformal bands (`conformal.py`) and the experiment designer (`designer.py`).
   - `platform/`: the cross-domain campaign, domain plugins, knowledge graph, Elo ranking and the research
-    program (`program.py`).
+    program (`program.py`). `domains.py` registers four domains (chemistry, optimization, biology,
+    cryptography); `_SIM_DOMAIN_HOME` decides which slot the `AISCI_SIM` oracle takes.
   - `federated/`: the multi-site FDR ledger, frontier and campaign. `privacy.py` holds differential-privacy
     and secure-sum primitives that only the tests and one section of `eval/benchmark_phase3.py` use; the
     federated record path does not call them and sends exact p-values and scores.
@@ -40,12 +41,15 @@ variables; no external API is required.
 - `tools/export_public_corpus.py`: writes the public copy of the corpus with abstracts blanked.
 - `papers/`: the corpus shards, category reading lists, author collections, extra query files and
   [papers/DATA-NOTICE.md](papers/DATA-NOTICE.md) (source credits and how to rebuild abstracts).
-- `architecture/`: design documents 00 to 26. Each starts with a status line saying what exists in code. Read
+- `architecture/`: design documents 00 to 27. Each starts with a status line saying what exists in code. Read
   `11-open-problems-and-limits.md` before changing how results are described; it defines the limits A1
   (in-silico results are not reality), A2 (parallel search inflates false discoveries) and B1 (calibrated
   uncertainty and information-gain selection are defined only when candidates are points in a fixed parametric
   space, not for open-ended mechanism proposals). Code cites these files by number, so do not rename them.
-- `discoveries/`: a write-up of the lattice-cryptanalysis study run with the LWE oracle.
+- `discoveries/`: the cryptography and post-quantum track. `pqc-research/RESEARCH-GUIDE.md` is the
+  researcher-facing path (what to ask, what to measure, what not to claim), `pqc-research/SETUP.md`
+  the reproduction runbook, and `pqc-ml-lattice-cryptanalysis.md` a worked study. The design is
+  `architecture/27`.
 - `Dockerfile` (repository root), `phase0/docker-compose.yml` and `DEPLOY.md`: the container build and the
   self-hosted stack.
 - `.github/workflows/ci.yml`: the CI gate.
@@ -75,6 +79,7 @@ PYTHONPATH=. python3 -m aiscience.cli info                  # active models and 
 PYTHONPATH=. python3 -m aiscience.cli ask "..."             # cited answer from the corpus
 PYTHONPATH=. python3 -m aiscience.cli hypothesize "..."     # ranked, grounded hypotheses
 PYTHONPATH=. python3 -m aiscience.cli discover quality      # one in-silico screening loop
+PYTHONPATH=. python3 -m aiscience.cli boundary --margin     # crack/safe frontier + the gap to ML-KEM
 PYTHONPATH=. python3 -m aiscience.cli campaign              # cross-domain campaign with gates
 PYTHONPATH=. python3 -m aiscience.cli research "goal"       # research program with FDR control
 PYTHONPATH=. python3 -m aiscience.cli federated             # simulated multi-site run

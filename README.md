@@ -14,6 +14,7 @@ and report a winner only when it passes a statistical test.
 <p align="center">
   <a href="#quick-start">Quick start</a> ·
   <a href="#how-it-works">How it works</a> ·
+  <a href="#encryption-and-post-quantum-cryptography">Encryption &amp; PQC</a> ·
   <a href="#use-your-own-papers">Use your own papers</a> ·
   <a href="#measured-results">Measured results</a> ·
   <a href="#limits">Limits</a>
@@ -39,6 +40,8 @@ sentences; a connected language model writes its own text and is held to the sam
 - Ask a question and get an answer in which every sentence cites a passage from a paper.
 - Generate hypotheses, each tied to passages in the papers.
 - Screen candidates on a simulator and report a winner only if it passes a statistical test.
+- Map where an attack on lattice cryptography stops working, and how far that frontier sits from
+  a standardised parameter set ([`aiscience boundary`](#encryption-and-post-quantum-cryptography)).
 - Use your own papers in place of the included collection.
 
 Technically, it is a retrieval-augmented generation (RAG) system with per-sentence citation checks,
@@ -239,9 +242,61 @@ Select the simulator with `AISCI_SIM`:
 | `rdkit` | Three 0-to-1 scores from the RDKit chemistry library: QED (drug-likeness); logP, how fat-soluble the molecule is (best at 2.5 by default); and molecular weight (full score up to 500 daltons). Install with `pip install -e "./phase0[chem]"`. |
 | `shape` | 3D shape overlap with a reference molecule. Also uses RDKit. |
 | `vina` | Docking: a simulated fit of a molecule into a protein. Needs the `vina` and `meeko` packages, which you must install yourself. |
-| `lwe` | A placeholder proxy for machine-learning attacks on lattice-cryptography parameters. |
+| `lwe` | Learning-With-Errors attack configurations. The default build scores them with a placeholder formula; a real brute-force search over sparse secrets ships too, and `aiscience boundary` chooses between them. See [Encryption and post-quantum cryptography](#encryption-and-post-quantum-cryptography). |
 
 </details>
+
+### Encryption and post-quantum cryptography
+
+People ask whether AI is going to break encryption. That is a measurable question — how far does an
+attack reach over a parameter space — and this is the screening loop pointed at it.
+
+`aiscience boundary` maps the crack/safe frontier of an attack on Learning With Errors, the lattice
+problem under ML-KEM and ML-DSA. It spends its budget on the configurations whose outcome is least
+certain, then reports a critical secret weight for each dimension, with the crackable set chosen
+under false-discovery control:
+
+```bash
+cd phase0
+PYTHONPATH=. python3 -m aiscience.cli boundary --n 24,32,48 --h 1-5 --beta 5 \
+    --attack baseline --budget 180 --batch 3 --margin
+```
+
+```
+  frontier (per config group: n -> critical h, bracketed by last-crack / first-safe):
+    n=24,beta=5               h*≈4.7 in (4, 5)
+    n=32,beta=5               h*≈3.9 in (3, 4)
+    n=48,beta=5               h*≈3.6 in (3, 4)
+
+attack-reach margin: brute-force sparse-secret search, budget 5000*beta, 180 evaluations, crack threshold 0.50
+  reached: n=48, secret weight h=3 (6.2% of n, binary secret) over 3 config group(s)
+    reference               dimension      secret weight   in reach?
+    ML-KEM-512                 10.7x short   117.3x short  no  (secret is not sparse)
+    ML-KEM-768                 16.0x short   160.0x short  no  (secret is not sparse)
+```
+
+`--margin` is the part that answers the question. It reports the gap to each standardised parameter
+set in **two** directions, because they are not interchangeable: the attacks in this literature need
+a *sparse* secret, while ML-KEM draws every coefficient from a centred binomial distribution, so
+about two thirds of them are non-zero. Closing the dimension gap alone would not bring ML-KEM within
+reach — the attack class does not apply to a dense secret at any dimension. Which of the two gaps
+would have to move is the useful thing to know.
+
+What this is not: a hardness estimate, a security margin, or a statement about any deployed scheme. A
+factor here is a ratio of parameters and does not convert to bits. The attack that ships is a
+brute-force search that succeeds only on toy parameters, and a configuration it did not crack is
+unsupported at that budget, not safe. The default `--attack proxy` runs no attack at all — it
+evaluates a formula — so a frontier from it is evidence about the formula.
+
+The corpus category `35_post-quantum-cryptography` carries the literature: schemes and parameters,
+classical, quantum and machine-learning attack cost, side channels and faults, and the defensive side
+— masking, constant-time implementation, formal verification, hybrid key exchange and migration.
+It holds 13 curated landmark papers and is thin until you
+[run a collection](#collecting-papers).
+
+Start at [`discoveries/pqc-research/RESEARCH-GUIDE.md`](discoveries/pqc-research/RESEARCH-GUIDE.md);
+the design and the dual-use position are in
+[`architecture/27`](architecture/27-cryptography-and-pqc-research-track.md).
 
 ### The research program and false-discovery control
 
@@ -457,8 +512,8 @@ public copy without abstracts.
 | [`papers/`](papers/) | corpus files, `papers.csv`, per-category reading lists, `categories.json` and author collections where present |
 | [`collect_papers.py`](collect_papers.py) | the corpus collector |
 | [`tools/`](tools/) | `export_public_corpus.py` and `build_public_tree.sh`, which write the public copy |
-| [`architecture/`](architecture/) | design documents 00 to 26, each dated; start at [`architecture/README.md`](architecture/README.md) |
-| [`discoveries/`](discoveries/) | a write-up of a lattice-cryptanalysis study run with the `lwe` simulator |
+| [`architecture/`](architecture/) | design documents 00 to 27, each dated; start at [`architecture/README.md`](architecture/README.md) |
+| [`discoveries/`](discoveries/) | the cryptography track: a research guide, a reproduction runbook and a write-up of a lattice-cryptanalysis study ([`discoveries/pqc-research/RESEARCH-GUIDE.md`](discoveries/pqc-research/RESEARCH-GUIDE.md)) |
 | [`Dockerfile`](Dockerfile), [`phase0/docker-compose.yml`](phase0/docker-compose.yml) | container image and self-hosted stack ([`DEPLOY.md`](DEPLOY.md)) |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | contributor guide |
 | [`CHANGELOG.md`](CHANGELOG.md) | release notes |
