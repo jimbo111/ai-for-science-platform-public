@@ -43,7 +43,7 @@ A ready `/health` from a server started with the defaults on the corpus with abs
   "ok": true,
   "chunks": 191492,
   "config": "llm=stub (offline) | embed=stub | store=memory | verify=stub | rerank=none | sim=stub | corpus=papers.json",
-  "corpus": {"papers": 67708, "chunks": 191492, "source": "papers.json"},
+  "corpus": {"papers": 67717, "chunks": 191492, "source": "papers.json"},
   "data_dir": ".aiscience",
   "privacy": {
     "external": false, "llm_external": false, "embed_external": false, "store_external": false,
@@ -57,7 +57,7 @@ A ready `/health` from a server started with the defaults on the corpus with abs
 `endpoints` lists each configured local model endpoint and whether it answered. Measured on
 4 CPU cores with the stub models, outside a container, the first build of this corpus took
 32 s. Later starts with the same data directory reuse the cached embeddings and keyword index;
-they took 6 s. The public copy of the corpus has no abstracts, so its index has 67,708 chunks
+they took 6 s. The public copy of the corpus has no abstracts, so its index has 67,717 chunks
 (one title per paper). A real embedder embeds every chunk on the first start and takes much
 longer.
 

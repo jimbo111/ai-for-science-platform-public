@@ -1,5 +1,5 @@
 """Shared test fixtures: a tiny synthetic corpus so unit tests are fast and
-deterministic. The repository corpus has 67,708 papers; the fixture corpus here
+deterministic. The repository corpus has 67,717 papers; the fixture corpus here
 is four synthetic papers and is independent of it (and of any model).
 
 Every test also runs hermetically (`_hermetic_env`): the caller's AISCI_* and

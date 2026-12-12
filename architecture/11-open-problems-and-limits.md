@@ -179,7 +179,7 @@ The corpus at the time of this review (4,839 papers) is AI-for-science method an
 teaches the system how to build the pipeline; it is not domain-mechanism data that could seed a
 Bayesian prior over a materials or biology problem (that would need, for example, the Materials Project
 or the MACE training set). Corpus precision was also imperfect (the most-cited items included NumPy and
-the FAIR principles). The corpus has since grown to 67,708 papers in 34 categories, which does not
+the FAIR principles). The corpus has since grown to 67,717 papers in 35 categories, which does not
 change the point. Fix: separate the platform corpus from a per-goal domain prior ingested per project,
 and do not claim that the world-model prior comes for free.
 

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 380" width="840" height="380" role="img" aria-labelledby="ca-t ca-d">
 <title id="ca-t">How the corpus is assembled</title>
-<desc id="ca-d">Six paper sources feed a merge step that deduplicates by DOI, then arXiv id, then PMID, then normalized title, and writes 67,708 papers into seven files of at most 10,000.</desc>
+<desc id="ca-d">Six paper sources feed a merge step that deduplicates by DOI, then arXiv id, then PMID, then normalized title, and writes 67,717 papers into seven files of at most 10,000.</desc>
 <style>
 svg{--ink:#e6edf3;--ink2:#9da7b3;--rule:#768390;--faint:#3d444d;--a:#5aa7d6;--b:#d98045;--a-tint:#17344a;--b-tint:#4a2a17}
 text{font:12px ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace;fill:var(--ink)}
@@ -79,7 +79,7 @@ text{font:12px ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"Liberation 
 <text class="s" x="532" y="204">papers-0005.json</text><text class="s r" x="816" y="204">10,000</text><rect class="box" x="648" y="196" width="120" height="8" rx="1"/><path id="f4" class="fill an" d="M649 200h118" stroke-dasharray="118"/>
 <text class="s" x="532" y="232">papers-0006.json</text><text class="s r" x="816" y="232">10,000</text><rect class="box" x="648" y="224" width="120" height="8" rx="1"/><path id="f5" class="fill an" d="M649 228h118" stroke-dasharray="118"/>
 <text class="s" x="532" y="260">papers-0007.json</text><text class="s r" x="816" y="260">7,708</text><rect class="box" x="648" y="252" width="120" height="8" rx="1"/><path id="f6" class="fill an" d="M649 256h91" stroke-dasharray="91"/>
-<text x="532" y="288">67,708 papers · 34 categories</text>
+<text x="532" y="288">67,717 papers · 35 categories</text>
 <text class="src" x="24" y="366">collect_papers.py · run_phase, merge, write_corpus</text><text class="src r" x="816" y="366">counts: stored records by source field, after merge</text>
 <g transform="translate(239,88)"><rect id="k0" class="tk an" x="-2.5" y="-2.5" width="5" height="5" opacity="0"/></g>
 <g transform="translate(239,122)"><rect id="k1" class="tk an" x="-2.5" y="-2.5" width="5" height="5" opacity="0"/></g>

@@ -7,7 +7,7 @@ Status: design document written 2026-06-28; last revised 2026-11-26. The verifie
 
 This note records the first runs with real self-hosted models in place of the keyless stubs, the gap
 in the trust layer those runs exposed, the fix, and what the measurements showed. All corpus figures in
-the measurement sections refer to the corpus at the time (4,839 papers); the corpus now holds 67,708.
+the measurement sections refer to the corpus at the time (4,839 papers); the corpus now holds 67,717.
 
 ## Setup (June 2026)
 

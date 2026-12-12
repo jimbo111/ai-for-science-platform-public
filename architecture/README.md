@@ -9,8 +9,8 @@ current test and evaluation figures, start at the top-level [README](../README.m
 
 The code is a self-hosted research system with three parts: literature question answering with citations and
 claim-level checks, hypothesis proposal, and in-silico screening loops whose results pass statistical gates
-before a human reviews them. Its knowledge layer is the corpus in [`../papers/`](../papers/): 67,708 papers in
-34 categories, stored as seven shard files. The public copy of the corpus holds bibliographic metadata only,
+before a human reviews them. Its knowledge layer is the corpus in [`../papers/`](../papers/): 67,717 papers in
+35 categories, stored as seven shard files. The public copy of the corpus holds bibliographic metadata only,
 and abstracts must be rebuilt locally ([`../papers/DATA-NOTICE.md`](../papers/DATA-NOTICE.md)); the retrieval
 figures in these documents were measured with abstracts present.
 

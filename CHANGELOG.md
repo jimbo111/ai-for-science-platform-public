@@ -1,7 +1,7 @@
 # Changelog
 
 Dates are commit dates. The recorded history begins on 2026-06-27 with the design documents and a first
-working version already in place. Corpus sizes are as of each entry's date; the corpus now has 67,708
+working version already in place. Corpus sizes are as of each entry's date; the corpus now has 67,717
 records.
 
 ## 2026-11-30

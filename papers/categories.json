@@ -81,7 +81,7 @@
   },
   "21_cryptography-security-ml": {
     "title": "Cryptography, Security & ML (incl. post-quantum)",
-    "why": "Machine-learning attacks on lattice problems and ciphers, side channels, vulnerability and malware detection, and verification of cryptographic protocols. The platform's `AISCI_SIM=lwe` simulator (phase0/aiscience/discovery/lwe.py) works on this problem class."
+    "why": "Machine learning for the security of software and of AI systems themselves: vulnerability and malware detection, LLM agents in offensive and defensive security, prompt injection and poisoning, privacy attacks, and privacy-preserving computation. Cryptography proper -- the schemes, their parameters, their cryptanalysis and the migration to post-quantum ones -- is category 35."
   },
   "22_immunology-infectious-disease": {
     "title": "Immunology, Infectious Disease & Vaccines",
@@ -134,5 +134,9 @@
   "34_scientific-instrumentation-facilities": {
     "title": "Scientific Instrumentation & Experimental Facilities",
     "why": "Machine learning for control of accelerators, beamlines, microscopes and telescopes, and for steering experiments at shared facilities."
+  },
+  "35_post-quantum-cryptography": {
+    "title": "Post-Quantum Cryptography, Cryptanalysis & Migration",
+    "why": "The mathematics behind modern encryption and what threatens it: lattice, code, isogeny and hash-based schemes and their standardised parameter sets; classical, quantum and machine-learning attack cost estimates; lattice reduction; side-channel and fault resistance; and the defensive side — hybrid key exchange, crypto agility and migration planning. Category 21 holds the separate literature on machine learning for software and AI-system security. The platform's `cryptography` domain (`aiscience boundary`, phase0/aiscience/discovery/lwe.py) screens attack configurations on this problem class, and phase0/aiscience/discovery/margin.py reports how far a measured frontier sits from a standardised parameter set."
   }
 }
