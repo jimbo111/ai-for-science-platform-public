@@ -16,6 +16,7 @@ them before they run instead. No npm package is needed."""
 from __future__ import annotations
 
 import json
+import os
 import shutil
 import subprocess
 from pathlib import Path
@@ -47,13 +48,18 @@ class HarnessError(AssertionError):
 
 
 def run_case(module: str, export: str, args=(), fetch: dict | None = None, *,
-             allow_error: bool = False, timeout: float = 30, **options: Any) -> dict:
+             allow_error: bool = False, timeout: float = 30, tz: str | None = None,
+             **options: Any) -> dict:
     """Import `module` (a path under aiscience/web/, e.g. 'js/ask.js'), call `export` with `args`
     and return the harness output as a dict.
 
     `fetch` maps '<path>' or '<METHOD> <path>' to a response ({'status', 'body'} / {'text'} /
     {'reject': msg}) or a list of them used in order. Other keyword options go into the case as
     they are: page, url, media, storage, now, advance_ms, actions, imports.
+
+    `tz` runs node with that TZ (an IANA name such as 'Pacific/Auckland'), so a test can pin the
+    zone a screen renders in instead of inheriting the machine's. Screen output that is meant to
+    be the same everywhere should not change with it; see test_web_timezone.py.
 
     Raises HarnessError, unless allow_error=True, when the export or an action throws (the
     output's 'error' holds the exception's name and message), when an event listener threw (the
@@ -64,7 +70,8 @@ def run_case(module: str, export: str, args=(), fetch: dict | None = None, *,
         pytest.skip("node is not on PATH")
     case = {"module": module, "export": export, "args": list(args), "fetch": fetch or {}, **options}
     proc = subprocess.run([NODE, str(HARNESS)], input=json.dumps(case), capture_output=True,
-                          text=True, timeout=timeout)
+                          text=True, timeout=timeout,
+                          env=None if tz is None else {**os.environ, "TZ": tz})
     lines = proc.stdout.strip().splitlines()
     try:
         out = json.loads(lines[-1]) if lines else None
