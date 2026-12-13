@@ -47,6 +47,21 @@ class HarnessError(AssertionError):
     threw, or a promise rejection went unhandled."""
 
 
+def _node_env(tz: str | None) -> dict[str, str]:
+    """The environment for the harness process: the caller's, with the two settings that decide
+    what a screen renders pinned, so a result does not depend on the machine running the suite.
+
+    LC_ALL gives node the en-US number format that `int()` in web/js/dom.js produces through a bare
+    toLocaleString(), which the assertions are written against; without it a German locale renders
+    '67.717' and about twenty cases across the web tests fail. TZ is left to the caller's zone
+    unless a case asks for one, because cases in test_web_research.py assert local-time formatting
+    and are meant to run in whatever zone the developer is in."""
+    env = {**os.environ, "LC_ALL": "C"}
+    if tz is not None:
+        env["TZ"] = tz
+    return env
+
+
 def run_case(module: str, export: str, args=(), fetch: dict | None = None, *,
              allow_error: bool = False, timeout: float = 30, tz: str | None = None,
              **options: Any) -> dict:
@@ -70,8 +85,7 @@ def run_case(module: str, export: str, args=(), fetch: dict | None = None, *,
         pytest.skip("node is not on PATH")
     case = {"module": module, "export": export, "args": list(args), "fetch": fetch or {}, **options}
     proc = subprocess.run([NODE, str(HARNESS)], input=json.dumps(case), capture_output=True,
-                          text=True, timeout=timeout,
-                          env=None if tz is None else {**os.environ, "TZ": tz})
+                          text=True, timeout=timeout, env=_node_env(tz))
     lines = proc.stdout.strip().splitlines()
     try:
         out = json.loads(lines[-1]) if lines else None

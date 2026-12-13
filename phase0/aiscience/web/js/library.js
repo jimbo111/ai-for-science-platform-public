@@ -26,11 +26,13 @@ const LABEL_GAP_PX = 4;
 // Years before the first one holding at least this share of the peak share one leading column.
 const EARLY_SHARE = 0.01;
 /* The year to compare a paper's year against. A publication year is a calendar-year label with no
-   timezone, so reading the local year would make one corpus report different future-dated bars and
-   a different recent-papers count to readers in different places, and would date the boundary a
-   day early for everyone west of UTC. Read it in UTC instead: one answer per instant, in the zone
-   the source metadata is dated in. Timestamps of a reader's own runs are a separate matter and
-   stay local (see about.js, research.js). */
+   timezone at all, so there is no zone it is "really" in and the reader's own is the wrong guess:
+   reading the local year dated the boundary a day early for everyone west of UTC, which marked a
+   legitimately next-year record as future-dated and counted recent papers from the year before.
+   Read it in UTC instead, for one answer per instant for every reader. The reverse error is
+   smaller but real: for the hours a reader east of UTC is already in the new year, their own
+   calendar runs ahead of this one. Timestamps of a reader's own runs are the opposite case and
+   stay local (about.js, research.js, ledger.js, knowledge.js, reviews.js). */
 const utcYear = () => new Date(Date.now()).getUTCFullYear();
 export const FUTURE_LEGEND = 'Lighter bar: dated in the future, check the record.';
 /* Papers per year as a bar chart plus the same numbers in a 'Show as table' disclosure.

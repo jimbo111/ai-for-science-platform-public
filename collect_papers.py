@@ -1157,14 +1157,16 @@ def _set_abstract(rec: dict, text: str, source):
 
 
 def _plausible_year(y):
-    """`y` as a publication year (an int, or a string of digits) between 1900 and next year, else
-    None: a source's future or placeholder date is not stored as the paper's year."""
+    """`y` as a publication year (an int, or a string of digits) between 1900 and next year in UTC,
+    else None: a source's future or placeholder date is not stored as the paper's year."""
     import datetime as _dt
     if isinstance(y, str) and y.strip().isdigit():
         y = int(y.strip())
     if not isinstance(y, int) or isinstance(y, bool):
         return None
-    return y if 1900 <= y <= _dt.date.today().year + 1 else None
+    # The ceiling is read in UTC, so a run started on New Year's Eve west of UTC stores the same
+    # year as the same run on a machine where the new year has already begun.
+    return y if 1900 <= y <= _dt.datetime.now(_dt.timezone.utc).year + 1 else None
 
 
 # An arXiv id from an abs URL: new style (2503.08979) or old style with its archive
