@@ -22,7 +22,7 @@ uv venv .venv && uv pip install --python .venv/bin/python -e "./phase0[api]" && 
 Open http://localhost:8080. The server indexes the corpus at start: `GET /health` answers 503
 `"indexing"` with the build's stage and progress until the index is ready, and `GET /livez`
 answers as soon as the process is running. With the stub models on 4 CPU cores, the first build of
-the public, title-only copy of the corpus (67,717 chunks) takes 3 to 4 s. On the copy with
+the public, title-only copy of the corpus (70,841 chunks) takes 3 to 4 s. On the copy with
 abstracts (191,492 chunks) the first build took 32 s; later starts, which reuse the cache in
 the data directory, took 6 s.
 

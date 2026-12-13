@@ -1,8 +1,23 @@
 # Changelog
 
 Dates are commit dates. The recorded history begins on 2026-06-27 with the design documents and a first
-working version already in place. Corpus sizes are as of each entry's date; the corpus now has 67,717
+working version already in place. Corpus sizes are as of each entry's date; the corpus now has 70,841
 records.
+
+## 2026-12-13
+
+### Collect the post-quantum cryptography corpus
+
+- The category added yesterday held only its 13 curated landmarks. A collection over the 79
+  queries of categories 21 and 35, against arXiv and OpenAlex, brings the corpus to 70,841 papers
+  in 8 shards: category 35 holds 2,051 and category 21 holds 2,881, up from 13 and 1,555.
+- Measured on the result, the coverage probe answers all four post-quantum questions, where one was
+  refused before for want of a relevant passage; its mean top relevance over 18 questions is 7.39,
+  up from 6.86. The grounding check passes with mean top-1 relevance 8.50, up from 8.25, against a
+  title-only floor of 7.9, and the configuration matrix passes 34 of 34.
+- The run was partial. Semantic Scholar refused every query from its keyless pool, and OpenAlex had
+  30 of 79 queries left when the deadline stopped the run, so a later run will still add to both
+  categories.
 
 ## 2026-12-12
 

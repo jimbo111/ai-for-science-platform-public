@@ -640,377 +640,377 @@ Scope: Pretrained models for scientific data: domain foundation models and scien
 *Baiyu Lu, Xiao Liu, Po‐Yu Lin, Nadav Brandes*, 2026, Nature Communications, 5 citations
 [doi](https://doi.org/10.1038/s41467-026-78623-5)
 
-### 160. Representation Potentials of Foundation Models for Multimodal Alignment: A Survey
+### 160. Poisoning the Genome: Targeted Backdoor Attacks on DNA Foundation Models
+*Charalampos Koilakos, Ioannis Mouratidis, Ilias Georgakopoulos-Soares*, 2026, arXiv, 5 citations
+[doi](https://doi.org/10.48550/arxiv.2603.27465), [arxiv](https://arxiv.org/abs/2603.27465)
+
+### 161. Representation Potentials of Foundation Models for Multimodal Alignment: A Survey
 *Jianglin Lu, Hailing Wang, Yi Xu, Yizhou Wang, Kuo Yang, Yun Fu*, 2025, arXiv (cs.AI), 5 citations
 [doi](https://doi.org/10.18653/v1/2025.emnlp-main.843), [arxiv](https://arxiv.org/abs/2510.05184)
 
-### 161. Power grid inspection based on multimodal foundation models
+### 162. Power grid inspection based on multimodal foundation models
 *Jingbo Hao, Yang Tao*, 2025, EAI Endorsed Transactions on Energy Web, 5 citations
 [doi](https://doi.org/10.4108/ew.9087)
 
-### 162. Genome-Factory: A Library for Tuning, Deploying, and Interpreting Genomic Foundation Models
+### 163. Genome-Factory: A Library for Tuning, Deploying, and Interpreting Genomic Foundation Models
 *Weimin Wu, Xuefeng Song, Yibo Wen, Qing Lin, Zhihan Zhou, Hu, Jerry Yao-Chieh, +2 more*, 2025, arXiv (Cornell University), 5 citations
 [doi](https://doi.org/10.48550/arxiv.2509.12266), [arxiv](https://arxiv.org/abs/2509.12266)
 
-### 163. Long-context Protein Language Modeling Using Bidirectional Mamba with Shared Projection Layers
+### 164. Long-context Protein Language Modeling Using Bidirectional Mamba with Shared Projection Layers
 *Yingheng Wang, Zichen Wang, Gil Sadeh, Luca Zancato, Alessandro Achille, George Karypis, +1 more*, 2024, arXiv (q-bio.BM), 5 citations
 [doi](https://doi.org/10.1101/2024.10.29.620988), [arxiv](https://arxiv.org/abs/2411.08909)
 
-### 164. DrugLLM: Open Large Language Model for Few-shot Molecule Generation
+### 165. DrugLLM: Open Large Language Model for Few-shot Molecule Generation
 *Xianggen Liu, Yan Guo, Haoran Li, Jin Liu, Shudong Huang, Bowen Ke, +1 more*, 2024, arXiv (q-bio.BM), 5 citations
 [doi](https://doi.org/10.48550/arxiv.2405.06690), [arxiv](https://arxiv.org/abs/2405.06690)
 
-### 165. Learning protein language contrastive models with multi-knowledge representation
+### 166. Learning protein language contrastive models with multi-knowledge representation
 *Wenjun Xu, Yingchun Xia, Bifan Sun, Zihao Zhao, Lianggui Tang, Xiaobo Zhou, +2 more*, 2024, Future Generation Computer Systems, 5 citations
 [doi](https://doi.org/10.1016/j.future.2024.107580)
 
-### 166. Foundation models for multimodal image data fusion in materials science
+### 167. Foundation models for multimodal image data fusion in materials science
 *Ali Riza Durmaz, James D. Lamb, McLean P. Echlin, Tresa M. Pollock*, 2026, Frontiers in Materials, 4 citations
 [doi](https://doi.org/10.3389/fmats.2026.1815017)
 
-### 167. Scalable Cross-Facility Federated Learning for Scientific Foundation Models on Multiple Supercomputers
+### 168. Scalable Cross-Facility Federated Learning for Scientific Foundation Models on Multiple Supercomputers
 *Yijiang Li, Zilinghan Li, Kyle Chard, Ian Foster, Todd Munson, Ravi Madduri, +1 more*, 2026, arXiv (cs.LG), 4 citations
 [doi](https://doi.org/10.48550/arxiv.2603.19544), [arxiv](https://arxiv.org/abs/2603.19544)
 
-### 168. Rewriting protein alphabets with language models
+### 169. Rewriting protein alphabets with language models
 *Lorenzo Pantolini, Gabriel Studer, Laura Engist, Ieva Pudžiuvelytė, Florian Pommerening, Andrew Mark Waterhouse, +5 more*, 2025, bioRxiv (Cold Spring Harbor Laboratory), 4 citations
 [doi](https://doi.org/10.1101/2025.11.27.690975)
 
-### 169. Large Language Models are In-Context Molecule Learners
+### 170. Large Language Models are In-Context Molecule Learners
 *Jiatong Li, Wei Liu, Zhihao Ding, Wenqi Fan, Yuqiang Li, Qing Li*, 2025, IEEE Transactions on Knowledge and Data Engineering, 4 citations
 [doi](https://doi.org/10.1109/tkde.2025.3557697)
 
-### 170. Can AI-Predicted Complexes Teach Machine Learning to Compute Drug Binding Affinity?
+### 171. Can AI-Predicted Complexes Teach Machine Learning to Compute Drug Binding Affinity?
 *Wei-Tse Hsu, Savva Grevtsev, Anna M. Herz, Thomas Douglas, Aniket Magarkar, Philip Charles Biggin*, 2025, Journal of Chemical Information and Modeling, 4 citations
 [doi](https://doi.org/10.1021/acs.jcim.5c01848)
 
-### 171. Benchmarking Large Language Models for Molecule Prediction Tasks
+### 172. Benchmarking Large Language Models for Molecule Prediction Tasks
 *Zhiqiang Zhong, Kuangyu Zhou, Davide Mottin*, 2024, arXiv (cs.LG), 4 citations
 [doi](https://doi.org/10.48550/arxiv.2403.05075), [arxiv](https://arxiv.org/abs/2403.05075)
 
-### 172. From Generalist to Specialist: A Survey of Large Language Models for Chemistry
+### 173. From Generalist to Specialist: A Survey of Large Language Models for Chemistry
 *Yang Han, Ziping Wan, Lu Chen, Kai Yu, Xin Chen*, 2024, arXiv (physics.chem-ph), 4 citations
 [doi](https://doi.org/10.48550/arxiv.2412.19994), [arxiv](https://arxiv.org/abs/2412.19994)
 
-### 173. TerraBind: Fast and Accurate Binding Affinity Prediction through Coarse Structural Representations
+### 174. TerraBind: Fast and Accurate Binding Affinity Prediction through Coarse Structural Representations
 *Matteo Rossi, Ryan Pederson, Miles Wang-Henderson, Ben Kaufman, Edward C. Williams, Carl Underkoffler, +5 more*, 2026, arXiv (cs.LG), 3 citations
 [doi](https://doi.org/10.48550/arxiv.2602.07735), [arxiv](https://arxiv.org/abs/2602.07735)
 
-### 174. ChEMBL-Derived Benchmark Dataset and Computational Results of Boltz-2-Based Binding Affinity Prediction
+### 175. ChEMBL-Derived Benchmark Dataset and Computational Results of Boltz-2-Based Binding Affinity Prediction
 *Yugo Shimizu, Tatsuki Akabane, Masateru Ohta, Teruki Honma, Kazuyoshi Ikeda*, 2026, Chem-Bio Informatics Journal, 3 citations
 [doi](https://doi.org/10.1273/cbij.26.11)
 
-### 175. Nesso-1: Accelerating Open-Source Binding Affinity Predictions
+### 176. Nesso-1: Accelerating Open-Source Binding Affinity Predictions
 *Nikhil Shenoy, David Errington, Emmanuel Bengio, Kacper Kapusniak, Kerstin Kläser, Yui Tik Pang, +5 more*, 2026, bioRxiv (Cold Spring Harbor Laboratory), 3 citations
 [doi](https://doi.org/10.64898/2026.08.01.742196)
 
-### 176. BoltzOmics: Predicting genetic variant effects on drug binding with Boltz-2
+### 177. BoltzOmics: Predicting genetic variant effects on drug binding with Boltz-2
 *Khoa Ngo, Kermit L. Carraway III, Colleen E. Clancy, Hajar Amini*, 2026, iScience, 3 citations
 [doi](https://doi.org/10.1016/j.isci.2026.116797)
 
-### 177. Optimizing External and Internal Knowledge of Foundation Models for Scientific Discovery
+### 178. Optimizing External and Internal Knowledge of Foundation Models for Scientific Discovery
 *Sikun Guo, Guangzhi Xiong, Aidong Zhang*, 2025, Society for Industrial and Applied Mathematics eBooks, 3 citations
 [doi](https://doi.org/10.1137/1.9781611978520.45)
 
-### 178. Phage evolutionary relationships emerge from protein language model-based proteome representation
+### 179. Phage evolutionary relationships emerge from protein language model-based proteome representation
 *Swapnesh Panigrahi, Mireille Ansaldi, Nicolas Ginet*, 2025, NAR Genomics and Bioinformatics, 3 citations
 [doi](https://doi.org/10.1093/nargab/lqaf134)
 
-### 179. Multimodal Regression for Enzyme Turnover Rates Prediction
+### 180. Multimodal Regression for Enzyme Turnover Rates Prediction
 *Bozhen Hu, Cheng Tan, Siyuan Li, Jiangbin Zheng, Sizhe Qiu, Jun Xia, +1 more*, 2025, arXiv (cs.LG), 3 citations
 [doi](https://doi.org/10.48550/arxiv.2509.11782), [arxiv](https://arxiv.org/abs/2509.11782)
 
-### 180. Endowing Protein Language Models with Structural Knowledge
+### 181. Endowing Protein Language Models with Structural Knowledge
 *Dexiong Chen, Philip Hartout, Paolo Pellizzoni, Carlos Oliver, Karsten Borgwardt*, 2024, arXiv (q-bio.QM), 3 citations
 [doi](https://doi.org/10.1093/bioinformatics/btaf582), [arxiv](https://arxiv.org/abs/2401.14819)
 
-### 181. Embracing Foundation Models for Advancing Scientific Discovery
+### 182. Embracing Foundation Models for Advancing Scientific Discovery
 *Sikun Guo, Amir Hassan Shariatmadari, Guangzhi Xiong, Aidong Zhang*, 2024, IEEE International Conference on Big Data (BigData), 3 citations
 [doi](https://doi.org/10.1109/bigdata62323.2024.10825618)
 
-### 182. Assessing Scientific Contributions in Data Sharing Spaces
+### 183. Assessing Scientific Contributions in Data Sharing Spaces
 *Kacy Adams, Fernando Spadea, Conor Flynn, Oshani Seneviratne*, 2023, arXiv (cs.CY), 3 citations
 [doi](https://doi.org/10.1145/3543873.3587608), [arxiv](https://arxiv.org/abs/2303.10476)
 
-### 183. Molecular Representations for Large Language Models
+### 184. Molecular Representations for Large Language Models
 *Nicholas T. Runcie, Fergus Imrie, Charlotte M. Deane*, 2026, arXiv (cs.LG), 2 citations
 [doi](https://doi.org/10.48550/arxiv.2605.01822), [arxiv](https://arxiv.org/abs/2605.01822)
 
-### 184. Benchmarking biomedical foundation models
+### 185. Benchmarking biomedical foundation models
 *Julio Sáez-Rodríguez, Philipp Sven Lars Schäfer, Nikolaos Kalavros, Gustavo A. Stolovitzky*, 2026, Nature Methods, 2 citations
 [doi](https://doi.org/10.1038/s41592-026-03182-y)
 
-### 185. SCI-PRM: A Tool Aware Process Reward Model for Scientific Reasoning Verification
+### 186. SCI-PRM: A Tool Aware Process Reward Model for Scientific Reasoning Verification
 *Xiangyu Zhao, Henry Hengyuan Zhao, Yiheng Wang, Wanghan Xu, Yuhao Zhou, Qinglong Cao, +4 more*, 2026, arXiv (cs.AI), 2 citations
 [doi](https://doi.org/10.48550/arxiv.2606.04579), [arxiv](https://arxiv.org/abs/2606.04579)
 
-### 186. Sequence-based drug-target binding site pre-training enables cryptic pocket detection and improves binding affinity and kinetics prediction
+### 187. Sequence-based drug-target binding site pre-training enables cryptic pocket detection and improves binding affinity and kinetics prediction
 *Shuo Zhang, Li Xie, Daniel Tiourine, Lei Xie*, 2026, Journal of Cheminformatics, 2 citations
 [doi](https://doi.org/10.1186/s13321-026-01227-0)
 
-### 187. Evaluating molecular docking for binding affinity predictions: a systematic analysis of key parameters and the utility of AlphaFold2 structures for the Schrödinger dataset
+### 188. Evaluating molecular docking for binding affinity predictions: a systematic analysis of key parameters and the utility of AlphaFold2 structures for the Schrödinger dataset
 *Konstantinos Tornesakis, Jonathan W. Essex, Paul A. Cox, Gerhard König*, 2026, Journal of Computer-Aided Molecular Design, 2 citations
 [doi](https://doi.org/10.1007/s10822-026-00929-9)
 
-### 188. Boltz-Perturb: Improving Diversity and Accuracy in Protein-Ligand Co-Folding through Training-Free Conditioning Perturbation
+### 189. Boltz-Perturb: Improving Diversity and Accuracy in Protein-Ligand Co-Folding through Training-Free Conditioning Perturbation
 *Hyeyun Jung, Bo-Ram Lee, Alan C. Cheng*, 2026, bioRxiv (Cold Spring Harbor Laboratory), 2 citations
 [doi](https://doi.org/10.64898/2026.08.05.742877)
 
-### 189. General prediction of T cell receptor antigen specificity from sequence using AlphaFold 3
+### 190. General prediction of T cell receptor antigen specificity from sequence using AlphaFold 3
 *Lawson Woods, Brandon Neff, Kamel Lahouel, Antoine Goursaud, Mete Mulazimoglu, Kameron Bates, +2 more*, 2026, Science Advances, 2 citations
 [doi](https://doi.org/10.1126/sciadv.aef5674)
 
-### 190. A Full-Spectrum Generative Lead Discovery (FSGLD) pipeline via DRUG-GAN: A multiscale method for drug-like/target-specific compound library generation
+### 191. A Full-Spectrum Generative Lead Discovery (FSGLD) pipeline via DRUG-GAN: A multiscale method for drug-like/target-specific compound library generation
 *Beihong Ji, Matthew Brock, Yuhui Wu, Yuemin Bian, Xibing He, Yue Liu, +3 more*, 2026, Science Advances, 2 citations
 [doi](https://doi.org/10.1126/sciadv.aei5257)
 
-### 191. Quantifying evolutionary novelty and design efficiency in generative genome design
+### 192. Quantifying evolutionary novelty and design efficiency in generative genome design
 *James R. Black, Aaron Maiwald, Jaspreet Pannu, Oliver M. Crook*, 2026, bioRxiv (Cold Spring Harbor Laboratory), 2 citations
 [doi](https://doi.org/10.64898/2026.06.12.731871)
 
-### 192. Schema-Bound LLM Control of Scientific Instrumentation through Model Context Protocol Skills
+### 193. Schema-Bound LLM Control of Scientific Instrumentation through Model Context Protocol Skills
 *Roberto dos Reis, Vinayak P. Dravid*, 2026, arXiv (cs.SE), 2 citations
 [doi](https://doi.org/10.48550/arxiv.2607.17012), [arxiv](https://arxiv.org/abs/2607.17012)
 
-### 193. Democratizing Atomistic Simulation Workflows for the AI Era with the Quantum Accelerator
+### 194. Democratizing Atomistic Simulation Workflows for the AI Era with the Quantum Accelerator
 *Andrew S. Rosen, Naisargi Goyal, Brad Ayers, Vineet Bansal, Julia H. Baratta, Samuel M. Blau, +6 more*, 2026, arXiv (cond-mat.mtrl-sci), 2 citations
 [doi](https://doi.org/10.48550/arxiv.2609.33823), [arxiv](https://arxiv.org/abs/2609.33823)
 
-### 194. Evo2HiC: a multimodal foundation model for integrative analysis of genome sequence and architecture
+### 195. Evo2HiC: a multimodal foundation model for integrative analysis of genome sequence and architecture
 *Fang, T., Li, Y., Wang, X., Xiao, Z., Hang, S., Murtaza, G., +5 more*, 2025, biorxiv (bioinformatics), 2 citations
 [doi](https://doi.org/10.1101/2025.11.18.689171)
 
-### 195. A Multimodal PDE Foundation Model for Prediction and Scientific Text Descriptions
+### 196. A Multimodal PDE Foundation Model for Prediction and Scientific Text Descriptions
 *Elisa Negrini, Yuxuan Liu, Liu Yang, Stanley J. Osher, Hayden Schaeffer*, 2025, arXiv (cs.LG), 2 citations
 [doi](https://doi.org/10.4208/jml.250214), [arxiv](https://arxiv.org/abs/2502.06026)
 
-### 196. ReviewRL: Towards Automated Scientific Review with RL
+### 197. ReviewRL: Towards Automated Scientific Review with RL
 *Sihang Zeng, Kai Tian, Kaiyan Zhang, Yuru wang, Junqi Gao, Runze Liu, +6 more*, 2025, arXiv (cs.CL), 2 citations
 [doi](https://doi.org/10.18653/v1/2025.emnlp-main.857), [arxiv](https://arxiv.org/abs/2508.10308)
 
-### 197. TCR representation learning with protein language models: a comprehensive review
+### 198. TCR representation learning with protein language models: a comprehensive review
 *Kyohei Kinoshita, Tetsuya J. Kobayashi*, 2025, International Immunology, 2 citations
 [link](https://pubmed.ncbi.nlm.nih.gov/40855636/), [doi](https://doi.org/10.1093/intimm/dxaf048)
 
-### 198. Foundation models for equation discovery in high energy physics
+### 199. Foundation models for equation discovery in high energy physics
 *Manuel Morales-Alvarado*, 2025, arXiv (hep-ph), 2 citations
 [doi](https://doi.org/10.48550/arxiv.2510.03397), [arxiv](https://arxiv.org/abs/2510.03397)
 
-### 199. On fine-tuning Boltz-2 for protein-protein affinity prediction
+### 200. On fine-tuning Boltz-2 for protein-protein affinity prediction
 *King, James, Cornwall, Lewis, Nica, Andrei Cristian, Day, James, Sim, Aaron, Dalchau, Neil, +2 more*, 2025, arXiv (Cornell University), 2 citations
 [doi](https://doi.org/10.48550/arxiv.2512.06592), [arxiv](https://arxiv.org/abs/2512.06592)
 
-### 200. A new benchmark for deep learning based affinity prediction: Solving the inter-protein scoring noise problem
+### 201. A new benchmark for deep learning based affinity prediction: Solving the inter-protein scoring noise problem
 *Malte Grieswelle, Samuel K. R. Homberg, Philipp Janssen, Jürgen Kaminski, Joana Massa, Stefan Georgiev, +1 more*, 2025, ChemRxiv, 2 citations
 [doi](https://doi.org/10.26434/chemrxiv-2025-sf3cs)
 
-### 201. Cross-species functional variant classification using the Evo 2 genomic language model: implications for farm animal genetics and breeding
+### 202. Cross-species functional variant classification using the Evo 2 genomic language model: implications for farm animal genetics and breeding
 *Jicai Jiang, Francesco Tiezzi, Christian Maltecca*, 2025, Research Square, 2 citations
 [doi](https://doi.org/10.21203/rs.3.rs-7579108/v1)
 
-### 202. PRESTO: Progressive Pretraining Enhances Synthetic Chemistry Outcomes
+### 203. PRESTO: Progressive Pretraining Enhances Synthetic Chemistry Outcomes
 *He Cao, Yanjun Shao, Zhiyuan Liu, Zijing Liu, Xiangru Tang, Yuan Yao, +1 more*, 2024, arXiv (cs.LG), 2 citations
 [doi](https://doi.org/10.18653/v1/2024.findings-emnlp.597), [arxiv](https://arxiv.org/abs/2406.13193)
 
-### 203. Specialising and Analysing Instruction-Tuned and Byte-Level Language Models for Organic Reaction Prediction
+### 204. Specialising and Analysing Instruction-Tuned and Byte-Level Language Models for Organic Reaction Prediction
 *Jiayun Pang, Ivan Vulić*, 2024, arXiv (cs.CL), 2 citations
 [doi](https://doi.org/10.1039/d4fd00104d), [arxiv](https://arxiv.org/abs/2405.10625)
 
-### 204. Foundation Model for Lossy Compression of Spatiotemporal Scientific Data
+### 205. Foundation Model for Lossy Compression of Spatiotemporal Scientific Data
 *Xiao Li, Jaemoon Lee, Anand Rangarajan, Sanjay Ranka*, 2024, arXiv (cs.LG), 2 citations
 [doi](https://doi.org/10.1007/978-981-96-8295-9_27), [arxiv](https://arxiv.org/abs/2412.17184)
 
-### 205. ChatSR: Multimodal Large Language Models for Scientific Formula Discovery
+### 206. ChatSR: Multimodal Large Language Models for Scientific Formula Discovery
 *Yanjie Li, Lina Yu, Weijun Li, Min Wu, Liping Zhang, Jingyi Liu, +3 more*, 2024, arXiv (cs.AI), 2 citations
 [doi](https://doi.org/10.48550/arxiv.2406.05410), [arxiv](https://arxiv.org/abs/2406.05410)
 
-### 206. IsoBench: Benchmarking Multimodal Foundation Models on Isomorphic Representations
+### 207. IsoBench: Benchmarking Multimodal Foundation Models on Isomorphic Representations
 *Deqing Fu, Guo, Ruohao, Ghazal Khalighinejad, Ollie Liu, Bhuwan Dhingra, Dani Yogatama, +2 more*, 2024, arXiv (Cornell University), 2 citations
 [doi](https://doi.org/10.48550/arxiv.2404.01266), [arxiv](https://arxiv.org/abs/2404.01266)
 
-### 207. The Foundation Model Transparency Index
+### 208. The Foundation Model Transparency Index
 *Rishi Bommasani, Kevin Klyman, Shayne Longpre, Sayash Kapoor, Nestor Maslej, Betty Xiong, +2 more*, 2023, arXiv (cs.LG), 2 citations
 [doi](https://doi.org/10.70777/si.v2i4.17165), [arxiv](https://arxiv.org/abs/2310.12941)
 
-### 208. BioMiner: A Multi-modal System for Automated Mining of Protein-Ligand Bioactivity Data from Literature
+### 209. BioMiner: A Multi-modal System for Automated Mining of Protein-Ligand Bioactivity Data from Literature
 *Jiaxian Yan, Jintao Zhu, Yuhang Yang, Qi Liu, Kai Zhang, Zaixi Zhang, +5 more*, 2026, arXiv (cs.AI), 1 citations
 [doi](https://doi.org/10.1101/2025.04.22.648951), [arxiv](https://arxiv.org/abs/2604.21508)
 
-### 209. Intern-S1-Pro: Scientific Multimodal Foundation Model at Trillion Scale
+### 210. Intern-S1-Pro: Scientific Multimodal Foundation Model at Trillion Scale
 *Yicheng Zou, Dongsheng Zhu, Lin Zhu, Tong Zhu, Yunhua Zhou, Peiheng Zhou, +6 more*, 2026, arXiv (cs.LG), 1 citations
 [doi](https://doi.org/10.48550/arxiv.2603.25040), [arxiv](https://arxiv.org/abs/2603.25040)
 
-### 210. Protein-peptide Interaction Representation Learning with Pretrained Language Models
+### 211. Protein-peptide Interaction Representation Learning with Pretrained Language Models
 *Xinke Zhan, Silong Zhai, Tiantao Liu, Shaolong Lin, Tao Bi, Bingwen Zhu, +1 more*, 2026, bioRxiv (Cold Spring Harbor Laboratory), 1 citations
 [doi](https://doi.org/10.64898/2026.01.12.699173)
 
-### 211. Protein language visualizer: a repository for homology exploration with language model embeddings
+### 212. Protein language visualizer: a repository for homology exploration with language model embeddings
 *Javier Espinoza-Herrera, María F. Manríquez-García, Sofía Medina-Bermejo, Ailyn López Jasso, Juan P. Ruiz-Alcocer, Adriana Siordia, +3 more*, 2026, Digital Discovery, 1 citations
 [doi](https://doi.org/10.1039/d5dd00472a)
 
-### 212. Active Learning on Protein Language Model Embeddings Accelerates Rubisco Variant Discovery for Desired Traits
+### 213. Active Learning on Protein Language Model Embeddings Accelerates Rubisco Variant Discovery for Desired Traits
 *James Young, Dillon Nelson, Liping Gu, Ruanbao Zhou*, 2026, AI Chemistry, 1 citations
 [doi](https://doi.org/10.3390/aichem1020007)
 
-### 213. Developing ChemMLLM as a multimodal large language model for chemistry
+### 214. Developing ChemMLLM as a multimodal large language model for chemistry
 *Qian Tan, Di Zhang, Ben Gao, Peng Xia, Wanhao Liu, Shufei Zhang, +4 more*, 2026, Cell Reports Physical Science, 1 citations
 [doi](https://doi.org/10.1016/j.xcrp.2026.103310)
 
-### 214. Earth Science Foundation Models: From Perception to Reasoning and Discovery
+### 215. Earth Science Foundation Models: From Perception to Reasoning and Discovery
 *Xiangyu Zhao, Bo Liu, Yuehan Zhang, Zelin Song, Wanghan Xu, Feng Liu, +6 more*, 2026, arXiv (astro-ph.IM), 1 citations
 [doi](https://doi.org/10.48550/arxiv.2605.12542), [arxiv](https://arxiv.org/abs/2605.12542)
 
-### 215. The Geometric Alignment Tax: Tokenization vs. Continuous Geometry in Scientific Foundation Models
+### 216. The Geometric Alignment Tax: Tokenization vs. Continuous Geometry in Scientific Foundation Models
 *Prashant C. Raju*, 2026, arXiv (cs.LG), 1 citations
 [doi](https://doi.org/10.48550/arxiv.2604.04155), [arxiv](https://arxiv.org/abs/2604.04155)
 
-### 216. Affinity Fine-Tuning of Boltz-2: An Open Framework for Protein-Ligand Potency Prediction in Drug Discovery
+### 217. Affinity Fine-Tuning of Boltz-2: An Open Framework for Protein-Ligand Potency Prediction in Drug Discovery
 *Samad Amini, Simone Sciabola, Ye Wang*, 2026, bioRxiv (Cold Spring Harbor Laboratory), 1 citations
 [doi](https://doi.org/10.64898/2026.05.26.727958)
 
-### 217. Discovery of Nanomolar CDK2 Inhibitors Using Boltz-2
+### 218. Discovery of Nanomolar CDK2 Inhibitors Using Boltz-2
 *Sven M. Papidocha, Yoshihiro Ogura, Jiahe Ren, Mikhail Saykin, Stuart R. Green, Varinia Bernales, +1 more*, 2026, ChemRxiv, 1 citations
 [doi](https://doi.org/10.26434/chemrxiv.15010755/v1)
 
-### 218. Benchmarking Boltz-2 for Screening of Therapeutic Antibody-Antigen Interactions
+### 219. Benchmarking Boltz-2 for Screening of Therapeutic Antibody-Antigen Interactions
 *Alexandra Fieux-Castagnet, Julian Waton, Alina Glukhonemykh, Eric Snow, Roshini Ashokkumar, Jess Fleming, +4 more*, 2026, bioRxiv (Cold Spring Harbor Laboratory), 1 citations
 [doi](https://doi.org/10.64898/2026.05.13.724924)
 
-### 219. SE3Bind: SE(3)-equivariant model for antibody-antigen binding affinity prediction
+### 220. SE3Bind: SE(3)-equivariant model for antibody-antigen binding affinity prediction
 *Anushriya Subedy, Siddharth Bhadra-Lobo, Guillaume Lamoureux*, 2026, bioRxiv (Cold Spring Harbor Laboratory), 1 citations
 [doi](https://doi.org/10.64898/2026.01.17.700115)
 
-### 220. Analysing open-source protein folding models for nanobody binding prediction
+### 221. Analysing open-source protein folding models for nanobody binding prediction
 *Yannick Vogt, Rebekka Roßberg, Jan Habermann, Pia Kluge, Wendan Xu, Mehdi Naouar, +6 more*, 2026, Frontiers in Bioinformatics, 1 citations
 [doi](https://doi.org/10.3389/fbinf.2026.1858891)
 
-### 221. Explainable AI reveals the allosteric blind spot in protein-ligand binding predictions
+### 222. Explainable AI reveals the allosteric blind spot in protein-ligand binding predictions
 *Vedant Parikh, Brandon Foley, Will Gatlin, Max Ludwick, Lucas Turano, Gennady M. Verkhivker*, 2026, Cell Reports Physical Science, 1 citations
 [doi](https://doi.org/10.1016/j.xcrp.2026.103448)
 
-### 222. GGBound: A Genome-Grounded Agent for Microbial Life-Boundary Prediction
+### 223. GGBound: A Genome-Grounded Agent for Microbial Life-Boundary Prediction
 *Hanbo Huang, Xuan Gong, Jing Wang, Lei Bai, Xiang Xiao, Weishu Zhao, +1 more*, 2026, arXiv (Cornell University), 1 citations
 [doi](https://doi.org/10.48550/arxiv.2605.14442), [arxiv](https://arxiv.org/abs/2605.14442)
 
-### 223. Efficient biological design via genomic in-context learning
+### 224. Efficient biological design via genomic in-context learning
 *Garyk Brixi, Yukun Alex Hao, Divya Nori, Aditi T. Merchant, Talal Widatalla, S. B. King, +3 more*, 2026, bioRxiv (Cold Spring Harbor Laboratory), 1 citations
 [doi](https://doi.org/10.64898/2026.10.28.762643)
 
-### 224. Advancing Nuclear Physics with Machine Learning and Artificial Intelligence
+### 225. Advancing Nuclear Physics with Machine Learning and Artificial Intelligence
 *Wanbing He, Qingfeng Li, Yugang Ma, Zhongming Niu, Junchen Pei, Yingxun Zhang*, 2026, arXiv (nucl-th), 1 citations
 [doi](https://doi.org/10.48550/arxiv.2609.38711), [arxiv](https://arxiv.org/abs/2609.38711)
 
-### 225. Can Multimodal Foundation Models Understand Schematic Diagrams? An Empirical Study on Information-Seeking QA over Scientific Papers
+### 226. Can Multimodal Foundation Models Understand Schematic Diagrams? An Empirical Study on Information-Seeking QA over Scientific Papers
 *Yilun Zhao, Chengye Wang, Chuhan Li, Arman Cohan*, 2025, arXiv (cs.CL), 1 citations
 [doi](https://doi.org/10.18653/v1/2025.findings-acl.957), [arxiv](https://arxiv.org/abs/2507.10787)
 
-### 226. A Survey of Scientific Large Language Models: From Data Foundations to Agent Frontiers
+### 227. A Survey of Scientific Large Language Models: From Data Foundations to Agent Frontiers
 *Ming Hu, Chenglong Ma, Wei Li, Wanghan Xu, Jiamin Wu, Jucheng Hu, +6 more*, 2025, arXiv (cs.CL), 1 citations
 [doi](https://doi.org/10.48550/arxiv.2508.21148), [arxiv](https://arxiv.org/abs/2508.21148)
 
-### 227. A Large Language Model for Chemistry and Retrosynthesis Predictions
+### 228. A Large Language Model for Chemistry and Retrosynthesis Predictions
 *Yueqing Zhang, Wentao Liu, Yan Zhang, Danyang Xiong, Jihang Zhai, Hao Hao, +6 more*, 2025, arXiv (physics.chem-ph), 1 citations
 [doi](https://doi.org/10.48550/arxiv.2507.01444), [arxiv](https://arxiv.org/abs/2507.01444)
 
-### 228. Foundation Models for Zero-Shot Segmentation of Scientific Images without AI-Ready Data
+### 229. Foundation Models for Zero-Shot Segmentation of Scientific Images without AI-Ready Data
 *Shubhabrata Mukherjee, Jack Lang, Obeen Kwon, Iryna Zenyuk, Valerie Brogden, Adam Weber, +1 more*, 2025, arXiv (cs.CV), 1 citations
 [doi](https://doi.org/10.1145/3750720.3757283), [arxiv](https://arxiv.org/abs/2506.24039)
 
-### 229. Multimodal Foundation Models for Early Disease Detection
+### 230. Multimodal Foundation Models for Early Disease Detection
 *Md Talha Mohsin, Ismail Abdulrashid*, 2025, arXiv (cs.LG), 1 citations
 [doi](https://doi.org/10.1109/qpain69676.2026.11546257), [arxiv](https://arxiv.org/abs/2510.01899)
 
-### 230. An In-Depth Survey of Multimodal Foundation Models and Their Challenges
+### 231. An In-Depth Survey of Multimodal Foundation Models and Their Challenges
 *Haoran Yijun, Shufen Zhihao*, 2025, (unknown venue), 1 citations
 [doi](https://doi.org/10.31224/4752)
 
-### 231. Human-artificial intelligence teaming for scientific information extraction from data-driven additive manufacturing research using large language models
+### 232. Human-artificial intelligence teaming for scientific information extraction from data-driven additive manufacturing research using large language models
 *Mutahar Safdar, Jiarui Xie, Andrei Mircea, Yaoyao Fiona Zhao*, 2024, arXiv (cs.IR), 1 citations
 [doi](https://doi.org/10.1115/detc2024-142857), [arxiv](https://arxiv.org/abs/2407.18827)
 
-### 232. HEMM: Holistic Evaluation of Multimodal Foundation Models
+### 233. HEMM: Holistic Evaluation of Multimodal Foundation Models
 *Paul Pu Liang, Akshay Goindani, Talha Chafekar, Leena Mathur, Haofei Yu, Ruslan Salakhutdinov, +1 more*, 2024, arXiv (cs.LG), 1 citations
 [doi](https://doi.org/10.52202/079017-1358), [arxiv](https://arxiv.org/abs/2407.03418)
 
-### 233. Collage: Decomposable Rapid Prototyping for Information Extraction on Scientific PDFs
+### 234. Collage: Decomposable Rapid Prototyping for Information Extraction on Scientific PDFs
 *Sireesh Gururaja, Yueheng Zhang, Guannan Tang, Tianhao Zhang, Kevin Murphy, Yu-Tsen Yi, +3 more*, 2024, arXiv (cs.CL), 1 citations
 [doi](https://doi.org/10.18653/v1/2025.sdp-1.7), [arxiv](https://arxiv.org/abs/2410.23478)
 
-### 234. OmniArch: Building Foundation Model For Scientific Computing
+### 235. OmniArch: Building Foundation Model For Scientific Computing
 *Tianyu Chen, Haoyi Zhou, Ying Li, Hao Wang, Chonghan Gao, Rongye Shi, +2 more*, 2024, arXiv (cs.LG), 1 citations
 [doi](https://doi.org/10.48550/arxiv.2402.16014), [arxiv](https://arxiv.org/abs/2402.16014)
 
-### 235. Prediction of Protein-Peptide Binding Residues via Pre-Trained Protein Language Model and Progressive Contrastive Representation Learning
+### 236. Prediction of Protein-Peptide Binding Residues via Pre-Trained Protein Language Model and Progressive Contrastive Representation Learning
 *Jianwei Li, Yonggang Lu, Xiangwen Wang, Zhaobin Chang*, 2024, IEEE International Conference on Bioinformatics and Biomedicine (BIBM), 1 citations
 [doi](https://doi.org/10.1109/bibm62325.2024.10821766)
 
-### 236. Small Molecule Optimization with Large Language Models
+### 237. Small Molecule Optimization with Large Language Models
 *Philipp Guevorguian, Menua Bedrosian, Tigran Fahradyan, Gayane Chilingaryan, Armen Aghajanyan, Hrant Khachatrian*, 2024, arXiv (Cornell University), 1 citations
 [doi](https://doi.org/10.48550/arxiv.2407.18897), [arxiv](https://arxiv.org/abs/2407.18897)
 
-### 237. LLaVA-Gemma: Accelerating Multimodal Foundation Models with a Compact Language Model
+### 238. LLaVA-Gemma: Accelerating Multimodal Foundation Models with a Compact Language Model
 *Musashi Hinck, Matthew Olson, David Cobbley, Shao-Yen Tseng, Vasudev Lal*, 2024, arXiv (Cornell University), 1 citations
 [doi](https://doi.org/10.48550/arxiv.2404.01331), [arxiv](https://arxiv.org/abs/2404.01331)
 
-### 238. Reprogramming Pretrained Language Models for Protein Sequence Representation Learning
+### 239. Reprogramming Pretrained Language Models for Protein Sequence Representation Learning
 *Ria Vinod, Pin-Yu Chen, Payel Das*, 2023, arXiv (cs.LG), 1 citations
 [doi](https://doi.org/10.1039/d4dd00195h), [arxiv](https://arxiv.org/abs/2301.02120)
 
-### 239. Foundation AI Models for Science
+### 240. Foundation AI Models for Science
 *Manil Maskey, Rahul Ramachandran, Tsengdar J. Lee, Raghu Ganti*, 2023, (unknown venue), 1 citations
 [doi](https://doi.org/10.5194/egusphere-egu23-2944)
 
-### 240. A protein language model unveils the E. coli pangenome functional landscape regulating host proteostasis
+### 241. A protein language model unveils the E. coli pangenome functional landscape regulating host proteostasis
 *Daniel Martínez‐Martínez, Andreea Aprodu, Cassandra Backes, Filipe Cabreiro*, 2029, Zenodo (CERN European Organization for Nuclear Research), 0 citations
 [doi](https://doi.org/10.5281/zenodo.18221758)
 
-### 241. Therapeutic gases and the Nrf2/Keap1 pathway: direct thiol modification vs . indirect modulation.
+### 242. Therapeutic gases and the Nrf2/Keap1 pathway: direct thiol modification vs . indirect modulation.
 *Te Xiao, Chao Xia, Lisha Huang, Yanqi Li, Mengyu Liu, Pengxiang Zhao, +2 more*, 2027, PubMed, 0 citations
 [doi](https://doi.org/10.4103/mgr.medgasres-d-26-00086)
 
-### 242. AviationLMM: A Large Multimodal Foundation Model for Civil Aviation
+### 243. AviationLMM: A Large Multimodal Foundation Model for Civil Aviation
 *Wenbin Li, Jingling Wu, Xiaoyong Lin. Jing Chen, Cong Chen*, 2026, arXiv (cs.AI), 0 citations
 [doi](https://doi.org/10.1109/icicse66971.2025.11430020), [arxiv](https://arxiv.org/abs/2601.09105)
 
-### 243. Heterogeneous Scientific Foundation Model Collaboration
+### 244. Heterogeneous Scientific Foundation Model Collaboration
 *Zihao Li, Jiaru Zou, Feihao Fang, Xuying Ning, Mengting Ai, Tianxin Wei, +3 more*, 2026, arXiv (cs.AI), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2604.27351), [arxiv](https://arxiv.org/abs/2604.27351)
 
-### 244. Reliable and Responsible Foundation Models: A Comprehensive Survey
+### 245. Reliable and Responsible Foundation Models: A Comprehensive Survey
 *Xinyu Yang, Junlin Han, Rishi Bommasani, Jinqi Luo, Wenjie Qu, Wangchunshu Zhou, +6 more*, 2026, arXiv (cs.LG), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2602.08145), [arxiv](https://arxiv.org/abs/2602.08145)
 
-### 245. Interventional Time Series Priors for Causal Foundation Models
+### 246. Interventional Time Series Priors for Causal Foundation Models
 *Dennis Thumm, Ying Chen*, 2026, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2603.11090)
 
-### 246. Pretraining Strategies and Scaling for ECG Foundation Models: A Systematic Study
+### 247. Pretraining Strategies and Scaling for ECG Foundation Models: A Systematic Study
 *M A Al-Masud, Nils Strodthoff*, 2026, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2605.12241)
 
-### 247. Advancing Heliophysics and Space Weather Modeling through Open Science
+### 248. Advancing Heliophysics and Space Weather Modeling through Open Science
 *C. Corti, M. M. Kuznetsova, M. A. Reiss, J. Yue, J. Karpen, C. N. Arge, +6 more*, 2026, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2605.30626)
 
-### 248. Adapting a Pre-trained Single-Cell Foundation Model to Spatial Gene Expression Generation from Histology Images
+### 249. Adapting a Pre-trained Single-Cell Foundation Model to Spatial Gene Expression Generation from Histology Images
 *Donghai Fang, Yongheng Li, Zhen Wang, Yuansong Zeng, Wenwen Min*, 2026, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2603.19766)
 
-### 249. HEXST: Hexagonal Shifted-Window Transformer for Spatial Transcriptomics Gene Expression Prediction
+### 250. HEXST: Hexagonal Shifted-Window Transformer for Spatial Transcriptomics Gene Expression Prediction
 *Keunho Byeon, Jin Tae Kwak*, 2026, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2605.04682)
 
-### 250. SpCAST: Decoding spatial transcriptomics at single-cell resolution with fast and interpretable analysis
+### 251. SpCAST: Decoding spatial transcriptomics at single-cell resolution with fast and interpretable analysis
 *Yiyang Zhang, Bokai Zhao, Xiaoru Zhang, Zongchang Du, Xiaojuan Sun, Tianzi Jiang*, 2026, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2605.26904)
 
-### 251. How Private Are DNA Embeddings? Inverting Foundation Model Representations of Genomic Sequences
+### 252. How Private Are DNA Embeddings? Inverting Foundation Model Representations of Genomic Sequences
 *Sofiane Ouaari, Jules Kreuer, Nico Pfeifer*, 2026, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2603.06950)
-
-### 252. Poisoning the Genome: Targeted Backdoor Attacks on DNA Foundation Models
-*Charalampos Koilakos, Ioannis Mouratidis, Ilias Georgakopoulos-Soares*, 2026, arXiv, 0 citations
-[doi](https://doi.org/10.48550/arxiv.2603.27465), [arxiv](https://arxiv.org/abs/2603.27465)
 
 ### 253. Procedural Pretraining: Warming Up Language Models with Abstract Data
 *Liangze Jiang, Zachary Shinnick, Anton van den Hengel, Hemanth Saratchandran, Damien Teney*, 2026, arXiv, 0 citations

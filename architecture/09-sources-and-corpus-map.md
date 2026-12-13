@@ -106,7 +106,7 @@ These are the references behind the recommendations; they are not an exhaustive 
 ## 4. Corpus-to-component map
 
 The corpus in [`../papers/`](../papers/) is the evidence base for this design. On 2026-11-26 it held
-67,717 papers in 35 categories, stored as seven shard files `papers/papers-0001.json` to
+70,841 papers in 35 categories, stored as eight shard files `papers/papers-0001.json` to
 `papers/papers-0007.json` (10,000 records each, the last 7,708), with 54 landmark records. By source:
 arXiv 41,825; PubMed 13,470; OpenAlex 9,175; bioRxiv 2,402; medRxiv 791; hand-curated 45. There is no
 single `papers/papers.json` file: that name is the logical corpus path, and

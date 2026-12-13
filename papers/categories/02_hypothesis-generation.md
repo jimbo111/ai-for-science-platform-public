@@ -36,25 +36,25 @@ Scope: Methods that propose hypotheses or research ideas: language-model ideatio
 *Shaoxiong Ji, Shirui Pan, Erik Cambria, Pekka Marttinen, Philip S. Yu*, 2021, IEEE Transactions on Neural Networks and Learning Systems, 2,932 citations
 [doi](https://doi.org/10.1109/tnnls.2021.3070843)
 
-### 9. Knowledge Graphs
+### 9. Toward Causal Representation Learning
+*Bernhard Schölkopf, Francesco Locatello, Stefan Bauer, Nan Rosemary Ke, Nal Kalchbrenner, Anirudh Goyal, +1 more*, 2021, Proceedings of the IEEE, 2,659 citations
+[doi](https://doi.org/10.1109/jproc.2021.3058954)
+
+### 10. Knowledge Graphs
 *Aidan Hogan, Eva Blomqvist, Michael Cochez, Claudia d’Amato, Gerard de Melo, Claudio Gutiérrez, +6 more*, 2021, ACM Computing Surveys, 2,122 citations
 [doi](https://doi.org/10.1145/3447772)
 
-### 10. Automated Machine Learning
+### 11. Automated Machine Learning
 *Frank Hutter, Lars Kotthoff, Joaquin Vanschoren*, 2019, The Springer series on challenges in machine learning, 1,488 citations
 [doi](https://doi.org/10.1007/978-3-030-05318-5)
 
-### 11. Machine Learning and Data Mining Methods in Diabetes Research
+### 12. Machine Learning and Data Mining Methods in Diabetes Research
 *Ioannis Kavakiotis, O. Tsave, Athanasios Salifoglou, Nicos Maglaveras, Ioannis P. Vlahavas, Ioanna Chouvarda*, 2017, Computational and Structural Biotechnology Journal, 1,447 citations
 [doi](https://doi.org/10.1016/j.csbj.2016.12.005)
 
-### 12. Framing Image Description as a Ranking Task: Data, Models and Evaluation Metrics
+### 13. Framing Image Description as a Ranking Task: Data, Models and Evaluation Metrics
 *Micah Hodosh, P. Young, Julia Hockenmaier*, 2013, Journal of Artificial Intelligence Research, 1,317 citations
 [doi](https://doi.org/10.1613/jair.3994)
-
-### 13. Toward Causal Representation Learning
-*Bernhard Schölkopf, Francesco Locatello, Stefan Bauer, Nan Rosemary Ke, Nal Kalchbrenner, Anirudh Goyal, +1 more*, 2021, Proceedings of the IEEE, 1,161 citations
-[doi](https://doi.org/10.1109/jproc.2021.3058954)
 
 ### 14. Machine learning in materials science
 *Jing Wei, Xuan Chu, Xiangyu Sun, Kun Xu, Hui‐Xiong Deng, Ji-Gen Chen, +2 more*, 2019, InfoMat, 1,064 citations
