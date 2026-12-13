@@ -4,6 +4,19 @@ Dates are commit dates. The recorded history begins on 2026-06-27 with the desig
 working version already in place. Corpus sizes are as of each entry's date; the corpus now has 67,717
 records.
 
+## 2026-12-13
+
+### Read year boundaries in UTC
+
+- A publication year is a calendar-year label with no timezone, and both the Library screen and the
+  collector compared one against a local calendar year. West of UTC that dated the boundary a day
+  early: the screen marked a legitimately next-year record as future-dated and counted recent
+  papers from the wrong year, and `_plausible_year` stored a null year for a paper whose year the
+  same run would have kept on a machine where the new year had begun. Both now read the year in
+  UTC. Timestamps of a reader's own runs are the opposite case and stay local.
+- The web test harness takes a `tz` option and pins `LC_ALL`, so a case can fix the zone it renders
+  in and a result no longer depends on the zone or locale of the machine running the suite.
+
 ## 2026-12-12
 
 ### A cryptography and post-quantum research track

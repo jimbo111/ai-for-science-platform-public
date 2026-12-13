@@ -359,7 +359,8 @@ def test_arxiv_ids_keep_their_archive_and_lose_the_version(monkeypatch):
 
 def test_openalex_implausible_year_and_arxiv_id(monkeypatch):
     m = _load(monkeypatch)
-    work = {"title": "A paper", "publication_year": 2029,
+    # 2099, like the arXiv fixture above: a year that stays implausible as the ceiling moves up.
+    work = {"title": "A paper", "publication_year": 2099,
             "ids": {"openalex": "https://openalex.org/W1", "arxiv": "https://arxiv.org/abs/solv-int/9901001v3"}}
     monkeypatch.setattr(m, "fetch", lambda url, **kw: (json.dumps({"results": [work]}), "ok"))
     (rec,), _ = m._openalex_page("u")
