@@ -139,9 +139,8 @@ cd phase0 && PYTHONPATH=. python3 -m pytest tests -q -p no:cacheprovider
 With the extras above plus node and Playwright, this gives 2,984 passed and 1 skipped in about 4 minutes 15
 seconds (2026-12-01). The one skip, `tests/test_estimator_proxy.py::test_real_estimator_bits_are_sane`, needs
 a separate lattice-estimator environment. With node but without Playwright, measured on 2026-12-12:
-`TZ=UTC` gives 3,014 passed, 15 skipped and 0 failed in about 1 minute 13 seconds; the same run in a
-timezone west of UTC gives 3,012 passed, 15 skipped and 2 failed, for the reason in the first
-pitfall below.
+3,021 passed, 15 skipped and 0 failed in about 1 minute 40 seconds, the same in every timezone
+(measured under `TZ=UTC`, `TZ=Pacific/Auckland` and MST, which is UTC-7).
 
 CI (`.github/workflows/ci.yml`) runs on pushes to `main`, on pull requests and on manual dispatch, with
 Python 3.11 and 3.12. It installs the package with `pip install ".[dev,serve,store,chem,api]"` and sets up
@@ -239,16 +238,15 @@ collect_papers.py` starts a networked collection.
 
 ## Known pitfalls
 
-- Two jsdom tests fail in any timezone west of UTC and pass in CI, which runs UTC:
-  `test_web_markup.py::test_year_chart_mutes_future_dated_years` and
-  `test_web_public_copy.py::test_a_title_is_not_printed_twice_and_a_titles_only_corpus_is_explained`
-  (measured 2026-12-12 in MST, UTC-7). `tests/web_harness.js` stubs `Date.now()` to midnight UTC on
-  1 January, and `web/js/library.js` reads the *local* year from it
-  (`new Date(Date.now()).getFullYear()`, lines 64 and 325), which is the previous year at any
-  negative offset. `TZ=UTC python3 -m pytest tests` passes both, but do not set `TZ=UTC` inside
-  `tests/webui.py`: other cases in `test_web_research.py` assert local-time formatting and then fail
-  instead. The fix belongs in `library.js` (read the year consistently in one zone) together with
-  those tests, and has not been made.
+- A year the UI compares a paper's year against is read in UTC, not local time. A publication year
+  is a calendar-year label with no timezone, so `library.js` reads the reference year with
+  `utcYear()`; reading the local year made the screen date the boundary a day early for everyone
+  west of UTC, and made two jsdom tests fail there while passing in CI, which runs UTC. Timestamps
+  of a reader's own runs are the opposite case and stay local (`about.js`, `research.js`,
+  `ledger.js`), so never set `TZ=UTC` across the suite to settle a year question: cases in
+  `test_web_research.py` assert local-time formatting and fail under it. To pin one case's zone,
+  pass `tz=` to `run_case`; `tests/test_web_timezone.py` uses it to hold the corpus screen to one
+  answer either side of the date line.
 - The corpus is sharded (`papers/papers-NNNN.json`, 10,000 records per file, one record per line) because
   GitHub refuses files over 100 MB. Never write a single `papers/papers.json`; read everything with
   `aiscience.knowledge.ingest.load_corpus` or concatenate the shards in name order. The working corpus has

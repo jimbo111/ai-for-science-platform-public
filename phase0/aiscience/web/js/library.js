@@ -25,6 +25,13 @@ const MAX_FILLED_SPAN = 200;
 const LABEL_GAP_PX = 4;
 // Years before the first one holding at least this share of the peak share one leading column.
 const EARLY_SHARE = 0.01;
+/* The year to compare a paper's year against. A publication year is a calendar-year label with no
+   timezone, so reading the local year would make one corpus report different future-dated bars and
+   a different recent-papers count to readers in different places, and would date the boundary a
+   day early for everyone west of UTC. Read it in UTC instead: one answer per instant, in the zone
+   the source metadata is dated in. Timestamps of a reader's own runs are a separate matter and
+   stay local (see about.js, research.js). */
+const utcYear = () => new Date(Date.now()).getUTCFullYear();
 export const FUTURE_LEGEND = 'Lighter bar: dated in the future, check the record.';
 /* Papers per year as a bar chart plus the same numbers in a 'Show as table' disclosure.
    - The years before the first year that holds at least 1% of the peak year's count share one
@@ -61,7 +68,7 @@ export function yearChart(years) {
   const cols = group ? [group, ...rows] : rows;
   const max = Math.max(1, ...cols.map((r) => r.count));
   const peak = rows.reduce((a, b) => (b.count > a.count ? b : a));
-  const thisYear = new Date(Date.now()).getFullYear();
+  const thisYear = utcYear();
   const labels = [];
   let peakLabel = null;
   const range = group ? `${int(group.count)} up to ${group.year}, then ${first}-${last}` : `${first}-${last}`;
@@ -322,7 +329,7 @@ export const titlesOnlyStats = (s) => Number(s && s.papers) > 0 && s.with_abstra
 export function recentCount(s) {
   const years = Array.isArray(s && s.years) ? s.years.filter((y) => y && Number.isInteger(Number(y.year))) : [];
   if (years.length) {
-    const year = new Date(Date.now()).getFullYear() - 1;
+    const year = utcYear() - 1;
     return { year, count: years.reduce((n, y) => n + (Number(y.year) >= year ? Number(y.count) || 0 : 0), 0) };
   }
   return isNum(s && s.recent_2025) ? { year: 2025, count: s.recent_2025 } : null;
