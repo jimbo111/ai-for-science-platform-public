@@ -252,7 +252,7 @@ collect_papers.py` starts a networked collection.
 - The corpus is sharded (`papers/papers-NNNN.json`, 10,000 records per file, one record per line) because
   GitHub refuses files over 100 MB. Never write a single `papers/papers.json`; read everything with
   `aiscience.knowledge.ingest.load_corpus` or concatenate the shards in name order. The working corpus has
-  67,717 records (67 of them curated landmark papers) in 7 shards over 35 categories. Earlier figures in the
+  70,841 records (67 of them curated landmark papers) in 8 shards over 35 categories. Earlier figures in the
   architecture documents (67,713, 38,647, 22,747, 4,839) describe the corpus at the time each was measured.
 - Some PubMed identifiers may still be wrong. The parser once stored the DOI or PMID of a paper cited in the
   reference list; the parser was fixed and the corpus repaired. Measured on 2026-11-26: 17 PubMed records

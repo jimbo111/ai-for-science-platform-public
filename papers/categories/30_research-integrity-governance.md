@@ -100,77 +100,77 @@ Scope: Documented failure modes of AI-generated science (fabricated citations, d
 *Bernd Carsten Stahl, Damian Eke*, 2023, International Journal of Information Management, 613 citations
 [doi](https://doi.org/10.1016/j.ijinfomgt.2023.102700)
 
-### 25. Trustworthy LLMs: a Survey and Guideline for Evaluating Large Language Models' Alignment
+### 25. Large Language Models for Cyber Security: A Systematic Literature Review
+*Hanxiang Xu, Shenao Wang, Ningke Li, Kailong Wang, Yanjie Zhao, Kai Chen, +3 more*, 2025, ACM Transactions on Software Engineering and Methodology, 608 citations
+[doi](https://doi.org/10.1145/3769676), [arxiv](https://arxiv.org/abs/2405.04760)
+
+### 26. Trustworthy LLMs: a Survey and Guideline for Evaluating Large Language Models' Alignment
 *Yang Liu, Yuanshun Yao, Jean-François Ton, Xiaoying Zhang, Guo, Ruocheng, Cheng, Hao, +3 more*, 2023, arXiv (Cornell University), 605 citations
 [doi](https://doi.org/10.48550/arxiv.2308.05374), [arxiv](https://arxiv.org/abs/2308.05374)
 
-### 26. TrustLLM: Trustworthiness in Large Language Models
+### 27. TrustLLM: Trustworthiness in Large Language Models
 *Yue Huang, Lichao Sun, Haoran Wang, Siyuan Wu, Qihui Zhang, Yuan Li, +6 more*, 2024, arXiv (Cornell University), 596 citations
 [doi](https://doi.org/10.48550/arxiv.2401.05561), [arxiv](https://arxiv.org/abs/2401.05561)
 
-### 27. The promise of machine learning in predicting treatment outcomes in psychiatry
+### 28. The promise of machine learning in predicting treatment outcomes in psychiatry
 *Adam Mourad Chekroud, Julia Bondar, Jaime Delgadillo, Gavin J. Doherty, Akash R. Wasil, Marjolein Fokkema, +6 more*, 2021, World Psychiatry, 593 citations
 [doi](https://doi.org/10.1002/wps.20882)
 
-### 28. Machine learning and artificial intelligence research for patient benefit: 20 critical questions on transparency, replicability, ethics, and effectiveness
+### 29. Machine learning and artificial intelligence research for patient benefit: 20 critical questions on transparency, replicability, ethics, and effectiveness
 *Sebastian J. Vollmer, Bilal Akhter Mateen, Gergő Bohner, Franz J. Király, Rayid Ghani, Pall F. Jonsson, +6 more*, 2020, BMJ, 583 citations
 [doi](https://doi.org/10.1136/bmj.l6927)
 
-### 29. Survey of machine learning techniques for malware analysis
+### 30. Survey of machine learning techniques for malware analysis
 *Daniele Ucci, Leonardo Aniello, Roberto Baldoni*, 2018, Computers & Security, 576 citations
 [doi](https://doi.org/10.1016/j.cose.2018.11.001)
 
-### 30. Thinking responsibly about responsible AI and ‘the dark side’ of AI
+### 31. Thinking responsibly about responsible AI and ‘the dark side’ of AI
 *Patrick Mikalef, Kieran Conboy, Jenny Eriksson Lundström, Aleš Popovič*, 2022, European Journal of Information Systems, 547 citations
 [doi](https://doi.org/10.1080/0960085x.2022.2026621)
 
-### 31. A Systematic Literature Review of Student’ Performance Prediction Using Machine Learning Techniques
+### 32. A Systematic Literature Review of Student’ Performance Prediction Using Machine Learning Techniques
 *Balqis Albreiki, Nazar Zaki, Hany Alashwal*, 2021, Education Sciences, 546 citations
 [doi](https://doi.org/10.3390/educsci11090552)
 
-### 32. Toward large reasoning models: A survey of reinforced reasoning with large language models
+### 33. Toward large reasoning models: A survey of reinforced reasoning with large language models
 *Fengli Xu, Qianyue Hao, Changhui Shao, Zefang Zong, Yu Li, Jingwei Wang, +6 more*, 2025, Patterns, 533 citations
 [doi](https://doi.org/10.1016/j.patter.2025.101370)
 
-### 33. A Layered Model for AI Governance
+### 34. A Layered Model for AI Governance
 *Urs Gasser, Virgilio A. F. Almeida*, 2017, IEEE Internet Computing, 521 citations
 [doi](https://doi.org/10.1109/mic.2017.4180835)
 
-### 34. Large language models could change the future of behavioral healthcare: a proposal for responsible development and evaluation
+### 35. Large language models could change the future of behavioral healthcare: a proposal for responsible development and evaluation
 *Elizabeth Cameron Stade, Shannon Wiltsey Stirman, Lyle Ungar, Cody L. Boland, H. Andrew Schwartz, David B. Yaden, +4 more*, 2024, npj Mental Health Research, 499 citations
 [doi](https://doi.org/10.1038/s44184-024-00056-z)
 
-### 35. Worldwide AI ethics: A review of 200 guidelines and recommendations for AI governance
+### 36. Worldwide AI ethics: A review of 200 guidelines and recommendations for AI governance
 *Nicholas Kluge Corrêa, Camila Galvão, James William Santos, Carolina Del Pino, Edson Pontes Pinto, Camila Viana Leite Barbosa, +5 more*, 2023, Patterns, 496 citations
 [doi](https://doi.org/10.1016/j.patter.2023.100857)
 
-### 36. Detecting and avoiding likely false‐positive findings – a practical guide
+### 37. Detecting and avoiding likely false‐positive findings – a practical guide
 *Wolfgang Forstmeier, Eric‐Jan Wagenmakers, Timothy H. Parker*, 2016, Biological reviews/Biological reviews of the Cambridge Philosophical Society, 482 citations
 [doi](https://doi.org/10.1111/brv.12315)
 
-### 37. An Overview of Catastrophic AI Risks
+### 38. An Overview of Catastrophic AI Risks
 *Dan Hendrycks, Mantas Mazeika, Thomas Woodside*, 2023, arXiv (Cornell University), 481 citations
 [doi](https://doi.org/10.48550/arxiv.2306.12001), [arxiv](https://arxiv.org/abs/2306.12001)
 
-### 38. CoAuthor: Designing a Human-AI Collaborative Writing Dataset for Exploring Language Model Capabilities
+### 39. CoAuthor: Designing a Human-AI Collaborative Writing Dataset for Exploring Language Model Capabilities
 *Mina Lee, Percy Liang, Qian Yang*, 2022, CHI Conference on Human Factors in Computing Systems, 480 citations
 [doi](https://doi.org/10.1145/3491102.3502030)
 
-### 39. Deep Learning in Mining Biological Data
+### 40. Deep Learning in Mining Biological Data
 *Mufti Mahmud, M. Shamim Kaiser, T. Martin McGinnity, Amir Hussain*, 2021, Cognitive Computation, 479 citations
 [doi](https://doi.org/10.1007/s12559-020-09773-x)
 
-### 40. AI governance: themes, knowledge gaps and future agendas
+### 41. AI governance: themes, knowledge gaps and future agendas
 *Teemu Birkstedt, Matti Minkkinen, Anushree Tandon, Matti Mäntymäki*, 2023, Internet Research, 473 citations
 [doi](https://doi.org/10.1108/intr-01-2022-0042)
 
-### 41. Large language models (LLMs): survey, technical frameworks, and future challenges
+### 42. Large language models (LLMs): survey, technical frameworks, and future challenges
 *Pranjal Kumar*, 2024, Artificial Intelligence Review, 469 citations
 [doi](https://doi.org/10.1007/s10462-024-10888-y)
-
-### 42. Large Language Models for Cyber Security: A Systematic Literature Review
-*Hanxiang Xu, Shenao Wang, Ningke Li, Kailong Wang, Yanjie Zhao, Kai Chen, +3 more*, 2025, ACM Transactions on Software Engineering and Methodology, 461 citations
-[doi](https://doi.org/10.1145/3769676)
 
 ### 43. Machine learning approaches to drug response prediction: challenges and recent progress
 *George Alexandru Adam, Ladislav Rampášek, Zhaleh Safikhani, Petr Smirnov, Benjamin Haibe‐Kains, Anna Goldenberg*, 2020, npj Precision Oncology, 459 citations
@@ -316,85 +316,85 @@ Scope: Documented failure modes of AI-generated science (fabricated citations, d
 *Jing Su, Chufeng Jiang, Xin Jin, Qiao, Yuxin, Tingsong Xiao, Hongda Ma, +4 more*, 2024, arXiv (Cornell University), 254 citations
 [doi](https://doi.org/10.48550/arxiv.2402.10350), [arxiv](https://arxiv.org/abs/2402.10350)
 
-### 79. Can Large Language Models Provide Useful Feedback on Research Papers? A Large-Scale Empirical Analysis
+### 79. Preserving data privacy in machine learning systems
+*Soumia Zohra El Mestari, Gabriele Lenzini, Huseyin Demirci*, 2023, Computers & Security, 252 citations
+[doi](https://doi.org/10.1016/j.cose.2023.103605)
+
+### 80. Can Large Language Models Provide Useful Feedback on Research Papers? A Large-Scale Empirical Analysis
 *Weixin Liang, Yuhui Zhang, Hancheng Cao, Binglu Wang, Daisy Yi Ding, Xinyu Yang, +6 more*, 2024, NEJM AI, 250 citations
 [doi](https://doi.org/10.1056/aioa2400196), [arxiv](https://arxiv.org/abs/2310.01783)
 
-### 80. Deep learning for early dental caries detection in bitewing radiographs
+### 81. Deep learning for early dental caries detection in bitewing radiographs
 *Shinae Lee, Sang-Il Oh, Junik Jo, Sumi Kang, Yooseok Shin, Jeong‐Won Park*, 2021, Scientific Reports, 249 citations
 [doi](https://doi.org/10.1038/s41598-021-96368-7)
 
-### 81. A Survey on Large Language Models for Code Generation
+### 82. A Survey on Large Language Models for Code Generation
 *Juyong Jiang, Fan Wang, Jiasi Shen, Sungju Kim, Sunghun Kim*, 2025, ACM Transactions on Software Engineering and Methodology, 247 citations
 [doi](https://doi.org/10.1145/3747588)
 
-### 82. Inadequacies of Large Language Model Benchmarks in the Era of Generative Artificial Intelligence
+### 83. Inadequacies of Large Language Model Benchmarks in the Era of Generative Artificial Intelligence
 *Timothy R. McIntosh, Teo Sušnjak, Nalin Asanka Gamagedara Arachchilage, Tong Liu, Dan Xu, Paul Watters, +1 more*, 2025, IEEE Transactions on Artificial Intelligence, 243 citations
 [doi](https://doi.org/10.1109/tai.2025.3569516)
 
-### 83. Personalization of Large Language Models: A Survey
+### 84. Personalization of Large Language Models: A Survey
 *Zhehao Zhang, Ryan A. Rossi, Branislav Kveton, Yijia Shao, Diyi Yang, Hamed Zamani, +6 more*, 2024, arXiv (Cornell University), 241 citations
 [doi](https://doi.org/10.48550/arxiv.2411.00027), [arxiv](https://arxiv.org/abs/2411.00027)
 
-### 84. MultipleTesting.com: A tool for life science researchers for multiple hypothesis testing correction
+### 85. MultipleTesting.com: A tool for life science researchers for multiple hypothesis testing correction
 *Otília Menyhárt, Boglárka Weltz, Balázs Győrffy*, 2021, PLoS ONE, 236 citations
 [doi](https://doi.org/10.1371/journal.pone.0245824)
 
-### 85. Natural product drug discovery in the artificial intelligence era
+### 86. Natural product drug discovery in the artificial intelligence era
 *Fernanda I. Saldívar‐González, Victor Daniel Aldas-Bulos, José L. Medina‐Franco, Fabien Plisson*, 2021, Chemical Science, 235 citations
 [doi](https://doi.org/10.1039/d1sc04471k)
 
-### 86. Machine Learning in Psychometrics and Psychological Research
+### 87. Machine Learning in Psychometrics and Psychological Research
 *Graziella Orrù, Merylin Monaro, Ciro Conversano, Angelo Gemignani, Giuseppe Sartori*, 2020, Frontiers in Psychology, 232 citations
 [doi](https://doi.org/10.3389/fpsyg.2019.02970)
 
-### 87. Deep Learning with Microfluidics for Biotechnology
+### 88. Deep Learning with Microfluidics for Biotechnology
 *Jason Riordon, Dušan Sovilj, Scott Sanner, David A. Sinton, Edmond W. K. Young*, 2018, Trends in biotechnology, 227 citations
 [doi](https://doi.org/10.1016/j.tibtech.2018.08.005)
 
-### 88. Responsible AI Pattern Catalogue: A Collection of Best Practices for AI Governance and Engineering
+### 89. Responsible AI Pattern Catalogue: A Collection of Best Practices for AI Governance and Engineering
 *Qinghua Lu, Liming Zhu, Xiwei Xu, Jon Whittle, Didar Zowghi, Aurelie Jacquet*, 2023, ACM Computing Surveys, 225 citations
 [doi](https://doi.org/10.1145/3626234)
 
-### 89. Review of Deep Learning Methods in Robotic Grasp Detection
+### 90. Review of Deep Learning Methods in Robotic Grasp Detection
 *Shehan Caldera, Alexander Rassau, Douglas Chai*, 2018, Multimodal Technologies and Interaction, 225 citations
 [doi](https://doi.org/10.3390/mti2030057)
 
-### 90. Bias in Large Language Models: Origin, Evaluation, and Mitigation
+### 91. Bias in Large Language Models: Origin, Evaluation, and Mitigation
 *Yufei Guo, Muzhe Guo, Juntao Su, Zhou Yang, Mengqiu Zhu, Hongfei Li, +2 more*, 2026, Electronics, 223 citations
 [doi](https://doi.org/10.3390/electronics15091824)
 
-### 91. Machine learning in precision diabetes care and cardiovascular risk prediction
+### 92. Machine learning in precision diabetes care and cardiovascular risk prediction
 *Evangelos K. Oikonomou, Rohan Khera*, 2023, Cardiovascular Diabetology, 223 citations
 [doi](https://doi.org/10.1186/s12933-023-01985-3)
 
-### 92. Managing the race to the moon: Global policy and governance in Artificial Intelligence regulation—A contemporary overview and an analysis of socioeconomic consequences
+### 93. Managing the race to the moon: Global policy and governance in Artificial Intelligence regulation—A contemporary overview and an analysis of socioeconomic consequences
 *Yoshija Walter*, 2024, Discover Artificial Intelligence, 216 citations
 [doi](https://doi.org/10.1007/s44163-024-00109-4)
 
-### 93. Machine Learning for Dementia Prediction: A Systematic Review and Future Research Directions
+### 94. Machine Learning for Dementia Prediction: A Systematic Review and Future Research Directions
 *Ashir Javeed, Ana Luiza Dallora, Johan Sanmartin Berglund, Arif Ali, Liaqat Ali, Peter Anderberg*, 2023, Journal of Medical Systems, 214 citations
 [doi](https://doi.org/10.1007/s10916-023-01906-7)
 
-### 94. Machine Learning in Nutrition Research
+### 95. Machine Learning in Nutrition Research
 *Daniel Kirk, E.J. Kok, Michele Tufano, Bedir Tekinerdoğan, Edith J. M. Feskens, Guido Camps*, 2022, Advances in Nutrition, 210 citations
 [doi](https://doi.org/10.1093/advances/nmac103)
 
-### 95. The EU's AI act: A framework for collaborative governance
+### 96. The EU's AI act: A framework for collaborative governance
 *Celso Cancela Outeda*, 2024, Internet of Things, 209 citations
 [doi](https://doi.org/10.1016/j.iot.2024.101291)
 
-### 96. Mapping the Ethics of Generative AI: A Comprehensive Scoping Review
+### 97. Mapping the Ethics of Generative AI: A Comprehensive Scoping Review
 *Thilo Hagendorff*, 2024, Minds and Machines, 208 citations
 [doi](https://doi.org/10.1007/s11023-024-09694-w)
 
-### 97. The Challenges of Machine Learning: A Critical Review
+### 98. The Challenges of Machine Learning: A Critical Review
 *Enrico Barbierato, Alice Gatti*, 2024, Electronics, 201 citations
 [doi](https://doi.org/10.3390/electronics13020416)
-
-### 98. Preserving data privacy in machine learning systems
-*Soumia Zohra El Mestari, Gabriele Lenzini, Huseyin Demirci*, 2023, Computers & Security, 201 citations
-[doi](https://doi.org/10.1016/j.cose.2023.103605)
 
 ### 99. Large language models for conducting systematic reviews: on the rise, but not yet ready for use—a scoping review
 *Judith-Lisa Lieberum, Markus Toews, Maria‐Inti Metzendorf, Felix Heilmeyer, Waldemar Siemens, Christian Haverkamp, +3 more*, 2025, Journal of Clinical Epidemiology, 199 citations
@@ -424,101 +424,101 @@ Scope: Documented failure modes of AI-generated science (fabricated citations, d
 *Stephen R. Pfohl, Agata Foryciarz, Nigam Haresh Shah*, 2020, Journal of Biomedical Informatics, 188 citations
 [doi](https://doi.org/10.1016/j.jbi.2020.103621), [arxiv](https://arxiv.org/abs/2007.10306)
 
-### 106. ReviewerGPT? An Exploratory Study on Using Large Language Models for Paper Reviewing
+### 106. Application of Large Language Models in Cybersecurity: A Systematic Literature Review
+*Ismayil Jafar Hasanov, Seppo Virtanen, Antti Hakkala, Jouni Isoaho*, 2024, IEEE Access, 184 citations
+[doi](https://doi.org/10.1109/access.2024.3505983)
+
+### 107. ReviewerGPT? An Exploratory Study on Using Large Language Models for Paper Reviewing
 *Ryan Liu, Nihar B. Shah*, 2023, arXiv (Cornell University), 183 citations
 [doi](https://doi.org/10.48550/arxiv.2306.00622), [arxiv](https://arxiv.org/abs/2306.00622)
 
-### 107. Fifty years of computer analysis in chest imaging: rule-based, machine learning, deep learning
+### 108. Fifty years of computer analysis in chest imaging: rule-based, machine learning, deep learning
 *Bram van Ginneken*, 2017, Radiological Physics and Technology, 183 citations
 [doi](https://doi.org/10.1007/s12194-017-0394-5)
 
-### 108. AI and Global Governance: Modalities, Rationales, Tensions
+### 109. AI and Global Governance: Modalities, Rationales, Tensions
 *Michael Veale, Kira Matus, Robert Gorwa*, 2023, Annual Review of Law and Social Science, 179 citations
 [doi](https://doi.org/10.1146/annurev-lawsocsci-020223-040749)
 
-### 109. Big little lies: a compendium and simulation of p -hacking strategies
+### 110. Big little lies: a compendium and simulation of p -hacking strategies
 *Angelika Marlene Stefan, Felix D. Schönbrodt*, 2023, Royal Society Open Science, 177 citations
 [doi](https://doi.org/10.1098/rsos.220346)
 
-### 110. LLaMA-Reviewer: Advancing Code Review Automation with Large Language Models through Parameter-Efficient Fine-Tuning
+### 111. LLaMA-Reviewer: Advancing Code Review Automation with Large Language Models through Parameter-Efficient Fine-Tuning
 *Junyi Lu, Lei Yu, LI Xiao-jia, Yang Li, Chun Zuo*, 2023, Proceedings/Proceedings - International Symposium on Software Reliability Engineering, 174 citations
 [doi](https://doi.org/10.1109/issre59848.2023.00026)
 
-### 111. Evaluating Large Language Models in Class-Level Code Generation
+### 112. Evaluating Large Language Models in Class-Level Code Generation
 *Xueying Du, Mingwei Liu, Kaixin Wang, Hanlin Wang, Liu Jun-wei, Yixuan Chen, +4 more*, 2024, IEEE/ACM International Conference on Software Engineering (ICSE), 168 citations
 [doi](https://doi.org/10.1145/3597503.3639219)
 
-### 112. Prediction of dengue outbreak in Selangor Malaysia using machine learning techniques
+### 113. Prediction of dengue outbreak in Selangor Malaysia using machine learning techniques
 *Nurul Azam Mohd Salim, Yap Bee Wah, Caitlynn Reeves, Madison Smith, Wan Fairos Wan Yaacob, Rose Nani Mudin, +3 more*, 2021, Scientific Reports, 167 citations
 [doi](https://doi.org/10.1038/s41598-020-79193-2)
 
-### 113. Evaluating the effectiveness of large language models in abstract screening: a comparative analysis
+### 114. Evaluating the effectiveness of large language models in abstract screening: a comparative analysis
 *Michael Li, Jian‐Ping Sun, Xianming M. Tan*, 2024, Systematic Reviews, 161 citations
 [doi](https://doi.org/10.1186/s13643-024-02609-x)
 
-### 114. A Machine Learning-Oriented Survey on Tiny Machine Learning
+### 115. A Machine Learning-Oriented Survey on Tiny Machine Learning
 *Luigi Capogrosso, Federico Cunico, Dong Seon Cheng, Franco Fummi, Marco Cristani*, 2024, IEEE Access, 158 citations
 [doi](https://doi.org/10.1109/access.2024.3365349), [arxiv](https://arxiv.org/abs/2309.11932)
 
-### 115. Generic language in scientific communication
+### 116. Generic language in scientific communication
 *Jasmine M. DeJesus, Maureen A. Callanan, Graciela Solis, Susan A. Gelman*, 2019, Proceedings of the National Academy of Sciences, 158 citations
 [doi](https://doi.org/10.1073/pnas.1817706116)
 
-### 116. The ethics of using generative AI for qualitative data analysis
+### 117. The ethics of using generative AI for qualitative data analysis
 *Robert M. Davison, Hameed Chughtai, Petter Nielsen, Marco Marabelli, Federico Iannacci, van Marjolein Offenbeek, +5 more*, 2024, Information Systems Journal, 156 citations
 [doi](https://doi.org/10.1111/isj.12504)
 
-### 117. Generative AI, Research Ethics, and Higher Education Research: Insights from a Scientometric Analysis
+### 118. Generative AI, Research Ethics, and Higher Education Research: Insights from a Scientometric Analysis
 *Saba Mansoor Qadhi, Ahmed Mohammed Saleh Alduais, Youmen Chaaban, Majeda A.M. Khraisheh*, 2024, Information, 155 citations
 [doi](https://doi.org/10.3390/info15060325)
 
-### 118. A comprehensive review of large language models: issues and solutions in learning environments
+### 119. A comprehensive review of large language models: issues and solutions in learning environments
 *Tariq Shahzad, Tehseen Mazhar, Muhammad Usman Tariq, Wasim Ahmad, Khmaies Ouahada, Habib Hamam*, 2025, Discover Sustainability, 154 citations
 [doi](https://doi.org/10.1007/s43621-025-00815-8)
 
-### 119. The emergence of large language models as tools in literature reviews: a large language model-assisted systematic review
+### 120. The emergence of large language models as tools in literature reviews: a large language model-assisted systematic review
 *Dmitry Scherbakov, Nina Hubig, Vinita Gangaram Jansari, Alexander Bakumenko, Leslie Andrew Lenert*, 2025, Journal of the American Medical Informatics Association, 151 citations
 [link](https://pubmed.ncbi.nlm.nih.gov/40332983/), [doi](https://doi.org/10.1093/jamia/ocaf063)
 
-### 120. Fine-tuning and prompt engineering for large language models-based code review automation
+### 121. Fine-tuning and prompt engineering for large language models-based code review automation
 *Chanathip Pornprasit, Chakkrit Kla Tantithamthavorn*, 2024, Information and Software Technology, 151 citations
 [doi](https://doi.org/10.1016/j.infsof.2024.107523)
 
-### 121. A review of deep learning‐based approaches for deepfake content detection
+### 122. A review of deep learning‐based approaches for deepfake content detection
 *Leandro Aparecido Passos Júnior, Danilo Samuel Jodas, Kelton Augusto Pontara da Costa, Luis Antonio de Souza Jr, Douglas Rodrigues, Javier Del Ser, +2 more*, 2024, Expert Systems, 145 citations
 [doi](https://doi.org/10.1111/exsy.13570)
 
-### 122. Open Problems in Technical AI Governance
+### 123. Open Problems in Technical AI Governance
 *Anka Reuel, Ben Bucknall, Stephen Casper, Tim Fist, Lisa Soder, Onni Aarne, +6 more*, 2024, arXiv (Cornell University), 142 citations
 [doi](https://doi.org/10.48550/arxiv.2407.14981), [arxiv](https://arxiv.org/abs/2407.14981)
 
-### 123. Risks of AI scientists: prioritizing safeguarding over autonomy
+### 124. Risks of AI scientists: prioritizing safeguarding over autonomy
 *Xiangru Tang, Qiao Jin, Kunlun Zhu, Tongxin Yuan, Yichi Zhang, Wangchunshu Zhou, +6 more*, 2025, Nature Communications, 140 citations
 [doi](https://doi.org/10.1038/s41467-025-63913-1)
 
-### 124. Benefits and Harms of Large Language Models in Digital Mental Health
+### 125. Benefits and Harms of Large Language Models in Digital Mental Health
 *Munmun De Choudhury, Sachin R. Pendse, Neha Kumar*, 2023, PsyArXiv (OSF Preprints), 139 citations
 [doi](https://doi.org/10.31234/osf.io/y8ax9)
 
-### 125. Can We Trust AI Benchmarks? An Interdisciplinary Review of Current Issues in AI Evaluation
+### 126. Can We Trust AI Benchmarks? An Interdisciplinary Review of Current Issues in AI Evaluation
 *Maria Eriksson, Erasmo Purificato, Arman Noroozian, João Vinagre, Guillaume M. J. -B. Chaslot, Emilia Gómez, +1 more*, 2025, Proceedings of the AAAI/ACM Conference on AI Ethics and Society, 137 citations
 [doi](https://doi.org/10.1609/aies.v8i1.36595)
 
-### 126. On the Just-In-Time Discovery of Profit-Generating Transactions in DeFi Protocols
+### 127. On the Just-In-Time Discovery of Profit-Generating Transactions in DeFi Protocols
 *Liyi Zhou, Kaihua Qin, Antoine Cully, Benjamin Livshits, Arthur Gervais*, 2021, IEEE Symposium on Security and Privacy (S&P), 137 citations
 [doi](https://doi.org/10.1109/sp40001.2021.00113)
 
-### 127. Machine learning in crime prediction
+### 128. Machine learning in crime prediction
 *Karabo Jenga, Cagatay Catal, Gorkem Kar*, 2023, Journal of Ambient Intelligence and Humanized Computing, 135 citations
 [doi](https://doi.org/10.1007/s12652-023-04530-y)
 
-### 128. Artificial intelligence and biological misuse: Differentiating risks of language models and biological design tools
+### 129. Artificial intelligence and biological misuse: Differentiating risks of language models and biological design tools
 *Jonas B. Sandbrink*, 2023, arXiv (cs.CY), 134 citations
 [doi](https://doi.org/10.48550/arxiv.2306.13952), [arxiv](https://arxiv.org/abs/2306.13952)
-
-### 129. Application of Large Language Models in Cybersecurity: A Systematic Literature Review
-*Ismayil Jafar Hasanov, Seppo Virtanen, Antti Hakkala, Jouni Isoaho*, 2024, IEEE Access, 129 citations
-[doi](https://doi.org/10.1109/access.2024.3505983)
 
 ### 130. Potentials and pitfalls of ChatGPT and natural-language artificial intelligence models for the understanding of laboratory medicine test results. An assessment by the European Federation of Clinical Chemistry and Laboratory Medicine (EFLM) Working Group on Artificial Intelligence (WG-AI)
 *Janne Cadamuro, Federico Cabitza, Željko Debeljak, Sander De Bruyne, Glynis Frans, Salomón Martín Pérez, +4 more*, 2023, Clinical Chemistry and Laboratory Medicine (CCLM), 127 citations
@@ -640,53 +640,53 @@ Scope: Documented failure modes of AI-generated science (fabricated citations, d
 *Yun Long, Haifeng Luo, Yu Zhang*, 2024, npj Science of Learning, 91 citations
 [doi](https://doi.org/10.1038/s41539-024-00273-3)
 
-### 160. GeoGalactica: A Scientific Large Language Model in Geoscience
+### 160. Deep Learning for Software Vulnerabilities Detection Using Code Metrics
+*Mohammed Zagane, Mustapha Kamel Abdi, Mamdouh Alenezi*, 2020, IEEE Access, 91 citations
+[doi](https://doi.org/10.1109/access.2020.2988557)
+
+### 161. GeoGalactica: A Scientific Large Language Model in Geoscience
 *Zhouhan Lin, Cheng Deng, Le Zhou, Tianhang Zhang, Xu, Yi, Yutong Xu, +6 more*, 2023, arXiv (Cornell University), 89 citations
 [doi](https://doi.org/10.48550/arxiv.2401.00434), [arxiv](https://arxiv.org/abs/2401.00434)
 
-### 161. Regulatory Markets: The Future of AI Governance
+### 162. Regulatory Markets: The Future of AI Governance
 *Gillian K. Hadfield, Clark, Jack*, 2023, RePEc: Research Papers in Economics, 89 citations
 [doi](https://doi.org/10.48550/arxiv.2304.04914), [arxiv](https://arxiv.org/abs/2304.04914)
 
-### 162. Human-in-the-Loop Artificial Intelligence: A Systematic Review of Concepts, Methods, and Applications
+### 163. Human-in-the-Loop Artificial Intelligence: A Systematic Review of Concepts, Methods, and Applications
 *Konstantinos Lazaros, Aristidis G. Vrahatis, Sotiris B. Kotsiantis*, 2026, Entropy, 87 citations
 [doi](https://doi.org/10.3390/e28040377)
 
-### 163. Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent Evaluation
+### 164. Holistic Agent Leaderboard: The Missing Infrastructure for AI Agent Evaluation
 *Sayash Kapoor, Benedikt Stroebl, Peter Kirgis, Nitya Nadgir, Zachary S. Siegel, Wei, Boyi, +6 more*, 2025, arXiv (Cornell University), 87 citations
 [doi](https://doi.org/10.48550/arxiv.2510.11977), [arxiv](https://arxiv.org/abs/2510.11977)
 
-### 164. AI Research Considerations for Human Existential Safety (ARCHES)
+### 165. AI Research Considerations for Human Existential Safety (ARCHES)
 *Andrew Critch, David Krueger*, 2020, arXiv (Cornell University), 87 citations
 [doi](https://doi.org/10.48550/arxiv.2006.04948), [arxiv](https://arxiv.org/abs/2006.04948)
 
-### 165. The Importance of AI Data Governance in Large Language Models
+### 166. The Importance of AI Data Governance in Large Language Models
 *Saurabh A. Pahune, Zahid Akhtar, Venkatesh Mandapati, Kamran Siddique*, 2025, Big Data and Cognitive Computing, 86 citations
 [doi](https://doi.org/10.3390/bdcc9060147)
 
-### 166. Analysis goals, error‐cost sensitivity, and analysis hacking: Essential considerations in hypothesis testing and multiple comparisons
+### 167. Analysis goals, error‐cost sensitivity, and analysis hacking: Essential considerations in hypothesis testing and multiple comparisons
 *Sander Greenland*, 2020, Paediatric and Perinatal Epidemiology, 86 citations
 [doi](https://doi.org/10.1111/ppe.12711)
 
-### 167. Enhancing Digital Image Forgery Detection Using Transfer Learning
+### 168. Enhancing Digital Image Forgery Detection Using Transfer Learning
 *Ashgan H. Khalil, Atef Z. Ghalwash, Hala Abdel-Galil, Gouda I. Salama, Haitham A. Ghalwash*, 2023, IEEE Access, 85 citations
 [doi](https://doi.org/10.1109/access.2023.3307357)
 
-### 168. Large language models for automated scholarly paper review: A survey
+### 169. Large language models for automated scholarly paper review: A survey
 *Zhenzhen Zhuang, Jiandong Chen, Hongfeng Xu, Yuwen Jiang, Jialiang Lin*, 2025, arXiv (cs.AI), 82 citations
 [doi](https://doi.org/10.1016/j.inffus.2025.103332), [arxiv](https://arxiv.org/abs/2501.10326)
 
-### 169. The role of generative AI in academic and scientific authorship: an autopoietic perspective
+### 170. The role of generative AI in academic and scientific authorship: an autopoietic perspective
 *Steven Watson, Erik Brezovec, Jonathan Romic*, 2025, AI & Society, 80 citations
 [doi](https://doi.org/10.1007/s00146-024-02174-w)
 
-### 170. Improving measurement and prediction in personnel selection through the application of machine learning
+### 171. Improving measurement and prediction in personnel selection through the application of machine learning
 *Nick Koenig, Scott Tonidandel, Isaac Benjamin Thompson, Betsy H. Albritton, Farshad Koohifar, Georgi P. Yankov, +6 more*, 2023, Personnel Psychology, 80 citations
 [doi](https://doi.org/10.1111/peps.12608)
-
-### 171. Deep Learning for Software Vulnerabilities Detection Using Code Metrics
-*Mohammed Zagane, Mustapha Kamel Abdi, Mamdouh Alenezi*, 2020, IEEE Access, 80 citations
-[doi](https://doi.org/10.1109/access.2020.2988557)
 
 ### 172. IoTSafe: Enforcing Safety and Security Policy with Real IoT Physical Interaction Discovery
 *Wenbo Ding, Hongxin Hu, Long Cheng*, 2021, Network and Distributed System Security Symposium, 78 citations

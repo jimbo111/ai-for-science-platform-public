@@ -160,369 +160,369 @@ Scope: Hardware-description code generation, chip placement, analog circuit sizi
 *Ceyuan Yang, Yujun Shen, Bolei Zhou*, 2021, International Journal of Computer Vision, 201 citations
 [doi](https://doi.org/10.1007/s11263-020-01429-5)
 
-### 40. A Survey on Machine Learning Techniques for Routing Optimization in SDN
+### 40. PentestAgent: Incorporating LLM Agents to Automated Penetration Testing
+*Xiangmin Shen, Lingzhi Wang, Zhenyuan Li, Yan Chen, W.J. Zhao, Dawei Sun, +2 more*, 2025, ACM Asia Conference on Computer and Communications Security (ASIA CCS), 199 citations
+[doi](https://doi.org/10.1145/3708821.3733882), [arxiv](https://arxiv.org/abs/2411.05185)
+
+### 41. A Survey on Machine Learning Techniques for Routing Optimization in SDN
 *Rashid Amin, Elisa Rojas, Aqsa Aqdus, Sadia Ramzan, David Casillas-Pérez, Jose Manuel Arco*, 2021, IEEE Access, 199 citations
 [doi](https://doi.org/10.1109/access.2021.3099092)
 
-### 41. A Systematic Survey on Deep Generative Models for Graph Generation
+### 42. A Systematic Survey on Deep Generative Models for Graph Generation
 *Xiaojie Guo, Liang Zhao*, 2022, IEEE Transactions on Pattern Analysis and Machine Intelligence, 194 citations
 [doi](https://doi.org/10.1109/tpami.2022.3214832)
 
-### 42. A Physics-Informed Neural Network-based Topology Optimization (PINNTO) framework for structural optimization
+### 43. A Physics-Informed Neural Network-based Topology Optimization (PINNTO) framework for structural optimization
 *Hyogu Jeong, Jinshuai Bai, Chanaka Batuwatta-Gamage, Charith Rathnayaka, Ying Long Zhou, Yuantong Gu*, 2022, Engineering Structures, 192 citations
 [doi](https://doi.org/10.1016/j.engstruct.2022.115484)
 
-### 43. Learning Disentangled Representations with Semi-Supervised Deep Generative Models
+### 44. Learning Disentangled Representations with Semi-Supervised Deep Generative Models
 *Siddharth, N., Brooks Paige, Jan-Willem van de Meent, Alban Desmaison, Noah D. Goodman, Pushmeet Kohli, +2 more*, 2017, arXiv (Cornell University), 181 citations
 [doi](https://doi.org/10.48550/arxiv.1706.00400), [arxiv](https://arxiv.org/abs/1706.00400)
 
-### 44. RTLCoder: Outperforming GPT-3.5 in Design RTL Generation with Our Open-Source Dataset and Lightweight Solution
+### 45. RTLCoder: Outperforming GPT-3.5 in Design RTL Generation with Our Open-Source Dataset and Lightweight Solution
 *Shang Liu, Wenji Fang, Yao Lu, Qijun Zhang, Hongce Zhang, Zhiyao Xie*, 2023, arXiv (cs.PL), 177 citations
 [doi](https://doi.org/10.1109/lad62341.2024.10691788), [arxiv](https://arxiv.org/abs/2312.08617)
 
-### 45. Efficient Aerodynamic Shape Optimization with Deep-Learning-Based Geometric Filtering
+### 46. Efficient Aerodynamic Shape Optimization with Deep-Learning-Based Geometric Filtering
 *Jichao Li, Mengqi Zhang, Joaquim R. R. A. Martins, Chang Shu*, 2020, AIAA Journal, 177 citations
 [doi](https://doi.org/10.2514/1.j059254)
 
-### 46. 3D Topology Optimization using Convolutional Neural Networks
+### 47. 3D Topology Optimization using Convolutional Neural Networks
 *Saurabh Banga, Harsh Gehani, Sanket Bhilare, Sagar Patel, Levent Kara*, 2018, arXiv (cs.LG), 167 citations
 [doi](https://doi.org/10.48550/arxiv.1808.07440), [arxiv](https://arxiv.org/abs/1808.07440)
 
-### 47. ChatEDA: A Large Language Model Powered Autonomous Agent for EDA
+### 48. ChatEDA: A Large Language Model Powered Autonomous Agent for EDA
 *Haoyuan Wu, Zhuolun He, Xinyun Zhang, Xufeng Yao, Su Zheng, Haisheng Zheng, +1 more*, 2024, IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems, 164 citations
 [doi](https://doi.org/10.1109/tcad.2024.3383347), [arxiv](https://arxiv.org/abs/2308.10204)
 
-### 48. Generative chemistry: drug discovery with deep learning generative models
+### 49. Generative chemistry: drug discovery with deep learning generative models
 *Yuemin Bian, Xiang-Qun Xie*, 2020, arXiv (q-bio.BM), 163 citations
 [doi](https://doi.org/10.1007/s00894-021-04674-8), [arxiv](https://arxiv.org/abs/2008.09000)
 
-### 49. Machine-learning based design of active composite structures for 4D printing
+### 50. Machine-learning based design of active composite structures for 4D printing
 *Craig M. Hamel, Devin J. Roach, Kevin Long, Frédéric Demoly, Martin L. Dunn, Hang Jerry Qi*, 2019, Smart Materials and Structures, 161 citations
 [doi](https://doi.org/10.1088/1361-665x/ab1439)
 
-### 50. Deep generative models for peptide design
+### 51. Deep generative models for peptide design
 *Fang Wan, Daphne Kontogiorgos-Heintz, César de la Fuente‐Núñez*, 2022, Digital Discovery, 154 citations
 [doi](https://doi.org/10.1039/d1dd00024a)
 
-### 51. Antibody design using LSTM based deep generative model from phage display library for affinity maturation
+### 52. Antibody design using LSTM based deep generative model from phage display library for affinity maturation
 *Koichiro Saka, Taro Kakuzaki, Shoichi Metsugi, Daiki Kashiwagi, Kenji Yoshida, Manabu Wada, +2 more*, 2021, Scientific reports, 148 citations
 [link](https://pubmed.ncbi.nlm.nih.gov/33712669/), [doi](https://doi.org/10.1038/s41598-021-85274-7)
 
-### 52. Review: Machine learning techniques in analog/RF integrated circuit design, synthesis, layout, and test
+### 53. Review: Machine learning techniques in analog/RF integrated circuit design, synthesis, layout, and test
 *Engín Afacan, Nuno Calado Correia Lourenço, Ricardo Miguel Ferreira Martins, Günhan Dündar*, 2020, Integration, 146 citations
 [doi](https://doi.org/10.1016/j.vlsi.2020.11.006)
 
-### 53. An Efficient Analog Circuit Sizing Method Based on Machine Learning Assisted Global Optimization
+### 54. An Efficient Analog Circuit Sizing Method Based on Machine Learning Assisted Global Optimization
 *Ahmet F. Budak, Miguel Gandara, Wei Shi, David Zhigang Pan, Nan Sun, Bo Liu*, 2021, IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems, 142 citations
 [doi](https://doi.org/10.1109/tcad.2021.3081405)
 
-### 54. Wafer-scale functional circuits based on two dimensional semiconductors with fabrication optimized by machine learning
+### 55. Wafer-scale functional circuits based on two dimensional semiconductors with fabrication optimized by machine learning
 *Xinyu Chen, Yufeng Xie, Yaochen Sheng, Hongwei Tang, Zeming Wang, Yu Wang, +6 more*, 2021, Nature Communications, 137 citations
 [doi](https://doi.org/10.1038/s41467-021-26230-x)
 
-### 55. A survey of multimodal deep generative models
+### 56. A survey of multimodal deep generative models
 *Masahiro Suzuki, Yutaka Matsuo*, 2022, Advanced Robotics, 132 citations
 [doi](https://doi.org/10.1080/01691864.2022.2035253)
 
-### 56. A complete Physics-Informed Neural Network-based framework for structural topology optimization
+### 57. A complete Physics-Informed Neural Network-based framework for structural topology optimization
 *Hyogu Jeong, Chanaka Batuwatta-Gamage, Jinshuai Bai, Yi Min Xie, Charith Rathnayaka, Ying Long Zhou, +1 more*, 2023, Computer Methods in Applied Mechanics and Engineering, 128 citations
 [doi](https://doi.org/10.1016/j.cma.2023.116401)
 
-### 57. Deep Generative Models for Materials Discovery and Machine Learning-Accelerated Innovation
+### 58. Deep Generative Models for Materials Discovery and Machine Learning-Accelerated Innovation
 *Addis Fuhr, Bobby G. Sumpter*, 2022, Frontiers in Materials, 128 citations
 [doi](https://doi.org/10.3389/fmats.2022.865270)
 
-### 58. CAD-MLLM: Unifying Multimodality-Conditioned CAD Generation With MLLM
+### 59. CAD-MLLM: Unifying Multimodality-Conditioned CAD Generation With MLLM
 *Xu, Jingwei, Chenyu Wang, Zhao, Zibo, Wenyu Liu, Yi Ma, Gao, Shenghua*, 2024, arXiv (Cornell University), 127 citations
 [doi](https://doi.org/10.48550/arxiv.2411.04954), [arxiv](https://arxiv.org/abs/2411.04954)
 
-### 59. Fast and Accurate Estimation of Quality of Results in High-Level Synthesis with Machine Learning
+### 60. Fast and Accurate Estimation of Quality of Results in High-Level Synthesis with Machine Learning
 *Steve X. Dai, Yuan Joseph Zhou, Hang Zhang, Ecenur Ustun, Evangeline F. Y. Young, Zhiru Zhang*, 2018, IEEE International Symposium on Field-Programmable Custom Computing Machines (FCCM), 125 citations
 [doi](https://doi.org/10.1109/fccm.2018.00029)
 
-### 60. Deep Generative Models for Synthetic Data: A Survey
+### 61. Deep Generative Models for Synthetic Data: A Survey
 *Peter Eigenschink, Thomas Reutterer, Stefan Vamosi, Ralf Vamosi, Chang Sun, Klaudius Kalcher*, 2023, IEEE Access, 122 citations
 [doi](https://doi.org/10.1109/access.2023.3275134)
 
-### 61. Deep Generative Modeling for Protein Design
+### 62. Deep Generative Modeling for Protein Design
 *Alexey Strokach, Philip M. Kim*, 2021, arXiv (cs.LG), 122 citations
 [doi](https://doi.org/10.1016/j.sbi.2021.11.008), [arxiv](https://arxiv.org/abs/2109.13754)
 
-### 62. TONR: An exploration for a novel way combining neural network with topology optimization
+### 63. TONR: An exploration for a novel way combining neural network with topology optimization
 *Zeyu Zhang, Yu Li, Weien Zhou, Xiaoqian Chen, Wen Yao, Yong Bo Zhao*, 2021, Computer Methods in Applied Mechanics and Engineering, 117 citations
 [doi](https://doi.org/10.1016/j.cma.2021.114083)
 
-### 63. A comprehensive survey of large language models and multimodal large language models in medicine
+### 64. A comprehensive survey of large language models and multimodal large language models in medicine
 *Hanguang Xiao, Feizhong Zhou, Xingyue Liu, Tianqi Liu, Жипенг Ли, Xin Liu, +1 more*, 2024, Information Fusion, 116 citations
 [doi](https://doi.org/10.1016/j.inffus.2024.102888)
 
-### 64. Navigating the Risks: A Survey of Security and Privacy Threats in LLM-Based Agents
+### 65. Navigating the Risks: A Survey of Security and Privacy Threats in LLM-Based Agents
 *Yuyou Gan, Yi Yang, Z W, Ping He, Rui Zeng, Yiming Wang, +6 more*, 2026, ACM Transactions on Software Engineering and Methodology, 112 citations
 [doi](https://doi.org/10.1145/3807666)
 
-### 65. Deep neural operators as accurate surrogates for shape optimization
+### 66. Deep neural operators as accurate surrogates for shape optimization
 *Khemraj Shukla, Vivek Oommen, Ahmad Peyvan, Michael Penwarden, Nicholas Plewacki, Luis G. Bravo, +3 more*, 2023, Engineering Applications of Artificial Intelligence, 112 citations
 [doi](https://doi.org/10.1016/j.engappai.2023.107615)
 
-### 66. DNN-Opt: An RL Inspired Optimization for Analog Circuit Sizing using Deep Neural Networks
+### 67. DNN-Opt: An RL Inspired Optimization for Analog Circuit Sizing using Deep Neural Networks
 *Ahmet F. Budak, Prateek Bhansali, Bo Liu, Nan Sun, David Z. Pan, Chandramouli V. Kashyap*, 2021, arXiv (cs.LG), 109 citations
 [doi](https://doi.org/10.1109/dac18074.2021.9586139), [arxiv](https://arxiv.org/abs/2110.00211)
 
-### 67. Enhanced data efficiency using deep neural networks and Gaussian processes for aerodynamic design optimization
+### 68. Enhanced data efficiency using deep neural networks and Gaussian processes for aerodynamic design optimization
 *S. Ashwin Renganathan, Romit Maulik and, Jai Ahuja*, 2020, arXiv (physics.comp-ph), 109 citations
 [doi](https://doi.org/10.1016/j.ast.2021.106522), [arxiv](https://arxiv.org/abs/2008.06731)
 
-### 68. Surrogate optimization of deep neural networks for groundwater predictions
+### 69. Surrogate optimization of deep neural networks for groundwater predictions
 *Juliane Müller, Jangho Park, Reetik Kumar Sahu, Charuleka Varadharajan, Bhavna Arora, Boris A. Faybishenko, +1 more*, 2020, Journal of Global Optimization, 108 citations
 [doi](https://doi.org/10.1007/s10898-020-00912-0)
 
-### 69. Machine Learning for Design Optimization of Electromagnetic Devices: Recent Developments and Future Directions
+### 70. Machine Learning for Design Optimization of Electromagnetic Devices: Recent Developments and Future Directions
 *Yanbin Li, Gang Lei, Gerd Bramerdorfer, Sheng Peng, Xiaodong Sun, Jianguo G. Zhu*, 2021, Applied Sciences, 106 citations
 [doi](https://doi.org/10.3390/app11041627)
 
-### 70. RTLCoder: Fully Open-Source and Efficient LLM-Assisted RTL Code Generation Technique
+### 71. RTLCoder: Fully Open-Source and Efficient LLM-Assisted RTL Code Generation Technique
 *Shang Liu, Wenji Fang, Yao Lu, Jing Wang, Qijun Zhang, Hongce Zhang, +1 more*, 2024, IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems, 104 citations
 [doi](https://doi.org/10.1109/tcad.2024.3483089)
 
-### 71. A Review of Machine Learning Techniques in Analog Integrated Circuit Design Automation
+### 72. A Review of Machine Learning Techniques in Analog Integrated Circuit Design Automation
 *Rayan Mina, Chadi Jabbour, George E. Sakr*, 2022, Electronics, 101 citations
 [doi](https://doi.org/10.3390/electronics11030435)
 
-### 72. Revisiting VerilogEval: A Year of Improvements in Large-Language Models for Hardware Code Generation
+### 73. Revisiting VerilogEval: A Year of Improvements in Large-Language Models for Hardware Code Generation
 *Nathaniel Pinckney, Christopher Batten, Mingjie Liu, Haoxing Ren, Brucek Khailany*, 2024, arXiv (cs.AR), 100 citations
 [doi](https://doi.org/10.1145/3718088), [arxiv](https://arxiv.org/abs/2408.11053)
 
-### 73. Adversarial Attacks Against Deep Generative Models on Data: A Survey
+### 74. Adversarial Attacks Against Deep Generative Models on Data: A Survey
 *Hui Sun, Tianqing Zhu, Zhiqiu Zhang, Dawei Jin, Ping Xiong, Wanlei Zhou*, 2021, IEEE Transactions on Knowledge and Data Engineering, 99 citations
 [doi](https://doi.org/10.1109/tkde.2021.3130903)
 
-### 74. Understanding the Effect of Hyperparameter Optimization on Machine Learning Models for Structure Design Problems
+### 75. Understanding the Effect of Hyperparameter Optimization on Machine Learning Models for Structure Design Problems
 *Xianping Du, Hongyi Xu, Feng Zhu*, 2021, Computer-Aided Design, 99 citations
 [doi](https://doi.org/10.1016/j.cad.2021.103013), [arxiv](https://arxiv.org/abs/2007.04431)
 
-### 75. RenAIssance: A Survey Into AI Text-to-Image Generation in the Era of Large Model
+### 76. RenAIssance: A Survey Into AI Text-to-Image Generation in the Era of Large Model
 *Fengxiang Bie, Yibo Yang, Zhongzhu Zhou, Adam Ghanem, Minjia Zhang, Zhewei Yao, +6 more*, 2024, IEEE Transactions on Pattern Analysis and Machine Intelligence, 96 citations
 [doi](https://doi.org/10.1109/tpami.2024.3522305)
 
-### 76. Finite element method-enhanced neural network for forward and inverse problems
+### 77. Finite element method-enhanced neural network for forward and inverse problems
 *Rishith Ellath Meethal, Anoop Kodakkal, Mohamed Khalil, Aditya Ghantasala, Birgit Obst, Kai‐Uwe Bletzinger, +1 more*, 2023, Advanced Modeling and Simulation in Engineering Sciences, 93 citations
 [doi](https://doi.org/10.1186/s40323-023-00243-1)
 
-### 77. A deep Convolutional Neural Network for topology optimization with strong generalization ability
+### 78. A deep Convolutional Neural Network for topology optimization with strong generalization ability
 *Yiquan Zhang, Bo Peng, Xiaoyi Zhou, Cheng Xiang, Dalei Wang*, 2019, arXiv (cs.LG), 91 citations
 [doi](https://doi.org/10.48550/arxiv.1901.07761), [arxiv](https://arxiv.org/abs/1901.07761)
 
-### 78. Accelerating gradient-based topology optimization design with dual-model artificial neural networks
+### 79. Accelerating gradient-based topology optimization design with dual-model artificial neural networks
 *Chao Qian, Wenjing Ye*, 2020, Structural and Multidisciplinary Optimization, 89 citations
 [doi](https://doi.org/10.1007/s00158-020-02770-6)
 
-### 79. Pyramid: Machine Learning Framework to Estimate the Optimal Timing and Resource Usage of a High-Level Synthesis Design
+### 80. Pyramid: Machine Learning Framework to Estimate the Optimal Timing and Resource Usage of a High-Level Synthesis Design
 *Hosein Mohammadi Makrani, Farnoud Farahmand, Hossein Sayadi, Sara Bondi, Sai Manoj Pudukotai Dinakarrao, Liang Zhao, +3 more*, 2019, arXiv (cs.AR), 89 citations
 [doi](https://doi.org/10.1109/fpl.2019.00069), [arxiv](https://arxiv.org/abs/1907.12952)
 
-### 80. A Survey of Research in Large Language Models for Electronic Design Automation
+### 81. A Survey of Research in Large Language Models for Electronic Design Automation
 *Jingyu Pan, G.-S. Zhou, Chen-Chia Chang, Isaac Jacobson, Jiang Hu, Yiran Chen*, 2025, ACM Transactions on Design Automation of Electronic Systems, 88 citations
 [doi](https://doi.org/10.1145/3715324)
 
-### 81. LLM-Based Agents for Tool Learning: A Survey
+### 82. LLM-Based Agents for Tool Learning: A Survey
 *Weikai Xu, Chengrui Huang, Shen Gao, Shuo Shang*, 2025, Data Science and Engineering, 87 citations
 [doi](https://doi.org/10.1007/s41019-025-00296-9)
 
-### 82. MAGE: A Multi-Agent Engine for Automated RTL Code Generation
+### 83. MAGE: A Multi-Agent Engine for Automated RTL Code Generation
 *Yujie Zhao, Hejia Zhang, Hanxian Huang, Zhongming Yu, Jishen Zhao*, 2024, arXiv (cs.AR), 87 citations
 [doi](https://doi.org/10.1109/dac63849.2025.11133191), [arxiv](https://arxiv.org/abs/2412.07822)
 
-### 83. Agentic LLMs in the supply chain: towards autonomous multi-agent consensus-seeking
+### 84. Agentic LLMs in the supply chain: towards autonomous multi-agent consensus-seeking
 *Valeria Jannelli, Stefan Schoepf, Matthias Bickel, Torbjørn H. Netland, Alexandra Melike Brintrup*, 2025, International Journal of Production Research, 86 citations
 [doi](https://doi.org/10.1080/00207543.2025.2604311)
 
-### 84. Graph Neural Networks (GNNs) based accelerated numerical simulation
+### 85. Graph Neural Networks (GNNs) based accelerated numerical simulation
 *Chunhao Jiang, Nian-Zhong Chen*, 2023, Engineering Applications of Artificial Intelligence, 85 citations
 [doi](https://doi.org/10.1016/j.engappai.2023.106370)
 
-### 85. Airfoil GAN: encoding and synthesizing airfoils for aerodynamic shape optimization
+### 86. Airfoil GAN: encoding and synthesizing airfoils for aerodynamic shape optimization
 *Yuyang Wang, Kenji Shimada, Amir Barati Farimani*, 2023, Journal of Computational Design and Engineering, 84 citations
 [doi](https://doi.org/10.1093/jcde/qwad046)
 
-### 86. A knowledge‐enhanced deep reinforcement learning‐based shape optimizer for aerodynamic mitigation of wind‐sensitive structures
+### 87. A knowledge‐enhanced deep reinforcement learning‐based shape optimizer for aerodynamic mitigation of wind‐sensitive structures
 *Shaopeng Li, Reda Snaiki, Teng Wu*, 2021, Computer-Aided Civil and Infrastructure Engineering, 84 citations
 [doi](https://doi.org/10.1111/mice.12655)
 
-### 87. On the use of mechanics-informed models to structural engineering systems: Application of graph neural networks for structural analysis
+### 88. On the use of mechanics-informed models to structural engineering systems: Application of graph neural networks for structural analysis
 *Fabio Parisi, Sergio Ruggieri, Ruggiero Lovreglio, Maria Pia Fanti, Giuseppina Uva*, 2023, Structures, 83 citations
 [doi](https://doi.org/10.1016/j.istruc.2023.105712)
 
-### 88. OriGen:Enhancing RTL Code Generation with Code-to-Code Augmentation and Self-Reflection
+### 89. OriGen:Enhancing RTL Code Generation with Code-to-Code Augmentation and Self-Reflection
 *Fan Cui, Chenyang Yin, Kexing Zhou, Youwei Xiao, Guangyu Sun, Qiang Xu, +6 more*, 2024, arXiv (cs.AR), 82 citations
 [doi](https://doi.org/10.1145/3676536.3676830), [arxiv](https://arxiv.org/abs/2407.16237)
 
-### 89. A deep convolutional neural network for topology optimization with perceptible generalization ability
+### 90. A deep convolutional neural network for topology optimization with perceptible generalization ability
 *Dalei Wang, Xiang Cheng, Yue Pan, Airong Chen, Xiaoyi Zhou, Yiquan Zhang*, 2021, Engineering Optimization, 81 citations
 [doi](https://doi.org/10.1080/0305215x.2021.1902998)
 
-### 90. On oversampling imbalanced data with deep conditional generative models
+### 91. On oversampling imbalanced data with deep conditional generative models
 *Val Andrei Fajardo, David M. Findlay, Charu Jaiswal, Xinshang Yin, Roshanak Houmanfar, Honglei Xie, +3 more*, 2020, Expert Systems with Applications, 81 citations
 [doi](https://doi.org/10.1016/j.eswa.2020.114463)
 
-### 91. LLM4EDA: Emerging Progress in Large Language Models for Electronic Design Automation
+### 92. LLM4EDA: Emerging Progress in Large Language Models for Electronic Design Automation
 *Ruizhe Zhong, Xingbo Du, Shixiong Kai, Zhentao Tang, Siyuan Xu, Hui-Ling Zhen, +4 more*, 2023, arXiv (Cornell University), 79 citations
 [doi](https://doi.org/10.48550/arxiv.2401.12224), [arxiv](https://arxiv.org/abs/2401.12224)
 
-### 92. IronMan-Pro: Multiobjective Design Space Exploration in HLS via Reinforcement Learning and Graph Neural Network-Based Modeling
+### 93. IronMan-Pro: Multiobjective Design Space Exploration in HLS via Reinforcement Learning and Graph Neural Network-Based Modeling
 *Nan Wu, Yuan Xie, Cong Hao*, 2022, IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems, 77 citations
 [doi](https://doi.org/10.1109/tcad.2022.3185540)
 
-### 93. Machine learning predictive modelling high-level synthesis design space exploration
+### 94. Machine learning predictive modelling high-level synthesis design space exploration
 *Benjamin Carrión Schäfer, K. Wakabayashi*, 2012, IET Computers & Digital Techniques, 77 citations
 [doi](https://doi.org/10.1049/iet-cdt.2011.0115)
 
-### 94. Comprehensive Verilog Design Problems: A Next-Generation Benchmark Dataset for Evaluating Large Language Models and Agents on RTL Design and Verification
+### 95. Comprehensive Verilog Design Problems: A Next-Generation Benchmark Dataset for Evaluating Large Language Models and Agents on RTL Design and Verification
 *Nathaniel Pinckney, Chenhui Deng, Chia-Tung Ho, Yun-Da Tsai, Mingjie Liu, Wenfei Zhou, +2 more*, 2025, arXiv (cs.LG), 76 citations
 [doi](https://doi.org/10.48550/arxiv.2506.14074), [arxiv](https://arxiv.org/abs/2506.14074)
 
-### 95. A Reconfigurable Neural Network ASIC for Detector Front-End Data Compression at the HL-LHC
+### 96. A Reconfigurable Neural Network ASIC for Detector Front-End Data Compression at the HL-LHC
 *Giuseppe Di Guglielmo, Farah Fahim, Christian Herwig, Manuel Blanco Valentin, Javier Duarte, Cristian Gingu, +6 more*, 2021, IEEE Transactions on Nuclear Science, 74 citations
 [doi](https://doi.org/10.1109/tns.2021.3087100), [arxiv](https://arxiv.org/abs/2105.01683)
 
-### 96. LayoutCopilot: An LLM-Powered Multiagent Collaborative Framework for Interactive Analog Layout Design
+### 97. LayoutCopilot: An LLM-Powered Multiagent Collaborative Framework for Interactive Analog Layout Design
 *Bingyang Liu, Haoyi Zhang, Xiaohan Gao, Zichen Kong, Xiyuan Tang, Yibo Lin, +2 more*, 2025, IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems, 73 citations
 [doi](https://doi.org/10.1109/tcad.2025.3529805)
 
-### 97. Beyond Statistical Similarity: Rethinking Metrics for Deep Generative Models in Engineering Design
+### 98. Beyond Statistical Similarity: Rethinking Metrics for Deep Generative Models in Engineering Design
 *Lyle Regenwetter, Akash Srivastava, Dan Gutfreund, Faez Ahmed*, 2023, arXiv (cs.LG), 72 citations
 [doi](https://doi.org/10.1016/j.cad.2023.103609), [arxiv](https://arxiv.org/abs/2302.02913)
 
-### 98. Query2CAD: Generating CAD models using natural language queries
+### 99. Query2CAD: Generating CAD models using natural language queries
 *Akshay Badagabettu, Sai Sravan Yarlagadda, Amir Barati Farimani*, 2024, arXiv (Cornell University), 71 citations
 [doi](https://doi.org/10.48550/arxiv.2406.00144), [arxiv](https://arxiv.org/abs/2406.00144)
 
-### 99. Deep Generative Models with Learnable Knowledge Constraints
+### 100. Deep Generative Models with Learnable Knowledge Constraints
 *Zhiting Hu, Zichao Yang, Ruslan Salakhutdinov, Xiaodan Liang, Lianhui Qin, Haoye Dong, +1 more*, 2018, arXiv (Cornell University), 70 citations
 [doi](https://doi.org/10.48550/arxiv.1806.09764), [arxiv](https://arxiv.org/abs/1806.09764)
 
-### 100. Data-driven topology design using a deep generative model
+### 101. Data-driven topology design using a deep generative model
 *Shintaro Yamasaki, Kentaro Yaji, Kikuo FUJITA*, 2021, Structural and Multidisciplinary Optimization, 68 citations
 [doi](https://doi.org/10.1007/s00158-021-02926-y)
 
-### 101. Robustness of Graph Neural Networks at Scale
+### 102. Robustness of Graph Neural Networks at Scale
 *Geisler, Simon, Schmidt, Tobias, Hakan Şirin, Daniel Zügner, Aleksandar Bojchevski, Stephan Günnemann*, 2021, arXiv (Cornell University), 68 citations
 [doi](https://doi.org/10.48550/arxiv.2110.14038), [arxiv](https://arxiv.org/abs/2110.14038)
 
-### 102. AB-UPT: Scaling Neural CFD Surrogates for High-Fidelity Automotive Aerodynamics Simulations via Anchored-Branched Universal Physics Transformers
+### 103. AB-UPT: Scaling Neural CFD Surrogates for High-Fidelity Automotive Aerodynamics Simulations via Anchored-Branched Universal Physics Transformers
 *Benedikt Alkin, Maurits Bleeker, Kurle, Richard, Tobias Kronlachner, Reinhard Sonnleitner, Matthias Dorfer, +1 more*, 2025, arXiv (Cornell University), 67 citations
 [doi](https://doi.org/10.48550/arxiv.2502.09692), [arxiv](https://arxiv.org/abs/2502.09692)
 
-### 103. Deep-learning-based aerodynamic shape optimization of rotor airfoils to suppress dynamic stall
+### 104. Deep-learning-based aerodynamic shape optimization of rotor airfoils to suppress dynamic stall
 *Jiaqi Liu, Rongqian Chen, Jinhua Lou, Yue Hu, Yancheng You*, 2023, Aerospace Science and Technology, 67 citations
 [doi](https://doi.org/10.1016/j.ast.2022.108089)
 
-### 104. Generating Interesting Scientific Ideas using Knowledge Graphs and LLMs: Evaluations with 100 Research Group Leaders
+### 105. Generating Interesting Scientific Ideas using Knowledge Graphs and LLMs: Evaluations with 100 Research Group Leaders
 *Xuemei Gu, Mario Krenn*, 2024, arXiv (cs.AI), 65 citations
 [doi](https://doi.org/10.1073/pnas.2611349123), [arxiv](https://arxiv.org/abs/2405.17044)
 
-### 105. Generating CAD Code with Vision-Language Models for 3D Designs
+### 106. Generating CAD Code with Vision-Language Models for 3D Designs
 *Kamel Alrashedy, Pradyumna Tambwekar, Zulfiqar Zaidi, Megan Langwasser, Wei Xu, Matthew Gombolay*, 2024, arXiv (Cornell University), 65 citations
 [doi](https://doi.org/10.48550/arxiv.2410.05340), [arxiv](https://arxiv.org/abs/2410.05340)
 
-### 106. CAD-Llama: Leveraging Large Language Models for Computer-Aided Design Parametric 3D Model Generation
+### 107. CAD-Llama: Leveraging Large Language Models for Computer-Aided Design Parametric 3D Model Generation
 *Jiahao Li, Weijian Ma, Xueyang Li, Yunzhong Lou, Guichun Zhou, Xiangdong Zhou*, 2025, arXiv (cs.CV), 64 citations
 [doi](https://doi.org/10.1109/cvpr52734.2025.01730), [arxiv](https://arxiv.org/abs/2505.04481)
 
-### 107. DrivAerML: High-Fidelity Computational Fluid Dynamics Dataset for Road-Car External Aerodynamics
+### 108. DrivAerML: High-Fidelity Computational Fluid Dynamics Dataset for Road-Car External Aerodynamics
 *Neil Ashton, Charles Mockett, Marian Fuchs, Louis Fliessbach, Hendrik Hetmann, Thilo Knacke, +6 more*, 2024, arXiv (Cornell University), 62 citations
 [doi](https://doi.org/10.48550/arxiv.2408.11969), [arxiv](https://arxiv.org/abs/2408.11969)
 
-### 108. A Parametric Level Set Method for Topology Optimization Based on Deep Neural Network
+### 109. A Parametric Level Set Method for Topology Optimization Based on Deep Neural Network
 *Hao Deng, Albert C. To*, 2021, Journal of Mechanical Design, 62 citations
 [doi](https://doi.org/10.1115/1.4050105)
 
-### 109. Text-to-CadQuery: A New Paradigm for CAD Generation with Scalable Large Model Capabilities
+### 110. Text-to-CadQuery: A New Paradigm for CAD Generation with Scalable Large Model Capabilities
 *Haoyang Xie, Feng Ju*, 2025, arXiv (cs.AI), 61 citations
 [doi](https://doi.org/10.48550/arxiv.2505.06507), [arxiv](https://arxiv.org/abs/2505.06507)
 
-### 110. Design Optimization of Truss Structures Using a Graph Neural Network-Based Surrogate Model
+### 111. Design Optimization of Truss Structures Using a Graph Neural Network-Based Surrogate Model
 *Navid Nourian, Mamdouh El‐Badry, Maziar Jamshidi*, 2023, Algorithms, 61 citations
 [doi](https://doi.org/10.3390/a16080380)
 
-### 111. Graph Neural Network-based surrogate model for granular flows
+### 112. Graph Neural Network-based surrogate model for granular flows
 *Yong-Jin Choi, Krishna Kumar*, 2023, Computers and Geotechnics, 61 citations
 [doi](https://doi.org/10.1016/j.compgeo.2023.106015)
 
-### 112. Generating three-dimensional structural topologies via a U-Net convolutional neural network
+### 113. Generating three-dimensional structural topologies via a U-Net convolutional neural network
 *Shuai Zheng, Zhenzhen He, Honglei Liu*, 2020, Thin-Walled Structures, 61 citations
 [doi](https://doi.org/10.1016/j.tws.2020.107263)
 
-### 113. LLM4CAD: Multimodal Large Language Models for Three-Dimensional Computer-Aided Design Generation
+### 114. LLM4CAD: Multimodal Large Language Models for Three-Dimensional Computer-Aided Design Generation
 *Xingang Li, Yuewan Sun, Zhenghui Sha*, 2024, Journal of Computing and Information Science in Engineering, 60 citations
 [doi](https://doi.org/10.1115/1.4067085)
 
-### 114. Machine Learning Based Routing Congestion Prediction in FPGA High-Level Synthesis
+### 115. Machine Learning Based Routing Congestion Prediction in FPGA High-Level Synthesis
 *Jieru Zhao, Tingyuan Liang, Sharad Sinha, Wei Zhang*, 2019, arXiv (cs.DC), 59 citations
 [doi](https://doi.org/10.23919/date.2019.8714724), [arxiv](https://arxiv.org/abs/1905.03852)
 
-### 115. Deep Verifier Networks: Verification of Deep Discriminative Models with Deep Generative Models
+### 116. Deep Verifier Networks: Verification of Deep Discriminative Models with Deep Generative Models
 *Tong Che, Xiaofeng Liu, Site Li, Yubin Ge, Ruixiang Zhang, Caiming Xiong, +1 more*, 2021, Proceedings of the AAAI Conference on Artificial Intelligence, 58 citations
 [doi](https://doi.org/10.1609/aaai.v35i8.16862)
 
-### 116. Optimum design of a seat bracket using artificial neural networks and dandelion optimization algorithm
+### 117. Optimum design of a seat bracket using artificial neural networks and dandelion optimization algorithm
 *Mehmet Umut Erdaş, Mehmet Kopar, Betül Sultan Yıldız, Ali Rıza Yıldız*, 2023, Materials Testing, 57 citations
 [doi](https://doi.org/10.1515/mt-2023-0201)
 
-### 117. Towards LLM-Powered Verilog RTL Assistant: Self-Verification and Self-Correction
+### 118. Towards LLM-Powered Verilog RTL Assistant: Self-Verification and Self-Correction
 *Hanxian Huang, Zhenghan Lin, Zixuan Wang, Xin Chen, Ke Ding, Jishen Zhao*, 2024, arXiv (cs.PL), 56 citations
 [doi](https://doi.org/10.48550/arxiv.2406.00115), [arxiv](https://arxiv.org/abs/2406.00115)
 
-### 118. AutoVCoder: A Systematic Framework for Automated Verilog Code Generation using LLMs
+### 119. AutoVCoder: A Systematic Framework for Automated Verilog Code Generation using LLMs
 *Mingzhe Gao, Jieru Zhao, Zhe Lin, Wenchao Ding, Xiaofeng Hou, Yu Feng, +2 more*, 2024, arXiv (cs.AR), 56 citations
 [doi](https://doi.org/10.1109/iccd63220.2024.00033), [arxiv](https://arxiv.org/abs/2407.18333)
 
-### 119. CAD-Coder: Text-to-CAD Generation with Chain-of-Thought and Geometric Reward
+### 120. CAD-Coder: Text-to-CAD Generation with Chain-of-Thought and Geometric Reward
 *Yandong Guan, Xilin Wang, Ximing Xing, Jing Zhang, Dong Xu, Qian Yu*, 2025, arXiv (cs.GR), 55 citations
 [doi](https://doi.org/10.52202/085713-1999), [arxiv](https://arxiv.org/abs/2505.19713)
 
-### 120. OpenLLM-RTL: Open Dataset and Benchmark for LLM-Aided Design RTL Generation
+### 121. OpenLLM-RTL: Open Dataset and Benchmark for LLM-Aided Design RTL Generation
 *Shang Liu, Yao Lu, Wenji Fang, Mengming Li, Zhiyao Xie*, 2024, (unknown venue), 54 citations
 [doi](https://doi.org/10.1145/3676536.3697118)
 
-### 121. Machine-learning based simulated annealer method for high level synthesis design space exploration
+### 122. Machine-learning based simulated annealer method for high level synthesis design space exploration
 *Anushree Mahapatra, Benjamin Carrión Schäfer*, 2014, Electronic System Level Synthesis Conference (ESLsyn), 54 citations
 [doi](https://doi.org/10.1109/eslsyn.2014.6850383)
 
-### 122. Transfer Learning for Design-Space Exploration with High-Level Synthesis
+### 123. Transfer Learning for Design-Space Exploration with High-Level Synthesis
 *Jihye Kwon, Luca P. Carloni*, 2020, ACM/IEEE Workshop on Machine Learning for CAD (MLCAD), 53 citations
 [doi](https://doi.org/10.1145/3380446.3430636)
 
-### 123. Multidisciplinary Design Optimization of Aerial Vehicles: A Review of Recent Advancements
+### 124. Multidisciplinary Design Optimization of Aerial Vehicles: A Review of Recent Advancements
 *Αθανάσιος Παπαγεωργίου, Mehdi Tarkian, Kristian Amadori, Johan Ölvander*, 2018, International Journal of Aerospace Engineering, 52 citations
 [doi](https://doi.org/10.1155/2018/4258020)
 
-### 124. VLSI Extreme Learning Machine: A Design Space Exploration
+### 125. VLSI Extreme Learning Machine: A Design Space Exploration
 *Enyi Yao, Arindam Basu*, 2016, IEEE Transactions on Very Large Scale Integration (VLSI) Systems, 51 citations
 [doi](https://doi.org/10.1109/tvlsi.2016.2558842)
 
-### 125. Benchmarking study of deep generative models for inverse polymer design
+### 126. Benchmarking study of deep generative models for inverse polymer design
 *Tianle Yue, Lei Tao, Vikas Varshney, Ying Li*, 2025, Digital Discovery, 50 citations
 [doi](https://doi.org/10.1039/d4dd00395k)
 
-### 126. ProAgent: From Robotic Process Automation to Agentic Process Automation
+### 127. ProAgent: From Robotic Process Automation to Agentic Process Automation
 *Yining Ye, Cong, Xin, Tian, Shizuo, Jiannan Cao, Wang, Hao, Yujia Qin, +6 more*, 2023, arXiv (Cornell University), 50 citations
 [doi](https://doi.org/10.48550/arxiv.2311.10751), [arxiv](https://arxiv.org/abs/2311.10751)
 
-### 127. Graded multiscale topology optimization using neural networks
+### 128. Graded multiscale topology optimization using neural networks
 *Aaditya Chandrasekhar, Saketh Sridhara, Krishnan Suresh*, 2022, Advances in Engineering Software, 50 citations
 [doi](https://doi.org/10.1016/j.advengsoft.2022.103359)
 
-### 128. On Joint Learning for Solving Placement and Routing in Chip Design
+### 129. On Joint Learning for Solving Placement and Routing in Chip Design
 *Cheng, Ruoyu, Junchi Yan*, 2021, arXiv (Cornell University), 50 citations
 [doi](https://doi.org/10.48550/arxiv.2111.00234), [arxiv](https://arxiv.org/abs/2111.00234)
 
-### 129. Metamodel-based multidisciplinary design optimization methods for aerospace system
+### 130. Metamodel-based multidisciplinary design optimization methods for aerospace system
 *Renhe Shi, Teng Long, Nianhui Ye, Yufei Wu, Zhao Wei, Zhenyu Liu*, 2021, Astrodynamics, 49 citations
 [doi](https://doi.org/10.1007/s42064-021-0109-x)
-
-### 130. PentestAgent: Incorporating LLM Agents to Automated Penetration Testing
-*Xiangmin Shen, Lingzhi Wang, Zhenyuan Li, Yan Chen, W.J. Zhao, Dawei Sun, +2 more*, 2025, ACM Asia Conference on Computer and Communications Security (ASIA CCS), 48 citations
-[doi](https://doi.org/10.1145/3708821.3733882)
 
 ### 131. Text-to-CAD Generation Through Infusing Visual Feedback in Large Language Models
 *Ruiyu Wang, Yu Yuan, Shizhao Sun, Jiang Bian*, 2025, arXiv (cs.CV), 48 citations

@@ -394,7 +394,7 @@ Scope: Design-build-test-learn cycles in biofoundries: strain and pathway design
 
 ### 98. Flooding spread of manipulated knowledge in LLM-based multi-agent communities
 *Tianjie Ju, Yiting Wang, Yi Hua, Xinbei Ma, Pengzhou Cheng, Haodong Zhao, +5 more*, 2026, Science China Information Sciences, 102 citations
-[doi](https://doi.org/10.1007/s11432-024-4663-2)
+[doi](https://doi.org/10.1007/s11432-024-4663-2), [arxiv](https://arxiv.org/abs/2407.07791)
 
 ### 99. Synthetic biology tools for environmental protection
 *Javad Aminian-Dehkordi, Shadi Rahimi, Mehdi Golzar-Ahmadi, Amritpal Singh, Javiera López, Rodrigo Ledesma‐Amaro, +1 more*, 2023, Biotechnology Advances, 101 citations

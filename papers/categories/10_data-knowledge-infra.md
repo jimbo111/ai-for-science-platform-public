@@ -32,25 +32,25 @@ Scope: Literature and data infrastructure: retrieval-augmented generation, infor
 *Yi Luan, Luheng He, Mari Ostendorf, Hannaneh Hajishirzi*, 2018, arXiv (cs.CL), 367 citations
 [doi](https://doi.org/10.18653/v1/d18-1360), [arxiv](https://arxiv.org/abs/1808.09602)
 
-### 8. MatSciBERT: A Materials Domain Language Model for Text Mining and Information Extraction
+### 8. Agentic Large Language Models, a survey
+*Aske Plaat, Max van Duijn, Niki van Stein, Mike Preuss, Peter van der Putten, Kees Joost Batenburg*, 2025, arXiv (cs.AI), 361 citations
+[doi](https://doi.org/10.1613/jair.1.18675), [arxiv](https://arxiv.org/abs/2503.23037)
+
+### 9. MatSciBERT: A Materials Domain Language Model for Text Mining and Information Extraction
 *Tanishq Gupta, Mohd Zaki, N. M. Anoop Krishnan, Mausam*, 2021, arXiv (cs.CL), 282 citations
 [doi](https://doi.org/10.1038/s41524-022-00784-w), [arxiv](https://arxiv.org/abs/2109.15290)
 
-### 9. Generative agent-based modeling with actions grounded in physical, social, or digital space using Concordia
+### 10. Generative agent-based modeling with actions grounded in physical, social, or digital space using Concordia
 *Alexander Sasha Vezhnevets, John P. Agapiou, Avia Aharon, Ron Ziv, Jayd Matyas, Edgar A. Duéñez-Guzmán, +4 more*, 2023, arXiv (cs.AI), 186 citations
 [doi](https://doi.org/10.48550/arxiv.2312.03664), [arxiv](https://arxiv.org/abs/2312.03664)
 
-### 10. Interpretable Time Series Classification using Linear Models and Multi-resolution Multi-domain Symbolic Representations
+### 11. Interpretable Time Series Classification using Linear Models and Multi-resolution Multi-domain Symbolic Representations
 *Thach Le Nguyen, Severin Gsponer, Iulia Ilie, Martin O'Reilly, Georgiana Ifrim*, 2020, arXiv (cs.LG), 94 citations
 [doi](https://doi.org/10.1007/s10618-019-00633-3), [arxiv](https://arxiv.org/abs/2006.01667)
 
-### 11. Evaluation of text data mining for database curation: lessons learned from the KDD Challenge Cup
+### 12. Evaluation of text data mining for database curation: lessons learned from the KDD Challenge Cup
 *Alexander S. Yeh, Lynette Hirschman, Alexander A. Morgan*, 2003, arXiv (cs.CL), 88 citations
 [doi](https://doi.org/10.1093/bioinformatics/btg1046), [arxiv](https://arxiv.org/abs/cs/0308032)
-
-### 12. Agentic Large Language Models, a survey
-*Aske Plaat, Max van Duijn, Niki van Stein, Mike Preuss, Peter van der Putten, Kees Joost Batenburg*, 2025, arXiv (cs.AI), 74 citations
-[doi](https://doi.org/10.1613/jair.1.18675), [arxiv](https://arxiv.org/abs/2503.23037)
 
 ### 13. HPC-Coder: Modeling Parallel Programs using Large Language Models
 *Daniel Nichols, Aniruddha Marathe, Harshitha Menon, Todd Gamblin, Abhinav Bhatele*, 2023, arXiv (cs.DC), 73 citations

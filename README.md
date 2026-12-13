@@ -1,7 +1,7 @@
 <h1>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/figures/banner-dark.svg">
-  <img src="docs/figures/banner-light.svg" width="100%" alt="AI-for-Science Platform. Cited answers from 67,717 papers; every sentence is checked against the passage it cites.">
+  <img src="docs/figures/banner-light.svg" width="100%" alt="AI-for-Science Platform. Cited answers from 70,841 papers; every sentence is checked against the passage it cites.">
 </picture>
 </h1>
 
@@ -357,15 +357,15 @@ stays valid when tests depend on each other. See
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/figures/corpus-assembly-dark.svg">
-  <img src="docs/figures/corpus-assembly-light.svg" alt="Six paper sources feed a merge step that deduplicates by DOI, then arXiv id, then PMID, then normalized title, and writes 67,717 papers into seven files of at most 10,000.">
+  <img src="docs/figures/corpus-assembly-light.svg" alt="Six paper sources feed a merge step that deduplicates by DOI, then arXiv id, then PMID, then normalized title, and writes 70,841 papers into eight files of at most 10,000.">
 </picture>
 
-The corpus holds 67,717 papers in 35 categories, including 67 hand-picked, widely cited landmark
-papers. The records are in seven files, `papers/papers-0001.json` to `papers-0007.json` (10,000
-each, 7,708 in the last); the program refers to them by the single name `papers/papers.json`. By
-first source: arXiv 41,825; PubMed 13,470; OpenAlex 9,175; bioRxiv 2,402; medRxiv 791; hand-curated 54.
+The corpus holds 70,841 papers in 35 categories, including 67 hand-picked, widely cited landmark
+papers. The records are in eight files, `papers/papers-0001.json` to `papers-0008.json` (10,000
+each, 841 in the last); the program refers to them by the single name `papers/papers.json`. By
+first source: arXiv 42,964; PubMed 13,470; OpenAlex 11,160; bioRxiv 2,402; medRxiv 791; hand-curated 54.
 
-The public copy's index has 67,717 passages, one title per paper. In the copy with abstracts, which
+The public copy's index has 70,841 passages, one title per paper. In the copy with abstracts, which
 is not redistributed, 67,086 records have an abstract and the stub-model index has 191,492 passages.
 [`papers/README.md`](papers/README.md) is a generated overview of the corpus.
 

@@ -172,3153 +172,3153 @@ Scope: Automated theorem proving, mathematical reasoning, algorithm discovery an
 *Ziyin Zhang, Jiahao Xu, Zhiwei He, Tian Liang, Qiuzhi Liu, Yansi Li, +6 more*, 2025, arXiv (cs.CL), 25 citations
 [doi](https://doi.org/10.48550/arxiv.2505.23754), [arxiv](https://arxiv.org/abs/2505.23754)
 
-### 43. CriticLean: Critic-Guided Reinforcement Learning for Mathematical Formalization
+### 43. AICrypto: Evaluating Cryptography Capabilities of Large Language Models
+*Yu Wang, Yijian Liu, Liheng Ji, Han Luo, Wenjie Li, Xiaofei Zhou, +6 more*, 2025, arXiv (cs.CR), 25 citations
+[doi](https://doi.org/10.48550/arxiv.2507.09580), [arxiv](https://arxiv.org/abs/2507.09580)
+
+### 44. CriticLean: Critic-Guided Reinforcement Learning for Mathematical Formalization
 *Zhongyuan Peng, Yifan Yao, Kaijing Ma, Shuyue Guo, Yizhe Li, Yichi Zhang, +6 more*, 2026, Proceedings of the conference - Association for Computational Linguistics. Meeting, 23 citations
 [doi](https://doi.org/10.18653/v1/2026.acl-long.139)
 
-### 44. Chemical Foundation Model Guided Design of High Ionic Conductivity Electrolyte Formulations
+### 45. Chemical Foundation Model Guided Design of High Ionic Conductivity Electrolyte Formulations
 *Murtaza Zohair, Vidushi Sharma, Eduardo A. Soares, Khanh Nguyen, Maxwell Giammona, Linda Sundberg, +3 more*, 2025, arXiv (cond-mat.mtrl-sci), 23 citations
 [doi](https://doi.org/10.1038/s41524-025-01774-4), [arxiv](https://arxiv.org/abs/2503.14878)
 
-### 45. Brains vs. Bytes: Evaluating LLM Proficiency in Olympiad Mathematics
+### 46. Brains vs. Bytes: Evaluating LLM Proficiency in Olympiad Mathematics
 *Hamed Mahdavi, Alireza Hashemi, Majid Daliri, Pegah Mohammadipour, Alireza Farhadi, Samira Malek, +3 more*, 2025, arXiv (cs.AI), 22 citations
 [doi](https://doi.org/10.48550/arxiv.2504.01995), [arxiv](https://arxiv.org/abs/2504.01995)
 
-### 46. Progressive Mastery: Customized Curriculum Learning with Guided Prompting for Mathematical Reasoning
+### 47. Progressive Mastery: Customized Curriculum Learning with Guided Prompting for Mathematical Reasoning
 *Muling Wu, Qian, Qi, Liu, Wenhao, Xiaohua Wang, Zisu Huang, Di Liang, +6 more*, 2025, arXiv (Cornell University), 21 citations
 [doi](https://doi.org/10.48550/arxiv.2506.04065), [arxiv](https://arxiv.org/abs/2506.04065)
 
-### 47. Learning-assisted Theorem Proving with Millions of Lemmas
+### 48. Learning-assisted Theorem Proving with Millions of Lemmas
 *Cezary Kaliszyk, Josef Urban*, 2014, arXiv (cs.AI), 21 citations
 [doi](https://doi.org/10.1016/j.jsc.2014.09.032), [arxiv](https://arxiv.org/abs/1402.3578)
 
-### 48. Towards Scientific Discovery with Generative AI: Progress, Opportunities, and Challenges
+### 49. Towards Scientific Discovery with Generative AI: Progress, Opportunities, and Challenges
 *Chandan K Reddy, Parshin Shojaee*, 2024, arXiv (cs.LG), 17 citations
 [doi](https://doi.org/10.1609/aaai.v39i27.35084), [arxiv](https://arxiv.org/abs/2412.11427)
 
-### 49. DrugGen: Advancing Drug Discovery with Large Language Models and Reinforcement Learning Feedback
+### 50. DrugGen: Advancing Drug Discovery with Large Language Models and Reinforcement Learning Feedback
 *Mahsa Sheikholeslami, Navid Mazrouei, Yousof Gheisari, Afshin Fasihi, Matin Irajpour, Ali Motahharynia*, 2024, arXiv (q-bio.QM), 15 citations
 [doi](https://doi.org/10.1038/s41598-025-98629-1), [arxiv](https://arxiv.org/abs/2411.14157)
 
-### 50. PSO-Optimized Hopfield Neural Network-Based Multipath Routing for Mobile Ad-hoc Networks
+### 51. PSO-Optimized Hopfield Neural Network-Based Multipath Routing for Mobile Ad-hoc Networks
 *Mansour Sheikhan, Ehsan Hemmati*, 2017, arXiv (cs.NE), 15 citations
 [doi](https://doi.org/10.1080/18756891.2012.696921), [arxiv](https://arxiv.org/abs/1712.07019)
 
-### 51. Automatic Discovery of Interpretable Planning Strategies
+### 52. Automatic Discovery of Interpretable Planning Strategies
 *Julian Skirzyński, Frederic Becker, Falk Lieder*, 2020, arXiv (cs.LG), 14 citations
 [doi](https://doi.org/10.1007/s10994-021-05963-2), [arxiv](https://arxiv.org/abs/2005.11730)
 
-### 52. Deep Causal Learning: Representation, Discovery and Inference
+### 53. Deep Causal Learning: Representation, Discovery and Inference
 *Zizhen Deng, Xiaolong Zheng, Hu Tian, Daniel Dajun Zeng*, 2022, arXiv (cs.LG), 11 citations
 [doi](https://doi.org/10.1145/3762179), [arxiv](https://arxiv.org/abs/2211.03374)
 
-### 53. P1: Mastering Physics Olympiads with Reinforcement Learning
+### 54. P1: Mastering Physics Olympiads with Reinforcement Learning
 *Jiacheng Chen, Qianjia Cheng, Fangchen Yu, Wan, Haiyuan, Yuchen Zhang, Shenghe Zheng, +6 more*, 2025, arXiv (Cornell University), 10 citations
 [doi](https://doi.org/10.48550/arxiv.2511.13612), [arxiv](https://arxiv.org/abs/2511.13612)
 
-### 54. Automatically Differentiable Model Updating (ADiMU): conventional, hybrid, and neural network material model discovery including history-dependency
+### 55. Automatically Differentiable Model Updating (ADiMU): conventional, hybrid, and neural network material model discovery including history-dependency
 *Bernardo P. Ferreira, Miguel A. Bessa*, 2025, arXiv (math.NA), 8 citations
 [doi](https://doi.org/10.1016/j.jmps.2025.106408), [arxiv](https://arxiv.org/abs/2505.07801)
 
-### 55. LogicPuzzleRL: Cultivating Robust Mathematical Reasoning in LLMs via Reinforcement Learning
+### 56. LogicPuzzleRL: Cultivating Robust Mathematical Reasoning in LLMs via Reinforcement Learning
 *Zhen Hao Wong, Deng, Jingwen, Runming He, Chen, Zirong, Qijie You, Hejun Dong, +4 more*, 2025, arXiv (Cornell University), 8 citations
 [doi](https://doi.org/10.48550/arxiv.2506.04821), [arxiv](https://arxiv.org/abs/2506.04821)
 
-### 56. Unlocking Reasoning Capabilities in LLMs via Reinforcement Learning Exploration
+### 57. Unlocking Reasoning Capabilities in LLMs via Reinforcement Learning Exploration
 *Wenhao Deng, Long Wei, Yu, Chenglei, Tailin Wu*, 2025, arXiv (Cornell University), 8 citations
 [doi](https://doi.org/10.48550/arxiv.2510.03865), [arxiv](https://arxiv.org/abs/2510.03865)
 
-### 57. Graph-attention-based Casual Discovery with Trust Region-navigated Clipping Policy Optimization
+### 58. Graph-attention-based Casual Discovery with Trust Region-navigated Clipping Policy Optimization
 *Shixuan Liu, Yanghe Feng, Keyu Wu, Guangquan Cheng, Jincai Huang, Zhong Liu*, 2024, arXiv (cs.LG), 8 citations
 [doi](https://doi.org/10.1109/tcyb.2021.3116762), [arxiv](https://arxiv.org/abs/2412.19578)
 
-### 58. Deep Generative Symbolic Regression
+### 59. Deep Generative Symbolic Regression
 *Samuel Holt, Zhaozhi Qian, Mihaela van der Schaar*, 2023, arXiv (cs.LG), 8 citations
 [doi](https://doi.org/10.48550/arxiv.2401.00282), [arxiv](https://arxiv.org/abs/2401.00282)
 
-### 59. Intern-S1-MO: Long-horizon Reasoning Agent for Olympiad?Level Mathematical Problem Solving
+### 60. Intern-S1-MO: Long-horizon Reasoning Agent for Olympiad?Level Mathematical Problem Solving
 *Yuzhe Gu, Songyang Gao, Zijian Wu, Lingkai Kong, Zhang, Wenwei, 蔡中瑞, +6 more*, 2025, arXiv (Cornell University), 7 citations
 [doi](https://doi.org/10.48550/arxiv.2512.10739), [arxiv](https://arxiv.org/abs/2512.10739)
 
-### 60. A Supervised STDP-based Training Algorithm for Living Neural Networks
+### 61. A Supervised STDP-based Training Algorithm for Living Neural Networks
 *Yuan Zeng, Kevin Devincentis, Yao Xiao, Zubayer Ibne Ferdous, Xiaochen Guo, Zhiyuan Yan, +1 more*, 2017, arXiv (cs.NE), 7 citations
 [doi](https://doi.org/10.1109/icassp.2018.8462502), [arxiv](https://arxiv.org/abs/1710.10944)
 
-### 61. M3MAD-Bench: Multi-Dimensional Evaluation of Multi-Agent Debate Across Domains and Modalities
+### 62. M3MAD-Bench: Multi-Dimensional Evaluation of Multi-Agent Debate Across Domains and Modalities
 *Ao Li, Jinghui Zhang, Luyu Li, Yuxiang Duan, Lang Gao, Mingcai Chen, +6 more*, 2026, arXiv (cs.AI), 6 citations
 [doi](https://doi.org/10.1145/3767308.3835372), [arxiv](https://arxiv.org/abs/2601.02854)
 
-### 62. SHARP: Synthesizing High-quality Aligned Reasoning Problems for Large Reasoning Models Reinforcement Learning
+### 63. SHARP: Synthesizing High-quality Aligned Reasoning Problems for Large Reasoning Models Reinforcement Learning
 *Xingfang Wu, Zhang, Zhenduo, Wen, ZuJie, Zhiqiang Zhang, Ren, Wang, Lei Shi, +6 more*, 2025, arXiv (Cornell University), 6 citations
 [doi](https://doi.org/10.48550/arxiv.2505.14147), [arxiv](https://arxiv.org/abs/2505.14147)
 
-### 63. Fortran High-Level Synthesis: Reducing the barriers to accelerating HPC codes on FPGAs
+### 64. Fortran High-Level Synthesis: Reducing the barriers to accelerating HPC codes on FPGAs
 *Gabriel Rodriguez-Canal, Nick Brown, Tim Dykes, Jessica R. Jones, Utz-Uwe Haus*, 2023, arXiv (cs.DC), 6 citations
 [doi](https://doi.org/10.1109/fpl60245.2023.00010), [arxiv](https://arxiv.org/abs/2308.13274)
 
-### 64. Discovering Dynamic Causal Space for DAG Structure Learning
+### 65. Discovering Dynamic Causal Space for DAG Structure Learning
 *Fangfu Liu, Wenchang Ma, An Zhang, Xiang Wang, Yueqi Duan, Tat-Seng Chua*, 2023, arXiv (cs.LG), 6 citations
 [doi](https://doi.org/10.1145/3580305.3599309), [arxiv](https://arxiv.org/abs/2306.02822)
 
-### 65. Type-Directed Program Synthesis and Constraint Generation for Library Portability
+### 66. Type-Directed Program Synthesis and Constraint Generation for Library Portability
 *Bruce Collie, Philip Ginsbach, Michael F. P. O'Boyle*, 2019, arXiv (cs.PL), 6 citations
 [doi](https://doi.org/10.1109/pact.2019.00013), [arxiv](https://arxiv.org/abs/1908.04546)
 
-### 66. Selective Network Discovery via Deep Reinforcement Learning on Embedded Spaces
+### 67. Selective Network Discovery via Deep Reinforcement Learning on Embedded Spaces
 *Peter Morales, Rajmonda Sulo Caceres, Tina Eliassi-Rad*, 2019, arXiv (cs.LG), 6 citations
 [doi](https://doi.org/10.1007/s41109-021-00365-8), [arxiv](https://arxiv.org/abs/1909.07294)
 
-### 67. ReinBo: Machine Learning pipeline search and configuration with Bayesian Optimization embedded Reinforcement Learning
+### 68. ReinBo: Machine Learning pipeline search and configuration with Bayesian Optimization embedded Reinforcement Learning
 *Xudong Sun, Jiali Lin, Bernd Bischl*, 2019, arXiv (cs.LG), 6 citations
 [doi](https://doi.org/10.1007/978-3-030-43823-4_7), [arxiv](https://arxiv.org/abs/1904.05381)
 
-### 68. Solving Physics Olympiad via Reinforcement Learning on Physics Simulators
+### 69. Solving Physics Olympiad via Reinforcement Learning on Physics Simulators
 *Mihir Prabhudesai, Aryan Satpathy, Yangmin Li, Zheyang Qin, Nikash Bhardwaj, Amir Zadeh, +3 more*, 2026, arXiv (Cornell University), 5 citations
 [doi](https://doi.org/10.48550/arxiv.2604.11805), [arxiv](https://arxiv.org/abs/2604.11805)
 
-### 69. Cog-Rethinker: Hierarchical Metacognitive Reinforcement Learning for LLM Reasoning
+### 70. Cog-Rethinker: Hierarchical Metacognitive Reinforcement Learning for LLM Reasoning
 *Zexu Sun, Yongcheng Zeng, Erxue Min, Heyang Gao, Bokai Ji, Xu Chen*, 2025, arXiv (Cornell University), 5 citations
 [doi](https://doi.org/10.48550/arxiv.2510.15979), [arxiv](https://arxiv.org/abs/2510.15979)
 
-### 70. An energy-based model for neuro-symbolic reasoning on knowledge graphs
+### 71. Quantum Agents for Algorithmic Discovery
+*Iordanis Kerenidis, El-Amine Cherrat*, 2025, arXiv (quant-ph), 5 citations
+[doi](https://doi.org/10.48550/arxiv.2510.08159), [arxiv](https://arxiv.org/abs/2510.08159)
+
+### 72. An energy-based model for neuro-symbolic reasoning on knowledge graphs
 *Dominik Dold, Josep Soler Garrido*, 2021, arXiv (cs.LG), 5 citations
 [doi](https://doi.org/10.1109/icmla52953.2021.00151), [arxiv](https://arxiv.org/abs/2110.01639)
 
-### 71. An Experimental Study of Formula Embeddings for Automated Theorem Proving in First-Order Logic
+### 73. An Experimental Study of Formula Embeddings for Automated Theorem Proving in First-Order Logic
 *Ibrahim Abdelaziz, Veronika Thost, Maxwell Crouse, Achille Fokoue*, 2020, arXiv (cs.AI), 5 citations
 [doi](https://doi.org/10.1007/978-1-4684-0357-2_5), [arxiv](https://arxiv.org/abs/2002.00423)
 
-### 72. Beyond Accuracy: Dissecting Mathematical Reasoning for LLMs Under Reinforcement Learning
+### 74. Beyond Accuracy: Dissecting Mathematical Reasoning for LLMs Under Reinforcement Learning
 *Jiayu Wang, Yifei Ming, Zixuan Ke, Caiming Xiong, Shafiq Joty, Aws Albarghouthi, +1 more*, 2025, neural information processing systems, 4 citations
 [doi](https://doi.org/10.52202/085713-2235)
 
-### 73. TraPO: A Semi-Supervised Reinforcement Learning Framework for Boosting LLM Reasoning
+### 75. TraPO: A Semi-Supervised Reinforcement Learning Framework for Boosting LLM Reasoning
 *Shenzhi Yang, G. Zhu, Xing Zheng, MA, Yingfan, Chen, Zhongqi, Bowen Song, +4 more*, 2025, arXiv (Cornell University), 4 citations
 [doi](https://doi.org/10.48550/arxiv.2512.13106), [arxiv](https://arxiv.org/abs/2512.13106)
 
-### 74. Learning Guided Automated Reasoning: A Brief Survey
+### 76. Learning Guided Automated Reasoning: A Brief Survey
 *Lasse Blaauwbroek, David Cerna, Thibault Gauthier, Jan Jakubův, Cezary Kaliszyk, Martin Suda, +1 more*, 2024, arXiv (cs.AI), 4 citations
 [doi](https://doi.org/10.1007/978-3-031-61716-4_4), [arxiv](https://arxiv.org/abs/2403.04017)
 
-### 75. Asynchronous Evolution of Deep Neural Network Architectures
+### 77. Asynchronous Evolution of Deep Neural Network Architectures
 *Jason Liang, Hormoz Shahrzad, Risto Miikkulainen*, 2023, arXiv (cs.NE), 4 citations
 [doi](https://doi.org/10.1016/j.asoc.2023.111209), [arxiv](https://arxiv.org/abs/2308.04102)
 
-### 76. CPMobius: Iterative Coach-Player Reasoning for Data-Free Reinforcement Learning
+### 78. CPMobius: Iterative Coach-Player Reasoning for Data-Free Reinforcement Learning
 *Ran Li, Zeyuan Liu, Yinghao chen, Bingxiang He, Jiarui Yuan, Zixuan Fu, +5 more*, 2026, arXiv (Cornell University), 3 citations
 [doi](https://doi.org/10.48550/arxiv.2602.02979), [arxiv](https://arxiv.org/abs/2602.02979)
 
-### 77. Achieving Olympiad-Level Geometry Large Language Model Agent via Complexity Boosting Reinforcement Learning
+### 79. Achieving Olympiad-Level Geometry Large Language Model Agent via Complexity Boosting Reinforcement Learning
 *Haiteng Zhao, Junhao Shen, Yiming Zhang, Songyang Gao, Kuikun Liu, Ma, Tianyou, +4 more*, 2025, arXiv (Cornell University), 3 citations
 [doi](https://doi.org/10.48550/arxiv.2512.10534), [arxiv](https://arxiv.org/abs/2512.10534)
 
-### 78. Rapid Discovery of Graphene Nanocrystals Using DFT and Bayesian Optimization with Neural Network Kernel
+### 80. Rapid Discovery of Graphene Nanocrystals Using DFT and Bayesian Optimization with Neural Network Kernel
 *Şener Özönder, H. Kübra Küçükkartal*, 2022, arXiv (cond-mat.mtrl-sci), 3 citations
 [doi](https://doi.org/10.1021/acs.jpca.5c00405), [arxiv](https://arxiv.org/abs/2208.07612)
 
-### 79. Explicit Explore, Exploit, or Escape ($E^4$): near-optimal safety-constrained reinforcement learning in polynomial time
+### 81. Explicit Explore, Exploit, or Escape ($E^4$): near-optimal safety-constrained reinforcement learning in polynomial time
 *David M. Bossens, Nicholas Bishop*, 2021, arXiv (cs.LG), 3 citations
 [doi](https://doi.org/10.1007/s10994-022-06201-z), [arxiv](https://arxiv.org/abs/2111.07395)
 
-### 80. Agentic Reasoning for Large Language Models
+### 82. Agentic Reasoning for Large Language Models
 *Tianxin Wei, Ting-Wei Li, Zhining Liu, Xuying Ning, Ze Yang, Jiaru Zou, +6 more*, 2026, arXiv (cs.AI), 2 citations
 [doi](https://doi.org/10.48550/arxiv.2601.12538), [arxiv](https://arxiv.org/abs/2601.12538)
 
-### 81. EduFlow: Advancing MLLMs' Problem-Solving Proficiency through Multi-Stage, Multi-Perspective Critique
+### 83. EduFlow: Advancing MLLMs' Problem-Solving Proficiency through Multi-Stage, Multi-Perspective Critique
 *Chenglin Zhu, Tao Zhang, Chong Li, Mingan Lin, Wei Zhang, Zenan Zhou*, 2026, ACM International Conference on Multimedia (ACM MM), 2 citations
 [doi](https://doi.org/10.1145/3767308.3835546), [arxiv](https://arxiv.org/abs/2507.09374)
 
-### 82. Sparks of Tabular Reasoning via Text2SQL Reinforcement Learning
+### 84. Sparks of Tabular Reasoning via Text2SQL Reinforcement Learning
 *Josefa Lia Stoisser, Marc Boubnovski Martell, Julien Fauqueur*, 2025, Table Representation Learning Workshop (TRL), 2 citations
 [doi](https://doi.org/10.18653/v1/2025.trl-1.20)
 
-### 83. COMPASS: A Multi-Dimensional Benchmark for Evaluating Code Generation in Large Language Models
+### 85. COMPASS: A Multi-Dimensional Benchmark for Evaluating Code Generation in Large Language Models
 *James Meaden, Michał Jarosz, Jodłowski, Piotr, Grigori Melnik*, 2025, arXiv (Cornell University), 2 citations
 [link](https://openalex.org/W4415013320), [arxiv](https://arxiv.org/abs/2508.13757)
 
-### 84. Probabilistic unifying relations for modelling epistemic and aleatoric uncertainty: semantics and automated reasoning with theorem proving
+### 86. Probabilistic unifying relations for modelling epistemic and aleatoric uncertainty: semantics and automated reasoning with theorem proving
 *Kangfeng Ye, Jim Woodcock, Simon Foster*, 2023, arXiv (cs.LO), 2 citations
 [doi](https://doi.org/10.1016/j.tcs.2024.114876), [arxiv](https://arxiv.org/abs/2303.09692)
 
-### 85. From the String Landscape to the Mathematical Landscape: a Machine-Learning Outlook
+### 87. From the String Landscape to the Mathematical Landscape: a Machine-Learning Outlook
 *Yang-Hui He*, 2022, arXiv (hep-th), 2 citations
 [doi](https://doi.org/10.1007/978-981-19-4751-3_2), [arxiv](https://arxiv.org/abs/2202.06086)
 
-### 86. Conditional Density Estimation, Latent Variable Discovery and Optimal Transport
+### 88. Conditional Density Estimation, Latent Variable Discovery and Optimal Transport
 *Hongkang Yang, Esteban G. Tabak*, 2019, arXiv (math.OC), 2 citations
 [doi](https://doi.org/10.1002/cpa.21972), [arxiv](https://arxiv.org/abs/1910.14090)
 
-### 87. Proof-Carrying Evolution: Black-Box Search, White-Box Flight
+### 89. Proof-Carrying Evolution: Black-Box Search, White-Box Flight
 *Amit Jain, Sergio Sanchez-Hurtado, Víctor Rodríguez-Fernández, Richard Linares*, 2026, arXiv (Cornell University), 1 citations
 [doi](https://doi.org/10.48550/arxiv.2610.42043), [arxiv](https://arxiv.org/abs/2610.42043)
 
-### 88. Improving Reasoning with Rollout Agreement for Group-Based Policy Optimization
+### 90. Improving Reasoning with Rollout Agreement for Group-Based Policy Optimization
 *Sohyun Son, Yerim Hong, Jaeyun Park, Mujeen Sung*, 2026, arXiv (Cornell University), 1 citations
 [doi](https://doi.org/10.48550/arxiv.2610.34951), [arxiv](https://arxiv.org/abs/2610.34951)
 
-### 89. GTBench: A Curriculum-Grounded Benchmark for Evaluating LLMs as Mathematical Research Assistants in Graph Theory
+### 91. GTBench: A Curriculum-Grounded Benchmark for Evaluating LLMs as Mathematical Research Assistants in Graph Theory
 *Noujoud Nader, Ibrahem Aljabea, Patrick Diehl, Deepti Gupta*, 2026, arXiv (cs.AI), 1 citations
 [doi](https://doi.org/10.48550/arxiv.2606.03144), [arxiv](https://arxiv.org/abs/2606.03144)
 
-### 90. Deep Learning for Sequential Decision Making under Uncertainty: Foundations, Frameworks, and Frontiers
+### 92. Deep Learning for Sequential Decision Making under Uncertainty: Foundations, Frameworks, and Frontiers
 *I. Esra Buyuktahtakin*, 2026, arXiv (math.OC), 1 citations
 [doi](https://doi.org/10.1287/educ.2026.0307), [arxiv](https://arxiv.org/abs/2604.11507)
 
-### 91. Safe: Enhancing Mathematical Reasoning in Large Language Models via Retrospective Step-aware Formal Verification
+### 93. Safe: Enhancing Mathematical Reasoning in Large Language Models via Retrospective Step-aware Formal Verification
 *Chengwu Liu, Ye Yuan, Yichun Yin, Yan Xu, Xin Xu, Zaoyu Chen, +4 more*, 2025, arXiv (cs.CL), 1 citations
 [doi](https://doi.org/10.18653/v1/2025.acl-long.594), [arxiv](https://arxiv.org/abs/2506.04592)
 
-### 92. LemmaHead: RAG Assisted Proof Generation Using Large Language Models
+### 94. LemmaHead: RAG Assisted Proof Generation Using Large Language Models
 *Tianbo Yang, Mingqi Yan, Hongyi Zhao, Tianshuo Yang*, 2025, arXiv (cs.LG), 1 citations
 [doi](https://doi.org/10.32388/rfa8le), [arxiv](https://arxiv.org/abs/2501.15797)
 
-### 93. Thinking Machines: Mathematical Reasoning in the Age of LLMs
+### 95. Thinking Machines: Mathematical Reasoning in the Age of LLMs
 *Andrea Asperti, Alberto Naibo, Claudio Sacerdoti Coen*, 2025, arXiv (cs.AI), 1 citations
 [doi](https://doi.org/10.3390/bdcc10010038), [arxiv](https://arxiv.org/abs/2508.00459)
 
-### 94. CogAtom: From Cognitive Atoms to Olympiad-level Mathematical Reasoning in Large Language Models
+### 96. CogAtom: From Cognitive Atoms to Olympiad-level Mathematical Reasoning in Large Language Models
 *Zhuofan Chen, Jiyuan He, Yichi Zhang, Xing Hu, Haoxing Wen, Jun Bai, +1 more*, 2025, Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP), 1 citations
 [doi](https://doi.org/10.18653/v1/2025.findings-emnlp.1309)
 
-### 95. GNN: Graph Neural Network and Large Language Model for Data Discovery
+### 97. GNN: Graph Neural Network and Large Language Model for Data Discovery
 *Thomas Hoang*, 2024, arXiv (cs.DB), 1 citations
 [doi](https://doi.org/10.2139/ssrn.4935670), [arxiv](https://arxiv.org/abs/2408.13609)
 
-### 96. Bounce: Reliable High-Dimensional Bayesian Optimization for Combinatorial and Mixed Spaces
+### 98. Bounce: Reliable High-Dimensional Bayesian Optimization for Combinatorial and Mixed Spaces
 *Leonard Papenmeier, Luigi Nardi, Matthias Poloczek*, 2023, arXiv (cs.LG), 1 citations
 [doi](https://doi.org/10.52202/075280-0086), [arxiv](https://arxiv.org/abs/2307.00618)
 
-### 97. Accelerating Neural Architecture Exploration Across Modalities Using Genetic Algorithms
+### 99. Accelerating Neural Architecture Exploration Across Modalities Using Genetic Algorithms
 *Daniel Cummings, Sharath Nittur Sridhar, Anthony Sarah, Maciej Szankin*, 2022, arXiv (cs.NE), 1 citations
 [doi](https://doi.org/10.1145/3520304.3528786), [arxiv](https://arxiv.org/abs/2202.12934)
 
-### 98. Causal Effect Identification in Uncertain Causal Networks
+### 100. Causal Effect Identification in Uncertain Causal Networks
 *Sina Akbari, Fateme Jamshidi, Ehsan Mokhtarian, Matthew J. Vowels, Jalal Etesami, Negar Kiyavash*, 2022, arXiv (cs.LG), 1 citations
 [doi](https://doi.org/10.52202/075280-0023), [arxiv](https://arxiv.org/abs/2208.04627)
 
-### 99. Partial Differential Equations in the Age of Machine Learning: A Critical Synthesis of Classical, Machine Learning, and Hybrid Methods
+### 101. Partial Differential Equations in the Age of Machine Learning: A Critical Synthesis of Classical, Machine Learning, and Hybrid Methods
 *Mohammad Nooraiepour, Jakub Wiktor Both, Teeratorn Kadeethum, Saeid Sadeghnejad*, 2026, arXiv (cs.LG), 0 citations
 [doi](https://doi.org/10.1201/b18657-25), [arxiv](https://arxiv.org/abs/2603.07655)
 
-### 100. Scientific discovery as meta-optimization: a combinatorial optimization case study
+### 102. Scientific discovery as meta-optimization: a combinatorial optimization case study
 *Yuan-Hang Zhang, Chesson Sipling, Massimiliano Di Ventra*, 2026, arXiv (cs.AI), 0 citations
 [doi](https://doi.org/10.21203/rs.3.rs-9108409/v1), [arxiv](https://arxiv.org/abs/2606.26728)
 
-### 101. Large Language Model Based Agent for Automated Discovery in Computational Physics
+### 103. Large Language Model Based Agent for Automated Discovery in Computational Physics
 *Hang Lin, Chongwen Liu, Gang Yan*, 2026, arXiv (physics.comp-ph), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2606.14266), [arxiv](https://arxiv.org/abs/2606.14266)
 
-### 102. ResearchEVO: An End-to-End Framework for Automated Scientific Discovery and Documentation
+### 104. ResearchEVO: An End-to-End Framework for Automated Scientific Discovery and Documentation
 *Zhe Zhao, Haibin Wen, Jiaming Ma, Jiachang Zhan, Tianyi Xu, Ye Wei, +1 more*, 2026, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2604.05587)
 
-### 103. Provably Secure Agent Guardrail
+### 105. Provably Secure Agent Guardrail
 *Benlong Wu, Weiming Zhang, Kejiang Chen, Han Fang, Nenghai Yu*, 2026, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2605.29251)
 
-### 104. Deep Vision: A Formal Proof of Wolstenholmes Theorem in Lean 4
+### 106. Deep Vision: A Formal Proof of Wolstenholmes Theorem in Lean 4
 *Alexandre Linhares*, 2026, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2604.16507)
 
-### 105. A Prime-Generated Formalization of Nagata's Factoriality Theorem in Lean 4
+### 107. A Prime-Generated Formalization of Nagata's Factoriality Theorem in Lean 4
 *Arthur F. Ramos, Ruy J. G. B. de Queiroz, Anjolina G. de Oliveira*, 2026, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2604.05238)
 
-### 106. A Formally Verified Library of Mathematical Finance in Lean 4
+### 108. A Formally Verified Library of Mathematical Finance in Lean 4
 *Raphael Coelho*, 2026, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2606.01356)
 
-### 107. Formalization of De Giorgi--Nash--Moser Theory in Lean
+### 109. Formalization of De Giorgi--Nash--Moser Theory in Lean
 *Scott Armstrong, Julia Kempe*, 2026, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2604.05984)
 
-### 108. A formal proof of the Ramanujan--Nagell theorem in Lean 4
+### 110. A formal proof of the Ramanujan--Nagell theorem in Lean 4
 *Barinder S. Banwait*, 2026, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2604.09808)
 
-### 109. Pythagoras-Prover: Advancing Efficient Formal Proving via Augmented Lean Formalisation
+### 111. Pythagoras-Prover: Advancing Efficient Formal Proving via Augmented Lean Formalisation
 *Joshua Ong Jun Leang, Zheng Zhao, Mihaela Cătălina Stoian, Qiyuan Xu, Haonan Li, Wenda Li, +2 more*, 2026, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2606.12594)
 
-### 110. Quantum automated theorem proving
+### 112. Quantum automated theorem proving
 *Zheng-Zhi Sun, Qi Ye, Dong-Ling Deng*, 2026, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2601.07953)
 
-### 111. MindFlow: Mind Supernet Powered Thinking Flows for Research Idea Innovation
+### 113. MindFlow: Mind Supernet Powered Thinking Flows for Research Idea Innovation
 *Mengdi Liu, Wenjue Chen, Wenyue Chen, Cheng Yang, Fanqi Kong, Zhangyang Gao, +6 more*, 2026, arXiv (cs.AI), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2610.11966), [arxiv](https://arxiv.org/abs/2610.11966)
 
-### 112. ORAgentBench: Can LLM Agents Solve Challenging Operations Research Tasks End to End?
+### 114. ORAgentBench: Can LLM Agents Solve Challenging Operations Research Tasks End to End?
 *Jiajun Li, Mingshu Cai, Yixuan Li, Yu Ding, Ran Hou, Guanyu Nie, +2 more*, 2026, arXiv (cs.AI), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2606.19787), [arxiv](https://arxiv.org/abs/2606.19787)
 
-### 113. Epi: Towards a Persistent, Self-Improving Agent for Autonomous Research
+### 115. Epi: Towards a Persistent, Self-Improving Agent for Autonomous Research
 *Yue Huang, Zhangchen Xu, Xiaonan Luo, Zheyuan Liu, Lichi Li, Yiping Wang, +6 more*, 2026, arXiv (cs.CL), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2610.24944), [arxiv](https://arxiv.org/abs/2610.24944)
 
-### 114. Glass-Box Deep Reinforcement Learning for High-Speed Flow Control
+### 116. Glass-Box Deep Reinforcement Learning for High-Speed Flow Control
 *Ameya D. Jagtap*, 2026, arXiv (cs.LG), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2610.27132), [arxiv](https://arxiv.org/abs/2610.27132)
 
-### 115. Automated Conjecture Resolution with Formal Verification
+### 117. Automated Conjecture Resolution with Formal Verification
 *Haocheng Ju, Guoxiong Gao, Jiedong Jiang, Bin Wu, Zeming Sun, Shurui Liu, +6 more*, 2026, SuperIntelligence - Robotics - Safety & Alignment, 0 citations
 [doi](https://doi.org/10.70777/si.v3i3.18746), [arxiv](https://arxiv.org/abs/2604.03789)
 
-### 116. ReuF2F: Benchmarking Coding Agents on Formalized Undergraduate Research Problems
+### 118. ReuF2F: Benchmarking Coding Agents on Formalized Undergraduate Research Problems
 *Zeyu Zheng, Yiyang Liu, Yuyang Zhao, Congmin Zheng, Jiachen Zhu, Jianian Chen, +6 more*, 2026, arXiv (Cornell University), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2610.27046), [arxiv](https://arxiv.org/abs/2610.27046)
 
-### 117. CME-SpectrumBench: Can LLMs Analyze Condensed Matter Spectral Data?
+### 119. CME-SpectrumBench: Can LLMs Analyze Condensed Matter Spectral Data?
 *Jin Gene Wong, Anjney Midha, Joseph Mathew Tennyson, Wei-Lin Chiang, Ion Stoica, Zhi-Xun Shen*, 2026, arXiv (cs.AI), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2610.24304), [arxiv](https://arxiv.org/abs/2610.24304)
 
-### 118. Can Test-Time Memory Evolution Outperform Test-Time Training for Scientific Discovery?
+### 120. Can Test-Time Memory Evolution Outperform Test-Time Training for Scientific Discovery?
 *Yepeng Liu, Shengmai Chen, Xuandong Zhao, Chengzhi Liu, Dawn Song, Xin Eric Wang, +1 more*, 2026, arXiv (cs.AI), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2610.32046), [arxiv](https://arxiv.org/abs/2610.32046)
 
-### 119. Breaking the high-degree barrier in Lehmer's problem with a human-AI discovery loop
+### 121. Breaking the high-degree barrier in Lehmer's problem with a human-AI discovery loop
 *Yuri Chervonyi, Sergei Gukov, Thang Luong*, 2026, arXiv (cs.AI), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2610.30277), [arxiv](https://arxiv.org/abs/2610.30277)
 
-### 120. OpenFrontiers: A Collection of Open Research Problems and a Benchmark for Scientific Rediscovery
+### 122. OpenFrontiers: A Collection of Open Research Problems and a Benchmark for Scientific Rediscovery
 *Jiarui Yao, Ruida Wang, Tong Zhang*, 2026, arXiv (cs.AI), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2610.37739), [arxiv](https://arxiv.org/abs/2610.37739)
 
-### 121. Scaling Mathematical Proof Supervision from Structured Textbooks
+### 123. Scaling Mathematical Proof Supervision from Structured Textbooks
 *Youqing Fang, Zhouqi Hua, Yinhao Tang, Yuzhe Gu, Lingkai Kong, Bin Liu, +4 more*, 2026, arXiv (cs.CL), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2610.40394), [arxiv](https://arxiv.org/abs/2610.40394)
 
-### 122. Video World Models Need Predictable Latents
+### 124. Video World Models Need Predictable Latents
 *Mattia Scardecchia, Sherry Yang*, 2026, arXiv (cs.LG), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2610.34663), [arxiv](https://arxiv.org/abs/2610.34663)
 
-### 123. The RAIL Principles for Neurosymbolic AI: Reasoning, Assurances, Interfacing and Learning
+### 125. The RAIL Principles for Neurosymbolic AI: Reasoning, Assurances, Interfacing and Learning
 *A. d'Avila Garcez*, 2026, City Research Online (City University London), 0 citations
 [link](https://openalex.org/W7167443195)
 
-### 124. Transformer architectures scaling laws and in context learning in foundation models
+### 126. Transformer architectures scaling laws and in context learning in foundation models
 *Mebrahatom Yihdego Mekonen, Abrham Mamu Abebe, Gebrekiros Gebreyesus Gebremariam, Yemane Hailay Nega, Hailemariam Brhane Bitew, Kbrom Tekulu Desta, +1 more*, 2026, Discover Artificial Intelligence, 0 citations
 [doi](https://doi.org/10.1007/s44163-026-02726-7)
 
-### 125. Physics as the label for measuring and correcting materials reasoning in multimodal models
+### 127. Physics as the label for measuring and correcting materials reasoning in multimodal models
 *Hasan Kurban, Rasul Khanbayov, Mustafa Kurban*, 2026, Knowledge-Based Systems, 0 citations
 [doi](https://doi.org/10.1016/j.knosys.2026.117295)
 
-### 126. Lost in space: uncovering fundamental limits of large language models in complex, spatial problem solving
+### 128. Lost in space: uncovering fundamental limits of large language models in complex, spatial problem solving
 *Roussel Rahman, Catherine Sibert*, 2026, Frontiers in Computer Science, 0 citations
 [doi](https://doi.org/10.3389/fcomp.2026.1932390)
 
-### 127. Function-Structured Reinforcement Learning with Executable Verifiers for Mathematical Reasoning
+### 129. Function-Structured Reinforcement Learning with Executable Verifiers for Mathematical Reasoning
 *Zihan Liu, Xurong Xie*, 2026, arXiv (Cornell University), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2610.01729), [arxiv](https://arxiv.org/abs/2610.01729)
 
-### 128. An Open Recipe for IMO Gold: Training Nemotron for Olympiad Mathematics
+### 130. An Open Recipe for IMO Gold: Training Nemotron for Olympiad Mathematics
 *Ivan Moshkov, Stephen Ge, George Armstrong, Wei Du, Sadegh Mahdavi, Igor Gitman*, 2026, arXiv (Cornell University), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2609.10712), [arxiv](https://arxiv.org/abs/2609.10712)
 
-### 129. Towards Discovering Thought Chains for Reasoning Tasks with Reinforcement Learning
+### 131. Towards Discovering Thought Chains for Reasoning Tasks with Reinforcement Learning
 *Tasnova Ahmed*, 2026, HARVEST (University of Saskatchewan), 0 citations
 [link](https://openalex.org/W7161454422)
 
-### 130. Incentivizing Neuro-symbolic Language-based Reasoning in VLMs via Reinforcement Learning
+### 132. Incentivizing Neuro-symbolic Language-based Reasoning in VLMs via Reinforcement Learning
 *Karthic Palaniappan*, 2026, arXiv (Cornell University), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2604.22062), [arxiv](https://arxiv.org/abs/2604.22062)
 
-### 131. Fishing Out Free Riders: Shapley-Based Reward Attribution for Parallel Reasoning via Reinforcement Learning
+### 133. Fishing Out Free Riders: Shapley-Based Reward Attribution for Parallel Reasoning via Reinforcement Learning
 *Wentao Zhang, Haoyu Zhang, X. Jiang, Yuxuan Cheng, Yuhan Pan, Miao Li, +4 more*, 2026, arXiv (Cornell University), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2607.18979), [arxiv](https://arxiv.org/abs/2607.18979)
 
-### 132. UnifiedPlayers: Enhance Tool-Integrated Reasoning in Agentic Reinforcement Learning
+### 134. UnifiedPlayers: Enhance Tool-Integrated Reasoning in Agentic Reinforcement Learning
 *Wenjie Liao, Liangjie Zhao, Zehong Cao*, 2026, arXiv (Cornell University), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2609.20089), [arxiv](https://arxiv.org/abs/2609.20089)
 
-### 133. Terminal-style Mathematical Modeling Bench: The First Agentic and Verifiable Benchmark for Mathematical Modeling
+### 135. Terminal-style Mathematical Modeling Bench: The First Agentic and Verifiable Benchmark for Mathematical Modeling
 *吴小君, Cehao Yang, Xuhui Jiang, Chengjin Xu, Jia Li, 郭健*, 2026, arXiv (Cornell University), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2611.08237), [arxiv](https://arxiv.org/abs/2611.08237)
 
-### 134. Test-Time Self-Play: Scaling without a Verifier
+### 136. Test-Time Self-Play: Scaling without a Verifier
 *Akira Yoshiyama, Akmal Ashirmatov, Jonas Hübotter, Ido Hakimi, Andreas Krause*, 2026, arXiv (Cornell University), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2611.07367), [arxiv](https://arxiv.org/abs/2611.07367)
 
-### 135. TCSExam: Evaluating Frontier LLMs on the Full Range of TCS Research
+### 137. TCSExam: Evaluating Frontier LLMs on the Full Range of TCS Research
 *Yifan Luo, Zhengying Liu, Yang Yuan, Zhilin Yang, Andrew Chi-Chih Yao*, 2026, arXiv (Cornell University), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2611.07962), [arxiv](https://arxiv.org/abs/2611.07962)
 
-### 136. LeanContext: Disentangling Mathematical Resources from Local Formal Context in Lean Whole-Proof Generation
+### 138. LeanContext: Disentangling Mathematical Resources from Local Formal Context in Lean Whole-Proof Generation
 *Hang Zhang, Qihao Ye, Litong Liu, Yunbei Zhang, Yugyung Lee, Yue Zhou, +4 more*, 2026, arXiv (Cornell University), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2611.08277), [arxiv](https://arxiv.org/abs/2611.08277)
 
-### 137. FISolver: Data-Driven Discovery of First Integrals via Backward Generation and Guided Reinforcement Learning
+### 139. FISolver: Data-Driven Discovery of First Integrals via Backward Generation and Guided Reinforcement Learning
 *Jingfeng Zhong, Zhengxiang Liu, Zhijie Wang, Shuai Li*, 2026, ACM International Conference on Information and Knowledge Management (CIKM), 0 citations
 [doi](https://doi.org/10.1145/3799682.3840846)
 
-### 138. Formal-Informal Mathematical Alignment through and beyond Human Annotations
+### 140. Formal-Informal Mathematical Alignment through and beyond Human Annotations
 *Noah Gießing, Ankit Satpute, Hamid Rahkooy, André Greiner-Petter, Moritz Schubotz*, 2026, ACM International Conference on Information and Knowledge Management (CIKM), 0 citations
 [doi](https://doi.org/10.1145/3799682.3839951)
 
-### 139. DSL-Bench: Evaluating and Explaining LLM Code Generation Across Domain-Specific Languages
+### 141. DSL-Bench: Evaluating and Explaining LLM Code Generation Across Domain-Specific Languages
 *Zihan Zhou, Mingxi Ye, Yan Gao, Guipeng Wei, Zibin Zheng*, 2026, arXiv (Cornell University), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2611.05168), [arxiv](https://arxiv.org/abs/2611.05168)
 
-### 140. Stop Handcrafting Your Engine! GenDB-V: Towards AI-Generated and Formally Verified Database Systems
+### 142. Stop Handcrafting Your Engine! GenDB-V: Towards AI-Generated and Formally Verified Database Systems
 *Jiale Lao, Immanuel Trummer*, 2026, arXiv (Cornell University), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2611.02779), [arxiv](https://arxiv.org/abs/2611.02779)
 
-### 141. Not All Reasoning Generalizes: A Case Study on Learning Generalizable Reasoning Strategies in RLVR
+### 143. Not All Reasoning Generalizes: A Case Study on Learning Generalizable Reasoning Strategies in RLVR
 *Ziqi Pang, Yu-Xiong Wang*, 2026, arXiv (Cornell University), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2611.03627), [arxiv](https://arxiv.org/abs/2611.03627)
 
-### 142. FADE: Factored Ability--Difficulty Filtering for Online RLVR Scheduling
+### 144. FADE: Factored Ability--Difficulty Filtering for Online RLVR Scheduling
 *Tomas Duncun, Jonah Ellison, Mateo Ruiz, Hanae Fujita, Ingrid Solberg*, 2026, arXiv (Cornell University), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2611.03625), [arxiv](https://arxiv.org/abs/2611.03625)
 
-### 143. What makes a theorem interesting? Operationalizing interestingness for open-ended exploration
+### 145. What makes a theorem interesting? Operationalizing interestingness for open-ended exploration
 *Silvère Gangloff*, 2026, arXiv (Cornell University), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2611.02905), [arxiv](https://arxiv.org/abs/2611.02905)
 
-### 144. Reap: Uncovering Monte Carlo proof search with a lightweight model
+### 146. Reap: Uncovering Monte Carlo proof search with a lightweight model
 *Yutong Wang, XUANZHI REN, Tianyi Xu, Ruitong Liu, Jingda Xu, Peihao Wu, +2 more*, 2026, arXiv (Cornell University), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2611.02678), [arxiv](https://arxiv.org/abs/2611.02678)
 
-### 145. Low-Rank Hierarchical Merging for Efficient Long-to-Short Reasoning
+### 147. Low-Rank Hierarchical Merging for Efficient Long-to-Short Reasoning
 *Zeqiu Yu, Xuesheng Zhang, Wenxiao Zhao, Shixiao Wang*, 2026, arXiv (Cornell University), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2611.03834), [arxiv](https://arxiv.org/abs/2611.03834)
 
-### 146. Beyond Division of Labor: How Roles Shape Feedback and Recovery in Multi-Agent Systems
+### 148. Beyond Division of Labor: How Roles Shape Feedback and Recovery in Multi-Agent Systems
 *Chih-Hsuan Yang, Xinyang Li, Rajeev Thakur, Feng Yan*, 2026, arXiv (Cornell University), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2611.03931), [arxiv](https://arxiv.org/abs/2611.03931)
 
-### 147. On the Primacy Bias in RLVR Training
+### 149. On the Primacy Bias in RLVR Training
 *Phuc Minh Nguyen, Ngoc-Hieu Nguyen, Parshin Shojaee, Chinh Duc La, Duy Minh Ho Nguyen, Rui Zhang, +3 more*, 2026, arXiv (Cornell University), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2611.04061), [arxiv](https://arxiv.org/abs/2611.04061)
 
-### 148. Consolidating Reasoning with Test-Time Training
+### 150. Consolidating Reasoning with Test-Time Training
 *Haotian Wu, Zeming Chen, Hao Zhao, Antoine Bosselut*, 2026, arXiv (Cornell University), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2611.02104), [arxiv](https://arxiv.org/abs/2611.02104)
 
-### 149. Explorable Proofs: Making Written Proofs Explorable by Grounding Them in Formal Representations
+### 151. Explorable Proofs: Making Written Proofs Explorable by Grounding Them in Formal Representations
 *Hita Kambhamettu, Will Crichton, Sean Welleck, Harrison Goldstein, Andrew Head*, 2026, ACM Symposium on User Interface Software and Technology (UIST), 0 citations
 [doi](https://doi.org/10.1145/3830398.3830614)
 
-### 150. From Weeks to Hours: Fast and Principled SFT Data Generation for Reasoning LLMs
+### 152. From Weeks to Hours: Fast and Principled SFT Data Generation for Reasoning LLMs
 *Hongyi Jin, Wenhan Yang, Meysam Ghaffari, Carlos Morato, Baharan Mirzasoleiman*, 2026, arXiv (Cornell University), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2611.00554), [arxiv](https://arxiv.org/abs/2611.00554)
 
-### 151. Dataset Mismatch Matters in Group Relative Policy Optimization for Reinforcement Learning from Verifiable Rewards
+### 153. Dataset Mismatch Matters in Group Relative Policy Optimization for Reinforcement Learning from Verifiable Rewards
 *Zhen-Yu Zhang, Jiandong Zhang, Huaxiu Yao, Gang Niu, Masashi Sugiyama*, 2026, arXiv (Cornell University), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2611.00586), [arxiv](https://arxiv.org/abs/2611.00586)
 
-### 152. DAPS: Dependency-Aware Premise Selection for LLM Theorem Proving
+### 154. DAPS: Dependency-Aware Premise Selection for LLM Theorem Proving
 *Zixuan Chen, Wenyuan Jiang, Junling Wang, Mrinmaya Sachan, Yinya Huang*, 2026, arXiv (Cornell University), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2610.41536), [arxiv](https://arxiv.org/abs/2610.41536)
 
-### 153. FARMS: A Verifiable Foundation for Automated Computational Science
+### 155. FARMS: A Verifiable Foundation for Automated Computational Science
 *Di Wu, Ling Liang, Haizhao Yang*, 2026, arXiv (Cornell University), 0 citations
 [doi](https://doi.org/10.13140/rg.2.2.31136.96007)
 
-### 154. RetroChessBench: A Benchmark for Reconstructing and Proving Chess Histories
+### 156. RetroChessBench: A Benchmark for Reconstructing and Proving Chess Histories
 *Tidor-Vlad Pricope*, 2026, arXiv (Cornell University), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2610.39341), [arxiv](https://arxiv.org/abs/2610.39341)
 
-### 155. Algebraic World Model: From Exploration to Proofs
+### 157. Algebraic World Model: From Exploration to Proofs
 *Guancheng Pan, Qixin Tan, Yang Yuan, Andrew Chi-Chih Yao*, 2026, arXiv (Cornell University), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2610.40503), [arxiv](https://arxiv.org/abs/2610.40503)
 
-### 156. Verifiable reasoning of large language models over structured spatial data
+### 158. Verifiable reasoning of large language models over structured spatial data
 *Kamal Essam, Ryszard S. Romaniuk*, 2026, International Journal of Electronics and Telecommunications, 0 citations
 [doi](https://doi.org/10.24425/ijet.2026.6314)
 
-### 157. Runtime assurance of language-model-based systems: from safety monitors to certification-ready evidence
+### 159. Runtime assurance of language-model-based systems: from safety monitors to certification-ready evidence
 *Kamal Essam*, 2026, International Journal of Electronics and Telecommunications, 0 citations
 [doi](https://doi.org/10.24425/ijet.2026.6345)
 
-### 158. What do MLLMs know about 'Waldo'? Evaluating Visual Reasoning under Multi-Instance Multi-Object Challenges
+### 160. What do MLLMs know about 'Waldo'? Evaluating Visual Reasoning under Multi-Instance Multi-Object Challenges
 *Saumya Mundra, Ajoy Mondal, Vineeth N. Balasubramanian, C. V. Jawahar*, 2026, arXiv (Cornell University), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2610.38957), [arxiv](https://arxiv.org/abs/2610.38957)
 
-### 159. Scaling Lean Theorem Proving for Real-World Code Verification
+### 161. Scaling Lean Theorem Proving for Real-World Code Verification
 *Debargha Ganguly, Divya Raghunathan, Dejan Jovanović, Vikash Singh, Soonho Kong, Aaron Tomb, +3 more*, 2026, arXiv (Cornell University), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2610.38174), [arxiv](https://arxiv.org/abs/2610.38174)
 
-### 160. Think Twice: The Metis-1.6 Technical Report
+### 162. Think Twice: The Metis-1.6 Technical Report
 *Giulianno Vollmer*, 2026, arXiv (Cornell University), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2610.37903), [arxiv](https://arxiv.org/abs/2610.37903)
 
-### 161. PhysEvolve: Verifier-grounded Self-evolution for Physical Reasoning with Executable Worlds
+### 163. PhysEvolve: Verifier-grounded Self-evolution for Physical Reasoning with Executable Worlds
 *Jinyuan Hu, Yilei Jiang, Chen Tang, Minghong Cai, Xinran Liu, Xiangyu Yue*, 2026, arXiv (Cornell University), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2610.34921), [arxiv](https://arxiv.org/abs/2610.34921)
 
-### 162. MechAlign: Evaluating Semantic Alignment at the Project Level in Mathematical Formalization
+### 164. MechAlign: Evaluating Semantic Alignment at the Project Level in Mathematical Formalization
 *Hao Shen, Ruichen Qiu, Lihong Zhi, Xiao-Shan Gao*, 2026, arXiv (Cornell University), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2610.35269), [arxiv](https://arxiv.org/abs/2610.35269)
 
-### 163. How LLMs got better at reasoning: A few advances from 1906 to 2021, and then from 2022 to 2026
+### 165. How LLMs got better at reasoning: A few advances from 1906 to 2021, and then from 2022 to 2026
 *Pierre Vandenhove*, 2026, ORBi UMONS, 0 citations
 [link](https://openalex.org/W7224146994)
 
-### 164. Constructive chemical discovery through autonomous reasoning and experiment
+### 166. Constructive chemical discovery through autonomous reasoning and experiment
 *Yuzhi Xu, Max Wang, Zilong Yan, Yu Jiang, Yong Lu, Yuting Wang, +6 more*, 2026, ChemRxiv, 0 citations
 [doi](https://doi.org/10.26434/chemrxiv.15011027/v2)
 
-### 165. Efficient Proof Generation for Lean Statements with Multiple Candidate Answers
+### 167. Efficient Proof Generation for Lean Statements with Multiple Candidate Answers
 *Pengzhen Lin, Ke Zhang, Maziar Raissi, Zhouxing Shi*, 2026, arXiv (Cornell University), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2610.34490), [arxiv](https://arxiv.org/abs/2610.34490)
 
-### 166. h1: A Taste of the Bitter Lesson in Automated Theorem Proving
+### 168. h1: A Taste of the Bitter Lesson in Automated Theorem Proving
 *Skander Moalla, Ahmad Rammal, Niket Patel, Rémi Munos, Julia Kempe*, 2026, arXiv (Cornell University), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2610.35962), [arxiv](https://arxiv.org/abs/2610.35962)
 
-### 167. Numina Fuse: Interactive Autoformalization in Lean 4
+### 169. Numina Fuse: Interactive Autoformalization in Lean 4
 *Justin Asher, Yichuan Cao, Ruichen Qiu, Pietro Pellegrino, Jia Li*, 2026, arXiv (Cornell University), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2610.33860), [arxiv](https://arxiv.org/abs/2610.33860)
 
-### 168. SemantEq: Faithful Bidirectional Equivalence of Formal Statements
+### 170. SemantEq: Faithful Bidirectional Equivalence of Formal Statements
 *Xinrui Li, Pawan Sasanka Ammanamanchi, Siddharth Bhat, Rianna Jamdar, Yongxi (Aaron) Lin, Stella Biderman*, 2026, arXiv (Cornell University), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2610.32919), [arxiv](https://arxiv.org/abs/2610.32919)
 
-### 169. Lifelong Context Adaptation through Bidirectional Memory-Skill Learning
+### 171. Lifelong Context Adaptation through Bidirectional Memory-Skill Learning
 *Tianyi Xu, Huazheng Wang*, 2026, arXiv (Cornell University), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2610.32295), [arxiv](https://arxiv.org/abs/2610.32295)
 
-### 170. Augmented Hypothesis Testing with Persona-Based LLM Simulations
+### 172. Augmented Hypothesis Testing with Persona-Based LLM Simulations
 *Ziyad Benomar, Aymen Al Marjani, Paul Missault, Saab Mansour*, 2026, arXiv (cs.LG), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2609.24629), [arxiv](https://arxiv.org/abs/2609.24629)
 
-### 171. Testing of machine learning wavefront sensing algorithms on the Tiny Observatory for Telescope Optimization (TOTO) testbed
+### 173. Testing of machine learning wavefront sensing algorithms on the Tiny Observatory for Telescope Optimization (TOTO) testbed
 *Sanchit Sabhlok, Solvay A. Blomquist, Maggie Y, Kautz, Debstuti Biswas, Kevin Derby, +6 more*, 2026, arXiv (Cornell University), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2607.27458), [arxiv](https://arxiv.org/abs/2607.27458)
 
-### 172. Local Look-Ahead Guidance via Verifier-in-the-Loop for Automated Theorem Proving
+### 174. Discovering Lattice Reduction Strategies via Self-Play
+*Mohamed Malhou, Kristin Lauter, Ludovic Perret*, 2026, arXiv (cs.LG), 0 citations
+[doi](https://doi.org/10.48550/arxiv.2606.15301), [arxiv](https://arxiv.org/abs/2606.15301)
+
+### 175. Local Look-Ahead Guidance via Verifier-in-the-Loop for Automated Theorem Proving
 *Sara Rajaee, Kumar Pratik, Gabriele Cesa, Arash Behboodi*, 2025, arXiv (cs.AI), 0 citations
 [doi](https://doi.org/10.18653/v1/2025.findings-acl.825), [arxiv](https://arxiv.org/abs/2503.09730)
 
-### 173. LensNet: Enhancing Real-time Microlensing Event Discovery with Recurrent Neural Networks in the Korea Microlensing Telescope Network
+### 176. LensNet: Enhancing Real-time Microlensing Event Discovery with Recurrent Neural Networks in the Korea Microlensing Telescope Network
 *Javier Viaña, Kyu-Ha Hwang, Zoë de Beurs, Jennifer C. Yee, Andrew Vanderburg, Michael D. Albrow, +6 more*, 2025, arXiv (astro-ph.IM), 0 citations
 [doi](https://doi.org/10.3847/1538-3881/ada4b5), [arxiv](https://arxiv.org/abs/2501.06293)
 
-### 174. Data-Driven Discovery of Interpretable Kalman Filter Variants through Large Language Models and Genetic Programming
+### 177. Data-Driven Discovery of Interpretable Kalman Filter Variants through Large Language Models and Genetic Programming
 *Vasileios Saketos, Sebastian Kaltenbach, Sergey Litvinov, Petros Koumoutsakos*, 2025, arXiv (cs.NE), 0 citations
 [doi](https://doi.org/10.1007/978-3-032-23607-4_13), [arxiv](https://arxiv.org/abs/2508.11703)
 
-### 175. EGG-SR: Embedding Symbolic Equivalence into Symbolic Regression via Equality Graph
+### 178. EGG-SR: Embedding Symbolic Equivalence into Symbolic Regression via Equality Graph
 *Nan Jiang, Ziyi Wang, Yexiang Xue*, 2025, arXiv (cs.SC), 0 citations
 [doi](https://doi.org/10.48550/arxiv.2511.05849), [arxiv](https://arxiv.org/abs/2511.05849)
 
-### 176. Premise Selection for a Lean Hammer
+### 179. Premise Selection for a Lean Hammer
 *Thomas Zhu, Joshua Clune, Jeremy Avigad, Albert Qiaochu Jiang, Sean Welleck*, 2025, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2506.07477)
 
-### 177. A Convex-Analytical Proof of the Fundamental Theorem of Algebra
+### 180. A Convex-Analytical Proof of the Fundamental Theorem of Algebra
 *Clément de Seguins Pazzis*, 2025, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2504.06695)
 
-### 178. FMC: Formalization of Natural Language Mathematical Competition Problems
+### 181. FMC: Formalization of Natural Language Mathematical Competition Problems
 *Jiaxuan Xie, Chengwu Liu, Ye Yuan, Siqi Li, Zhiping Xiao, Ming Zhang*, 2025, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2507.11275)
 
-### 179. I-RAVEN-X: Benchmarking Generalization and Robustness of Analogical and Mathematical Reasoning in Large Language and Reasoning Models
+### 182. I-RAVEN-X: Benchmarking Generalization and Robustness of Analogical and Mathematical Reasoning in Large Language and Reasoning Models
 *Giacomo Camposampiero, Michael Hersche, Roger Wattenhofer, Abu Sebastian, Abbas Rahimi*, 2025, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2510.17496)
 
-### 180. PromptCoT: Synthesizing Olympiad-level Problems for Mathematical Reasoning in Large Language Models
+### 183. PromptCoT: Synthesizing Olympiad-level Problems for Mathematical Reasoning in Large Language Models
 *Xueliang Zhao, Wei Wu, Jian Guan, Lingpeng Kong*, 2025, arXiv, 0 citations
 [doi](https://doi.org/10.18653/v1/2025.findings-acl.935), [arxiv](https://arxiv.org/abs/2503.02324)
 
-### 181. Iterated Agent for Symbolic Regression
+### 184. Iterated Agent for Symbolic Regression
 *Zhuo-Yang Song, Zeyu Cai, Shutao Zhang, Jiashen Wei, Jichen Pan, Shi Qiu, +5 more*, 2025, arXiv (physics.comp-ph), 0 citations
 [doi](https://doi.org/10.1088/1572-9494/aea105), [arxiv](https://arxiv.org/abs/2510.08317)
 
-### 182. Discovering Artificial Viscosity Models for Discontinuous Galerkin Approximation of Conservation Laws using Physics-Informed Machine Learning
+### 185. Discovering Artificial Viscosity Models for Discontinuous Galerkin Approximation of Conservation Laws using Physics-Informed Machine Learning
 *Matteo Caldana, Paola F. Antonietti, Luca Dede'*, 2024, arXiv (math.NA), 0 citations
 [doi](https://doi.org/10.2139/ssrn.4763750), [arxiv](https://arxiv.org/abs/2402.16517)
 
-### 183. pyhgf: A neural network library for predictive coding
+### 186. pyhgf: A neural network library for predictive coding
 *Nicolas Legrand, Lilian Weber, Peter Thestrup Waade, Anna Hedvig Møller Daugaard, Mojtaba Khodadadi, Nace Mikuš, +1 more*, 2024, arXiv (cs.NE), 0 citations
 [doi](https://doi.org/10.1371/journal.pcbi.1014340), [arxiv](https://arxiv.org/abs/2410.09206)
 
-### 184. Super Level Sets and Exponential Decay: A Synergistic Approach to Stable Neural Network Training
+### 187. Super Level Sets and Exponential Decay: A Synergistic Approach to Stable Neural Network Training
 *Jatin Chaudhary, Dipak Nidhi, Jukka Heikkonen, Haari Merisaari, Rajiv Kanth*, 2024, arXiv (cs.LG), 0 citations
 [doi](https://doi.org/10.1613/jair.1.17272), [arxiv](https://arxiv.org/abs/2409.16769)
 
-### 185. MATHSENSEI: A Tool-Augmented Large Language Model for Mathematical Reasoning
+### 188. MATHSENSEI: A Tool-Augmented Large Language Model for Mathematical Reasoning
 *Debrup Das, Debopriyo Banerjee, Somak Aditya, Ashish Kulkarni*, 2024, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2402.17231)
 
-### 186. Lean Copilot: Large Language Models as Copilots for Theorem Proving in Lean
+### 189. Lean Copilot: Large Language Models as Copilots for Theorem Proving in Lean
 *Peiyang Song, Kaiyu Yang, Anima Anandkumar*, 2024, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2404.12534)
 
-### 187. Lean Workbook: A large-scale Lean problem set formalized from natural language math problems
+### 190. Lean Workbook: A large-scale Lean problem set formalized from natural language math problems
 *Huaiyuan Ying, Zijian Wu, Yihan Geng, Zheng Yuan, Dahua Lin, Kai Chen*, 2024, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2406.03847)
 
-### 188. Mathematical Formalized Problem Solving and Theorem Proving in Different Fields in Lean 4
+### 191. Mathematical Formalized Problem Solving and Theorem Proving in Different Fields in Lean 4
 *Xichen Tang*, 2024, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2409.05977)
 
-### 189. Proof Recommendation System for the HOL4 Theorem Prover
+### 192. Proof Recommendation System for the HOL4 Theorem Prover
 *Nour Dekhil, Adnan Rashid, Sofiene Tahar*, 2024, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2501.05463)
 
-### 190. Consistent Autoformalization for Constructing Mathematical Libraries
+### 193. Consistent Autoformalization for Constructing Mathematical Libraries
 *Lan Zhang, Xin Quan, Andre Freitas*, 2024, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2410.04194)
 
-### 191. Omni-MATH: A Universal Olympiad Level Mathematic Benchmark For Large Language Models
+### 194. Omni-MATH: A Universal Olympiad Level Mathematic Benchmark For Large Language Models
 *Bofei Gao, Feifan Song, Zhe Yang, Zefan Cai, Yibo Miao, Qingxiu Dong, +6 more*, 2024, arXiv, 0 citations
 [doi](https://doi.org/10.48550/arxiv.2410.07985), [arxiv](https://arxiv.org/abs/2410.07985)
 
-### 192. Differential geometry using quaternions
+### 195. Differential geometry using quaternions
 *Sergio Giardino*, 2024, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2404.03765)
 
-### 193. Geometry-Informed Neural Networks
+### 196. Geometry-Informed Neural Networks
 *Arturs Berzins, Andreas Radler, Eric Volkmann, Sebastian Sanokowski, Sepp Hochreiter, Johannes Brandstetter*, 2024, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2402.14009)
 
-### 194. Multi-Programming Language Ensemble for Code Generation in Large Language Model
+### 197. Multi-Programming Language Ensemble for Code Generation in Large Language Model
 *Tengfei Xue, Xuefeng Li, Tahir Azim, Roman Smirnov, Jianhui Yu, Arash Sadrieh, +1 more*, 2024, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2409.04114)
 
-### 195. From Code to Play: Benchmarking Program Search for Games Using Large Language Models
+### 198. From Code to Play: Benchmarking Program Search for Games Using Large Language Models
 *Manuel Eberhardinger, James Goodman, Alexander Dockhorn, Diego Perez-Liebana, Raluca D. Gaina, Duygu Çakmak, +2 more*, 2024, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2412.04057)
 
-### 196. FS-RAG: A Frame Semantics Based Approach for Improved Factual Accuracy in Large Language Models
+### 199. FS-RAG: A Frame Semantics Based Approach for Improved Factual Accuracy in Large Language Models
 *Harish Tayyar Madabushi*, 2024, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2406.16167)
 
-### 197. Magnushammer: A Transformer-Based Approach to Premise Selection
+### 200. Magnushammer: A Transformer-Based Approach to Premise Selection
 *Maciej Mikuła, Szymon Tworkowski, Szymon Antoniak, Bartosz Piotrowski, Albert Qiaochu Jiang, Jin Peng Zhou, +4 more*, 2023, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2303.04488)
 
-### 198. A Comprehensive Review of State-of-The-Art Methods for Java Code Generation from Natural Language Text
+### 201. A Comprehensive Review of State-of-The-Art Methods for Java Code Generation from Natural Language Text
 *Jessica López Espejel, Mahaman Sanoussi Yahaya Alassan, El Mehdi Chouham, Walid Dahhane, El Hassane Ettifouri*, 2023, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2306.06371)
 
-### 199. ProofNet: Autoformalizing and Formally Proving Undergraduate-Level Mathematics
+### 202. ProofNet: Autoformalizing and Formally Proving Undergraduate-Level Mathematics
 *Zhangir Azerbayev, Bartosz Piotrowski, Hailey Schoelkopf, Edward W. Ayers, Dragomir Radev, Jeremy Avigad*, 2023, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2302.12433)
 
-### 200. Multilingual Mathematical Autoformalization
+### 203. Multilingual Mathematical Autoformalization
 *Albert Q. Jiang, Wenda Li, Mateja Jamnik*, 2023, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2311.03755)
 
-### 201. JaCoText: A Pretrained Model for Java Code-Text Generation
+### 204. JaCoText: A Pretrained Model for Java Code-Text Generation
 *Jessica López Espejel, Mahaman Sanoussi Yahaya Alassan, Walid Dahhane, El Hassane Ettifouri*, 2023, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2303.12869)
 
-### 202. Graph Neural Network Bandits
+### 205. Graph Neural Network Bandits
 *Parnian Kassraie, Andreas Krause, Ilija Bogunovic*, 2022, arXiv (cs.LG), 0 citations
 [doi](https://doi.org/10.52202/068431-2501), [arxiv](https://arxiv.org/abs/2207.06456)
 
-### 203. The Cavendish Computors: The women working in scientific computing for Radio Astronomy
+### 206. The Cavendish Computors: The women working in scientific computing for Radio Astronomy
 *Verity Allan*, 2022, arXiv (astro-ph.IM), 0 citations
 [doi](https://doi.org/10.1007/978-3-031-21494-3_15), [arxiv](https://arxiv.org/abs/2205.07267)
 
-### 204. Safe Exploration Method for Reinforcement Learning under Existence of Disturbance
+### 207. Safe Exploration Method for Reinforcement Learning under Existence of Disturbance
 *Yoshihiro Okawa, Tomotake Sasaki, Hitoshi Yanami, Toru Namerikawa*, 2022, arXiv (cs.LG), 0 citations
 [doi](https://doi.org/10.1007/978-3-031-26412-2_9), [arxiv](https://arxiv.org/abs/2209.15452)
 
-### 205. MECCH: Metapath Context Convolution-based Heterogeneous Graph Neural Networks
+### 208. MECCH: Metapath Context Convolution-based Heterogeneous Graph Neural Networks
 *Xinyu Fu, Irwin King*, 2022, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2211.12792)
 
-### 206. Acute Lymphoblastic Leukemia Detection Using Hypercomplex-Valued Convolutional Neural Networks
+### 209. Acute Lymphoblastic Leukemia Detection Using Hypercomplex-Valued Convolutional Neural Networks
 *Guilherme Vieira, Marcos Eduardo Valle*, 2022, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2205.13273)
 
-### 207. CodeGen: An Open Large Language Model for Code with Multi-Turn Program Synthesis
+### 210. CodeGen: An Open Large Language Model for Code with Multi-Turn Program Synthesis
 *Erik Nijkamp, Bo Pang, Hiroaki Hayashi, Lifu Tu, Huan Wang, Yingbo Zhou, +2 more*, 2022, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2203.13474)
 
-### 208. An Automated Multiple-Choice Question Generation Using Natural Language Processing Techniques
+### 211. An Automated Multiple-Choice Question Generation Using Natural Language Processing Techniques
 *Chidinma A. Nwafor, Ikechukwu E. Onyenwe*, 2021, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2103.14757)
 
-### 209. An Open Natural Language Processing Development Framework for EHR-based Clinical Research: A case demonstration using the National COVID Cohort Collaborative (N3C)
+### 212. An Open Natural Language Processing Development Framework for EHR-based Clinical Research: A case demonstration using the National COVID Cohort Collaborative (N3C)
 *Sijia Liu, Andrew Wen, Liwei Wang, Huan He, Sunyang Fu, Robert Miller, +6 more*, 2021, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2110.10780)
 
-### 210. Challenges Encountered in Turkish Natural Language Processing Studies
+### 213. Challenges Encountered in Turkish Natural Language Processing Studies
 *Kadir Tohma, Yakup Kutlu*, 2021, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2101.11436)
 
-### 211. Natural Language and Spatial Rules
+### 214. Natural Language and Spatial Rules
 *Alexandros Haridis, Stella Rossikopoulou Pappa*, 2021, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2111.14066)
 
-### 212. Continual Learning for Recurrent Neural Networks: an Empirical Evaluation
+### 215. Continual Learning for Recurrent Neural Networks: an Empirical Evaluation
 *Andrea Cossu, Antonio Carta, Vincenzo Lomonaco, Davide Bacciu*, 2021, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2103.07492)
 
-### 213. HMCNAS: Neural Architecture Search using Hidden Markov Chains and Bayesian Optimization
+### 216. HMCNAS: Neural Architecture Search using Hidden Markov Chains and Bayesian Optimization
 *Vasco Lopes, Luís A. Alexandre*, 2020, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/2007.16149)
 
-### 214. On the Formalization of Importance Measures using HOL Theorem Proving
+### 217. On the Formalization of Importance Measures using HOL Theorem Proving
 *Waqar Ahmed, Shahid Ali Murtza, Osman Hasan, Sofiene Tahar*, 2019, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1904.01605)
 
-### 215. Multi-Objective Reinforced Evolution in Mobile Neural Architecture Search
+### 218. Multi-Objective Reinforced Evolution in Mobile Neural Architecture Search
 *Xiangxiang Chu, Bo Zhang, Ruijun Xu, Hailong Ma*, 2019, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1901.01074)
 
-### 216. One-Shot Neural Architecture Search via Compressive Sensing
+### 219. One-Shot Neural Architecture Search via Compressive Sensing
 *Minsu Cho, Mohammadreza Soltani, Chinmay Hegde*, 2019, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1906.02869)
 
-### 217. Bayesian Optimisation with Gaussian Processes for Premise Selection
+### 220. Bayesian Optimisation with Gaussian Processes for Premise Selection
 *Agnieszka Słowik, Chaitanya Mangla, Mateja Jamnik, Sean B. Holden, Lawrence C. Paulson*, 2019, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1909.09137)
 
-### 218. A Neural Network-Evolutionary Computational Framework for Remaining Useful Life Estimation of Mechanical Systems
+### 221. A Neural Network-Evolutionary Computational Framework for Remaining Useful Life Estimation of Mechanical Systems
 *David Laredo, Zhaoyin Chen, Oliver Schütze, Jian-Qiao Sun*, 2019, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1905.05918)
 
-### 219. Hierarchical Attentional Hybrid Neural Networks for Document Classification
+### 222. Hierarchical Attentional Hybrid Neural Networks for Document Classification
 *Jader Abreu, Luis Fred, David Macêdo, Cleber Zanchettin*, 2019, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1901.06610)
 
-### 220. A Review on Neural Network Models of Schizophrenia and Autism Spectrum Disorder
+### 223. A Review on Neural Network Models of Schizophrenia and Autism Spectrum Disorder
 *Pablo Lanillos, Daniel Oliva, Anja Philippsen, Yuichi Yamashita, Yukie Nagai, Gordon Cheng*, 2019, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1906.10015)
 
-### 221. Modular Mechanistic Networks: On Bridging Mechanistic and Phenomenological Models with Deep Neural Networks in Natural Language Processing
+### 224. Modular Mechanistic Networks: On Bridging Mechanistic and Phenomenological Models with Deep Neural Networks in Natural Language Processing
 *Simon Dobnik, John D. Kelleher*, 2018, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1807.09844)
 
-### 222. Improving Generalization of Deep Neural Networks by Leveraging Margin Distribution
+### 225. Improving Generalization of Deep Neural Networks by Leveraging Margin Distribution
 *Shen-Huan Lyu, Lu Wang, Zhi-Hua Zhou*, 2018, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1812.10761)
 
-### 223. Development of a sensory-neural network for medical diagnosing
+### 226. Development of a sensory-neural network for medical diagnosing
 *Igor Grabec, Eva Švegl, Mihael Sok*, 2018, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1807.02477)
 
-### 224. Beam Search Strategies for Neural Machine Translation
+### 227. Beam Search Strategies for Neural Machine Translation
 *Markus Freitag, Yaser Al-Onaizan*, 2017, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1702.01806)
 
-### 225. Noether's Theorem in Multisymplectic Geometry
+### 228. Noether's Theorem in Multisymplectic Geometry
 *Jonathan Herman*, 2017, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1705.05818)
 
-### 226. Premise Selection and External Provers for HOL4
+### 229. Premise Selection and External Provers for HOL4
 *Thibault Gauthier, Cezary Kaliszyk*, 2015, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1509.03534)
 
-### 227. Towards Dropout Training for Convolutional Neural Networks
+### 230. Towards Dropout Training for Convolutional Neural Networks
 *Haibing Wu, Xiaodong Gu*, 2015, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1512.00242)
 
-### 228. Lexpresso: a Controlled Natural Language
+### 231. Lexpresso: a Controlled Natural Language
 *Adam Saulwick*, 2014, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1407.1933)
 
-### 229. GraATP: A Graph Theoretic Approach for Automated Theorem Proving in Plane Geometry
+### 232. GraATP: A Graph Theoretic Approach for Automated Theorem Proving in Plane Geometry
 *Mohammad Murtaza Mahmud, Swakkhar Shatabda, Mohammad Nurul Huda*, 2014, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1412.5980)
 
-### 230. Learning-Assisted Automated Reasoning with Flyspeck
+### 233. Learning-Assisted Automated Reasoning with Flyspeck
 *Cezary Kaliszyk, Josef Urban*, 2012, arXiv (cs.AI), 0 citations
 [doi](https://doi.org/10.1007/s10817-014-9315-z), [arxiv](https://arxiv.org/abs/1211.7012)
 
-### 231. An Efficient Method For Multichannel Wireless Mesh Networks With Pulse Coupled Neural Network
+### 234. An Efficient Method For Multichannel Wireless Mesh Networks With Pulse Coupled Neural Network
 *S. Sobana, S. Krishna Prabha*, 2012, arXiv (cs.NI), 0 citations
 [doi](https://doi.org/10.14569/ijacsa.2012.030110), [arxiv](https://arxiv.org/abs/1204.4783)
 
-### 232. Mathematical Physics : Problems and Solutions of The Students Training Contest Olympiad in Mathematical and Theoretical Physics (May 21st - 24th, 2010)
+### 235. Mathematical Physics : Problems and Solutions of The Students Training Contest Olympiad in Mathematical and Theoretical Physics (May 21st - 24th, 2010)
 *G. S. Beloglazov, A. L. Bobrick, S. V. Chervon, B. V. Danilyuk, M. V. Dolgopolov, M. G. Ivanov, +6 more*, 2011, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1110.4864)
 
-### 233. 2-plectic geometry, Courant algebroids, and categorified prequantization
+### 236. 2-plectic geometry, Courant algebroids, and categorified prequantization
 *Christopher L. Rogers*, 2010, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/1009.2975)
 
-### 234. Asymptotic Properties of Hilbert Geometry
+### 237. Asymptotic Properties of Hilbert Geometry
 *Alexander A. Borisenko, Eugeny A. Olin*, 2007, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/0711.0446)
 
-### 235. Dilatation structures in sub-riemannian geometry
+### 238. Dilatation structures in sub-riemannian geometry
 *Marius Buliga*, 2007, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/0708.4298)
 
-### 236. Sasakian Geometry and Einstein Metrics on Spheres
+### 239. Sasakian Geometry and Einstein Metrics on Spheres
 *Charles P. Boyer, Krzysztof Galicki*, 2005, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/math/0505221)
 
-### 237. Compactness results in Symplectic Field Theory
+### 240. Compactness results in Symplectic Field Theory
 *F Bourgeois, Y Eliashberg, H Hofer, K Wysocki, E Zehnder*, 2003, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/math/0308183)
 
-### 238. Time, Tense and Aspect in Natural Language Database Interfaces
+### 241. Time, Tense and Aspect in Natural Language Database Interfaces
 *I. Androutsopoulos, G. D. Ritchie, P. Thanisch*, 1998, arXiv, 0 citations
 [arxiv](https://arxiv.org/abs/cmp-lg/9803002)
 
-### 239. VaSST: Variational Inference for Symbolic Regression using Soft Symbolic Trees
+### 242. VaSST: Variational Inference for Symbolic Regression using Soft Symbolic Trees
 *Somjit Roy, Pritam Dey, Bani K. Mallick*, 2026, arXiv (stat.ME), preprint
 [arxiv](https://arxiv.org/abs/2602.23561)
 
-### 240. From Meta Idea to Advanced Mathematical Discovery -- Human-AI Co-Discovery of Sign-Embedding Quantum Algorithms
+### 243. From Meta Idea to Advanced Mathematical Discovery -- Human-AI Co-Discovery of Sign-Embedding Quantum Algorithms
 *Yanqiao Wang, Jin-Peng Liu, Peng Li, Yang Liu*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2606.24899)
 
-### 241. Learning to Reason with Insight for Informal Theorem Proving
+### 244. Learning to Reason with Insight for Informal Theorem Proving
 *Yunhe Li, Hao Shi, Bowen Deng, Wei Wang, Mengzhe Ruan, Hanxu Hou, +5 more*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2604.16278)
 
-### 242. Neural Theorem Proving for Verification Conditions: A Real-World Benchmark
+### 245. Neural Theorem Proving for Verification Conditions: A Real-World Benchmark
 *Qiyuan Xu, Xiaokun Luan, Renxi Wang, Joshua Ong Jun Leang, Peixin Wang, Haonan Li, +2 more*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2601.18944)
 
-### 243. Linear Reasoning vs. Proof by Cases: Obstacles for Large Language Models in FOL Problem Solving
+### 246. Linear Reasoning vs. Proof by Cases: Obstacles for Large Language Models in FOL Problem Solving
 *Yuliang Ji, Fuchen Shen, Jian Wu, Qiujie Xie, Yue Zhang*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2602.20973)
 
-### 244. Imandra CodeLogician: Neuro-Symbolic Reasoning for Precise Analysis of Software Logic
+### 247. Imandra CodeLogician: Neuro-Symbolic Reasoning for Precise Analysis of Software Logic
 *Hongyu Lin, Samer Abdallah, Makar Valentinov, Paul Brennan, Elijah Kagan, Christoph M. Wintersteiger, +2 more*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2601.11840)
 
-### 245. LiveMathematicianBench: A Live Benchmark for Mathematician-Level Reasoning with Proof Sketches
+### 248. LiveMathematicianBench: A Live Benchmark for Mathematician-Level Reasoning with Proof Sketches
 *Linyang He, Qiyao Yu, Hanze Dong, Baohao Liao, Xinxing Xu, Micah Goldblum, +2 more*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2604.01754)
 
-### 246. Experiment-as-Code Labs: A Declarative Stack for AI-Driven Scientific Discovery
+### 249. Experiment-as-Code Labs: A Declarative Stack for AI-Driven Scientific Discovery
 *Zhenning Yang, Yuhan Chen, Patrick Tser Jern Kon, Tongyuan Miao, Hongyi Lin, Venkat Viswanathan, +2 more*, 2026, arXiv (eess.SY), preprint
 [arxiv](https://arxiv.org/abs/2605.04375)
 
-### 247. Haskell meets Evariste
+### 250. Haskell meets Evariste
 *Paulo R. Pereira, Jose N. Oliveira*, 2026, arXiv (cs.PL), preprint
 [arxiv](https://arxiv.org/abs/2602.16809)
 
-### 248. Can we automatize scientific discovery in the cognitive sciences?
+### 251. Can we automatize scientific discovery in the cognitive sciences?
 *Akshay K. Jagadish, Milena Rmus, Kristin Witte, Marvin Mathony, Marcel Binz, Eric Schulz*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2603.20988)
 
-### 249. Bioinspired123D: Generative 3D Modeling System for Bioinspired Structures
+### 252. Bioinspired123D: Generative 3D Modeling System for Bioinspired Structures
 *Rachel K. Luu, Markus J. Buehler*, 2026, arXiv (cs.GR), preprint
 [arxiv](https://arxiv.org/abs/2603.29592)
 
-### 250. Crystal structure prediction using graph neural combinatorial optimization
+### 253. Crystal structure prediction using graph neural combinatorial optimization
 *Stavros Gerolymatos, J. Kyle Brubaker, Martin J. A. Schuetz, Vladimir V. Gusev*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2604.23921)
 
-### 251. Evolutionary Discovery of Reinforcement Learning Algorithms via Large Language Models
+### 254. Evolutionary Discovery of Reinforcement Learning Algorithms via Large Language Models
 *Alkis Sygkounas, Amy Loutfi, Andreas Persson*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2603.28416)
 
-### 252. Evolutionary Discovery of Developmental Reward Schedules in Deep Reinforcement Learning
+### 255. Evolutionary Discovery of Developmental Reward Schedules in Deep Reinforcement Learning
 *Alan Nadelsticher Ruvalcaba*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2606.20858)
 
-### 253. Procedural Generation of Algorithm Discovery Tasks in Machine Learning
+### 256. Procedural Generation of Algorithm Discovery Tasks in Machine Learning
 *Alexander D. Goldie, Zilin Wang, Adrian Hayler, Deepak Nathani, Edan Toledo, Ken Thampiratwong, +6 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2603.17863)
 
-### 254. Multilayer Screening of Double and Conventional Perovskite Solar Cells Using SCAPS-1D and Machine Learning: Optimization of ETL, HTL, and Absorber for High-Efficiency Architectures
+### 257. Multilayer Screening of Double and Conventional Perovskite Solar Cells Using SCAPS-1D and Machine Learning: Optimization of ETL, HTL, and Absorber for High-Efficiency Architectures
 *Neda Nasiri, Seyed Mahdi Mastoor, Amirhosein Ahmadkhan Kordbacheh*, 2026, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2606.12083)
 
-### 255. Autonomous Probe Microscopy with Robust Bag-of-Features Multi-Objective Bayesian Optimization: Pareto-Front Mapping of Nanoscale Structure-Property Trade-Offs
+### 258. Autonomous Probe Microscopy with Robust Bag-of-Features Multi-Objective Bayesian Optimization: Pareto-Front Mapping of Nanoscale Structure-Property Trade-Offs
 *Kamyar Barakati, Haochen Zhu, C Charlotte Buchanan, Dustin A Gilbert, Philip Rack, Sergei V. Kalinin*, 2026, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2601.05528)
 
-### 256. In Transformer We Trust? A Perspective on Transformer Architecture Failure Modes
+### 259. In Transformer We Trust? A Perspective on Transformer Architecture Failure Modes
 *Trishit Mondal, Ameya D. Jagtap*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2602.14318)
 
-### 257. Distribution-Aligned Sequence Distillation for Superior Long-CoT Reasoning
+### 260. Distribution-Aligned Sequence Distillation for Superior Long-CoT Reasoning
 *Shaotian Yan, Kaiyuan Liu, Chen Shen, Bing Wang, Sinan Fan, Jun Zhang, +3 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2601.09088)
 
-### 258. Beyond SBDD: Geometric Deep Learning in Polypharmacology and Multi-target Drug Design
+### 261. Beyond SBDD: Geometric Deep Learning in Polypharmacology and Multi-target Drug Design
 *Tianming Han, Zhijie Pan, Wenchi Ge, Qi Zhao*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2607.20550)
 
-### 259. Multi-Constrained Evolutionary Molecular Design Framework: An Interpretable Drug Design Method Combining Rule-Based Evolution and Molecular Crossover
+### 262. Multi-Constrained Evolutionary Molecular Design Framework: An Interpretable Drug Design Method Combining Rule-Based Evolution and Molecular Crossover
 *Shanxian Lin, Wei Xia, Yuichi Nagata, Haichuan Yang*, 2026, arXiv (cs.NE), preprint
 [arxiv](https://arxiv.org/abs/2601.10110)
 
-### 260. ReasFlow: Assisting Reasoning-Centric Scientific Discovery in Applied Mathematics via a Knowledge-Based Multi-Agent System
+### 263. ReasFlow: Assisting Reasoning-Centric Scientific Discovery in Applied Mathematics via a Knowledge-Based Multi-Agent System
 *Yutong He, Daibo Li, Guohong Li, Jiahe Geng, Zhengyang Huang, Can Ren, +6 more*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2607.14178)
 
-### 261. EvoPINN: Agentic Discovery of Executable Algorithms for Physics-Informed Neural Networks
+### 264. EvoPINN: Agentic Discovery of Executable Algorithms for Physics-Informed Neural Networks
 *Peng Yin, Kai Li, Yifan Zhang, Jian Cheng*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2607.26490)
 
-### 262. COOPA: A Modular LLM Agent Architecture for Operations Research Problems
+### 265. COOPA: A Modular LLM Agent Architecture for Operations Research Problems
 *Chuanhao Li, Xiaoan Xu, Dirk Bergemann, Ethan X. Fang, Yehua Wei, Zhuoran Yang*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2606.27611)
 
-### 263. Co-evolving Agent Architectures and Interpretable Reasoning for Automated Optimization
+### 266. Co-evolving Agent Architectures and Interpretable Reasoning for Automated Optimization
 *Jiahao Huang, Peilan Xu, Xiaoya Nan, Wenjian Luo*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2604.17708)
 
-### 264. Towards Automating Scientific Review with Google's Paper Assistant Tool
+### 267. Towards Automating Scientific Review with Google's Paper Assistant Tool
 *Rajesh Jayaram, Drew Tyler, David Woodruff, Corinna Cortes, Yossi Matias, Vahab Mirrokni, +1 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2606.28277)
 
-### 265. ALPS: Measuring Valid Creativity in Large Language Models with Mathematical Construction
+### 268. ALPS: Measuring Valid Creativity in Large Language Models with Mathematical Construction
 *Eric Xie, Wenqian Ye, Aidong Zhang*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2608.15979)
 
-### 266. Neural Symbollic Regression Using Deep Learning and Sparse Modelling
+### 269. Neural Symbollic Regression Using Deep Learning and Sparse Modelling
 *Ravi Kumar U, Sumitra S*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2609.01102)
 
-### 267. MOSAIC-SR: Transformer-Guided Symbolic Regression for Scientific Equation Recovery
+### 270. MOSAIC-SR: Transformer-Guided Symbolic Regression for Scientific Equation Recovery
 *Peiyi Zheng, Yanming Kang, Hans De Sterck, Giang Tran*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2609.20997)
 
-### 268. LLM-Based Scientific Equation Discovery via Physics-Informed Token-Regularized Policy Optimization
+### 271. LLM-Based Scientific Equation Discovery via Physics-Informed Token-Regularized Policy Optimization
 *Boxiao Wang, Kai Li, Tianyi Liu, Chen Li, Junzhe Wang, Yifan Zhang, +1 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2602.10576)
 
-### 269. DASS: A Solver-Adaptable Dynamic Auxiliary Search Strategy for Symbolic Regression
+### 272. DASS: A Solver-Adaptable Dynamic Auxiliary Search Strategy for Symbolic Regression
 *Yuxiao Hu, Qian Li, Ding Wang, Yekun Zheng, Jinyue Yan, Yuntian Chen*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2610.16812)
 
-### 270. LLM-PDESR: Robust PDE Discovery via Subdomain Weighted Residuals and LLM-Guided Symbolic Hypothesis Generation
+### 273. LLM-PDESR: Robust PDE Discovery via Subdomain Weighted Residuals and LLM-Guided Symbolic Hypothesis Generation
 *Jinyang Du, Hao Ma, Xiaohu Shi, Bo Yang, Yanchun Liang, Heow Pueh Lee, +1 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2607.10546)
 
-### 271. Numeracy in Large Language Models: Fundamental Limitations and Paths to Improvement
+### 274. Numeracy in Large Language Models: Fundamental Limitations and Paths to Improvement
 *Aoxin Ni*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2608.13129)
 
-### 272. TCSAlgBench: Benchmarking Automated Proving for Research-Level Theoretical Computer Science
+### 275. TCSAlgBench: Benchmarking Automated Proving for Research-Level Theoretical Computer Science
 *Chutong Yang, Xiyuan Zhang, Yu Huang, Boran Han, Soonho Kong, Shuai Zhang, +4 more*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2609.35606)
 
-### 273. LSR-Ben: A Logical and Scientific Reasoning Benchmark for Evaluating Process Reward Models
+### 276. LSR-Ben: A Logical and Scientific Reasoning Benchmark for Evaluating Process Reward Models
 *Zhouhao Sun, Xuan Zhang, Xiao Ding, Bibo Cai, Li Du, Kai Xiong, +6 more*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2605.01203)
 
-### 274. Chemical filters for ultra-high-throughput materials screening and generation
+### 277. Chemical filters for ultra-high-throughput materials screening and generation
 *Kinga O. Mastej, Panyalak Detrattanawichai, Hyunsoo Park, Anthony Onwuli, Masahiro Negishi, Aron Walsh*, 2026, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2607.17910)
 
-### 275. Spatial statistics for screening molecular structures
+### 278. Spatial statistics for screening molecular structures
 *Pranoy Ray, Surya R. Kalidindi*, 2026, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2605.17147)
 
-### 276. AI-guided high-throughput discovery of iridium- and ruthenium-free palladium-oxide catalysts for durable acidic oxygen evolution
+### 279. AI-guided high-throughput discovery of iridium- and ruthenium-free palladium-oxide catalysts for durable acidic oxygen evolution
 *Ken J. Jenewein, Faezeh Habib Zadeh, Xiaoxiao Wang, Gustavo Malkomes, Huafan Zhang, Natalie Page, +6 more*, 2026, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2609.30133)
 
-### 277. A formal log(Re)-cost framework for the engineering turbulence problem
+### 280. A formal log(Re)-cost framework for the engineering turbulence problem
 *Jiaqi Li, Robert F. Kunz, George Huang, Xiang I. A. Yang*, 2026, arXiv (physics.flu-dyn), preprint
 [arxiv](https://arxiv.org/abs/2607.20199)
 
-### 278. Direct Optimization of Generators for Search in Automated Theorem Proving
+### 281. Direct Optimization of Generators for Search in Automated Theorem Proving
 *Adam Ousherovitch, Ambuj Tewari*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2609.25575)
 
-### 279. CutisAI: Deep Learning Framework for Automated Dermatology and Cancer Screening
+### 282. CutisAI: Deep Learning Framework for Automated Dermatology and Cancer Screening
 *Rohit Kaushik, Eva Kaushik*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2601.02562)
 
-### 280. TaoBench: Do Automated Theorem Prover LLMs Generalize Beyond MathLib?
+### 283. TaoBench: Do Automated Theorem Prover LLMs Generalize Beyond MathLib?
 *Alexander K Taylor, Junyi Zhang, Ethan Ji, Vigyan Sahai, Haikang Deng, Yuanzhou Chen, +6 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2603.12744)
 
-### 281. NanoProof: Open and Efficient Automated Theorem Proving in Lean 4
+### 284. NanoProof: Open and Efficient Automated Theorem Proving in Lean 4
 *Matěj Kripner, Milan Straka*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2610.11605)
 
-### 282. Learned Interventions in Lean 4 grind
+### 285. Learned Interventions in Lean 4 grind
 *Evan Wang, Simon Chess, Sophie Szeto, Theodore Meek*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2607.22972)
 
-### 283. ITPEval: Benchmarking Formal Translation Across Interactive Theorem Provers
+### 286. ITPEval: Benchmarking Formal Translation Across Interactive Theorem Provers
 *Jiayi Wu, Robert Joseph George, Anima Anandkumar*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2607.19407)
 
-### 284. Nazrin: An Atomic Neural Proof Automation Tactic in Lean 4
+### 287. Nazrin: An Atomic Neural Proof Automation Tactic in Lean 4
 *Leni Aniva, Iori Oikawa, David Dill, Clark Barrett*, 2026, arXiv (cs.LO), preprint
 [arxiv](https://arxiv.org/abs/2602.18767)
 
-### 285. GDEPO: Group Dual-dynamic and Equal-right Advantage Policy Optimization for Sample-Efficient Reinforcement Learning
+### 288. GDEPO: Group Dual-dynamic and Equal-right Advantage Policy Optimization for Sample-Efficient Reinforcement Learning
 *Zhengqing Yan, Fan Guo, Xinyang Liu, Yi Zhang, Yao Liu, Qi Liu, +2 more*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2601.06795)
 
-### 286. An Agentic Formalization for Certified Quantum Neural Network Design
+### 289. An Agentic Formalization for Certified Quantum Neural Network Design
 *Mingrui Jing, Lei Zhang, Yusheng Zhao, Hongshun Yao, Xin Wang*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.12981)
 
-### 287. BEACONS: Bounded-Error, Algebraically-Composable Neural Solvers for Partial Differential Equations
+### 290. BEACONS: Bounded-Error, Algebraically-Composable Neural Solvers for Partial Differential Equations
 *Jonathan Gorard, Ammar Hakim, James Juno*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2602.14853)
 
-### 288. Data-Driven Variational Basis Learning Beyond Neural Networks: A Non-Neural Framework for Adaptive Basis Discovery
+### 291. Data-Driven Variational Basis Learning Beyond Neural Networks: A Non-Neural Framework for Adaptive Basis Discovery
 *Andrew Kiruluta*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2605.05221)
 
-### 289. Towards Autonomous Formulaic Alpha Discovery: An Evolutionary Computation Perspective
+### 292. Towards Autonomous Formulaic Alpha Discovery: An Evolutionary Computation Perspective
 *Xinwei Yu, Yiyang Fu, Mingcheng Fan, Enqi Li, Yilin Gao, Shugong Xu*, 2026, arXiv (cs.NE), preprint
 [arxiv](https://arxiv.org/abs/2608.01789)
 
-### 290. Automatic Design of Optimization Test Problems with Large Language Models
+### 293. Automatic Design of Optimization Test Problems with Large Language Models
 *Wojciech Achtelik, Hubert Guzowski, Maciej Smołka, Jacek Mańdziuk*, 2026, arXiv (cs.NE), preprint
 [arxiv](https://arxiv.org/abs/2602.02724)
 
-### 291. Modular Discovery of General Game-Playing Algorithms with Large Language Models
+### 294. Modular Discovery of General Game-Playing Algorithms with Large Language Models
 *Zun Li, John Schultz, Marc Lanctot, Daniel Hennes*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2609.33115)
 
-### 292. Discovering new photovoltaics using optimal transport theory
+### 295. Discovering new photovoltaics using optimal transport theory
 *Matthew A. H. Walker, Zibo Zhou, Junayd Ul Islam, Keith T. Butler*, 2026, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2602.22036)
 
-### 293. From Solvers to Research: Large Language Model-Driven Formal Mathematics at the Research Frontier
+### 296. From Solvers to Research: Large Language Model-Driven Formal Mathematics at the Research Frontier
 *Eric Jiang, Xiao Liang, Yingjia Wan, Mengting Li, Haikang Deng, Alexander Taylor, +6 more*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2607.07779)
 
-### 294. Semiotic Relations and Proof Methods: A Cross-Genre Study of Argument Structure with Large Language Models
+### 297. Semiotic Relations and Proof Methods: A Cross-Genre Study of Argument Structure with Large Language Models
 *Edirlei Soares de Lima, Marco A. Casanova, Antonio L. Furtado*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2609.15194)
 
-### 295. LeanSide: A Formally Verified Co-Reasoning System for Natural-language Proofs
+### 298. LeanSide: A Formally Verified Co-Reasoning System for Natural-language Proofs
 *Chenjun Guo, Manooshree Patel, Arnav Mehta, Krishiv Kothari, Thomas Lu, Niels Voss, +4 more*, 2026, arXiv (cs.HC), preprint
 [arxiv](https://arxiv.org/abs/2610.00760)
 
-### 296. AdvancedMathBench: A Benchmark Suite for Advanced Mathematical Proof Generation and Verification
+### 299. AdvancedMathBench: A Benchmark Suite for Advanced Mathematical Proof Generation and Verification
 *Lingkai Kong, Zijian Wu, Yuzhe Gu, Haiteng Zhao, Zhouqi Hua, Wenyong Huang, +6 more*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2607.11849)
 
-### 297. Magenta: Closing the Loop Between Mathematical Reasoning and Lean Verification
+### 300. Magenta: Closing the Loop Between Mathematical Reasoning and Lean Verification
 *Joshua Ong Jun Leang, Haonan Li, Zheng Zhao, Xinyi Shang, Wenda Li, Zhengzhong Liu, +3 more*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2609.11319)
 
-### 298. Mask-Proof: An LLM-based Automated Data Curation Pipeline on Mathematical Proofs
+### 301. Mask-Proof: An LLM-based Automated Data Curation Pipeline on Mathematical Proofs
 *Jierui Zhang, Siyuan Tan, Xinhang Li, Longzhuangzhi Lin, Dailin Li, Chengfeng Gu, +5 more*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2606.15258)
 
-### 299. Neuro-Symbolic Proof Generation for Scaling Systems Software Verification
+### 302. Neuro-Symbolic Proof Generation for Scaling Systems Software Verification
 *Baoding He, Zenan Li, Wei Sun, Yuan Yao, Taolue Chen, Xiaoxing Ma, +1 more*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2603.19715)
 
-### 300. Measuring Progress in Reasoning Toward Mathematical Discovery with Automatic Verification
+### 303. Measuring Progress in Reasoning Toward Mathematical Discovery with Automatic Verification
 *Erik Y. Wang, Sumeet R. Motwani, James V. Roggeveen, Eliot Hodges, Dulhan Jayalath, Charles London, +6 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2603.15617)
 
-### 301. ComBench: A Benchmark for Rigorous Proof Reasoning and Constructive Realization in Olympiad-Level Combinatorics
+### 304. ComBench: A Benchmark for Rigorous Proof Reasoning and Constructive Realization in Olympiad-Level Combinatorics
 *Shunkai Zhang, Haoran Zhang, Yun Luo, Qianjia Cheng, Haodi Lei, Yizhuo Li, +6 more*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2606.10479)
 
-### 302. Advancing Mathematics Research with AI-Driven Formal Proof Search
+### 305. Advancing Mathematics Research with AI-Driven Formal Proof Search
 *George Tsoukalas, Anton Kovsharov, Sergey Shirobokov, Anja Surina, Moritz Firsching, Gergely Bérczi, +6 more*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2605.22763)
 
-### 303. Albilich: Steerable Proof-State Orchestration for LLM-Based Mathematical Research with CAS Integration
+### 306. Albilich: Steerable Proof-State Orchestration for LLM-Based Mathematical Research with CAS Integration
 *Ting Gong, Michael Ruofan Zeng, Yong Yang*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2607.27705)
 
-### 304. Bolzano: From Expert-Guided Proof Search to Automated Open-Problem Solving
+### 307. Bolzano: From Expert-Guided Proof Search to Automated Open-Problem Solving
 *Adrián Zámečník, Matěj Kripner, Martin Koutecký, Martin Balko, Jan Grebík, Pavel Hubáček, +2 more*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2610.09769)
 
-### 305. Failure Modes of Large Language Models on Research-Level Mathematics: A Taxonomy and an Empirical Characterisation
+### 308. Failure Modes of Large Language Models on Research-Level Mathematics: A Taxonomy and an Empirical Characterisation
 *Arnesh Banerjee, Ayushi Bhattacharjee*, 2026, arXiv (cs.DL), preprint
 [arxiv](https://arxiv.org/abs/2606.24902)
 
-### 306. Not All Proofs Are Equal: Evaluating LLM Proof Quality Beyond Correctness
+### 309. Not All Proofs Are Equal: Evaluating LLM Proof Quality Beyond Correctness
 *Ivo Petrov, Jasper Dekoninck, Dimitar I. Dimitrov, Martin Vechev*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2605.10379)
 
-### 307. Learning to Disprove: Formal Counterexample Generation with Large Language Models
+### 310. Learning to Disprove: Formal Counterexample Generation with Large Language Models
 *Zenan Li, Zhaoyu Li, Kaiyu Yang, Xiaoxing Ma, Zhendong Su*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2603.19514)
 
-### 308. Beyond Benchmarks: MathArena as an Evaluation Platform for Mathematics with LLMs
+### 311. Beyond Benchmarks: MathArena as an Evaluation Platform for Mathematics with LLMs
 *Jasper Dekoninck, Nikola Jovanović, Tim Gehrunger, Kári Rögnvaldsson, Ivo Petrov, Chenhao Sun, +1 more*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2605.00674)
 
-### 309. Evaluating Large Language Models on Solved and Unsolved Problems in Graph Theory: Implications for Computing Education
+### 312. Evaluating Large Language Models on Solved and Unsolved Problems in Graph Theory: Implications for Computing Education
 *Adithya Kulkarni, Mohna Chakraborty, Jay Bagga*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2602.05059)
 
-### 310. CrowdMath: A Dataset of Crowdsourced Mathematical Research Discussions
+### 313. CrowdMath: A Dataset of Crowdsourced Mathematical Research Discussions
 *Sherin Muckatira, Jesse Geneson, Slava Gerovitch, Pavel Etingof, Mikhail Gronas, Anna Rumshisky*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2606.06526)
 
-### 311. Structured Thoughts For Improved Reasoning And Context Pruning
+### 314. Structured Thoughts For Improved Reasoning And Context Pruning
 *Zain Sarwar, Supriyo Chakraborty, Berkcan Kapusuzoglu, Chia-Hsuan Lee, Anirban Das, Stephen Rawls, +2 more*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2607.10386)
 
-### 312. MechMath Agent Team: LLM Driven Agents for Mathematical Research
+### 315. MechMath Agent Team: LLM Driven Agents for Mathematical Research
 *Yichuan Cao, Ruichen Qiu, Junqi Liu, Jiaqi Wang, Dakai Guo, Ruyong Feng, +2 more*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2607.04394)
 
-### 313. ResearchMath-14K: Scaling Research-Level Mathematics via Agents
+### 316. ResearchMath-14K: Scaling Research-Level Mathematics via Agents
 *Guijin Son, Seungyeop Yi, Minju Gwak, Hyunwoo Ko, Wongi Jang, Youngjae Yu*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2605.28003)
 
-### 314. LEAP: Supercharging LLMs for Formal Mathematics with Agentic Frameworks
+### 317. LEAP: Supercharging LLMs for Formal Mathematics with Agentic Frameworks
 *Po-Nien Kung, Linfeng Song, Dawsen Hwang, Jinsung Yoon, Chun-Liang Li, Simone Severini, +6 more*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2606.03303)
 
-### 315. How Deep Can LLMs Learn to Reason? Expressiveness Is Key
+### 318. How Deep Can LLMs Learn to Reason? Expressiveness Is Key
 *Tianle Wang, Zhaoyang Wang, Guangchen Lan, Xinpeng Wei, Sipeng Zhang, Guanwen Qiu, +1 more*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2605.06638)
 
-### 316. GenPuzzle: Benchmarking Visual Reasoning in Image Generation Models
+### 319. GenPuzzle: Benchmarking Visual Reasoning in Image Generation Models
 *Changpeng Zhao, Yiren Song, Jinpeng Wang*, 2026, arXiv (cs.CV), preprint
 [arxiv](https://arxiv.org/abs/2609.05902)
 
-### 317. Formalize Once, Edit the Rest: Efficient Lean-Based Answer Selection for Math Reasoning
+### 320. Formalize Once, Edit the Rest: Efficient Lean-Based Answer Selection for Math Reasoning
 *Ji Feng, Zhouxing Shi*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2606.15972)
 
-### 318. A Machine-Verified Proof of a Quantum-Optimization Conjecture
+### 321. A Machine-Verified Proof of a Quantum-Optimization Conjecture
 *Uri Kol, Maor Ben-Shahar, Kfir Sulimany, Dirk Englund*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2606.29687)
 
-### 319. LAMP: Lean-based Agentic framework with MCP and Proof Repair
+### 322. LAMP: Lean-based Agentic framework with MCP and Proof Repair
 *Santhana Srinivasan R, Maithilee Patawar*, 2026, arXiv (cs.LO), preprint
 [arxiv](https://arxiv.org/abs/2606.28841)
 
-### 320. Agentic Proof Automation: A Case Study
+### 323. Agentic Proof Automation: A Case Study
 *Yichen Xu, Martin Odersky*, 2026, arXiv (cs.PL), preprint
 [arxiv](https://arxiv.org/abs/2601.03768)
 
-### 321. FaithSieve: Fine-Grained Evaluation of Math Proofs with Faithful Formal Evidence
+### 324. FaithSieve: Fine-Grained Evaluation of Math Proofs with Faithful Formal Evidence
 *Ziyu Wang, Qiming Dai, Yishan Wu, Zaiwen Wen*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2608.26310)
 
-### 322. MA-ProofBench: A Two-Tiered Evaluation of LLMs for Theorem Proving in Mathematical Analysis
+### 325. MA-ProofBench: A Two-Tiered Evaluation of LLMs for Theorem Proving in Mathematical Analysis
 *Lushi Pu, Weiming Zhang, Xinheng Xie, Zixuan Fu, Bingxiang He, Hongya Lyu, +3 more*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2606.13782)
 
-### 323. Re$^2$Math: Benchmarking Theorem Retrieval in Research-Level Mathematics
+### 326. Re$^2$Math: Benchmarking Theorem Retrieval in Research-Level Mathematics
 *Zicheng Lyu, Wenjie Yang, Shengzhong Zhang, Zengfeng Huang*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2605.09012)
 
-### 324. AG-CoT: Verified Algorithmic Traces for LLM Program Synthesis on Clifford Circuits
+### 327. AG-CoT: Verified Algorithmic Traces for LLM Program Synthesis on Clifford Circuits
 *Lu Wei, Yufeng Wang, Chenfeng Cao, Lu Pang, Haibin Ling*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2609.33192)
 
-### 325. AutoPref: Automatic Discovery of Task-Specific Preference Objectives for Neural Combinatorial Optimization
+### 328. AutoPref: Automatic Discovery of Task-Specific Preference Objectives for Neural Combinatorial Optimization
 *Shengda Gu, Kai Li, Xinyi Ke, Haobo Fu, Yifan Zhang, Jian Cheng*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2607.27953)
 
-### 326. Fast Iterative Combinatorial Auctions via Deep Reinforcement Learning
+### 329. Fast Iterative Combinatorial Auctions via Deep Reinforcement Learning
 *Luis F. Paul Tosta, Quinn Arnold, Gianluca Brero*, 2026, arXiv (cs.GT), preprint
 [arxiv](https://arxiv.org/abs/2610.30667)
 
-### 327. TagBO: LLM-Driven Task-Aware Graph Bayesian Optimization for Scientific Discovery
+### 330. TagBO: LLM-Driven Task-Aware Graph Bayesian Optimization for Scientific Discovery
 *Xinzhe Yuan, Zimu Zeng, Zhuo Chen, Jianshu Zhang, Jinzong Dong, Jingyi Chen, +3 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2610.14626)
 
-### 328. A Boltzmann-machine-enhanced Transformer For DNA Sequence Classification
+### 331. A Boltzmann-machine-enhanced Transformer For DNA Sequence Classification
 *Zhixuan Cao, Yishu Xu, Xuang WU*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2603.26465)
 
-### 329. SC3D: Dynamic and Differentiable Causal Discovery for Temporal and Instantaneous Graphs
+### 332. SC3D: Dynamic and Differentiable Causal Discovery for Temporal and Instantaneous Graphs
 *Sourajit Das, Dibyajyoti Chakraborty, Romit Maulik*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2602.02830)
 
-### 330. Evolving in Thought Space: Training a Small Model at Test Time Unlocks Better Discoveries
+### 333. Evolving in Thought Space: Training a Small Model at Test Time Unlocks Better Discoveries
 *Chonghe Jiang, Ao Qu, Siyuan Liu, Ruoyun Ma, Zijian Zhou, Dingyi Zhuang, +6 more*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2610.06269)
 
-### 331. AGDN: Learning to Solve Traveling Salesman Problem with Anisotropic Graph Diffusion Network
+### 334. AGDN: Learning to Solve Traveling Salesman Problem with Anisotropic Graph Diffusion Network
 *Bolin Shen, Ziwei Huang, Zhiguang Cao, Yushun Dong*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2606.19185)
 
-### 332. Neural Structure Embedding for Symbolic Regression via Continuous Structure Search and Coefficient Optimization
+### 335. Neural Structure Embedding for Symbolic Regression via Continuous Structure Search and Coefficient Optimization
 *Fateme Memar, Tao Zhe, Dongjie Wang*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2603.22429)
 
-### 333. Concomitant DAG Learning: On the Roles of Noise Adaptivity, Sparsity, and Non-negativity
+### 336. Concomitant DAG Learning: On the Roles of Noise Adaptivity, Sparsity, and Non-negativity
 *Gonzalo Mateos, Samuel Rey, Hamed Ajorlou, Mariano Tepper*, 2026, arXiv (stat.ML), preprint
 [arxiv](https://arxiv.org/abs/2605.23537)
 
-### 334. EdgeBench: Unveiling Scaling Laws of Learning from Real-World Environments
+### 337. EdgeBench: Unveiling Scaling Laws of Learning from Real-World Environments
 *Deyao Zhu, Xin Zhou, Shengling Qin, Xuekai Zhu, Hangliang Ding, Shu Zhong, +6 more*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2607.05155)
 
-### 335. Bayesian Optimization for Quantum Error-Correcting Code Discovery
+### 338. Bayesian Optimization for Quantum Error-Correcting Code Discovery
 *Yihua Chengyu, Richard Meister, Conor Carty, Sheng-Ku Lin, Roberto Bondesan*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2601.18562)
 
-### 336. Evolution Fine-Tuning: Learning to Discover Across 371 Optimization Tasks
+### 339. Evolution Fine-Tuning: Learning to Discover Across 371 Optimization Tasks
 *Young-Jun Lee, Seungone Kim, Minki Kang, Alistair Cheong Liang Chuen, Zerui Chen, Seungho Han, +2 more*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2606.29082)
 
-### 337. Heuristic Search as Language-Guided Program Optimization
+### 340. Heuristic Search as Language-Guided Program Optimization
 *Mingxin Yu, Ruixiao Yang, Chuchu Fan*, 2026, arXiv (cs.NE), preprint
 [arxiv](https://arxiv.org/abs/2602.16038)
 
-### 338. CombiMOTS: Combinatorial Multi-Objective Tree Search for Dual-Target Molecule Generation
+### 341. CombiMOTS: Combinatorial Multi-Objective Tree Search for Dual-Target Molecule Generation
 *Thibaud Southiratn, Bonil Koo, Yijingxiu Lu, Sun Kim*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2604.23307)
 
-### 339. GraIP: A Benchmarking Framework For Neural Graph Inverse Problems
+### 342. GraIP: A Benchmarking Framework For Neural Graph Inverse Problems
 *Semih Cantürk, Andrei Manolache, Arman Mielke, Chendi Qian, Antoine Siraudin, Christopher Morris, +2 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2601.18917)
 
-### 340. HeurEvo: Agentic Evolution of Hybrid Solver-Augmented Heuristics for Time-Critical Mathematical Optimization
+### 343. HeurEvo: Agentic Evolution of Hybrid Solver-Augmented Heuristics for Time-Critical Mathematical Optimization
 *Feijie Wu, Hugo Barbalho, Konstantina Mellou, Marco Molinaro, Jing Gao, Ishai Menache, +2 more*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2609.36303)
 
-### 341. Compass: Optimizing Compound AI Workflows for Dynamic Adaptation
+### 344. Compass: Optimizing Compound AI Workflows for Dynamic Adaptation
 *Milos Gravara, Juan Luis Herrera, Stefan Nastic*, 2026, arXiv (cs.DC), preprint
 [arxiv](https://arxiv.org/abs/2603.20821)
 
-### 342. Support Discovery With Iteratively Reweighted Least Squares for Fixed-Charge Network Flow
+### 345. Support Discovery With Iteratively Reweighted Least Squares for Fixed-Charge Network Flow
 *Sindura Saraswathi, Christian Kümmerle*, 2026, arXiv (math.OC), preprint
 [arxiv](https://arxiv.org/abs/2609.09295)
 
-### 343. Distributional Extrapolation for Interactions
+### 346. Distributional Extrapolation for Interactions
 *Marin Šola, Xinwei Shen, Peter Bühlmann*, 2026, arXiv (stat.ME), preprint
 [arxiv](https://arxiv.org/abs/2608.19849)
 
-### 344. Groupoid-Based Internal State Representations for Reinforcement Learning with Local Symmetries
+### 347. Groupoid-Based Internal State Representations for Reinforcement Learning with Local Symmetries
 *Ben Opperman, Eduardo Alonso, Esther Mondragón*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2609.13035)
 
-### 345. Reward-Adaptive Iterative Discovery: A Case Study on Automated Game Testing for NHL26
+### 348. Reward-Adaptive Iterative Discovery: A Case Study on Automated Game Testing for NHL26
 *Florian Fuchs, Jessy Gosselin-Grant, Boris Skuin, Michele Petteni, Alessandro Sestini, Joakim Bergdahl, +2 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2607.07498)
 
-### 346. Autonomous Discovery of the Ising Model's Critical Parameters with Reinforcement Learning
+### 349. Autonomous Discovery of the Ising Model's Critical Parameters with Reinforcement Learning
 *Hai Man, Chaobo Wang, Jia-Rui Li, Yuping Tian, Shu-Gang Chen*, 2026, arXiv (cond-mat.stat-mech), preprint
 [arxiv](https://arxiv.org/abs/2601.05577)
 
-### 347. StackFeat RL: Reinforcement Learning over Iterative Dual Criterion Feature Selection for Stable Biomarker Discovery
+### 350. StackFeat RL: Reinforcement Learning over Iterative Dual Criterion Feature Selection for Stable Biomarker Discovery
 *A. Yermekov, D. A. Herrera-Martí*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2604.22892)
 
-### 348. Deep Reinforcement Learning for Fano Hypersurfaces
+### 351. Deep Reinforcement Learning for Fano Hypersurfaces
 *Marc Truter*, 2026, arXiv (math.AG), preprint
 [arxiv](https://arxiv.org/abs/2603.15437)
 
-### 349. The Terminal Representation in Reinforcement Learning
+### 352. The Terminal Representation in Reinforcement Learning
 *Amir Esterhuysen, Anders Jonsson*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2605.31289)
 
-### 350. RLDISCOVER: LLM-driven co-evolution of reinforcement learning algorithms
+### 353. RLDISCOVER: LLM-driven co-evolution of reinforcement learning algorithms
 *Haoran Li, Zengle Ge, Xiaomin Yuan, Yui Lo, Songlin Zhou, Jiahua Ying, +6 more*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2610.09218)
 
-### 351. Constrained Flow Optimization via Sequential Fine Tuning for Molecular Design
+### 354. Constrained Flow Optimization via Sequential Fine Tuning for Molecular Design
 *Sven Gutjahr, Riccardo De Santi, Luca Schaufelberger, Kjell Jorner, Andreas Krause*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2605.30610)
 
-### 352. Deconstructing Actor-Critic: A Large-scale Empirical Study of Design Components for Practitioners
+### 355. Deconstructing Actor-Critic: A Large-scale Empirical Study of Design Components for Practitioners
 *Haseeb Shah, Lingwei Zhu, Adam White, Martha White*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2607.13274)
 
-### 353. EEG-Based Motor Imagery BCI Algorithms and Technologies: A Review
+### 356. EEG-Based Motor Imagery BCI Algorithms and Technologies: A Review
 *Mohammad Hossein Koohi Ghamsari, Seyede Fatemeh Ghamkhari, Siavash Bayat, Ahmed Hemani*, 2026, arXiv (eess.SP), preprint
 [arxiv](https://arxiv.org/abs/2609.32930)
 
-### 354. Agentic AI-Assisted Modeling for Production Scheduling: Assessment in Constraint Programming
+### 357. Agentic AI-Assisted Modeling for Production Scheduling: Assessment in Constraint Programming
 *Ángel Sánchez-Fernández, Javier Pernas-Álvarez, Diego Crespo-Pereira*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2610.10184)
 
-### 355. OptiSkill: A Hierarchical and Evolving SkillBank for LLM-Based Optimization Modeling
+### 358. OptiSkill: A Hierarchical and Evolving SkillBank for LLM-Based Optimization Modeling
 *Ruiqing Zhao, Rui Liu, Yuan Zuo, Huarong Zhang, Xiao Han, Junjie Wu*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2609.22987)
 
-### 356. Statistical Proof as a Window into Human-AI Collaboration: Practical Insights and a Community Agenda
+### 359. Statistical Proof as a Window into Human-AI Collaboration: Practical Insights and a Community Agenda
 *Xiaojing Sun, Huayu Tang, Buxin Su, Mateo Matijasevick, Chong Wu, Fei Xue, +1 more*, 2026, arXiv (stat.OT), preprint
 [arxiv](https://arxiv.org/abs/2606.23666)
 
-### 357. The Scientific Research Taste Benchmark (SciTaste-Bench): A Multi-Disciplinary Benchmark for Assessing Large Language Models' Judgment of Research Taste in Scientific Papers
+### 360. The Scientific Research Taste Benchmark (SciTaste-Bench): A Multi-Disciplinary Benchmark for Assessing Large Language Models' Judgment of Research Taste in Scientific Papers
 *Xinyi Gao, Xiaogang Li, Jialu Nie, Yuting Fu, Jingye Xu, Xinyan Liu, +6 more*, 2026, arXiv (cs.DL), preprint
 [arxiv](https://arxiv.org/abs/2610.28653)
 
-### 358. Federated Agent Optimization
+### 361. Federated Agent Optimization
 *Qiang Yang, Zhiqiang Kou, Xueyi Zhang, Dong-Dong Wu, Hanlin Gu, Jing Guo, +3 more*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2610.01195)
 
-### 359. Crop Recommendation and Agricultural Query Answering System Using Spatio-Temporal Graph Neural Networks and Hybrid Retrieval Augmentation
+### 362. Crop Recommendation and Agricultural Query Answering System Using Spatio-Temporal Graph Neural Networks and Hybrid Retrieval Augmentation
 *Prajwal Thapa, Yagya Raj Pandeya*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2606.09160)
 
-### 360. OR-License: Evaluating LLM Agents as Real-World Operations Research Practitioners
+### 363. OR-License: Evaluating LLM Agents as Real-World Operations Research Practitioners
 *Peisong Wang, Feixue Liu, Yize Meng, Bowen Liu, Ruoyu Chen, Gaoyang Dai, +6 more*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2610.24087)
 
-### 361. Resolving the Dual-Timescale Forecasting Dilemma in High-Frequency Cyber-Physical Telemetry via Physics-Grounded Dynamic Asymptotic Decomposition
+### 364. Resolving the Dual-Timescale Forecasting Dilemma in High-Frequency Cyber-Physical Telemetry via Physics-Grounded Dynamic Asymptotic Decomposition
 *Avik Kumar Das*, 2026, arXiv (eess.SP), preprint
 [arxiv](https://arxiv.org/abs/2609.31361)
 
-### 362. Self-Certification of Representation Adequacy: Sequential Certification at Minimum Task Loss
+### 365. Self-Certification of Representation Adequacy: Sequential Certification at Minimum Task Loss
 *Zijie Huang*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2608.02267)
 
-### 363. Theory-Scale Auto-Formalization of Logics for Computer Science
+### 366. Theory-Scale Auto-Formalization of Logics for Computer Science
 *Yuming Feng, Frederick Pu, One An, Osbert Bastani, Li Zhang, Jiani Huang, +2 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2606.26525)
 
-### 364. Attention Meets Reachability: Structural Equivalence and Efficiency in Grammar-Constrained LLM Decoding
+### 367. Attention Meets Reachability: Structural Equivalence and Efficiency in Grammar-Constrained LLM Decoding
 *Faruk Alpay, Bilge Senturk*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2603.05540)
 
-### 365. VeriSoftBench: Repository-Scale Formal Verification Benchmarks for Lean
+### 368. VeriSoftBench: Repository-Scale Formal Verification Benchmarks for Lean
 *Yutong Xin, Qiaochu Chen, Greg Durrett, Işil Dillig*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2602.18307)
 
-### 366. RocqSmith: Can Automatic Optimization Forge Better Proof Agents?
+### 369. RocqSmith: Can Automatic Optimization Forge Better Proof Agents?
 *Andrei Kozyrev, Nikita Khramov, Denis Lochmelis, Valerio Morelli, Gleb Solovev, Anton Podkopaev*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2602.05762)
 
-### 367. Evolving Ensemble of Agents
+### 370. Evolving Ensemble of Agents
 *Zongmin Yu, Liu Yang*, 2026, arXiv (cs.NE), preprint
 [arxiv](https://arxiv.org/abs/2605.09018)
 
-### 368. Quantum Deep Learning: A Comprehensive Review
+### 371. Quantum Deep Learning: A Comprehensive Review
 *Yanjun Ji, Zhao-Yun Chen, Marco Roth, David A. Kreplin, Christian Schiffer, Martin King, +6 more*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2603.06644)
 
-### 369. From Prompt to Protocol: Fast Charging Batteries with Large Language Models
+### 372. From Prompt to Protocol: Fast Charging Batteries with Large Language Models
 *Ge Lei, Ferran Brosa Planella, Sterling G. Baird, Samuel J. Cooper*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2601.09626)
 
-### 370. SkillEvoLean: Mutation-enhanced skill evolution for Lean provers
+### 373. SkillEvoLean: Mutation-enhanced skill evolution for Lean provers
 *Kuo Zhou, Zixiong Yang, Lu Zhang*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2610.01799)
 
-### 371. Construting Reverse Thinking: Developing Large Language Models' Reverse Thingking Ability
+### 374. Construting Reverse Thinking: Developing Large Language Models' Reverse Thingking Ability
 *Xin Liu, Yunhai Li, Chunfu Jia, Ziliang Chen, Jisen Song*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2609.24760)
 
-### 372. AlgoRAG: Retrieval-Augmented Generation for Theoretical Computer Science Education -- A Comprehensive Evaluation Framework for Algorithm Analysis and Complexity Theory
+### 375. AlgoRAG: Retrieval-Augmented Generation for Theoretical Computer Science Education -- A Comprehensive Evaluation Framework for Algorithm Analysis and Complexity Theory
 *Sushan Adhikari*, 2026, arXiv (cs.CY), preprint
 [arxiv](https://arxiv.org/abs/2609.14572)
 
-### 373. Trust the Spec, Not the Code - A Specification-First, AI-Assisted Case Study in Online Banking
+### 376. Trust the Spec, Not the Code - A Specification-First, AI-Assisted Case Study in Online Banking
 *Eitan Farchi*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2609.07365)
 
-### 374. Grading the Graders: Verification Autonomy Levels (L0-L5) for LLM Reasoning
+### 377. Grading the Graders: Verification Autonomy Levels (L0-L5) for LLM Reasoning
 *Yajie Yin*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2608.19009)
 
-### 375. When RLVR Shrinks the Reasoning Boundary: Diagnosing Pass@k Inversion
+### 378. When RLVR Shrinks the Reasoning Boundary: Diagnosing Pass@k Inversion
 *Todd Zhou*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2607.20543)
 
-### 376. Beyond the Library: An Agentic Framework for Autoformalizing Research Mathematics
+### 379. Beyond the Library: An Agentic Framework for Autoformalizing Research Mathematics
 *Arshia Soltani Moakhar, Iman Gholami, Max Springer, Mahdi JafariRaviz, MohammadTaghi Hajiaghayi*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2606.31134)
 
-### 377. Self-Supervised Theorem Discovery in a Formal Axiomatic System
+### 380. Self-Supervised Theorem Discovery in a Formal Axiomatic System
 *Kazuki Ota, Takayuki Osa, Tatsuya Harada*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2606.28747)
 
-### 378. Diffusion-Proof: Recipe for Formal Theorem Proving Beyond Auto-Regressive Generation
+### 381. Diffusion-Proof: Recipe for Formal Theorem Proving Beyond Auto-Regressive Generation
 *Ruida Wang, Rui Pan, Pengcheng Wang, Shizhe Diao, Tong Zhang*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2606.19315)
 
-### 379. Evaluating Research-Level Math Proofs via Strict Step-Level Verification
+### 382. Evaluating Research-Level Math Proofs via Strict Step-Level Verification
 *Yifeng Sun*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2606.10799)
 
-### 380. LLMs as Teaching Assistants for Mathematics Exam Grading: Reliability, and Practical Usability
+### 383. LLMs as Teaching Assistants for Mathematics Exam Grading: Reliability, and Practical Usability
 *Aastha Sapkota, M. G. Sarwar Murshed*, 2026, arXiv (cs.CY), preprint
 [arxiv](https://arxiv.org/abs/2607.01247)
 
-### 381. Auto formalisation of Goedel's Second Incompleteness Theorem in Binary Recursive Arithmetic
+### 384. Auto formalisation of Goedel's Second Incompleteness Theorem in Binary Recursive Arithmetic
 *Thierry Coquand*, 2026, arXiv (cs.LO), preprint
 [arxiv](https://arxiv.org/abs/2606.01898)
 
-### 382. Event-B Agent: Towards LLM Agent for Formal Model Synthesis and Repair
+### 385. Event-B Agent: Towards LLM Agent for Formal Model Synthesis and Repair
 *Hongshu Wang, Xinyue Zuo, Yuhan Sun, Qin Li, Yamine Ait Ameur, Jin Song Dong*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2605.17475)
 
-### 383. CAM-Bench: A Benchmark for Computational and Applied Mathematics in Lean
+### 386. CAM-Bench: A Benchmark for Computational and Applied Mathematics in Lean
 *Wentao Long, Yunfei Zhang, Chenyi Li, Li Zhou, Chumin Sun, Zaiwen Wen*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2605.17255)
 
-### 384. Evaluating the Architectural Reasoning Capabilities of LLM Provers via the Obfuscated Natural Number Game
+### 387. Evaluating the Architectural Reasoning Capabilities of LLM Provers via the Obfuscated Natural Number Game
 *Lixing Li*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2605.00677)
 
-### 385. JURY-RL: Votes Propose, Proofs Dispose for Label-Free RLVR
+### 388. JURY-RL: Votes Propose, Proofs Dispose for Label-Free RLVR
 *Xinjie Chen, Biao Fu, Jing Wu, Guoxin Chen, Xinggao Liu, Dayiheng Liu, +1 more*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2604.25419)
 
-### 386. FormalScience: Scalable Human-in-the-Loop Autoformalisation of Science with Agentic Code Generation in Lean
+### 389. FormalScience: Scalable Human-in-the-Loop Autoformalisation of Science with Agentic Code Generation in Lean
 *Jordan Meadows, Lan Zhang, Andre Freitas*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2604.23002)
 
-### 387. Doubly Saturated Ramsey Graphs: A Case Study in Computer-Assisted Mathematical Discovery
+### 390. Doubly Saturated Ramsey Graphs: A Case Study in Computer-Assisted Mathematical Discovery
 *Benjamin Przybocki, John Mackey, Marijn J. H. Heule, Bernardo Subercaseaux*, 2026, arXiv (math.CO), preprint
 [arxiv](https://arxiv.org/abs/2604.21187)
 
-### 388. MILO: Automated Harness Discovery via Orchestrated Multi-Agent Evolution
+### 391. MILO: Automated Harness Discovery via Orchestrated Multi-Agent Evolution
 *Prithwish Jana, Mononito Goswami, Hao Liu, Xinyu Li, Langlin Huang, Zhehui Huang, +6 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2609.38349)
 
-### 389. Enhancing Clustering: An Explainable Approach via Filtered Patterns
+### 392. Enhancing Clustering: An Explainable Approach via Filtered Patterns
 *Motaz Ben Hassine, Saïd Jabbour*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2604.12460)
 
-### 390. Causally-Guided Diffusion for Stable Feature Selection
+### 393. Causally-Guided Diffusion for Stable Feature Selection
 *Arun Vignesh Malarkkan, Xinyuan Wang, Kunpeng Liu, Denghui Zhang, Yanjie Fu*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2603.20930)
 
-### 391. AGAR: a reinforcement learning substrate for LLM program evolution
+### 394. AGAR: a reinforcement learning substrate for LLM program evolution
 *Haoran Li, Zengle Ge, Xiaomin Yuan, Yui Lo, Haoxin Li, Songlin Zhou, +6 more*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2610.09215)
 
-### 392. FactorBench: A Portfolio-Aware Benchmark for Automated Factor Mining
+### 395. FactorBench: A Portfolio-Aware Benchmark for Automated Factor Mining
 *Zhuohan Wang, Carmine Ventre*, 2026, arXiv (q-fin.PM), preprint
 [arxiv](https://arxiv.org/abs/2610.06947)
 
-### 393. Bellman Meets Lyapunov: Unsupervised Reinforcement Learning via Mastering Chaos
+### 396. Bellman Meets Lyapunov: Unsupervised Reinforcement Learning via Mastering Chaos
 *Tristan Shah, Wooyoung Chung, Volodomyr Makarenko, Juan Wachs, Stas Tiomkin*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2610.02012)
 
-### 394. Self-discovering RL in the Era of Experience: Is Learning History an Asset or a Burden?
+### 397. Self-discovering RL in the Era of Experience: Is Learning History an Asset or a Burden?
 *Haomin Luo*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2609.35897)
 
-### 395. Beyond Scripted Search: Sample-Efficient Reward Discovery via Agentic Black-box Optimization
+### 398. Beyond Scripted Search: Sample-Efficient Reward Discovery via Agentic Black-box Optimization
 *Minghao Li, Rui Tan, Ruihang Wang*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2609.32394)
 
-### 396. FARE: Deep Reinforcement Learning For Fair Exposure Constrained Uncertainty Aware Financial Content Personalization
+### 399. FARE: Deep Reinforcement Learning For Fair Exposure Constrained Uncertainty Aware Financial Content Personalization
 *Arundeep Chinta, Lucas Vinh Tran, Jay Katukuri*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2609.31890)
 
-### 397. MATES: Learning Multi-Agent Interactions by Transforming Observations for Frozen Single-Agent Policies
+### 400. MATES: Learning Multi-Agent Interactions by Transforming Observations for Frozen Single-Agent Policies
 *Elie Abboud, Oren Gal*, 2026, arXiv (cs.MA), preprint
 [arxiv](https://arxiv.org/abs/2609.26010)
 
-### 398. Augmenting PID Control with Deep Reinforcement Learning: A Hybrid Approach to the Industrial Benchmark
+### 401. Augmenting PID Control with Deep Reinforcement Learning: A Hybrid Approach to the Industrial Benchmark
 *Zhengyang, Gu, Joseph E. Hernandez, John Burtenshaw, Sean Scott, Thomas Cook, +1 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2609.22584)
 
-### 399. Generative Replay Mitigates Sample Starvation in Quantum Architecture Search
+### 402. Generative Replay Mitigates Sample Starvation in Quantum Architecture Search
 *Akash Kundu, Amit Kumar Jaiswal, Sebastian Feld, Prayag Tiwari*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.11248)
 
-### 400. AI Finds A Way
+### 403. AI Finds A Way
 *Aaron Dharna, Cong Lu, Ryan Sullivan, Joel Lehman, Victoria Krakovna, Jeff Clune*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2608.23875)
 
-### 401. PGFS++: Molecular Property Improvement under Synthesis and Diversity Constraints
+### 404. PGFS++: Molecular Property Improvement under Synthesis and Diversity Constraints
 *Boqiao Zhang, Godbless James, Sai Krishna Gottipati, Andrew Fitzgibbon*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2608.19121)
 
-### 402. Importance Sampling and PCA for Finding Failures in Commercial Autonomous Vehicles
+### 405. Importance Sampling and PCA for Finding Failures in Commercial Autonomous Vehicles
 *Hailey Warner, Duncan Eddy, Shreya Parjan, Caroline Cahilly, Harrison Delecki, Matthias Kleinstauber, +3 more*, 2026, arXiv (cs.RO), preprint
 [arxiv](https://arxiv.org/abs/2607.18106)
 
-### 403. 3D Geometric Tooth Alignment Planning via Deep Reinforcement Learning
+### 406. 3D Geometric Tooth Alignment Planning via Deep Reinforcement Learning
 *Yong Li, Jianwen Lou, Jiayue Ma, Yao-Xiang Ding, Youyi Zheng, Haihua Zhu*, 2026, arXiv (cs.CV), preprint
 [arxiv](https://arxiv.org/abs/2607.14544)
 
-### 404. Ring-Zero: Scaling Zero RL to a Trillion Parameters for Emergent Reasoning
+### 407. Ring-Zero: Scaling Zero RL to a Trillion Parameters for Emergent Reasoning
 *Xinyu Tang, Qianggang Cao, Yurou Liu, Yuliang Zhan, Xiaochong Lan, Yifan Li, +6 more*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2607.12395)
 
-### 405. Autonomous Transition State Search with Soft Actor-Critic Reinforcement Learning
+### 408. Autonomous Transition State Search with Soft Actor-Critic Reinforcement Learning
 *Utham Suresh, Konstantinos D. Vogiatzis*, 2026, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.10854)
 
-### 406. Semantic Pareto-DQN: A Multi-Objective Reinforcement Learning Framework for Financial Anomaly Detection
+### 409. Semantic Pareto-DQN: A Multi-Objective Reinforcement Learning Framework for Financial Anomaly Detection
 *Cláudio Lúcio do Val Lopes, Lucca Machado da Silva*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2607.09641)
 
-### 407. Harness-Aware Self-Evolving: Co-Evolving Model Weights, Harness, and Task Solutions
+### 410. Harness-Aware Self-Evolving: Co-Evolving Model Weights, Harness, and Task Solutions
 *Haochen Luo, Yi Huang, Sichun Luo, Fengyuan Liu, Lei Li, Zefa Hu, +2 more*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2607.03935)
 
-### 408. Multi-Objective Molecular Generation with Frequency-Controlled Evolutionary Dynamics
+### 411. Multi-Objective Molecular Generation with Frequency-Controlled Evolutionary Dynamics
 *Elia Colleoni, Paolo Guida, Didier Barradas-Bautista, William Lafayette Roberts*, 2026, arXiv (cs.NE), preprint
 [arxiv](https://arxiv.org/abs/2606.27467)
 
-### 409. Holistic Data Scheduler for LLM Pre-training via Multi-Objective Reinforcement Learning
+### 412. Holistic Data Scheduler for LLM Pre-training via Multi-Objective Reinforcement Learning
 *Chenhao Dang, Jing Ma, Mingjie Liao*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2606.24133)
 
-### 410. MORL-A2C: Multi-Objective Reinforcement Learning Reranker for Optimizing Healthiness in MOPI-HFRS
+### 413. MORL-A2C: Multi-Objective Reinforcement Learning Reranker for Optimizing Healthiness in MOPI-HFRS
 *Aarya Vasantlal, Joshua Zolla, Chuxu Zhang*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2606.23603)
 
-### 411. Learning First Integrals via Backward-Generated Data and Guided Reinforcement Learning
+### 414. Learning First Integrals via Backward-Generated Data and Guided Reinforcement Learning
 *Jingfeng Zhong, Zhengxiang Liu, Zhijie Wang, Shuai Li*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2605.21160)
 
-### 412. Spectral Souping: A Unified Framework for Online Preference Alignment
+### 415. Spectral Souping: A Unified Framework for Online Preference Alignment
 *Yinlam Chow, Guy Tennenholtz, Ted Yun, James Harrison, Arthur Gretton, Andre Barreto, +1 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2605.20408)
 
-### 413. RL4RLA: Teaching ML to Discover Randomized Linear Algebra Algorithms Through Curriculum Design and Graph-Based Search
+### 416. RL4RLA: Teaching ML to Discover Randomized Linear Algebra Algorithms Through Curriculum Design and Graph-Based Search
 *Jinglong Xiong, Xiaotian Liu, Ruoxin Wang, Zihang Liu, Yefan Zhou, Yujun Yan, +1 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2605.18004)
 
-### 414. Evolutionary Task Discovery: Advancing Reasoning Frontiers via Skill Composition and Complexity Scaling
+### 417. Evolutionary Task Discovery: Advancing Reasoning Frontiers via Skill Composition and Complexity Scaling
 *Liqin Ye, Yanbin Yin, Michael Galarnyk, Yuzhao Heng, Sudheer Chava, Chao Zhang*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2605.11666)
 
-### 415. How You Begin is How You Reason: Driving Exploration in RLVR via Prefix-Tuned Priors
+### 418. How You Begin is How You Reason: Driving Exploration in RLVR via Prefix-Tuned Priors
 *Yifan Xu, Junren Chen, Yifan Chen*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2605.08817)
 
-### 416. The Causally Emergent Alignment Hypothesis: Causal Emergence Aligns with and Predicts Final Reward in Reinforcement Learning Agents
+### 419. The Causally Emergent Alignment Hypothesis: Causal Emergence Aligns with and Predicts Final Reward in Reinforcement Learning Agents
 *Federico Pigozzi, Michael Levin*, 2026, arXiv (cs.NE), preprint
 [arxiv](https://arxiv.org/abs/2605.06746)
 
-### 417. DGPO: Distribution Guided Policy Optimization for Fine Grained Credit Assignment
+### 420. DGPO: Distribution Guided Policy Optimization for Fine Grained Credit Assignment
 *Hongbo Jin, Rongpeng Zhu, Zhongjing Du, Xu Jiang, Jingqi Tian, Qiaoman Zhang, +1 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2605.03327)
 
-### 418. MM-Doc-R1: Training Agents for Long Document Visual Question Answering through Multi-turn Reinforcement Learning
+### 421. MM-Doc-R1: Training Agents for Long Document Visual Question Answering through Multi-turn Reinforcement Learning
 *Jiahang Lin, Kai Hu, Binghai Wang, Yuhao Zhou, Zhiheng Xi, Honglin Guo, +6 more*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2604.13579)
 
-### 419. Dont Just Teach, Explain! A Gamified 20Q Recommender for Cybersecurity Education
+### 422. Dont Just Teach, Explain! A Gamified 20Q Recommender for Cybersecurity Education
 *Mary Nusrat, Sarfuddin Bhuiyan, Gahangir Hossain*, 2026, arXiv (cs.CY), preprint
 [arxiv](https://arxiv.org/abs/2604.26964)
 
-### 420. ASI-Evolve: AI Accelerates AI
+### 423. ASI-Evolve: AI Accelerates AI
 *Weixian Xu, Tiantian Mi, Yixiu Liu, Yang Nan, Zhimeng Zhou, Lyumanshan Ye, +3 more*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2603.29640)
 
-### 421. Decoupling Exploration and Policy Optimization: Uncertainty Guided Tree Search for Hard Exploration
+### 424. Decoupling Exploration and Policy Optimization: Uncertainty Guided Tree Search for Hard Exploration
 *Zakaria Mhammedi, James Cohan*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2603.22273)
 
-### 422. On min-Storey estimators for multiple testing and conformal novelty detection
+### 425. On min-Storey estimators for multiple testing and conformal novelty detection
 *Gao Zijun, Roquain Etienne*, 2026, arXiv (stat.ME), preprint
 [arxiv](https://arxiv.org/abs/2603.17984)
 
-### 423. Graph-GRPO: Training Graph Flow Models with Reinforcement Learning
+### 426. Graph-GRPO: Training Graph Flow Models with Reinforcement Learning
 *Baoheng Zhu, Deyu Bo, Delvin Ce Zhang, Xiao Wang*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2603.10395)
 
-### 424. Conservative Equilibrium Discovery in Offline Game-Theoretic Multiagent Reinforcement Learning
+### 427. Conservative Equilibrium Discovery in Offline Game-Theoretic Multiagent Reinforcement Learning
 *Austin A. Nguyen, Michael P. Wellman*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2603.00374)
 
-### 425. Discovering Multiagent Learning Algorithms with Large Language Models
+### 428. Discovering Multiagent Learning Algorithms with Large Language Models
 *Zun Li, John Schultz, Daniel Hennes, Marc Lanctot*, 2026, arXiv (cs.GT), preprint
 [arxiv](https://arxiv.org/abs/2602.16928)
 
-### 426. Uncertainty-Aware Simulation-Based Inference for Operations Research with Large Language Models
+### 429. Uncertainty-Aware Simulation-Based Inference for Operations Research with Large Language Models
 *Liang Guo, Lin Shaochong, Shen Zuo-Jun Max, Zhang Kun*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2608.00019)
 
-### 427. IaC-Guard-V: A Verification Framework for LLM-Generated Infrastructure-as-Code Repairs
+### 430. IaC-Guard-V: A Verification Framework for LLM-Generated Infrastructure-as-Code Repairs
 *Lokesh Chauhan*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2609.28488)
 
-### 428. ImprovEvolve: Basin-Hopping Meets LLM-Guided Evolutionary Search
+### 431. ImprovEvolve: Basin-Hopping Meets LLM-Guided Evolutionary Search
 *Alexey Kravatskiy, Valentin Khrulkov, Ivan Oseledets*, 2026, arXiv (cs.NE), preprint
 [arxiv](https://arxiv.org/abs/2602.10233)
 
-### 429. SwarmEvolve: Latent Agent Swarms for Evolutionary Discovery and Optimization
+### 432. SwarmEvolve: Latent Agent Swarms for Evolutionary Discovery and Optimization
 *Qile Jiang, George Em Karniadakis*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2611.08483)
 
-### 430. LabBook: Harnessing Experimental History for Efficient LLM-Driven Discovery
+### 433. LabBook: Harnessing Experimental History for Efficient LLM-Driven Discovery
 *Bo Yuan, Wenqian Ye, Zelin Zhao, Lama Moukheiber, Henry Kautz, Aidong Zhang, +1 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2610.00675)
 
-### 431. Researcher-in-the-Loop Evolutionary Discovery of Entanglement-Assisted Quantum Code Families
+### 434. Researcher-in-the-Loop Evolutionary Discovery of Entanglement-Assisted Quantum Code Families
 *Jae-Hyun Baek, Byung-Sun Won, Jon-Lark Kim*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2610.41183)
 
-### 432. Decoupling Exploration from Optimization in RLVR
+### 435. Decoupling Exploration from Optimization in RLVR
 *Saif Punjwani, Micah Goldblum*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2610.10536)
 
-### 433. CURIO: Curiosity-Driven Test-Time Learning for Open-Ended Discovery
+### 436. CURIO: Curiosity-Driven Test-Time Learning for Open-Ended Discovery
 *Tao Feng, Fangxu Yu, Zijie Lei, Jiaru Zou, Changjiang Jiang, Yi Yan, +2 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2610.04851)
 
-### 434. ScienceFlow: A long-horizon agent for ML research, scientific discovery and beyond
+### 437. ScienceFlow: A long-horizon agent for ML research, scientific discovery and beyond
 *Mingming Zhao, Jiqian Dong, Kangping Xu, Zadid Hasan, Chengrui Fan, Shan Jiang, +6 more*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2608.14354)
 
-### 435. Failing to Falsify: Evaluating and Mitigating Confirmation Bias in Language Models
+### 438. Failing to Falsify: Evaluating and Mitigating Confirmation Bias in Language Models
 *Ayush Rajesh Jhaveri, Anthony GX-Chen, Ilia Sucholutsky, Eunsol Choi*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2604.02485)
 
-### 436. A Formal Hierarchical Architecture for Agentic Orchestration with Stack-Based Execution and Lazy Discovery
+### 439. A Formal Hierarchical Architecture for Agentic Orchestration with Stack-Based Execution and Lazy Discovery
 *Prashant Devadiga, Abhishek, Adithya Mishra, Alok Singh, Amisha Sinha, Asit Desai, +6 more*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2607.11138)
 
-### 437. Learning Structured Reasoning via Tractable Trajectory Control
+### 440. Learning Structured Reasoning via Tractable Trajectory Control
 *Po-Nien Kung, Zhen Yang, Jeffrey Luo, Cheng-Fu Yang, Haikang Deng, Zi-Yi Dou, +4 more*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2603.01641)
 
-### 438. Towards Autonomous Mathematics Research
+### 441. Towards Autonomous Mathematics Research
 *Tony Feng, Trieu H. Trinh, Garrett Bingham, Dawsen Hwang, Yuri Chervonyi, Junehyuk Jung, +6 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2602.10177)
 
-### 439. The Active Discoverer Framework: Towards Autonomous Physics Reasoning through Neuro-Symbolic LaTeX Synthesis
+### 442. The Active Discoverer Framework: Towards Autonomous Physics Reasoning through Neuro-Symbolic LaTeX Synthesis
 *Hyunjun Jeon*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2601.06117)
 
-### 440. LeanMarathon: Toward Reliable AI Co-Mathematicians through Long-Horizon Lean Autoformalization
+### 443. LeanMarathon: Toward Reliable AI Co-Mathematicians through Long-Horizon Lean Autoformalization
 *Yuanhe Zhang, Yuekai Sun, Taiji Suzuki, Jason D. Lee, Fanghui Liu*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2606.05400)
 
-### 441. Multi-agent Autoformalization of Tensor Network Theory
+### 444. Multi-agent Autoformalization of Tensor Network Theory
 *Sirui Lu, Erickson Tjoa, J. Ignacio Cirac*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2607.07857)
 
-### 442. Code2Math: Can Your Code Agent Evolve Math Problems Through Exploration?
+### 445. Code2Math: Can Your Code Agent Evolve Math Problems Through Exploration?
 *Dadi Guo, Yuejin Xie, Qingyu Liu, Weixian Huang, Jiayu Liu, Zhiyuan Fan, +6 more*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2603.03202)
 
-### 443. Cognitive Agency Surrender: Defending Epistemic Sovereignty via Scaffolded AI Friction
+### 446. Cognitive Agency Surrender: Defending Epistemic Sovereignty via Scaffolded AI Friction
 *Kuangzhe Xu, Yu Shen, Longjie Yan, Yinghui Ren*, 2026, arXiv (cs.HC), preprint
 [arxiv](https://arxiv.org/abs/2603.21735)
 
-### 444. Directing to Diversify: Multi-Directional Search for Automatic Heuristic Design
+### 447. Directing to Diversify: Multi-Directional Search for Automatic Heuristic Design
 *Jianghan Zhu, Jianan Zhou, Fei Liu, Ni Zhang, Yaoxin Wu, Zhuoyi Lin, +1 more*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2610.31048)
 
-### 445. AHD Agent: Agentic Reinforcement Learning for Automatic Heuristic Design
+### 448. AHD Agent: Agentic Reinforcement Learning for Automatic Heuristic Design
 *Haoze Lv, Ning Lu, Ziang Zhou, Yew-Soon Ong, Shengcai Liu*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2605.08756)
 
-### 446. Enhancing CVRP Solver through LLM-driven Automatic Heuristic Design
+### 449. Enhancing CVRP Solver through LLM-driven Automatic Heuristic Design
 *Zhuoliang Xie, Fei Liu, Zhenkun Wang, Qingfu Zhang*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2602.23092)
 
-### 447. Beyond the Node: Clade-level Selection for Efficient MCTS in Automatic Heuristic Design
+### 450. Beyond the Node: Clade-level Selection for Efficient MCTS in Automatic Heuristic Design
 *Kezhao Lai, Yutao Lai, Hai-Lin Liu*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2602.00549)
 
-### 448. LLM-Driven Co-Evolutionary Automated Heuristic Design for Bi-Component Coupled Combinatorial Optimization
+### 451. LLM-Driven Co-Evolutionary Automated Heuristic Design for Bi-Component Coupled Combinatorial Optimization
 *Mingen Kuang, Xudong Deng, Xi Lin, Ye Fan, Jianyong Sun, Jialong Shi*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2606.00718)
 
-### 449. CDEoH: Category-Driven Automatic Algorithm Design With Large Language Models
+### 452. CDEoH: Category-Driven Automatic Algorithm Design With Large Language Models
 *Yu-Nian Wang, Shen-Huan Lyu, Ning Chen, Jia-Le Xu, Baoliu Ye, Qingfu Zhang*, 2026, arXiv (cs.NE), preprint
 [arxiv](https://arxiv.org/abs/2603.19284)
 
-### 450. From Search to Signal: Search-Value Credit for Evolutionary Automatic Heuristic Design
+### 453. From Search to Signal: Search-Value Credit for Evolutionary Automatic Heuristic Design
 *Yilun Yuan, Tianyu Zhou, Zhenzhou Tang*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2609.39383)
 
-### 451. G-LNS: Generative Large Neighborhood Search for LLM-Based Automatic Heuristic Design
+### 454. G-LNS: Generative Large Neighborhood Search for LLM-Based Automatic Heuristic Design
 *Baoyun Zhao, He Wang, Liang Zeng*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2602.08253)
 
-### 452. RefineEvo: Planning-Guided Heuristic Evolution with Bidirectional Experience
+### 455. RefineEvo: Planning-Guided Heuristic Evolution with Bidirectional Experience
 *Yang Wu, Junran Pan, Yifan Zhang, Ning Xu, Fanshuo Zeng, Jian Cheng*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2607.11358)
 
-### 453. Back to the Beginning of Heuristic Design: Bridging Code and Knowledge with LLMs
+### 456. Back to the Beginning of Heuristic Design: Bridging Code and Knowledge with LLMs
 *Nguyen Viet Tuan Kiet, Bui Dinh Pham, Dao Van Tung, Tran Cong Dao, Huynh Thi Thanh Binh*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2605.06123)
 
-### 454. Harnessing LLMs with Direction-Scope Control for Combinatorial Solver Refinement
+### 457. Harnessing LLMs with Direction-Scope Control for Combinatorial Solver Refinement
 *Yili Cao, Anqi Li, Haoran Li, Yongtang Shi, Zicheng Zhang*, 2026, arXiv (math.OC), preprint
 [arxiv](https://arxiv.org/abs/2610.05221)
 
-### 455. LLM-Guided Evolutionary Search for Constraint Model Reformulation to Improve Solver Efficiency
+### 458. LLM-Guided Evolutionary Search for Constraint Model Reformulation to Improve Solver Efficiency
 *Kostis Michailidis, Dimos Tsouros, Nguyen Dang, Tias Guns*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2607.28268)
 
-### 456. FrontierMath Erdős
+### 459. FrontierMath Erdős
 *Tom Adamczewski, Thomas F. Bloom*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2609.25050)
 
-### 457. Meta-Reflective Evolution Effectively Improves Production AI Systems
+### 460. Meta-Reflective Evolution Effectively Improves Production AI Systems
 *Seung Won Wilson Yoo, Chang Zeng, Aditi Somayajula, Sahithi Ankireddy, Rohan Kosalge, Avishree Khare, +4 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2610.12794)
 
-### 458. Long-horizon autoformalization of a core theorem underlying MIP\* = RE
+### 461. Long-horizon autoformalization of a core theorem underlying MIP\* = RE
 *Sirui Lu, Ruixuan Deng, Yanqiao Zhu, Zhengfeng Ji*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2609.19814)
 
-### 459. LemmaBench: A Live, Research-Level Benchmark to Evaluate LLM Capabilities in Mathematics
+### 462. LemmaBench: A Live, Research-Level Benchmark to Evaluate LLM Capabilities in Mathematics
 *Antoine Peyronnet, Fabian Gloeckle, Amaury Hayat*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2602.24173)
 
-### 460. Riemann-Bench: A Benchmark for Moonshot Mathematics
+### 463. Riemann-Bench: A Benchmark for Moonshot Mathematics
 *Suhaas Garre, Erik Knutsen, Sushant Mehta, Edwin Chen*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2604.06802)
 
-### 461. Mathematical Reasoning in Large Language Models: Benchmarks, Architectures, Evaluation, and Open Challenges
+### 464. Mathematical Reasoning in Large Language Models: Benchmarks, Architectures, Evaluation, and Open Challenges
 *Husnain Amjad, Raja Khurram Shahzad, Aamir Shahzad, Mehwish Fatima*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2605.19723)
 
-### 462. Can a Lightweight Automated AI Pipeline Solve Research-Level Mathematical Problems?
+### 465. Can a Lightweight Automated AI Pipeline Solve Research-Level Mathematical Problems?
 *Lve Meng, Weilong Zhao, Yanzhi Zhang, Haoxiang Guan, Jiyan He*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2602.13695)
 
-### 463. EternalMath: A Living Benchmark of Frontier Mathematics that Evolves with Human Discovery
+### 466. EternalMath: A Living Benchmark of Frontier Mathematics that Evolves with Human Discovery
 *Jicheng Ma, Guohua Wang, Xinhua Feng, Yiming Liu, Zhichao Hu, Yuhong Liu*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2601.01400)
 
-### 464. Beyond Token-Level Policy Gradients for Complex Reasoning with Large Language Models
+### 467. Beyond Token-Level Policy Gradients for Complex Reasoning with Large Language Models
 *Mufan Xu, Kehai Chen, Xuefeng Bai, Zhengyu Niu, Muyun Yang, Tiejun Zhao, +1 more*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2602.14386)
 
-### 465. CodeEval: A pedagogical approach for targeted evaluation of code-trained Large Language Models
+### 468. CodeEval: A pedagogical approach for targeted evaluation of code-trained Large Language Models
 *Danny Brahman, Mohammad Mahoor*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2601.03432)
 
-### 466. Soohak: A Mathematician-Curated Benchmark for Evaluating Research-level Math Capabilities of LLMs
+### 469. Soohak: A Mathematician-Curated Benchmark for Evaluating Research-level Math Capabilities of LLMs
 *Guijin Son, Seungone Kim, Catherine Arnett, Hyunwoo Ko, Hyein Lee, Hyeonah Kang, +6 more*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2605.09063)
 
-### 467. Can LLMs Prove Robotic Path Planning Optimality? A Benchmark for Research-Level Algorithm Verification
+### 470. Can LLMs Prove Robotic Path Planning Optimality? A Benchmark for Research-Level Algorithm Verification
 *Zhengbang Yang, Md. Tasin Tazwar, Minghan Wei, Zhuangdi Zhu*, 2026, arXiv (cs.RO), preprint
 [arxiv](https://arxiv.org/abs/2603.19464)
 
-### 468. Stellar Colosseum: A Many-Agent Harness for Long-Horizon Research in Mathematics and Theoretical Computer Science
+### 471. Stellar Colosseum: A Many-Agent Harness for Long-Horizon Research in Mathematics and Theoretical Computer Science
 *Honghao Lin, David P. Woodruff, Yuan Deng, Jieming Mao, Song Zuo, Vahab Mirrokni*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2609.15983)
 
-### 469. Beyond Verified Answers: Solver-Informed Self-Distillation for Bootstrapping Operations Research Language Models
+### 472. Beyond Verified Answers: Solver-Informed Self-Distillation for Bootstrapping Operations Research Language Models
 *Rui Zhu, Minglong Cao, Chenyu Zhou, Jianghao Lin, Dongdong Ge*, 2026, arXiv (math.OC), preprint
 [arxiv](https://arxiv.org/abs/2609.09957)
 
-### 470. SciCode-Verified: How Benchmark Defects Underestimated the Scientific-Coding Ability of Language Models
+### 473. SciCode-Verified: How Benchmark Defects Underestimated the Scientific-Coding Ability of Language Models
 *Sihan Hu, Lyuhan Huang, Youjin Deng, Kun Chen*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2608.04975)
 
-### 471. QEDBENCH: Quantifying the Alignment Gap in Automated Evaluation of University-Level Mathematical Proofs
+### 474. QEDBENCH: Quantifying the Alignment Gap in Automated Evaluation of University-Level Mathematical Proofs
 *Santiago Gonzalez, Alireza Amiri Bavandpour, Peter Ye, Edward Zhang, Ruslans Aleksejevs, Todor Antić, +6 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2602.20629)
 
-### 472. Human-Grounded Multimodal Benchmark with 900K-Scale Aggregated Student Response Distributions from Japan's National Assessment of Academic Ability
+### 475. Human-Grounded Multimodal Benchmark with 900K-Scale Aggregated Student Response Distributions from Japan's National Assessment of Academic Ability
 *Kyosuke Takami, Yuka Tateisi, Satoshi Sekine, Yusuke Miyao*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2605.11663)
 
-### 473. AgentProcessBench: Diagnosing Step-Level Process Quality in Tool-Using Agents
+### 476. AgentProcessBench: Diagnosing Step-Level Process Quality in Tool-Using Agents
 *Shengda Fan, Xuyan Ye, Yupeng Huo, Zhi-Yuan Chen, Yiju Guo, Shenzhi Yang, +6 more*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2603.14465)
 
-### 474. Dual-Phase LLM Reasoning: Self-Evolved Mathematical Frameworks
+### 477. Dual-Phase LLM Reasoning: Self-Evolved Mathematical Frameworks
 *ShaoZhen Liu, Xinting Huang, Houwen Peng, Xin Chen, Xinyang Song, Qi Li, +1 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2601.05616)
 
-### 475. Ramanujan Challenge Results: AI-Assisted Evaluation Pipeline for Multi-Format Proofs
+### 478. Ramanujan Challenge Results: AI-Assisted Evaluation Pipeline for Multi-Format Proofs
 *Alan Sorani, Ashvni Narayanan, Michael Shalyt, Tali Monderer, Rotem Kalisch, Hila Barkan, +5 more*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2610.40551)
 
-### 476. Identifying and Mitigating Systemic Measurement Bias in Production LLM Inference Benchmarks
+### 479. Identifying and Mitigating Systemic Measurement Bias in Production LLM Inference Benchmarks
 *Ashok Chandrasekar, Jason Kramberger*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2605.24217)
 
-### 477. MNN-Pocket-0.3B Technical Report
+### 480. MNN-Pocket-0.3B Technical Report
 *MNN Team*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2611.12311)
 
-### 478. AIMO Interpretability Challenge
+### 481. AIMO Interpretability Challenge
 *Michal Štefánik, Philipp Mondorf, Andreas Waldis, Michal Spiegel, Robert Belanec, Chuan Yang, +6 more*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2607.13899)
 
-### 479. VulnResolver: A Hybrid Agent Framework for LLM-Based Automated Vulnerability Issue Resolution
+### 482. VulnResolver: A Hybrid Agent Framework for LLM-Based Automated Vulnerability Issue Resolution
 *Mingming Zhang, Xu Wang, Jian Zhang, Xiangxin Meng, Jiayi Zhang, Chunming Hu*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2601.13933)
 
-### 480. Axiomatic World Modeling for Physics Reasoning
+### 483. Axiomatic World Modeling for Physics Reasoning
 *Xinye Yang, Zhenyang Liu, Yuxuan Wang, Yuanyuan Lei*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2610.24519)
 
-### 481. Efficient Conversion of Algorithms to Linear Programs
+### 484. Efficient Conversion of Algorithms to Linear Programs
 *Shermin Khosravi, David Bremner*, 2026, arXiv (cs.MS), preprint
 [arxiv](https://arxiv.org/abs/2611.12896)
 
-### 482. Self-Spec Verifiable Code Generation
+### 485. Self-Spec Verifiable Code Generation
 *Jiaru Qian, Yihong Dong, Yongmin Li, Hao Zhu, Bin Gu, Ge Li*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2609.39568)
 
-### 483. Analytic bispectrum covariance for galaxy survey cosmology
+### 486. Analytic bispectrum covariance for galaxy survey cosmology
 *Utkarsh Giri, Henry S. Grasshorn Gebhardt, Olivier Dore*, 2026, arXiv (astro-ph.CO), preprint
 [arxiv](https://arxiv.org/abs/2609.05607)
 
-### 484. The Reasoning Tax: Token Economics of LLM Reasoning Across Task Types and Deployment Contexts
+### 487. The Reasoning Tax: Token Economics of LLM Reasoning Across Task Types and Deployment Contexts
 *Sachin Gopal Wani, Ajay Dholakia, David Ellison*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2608.26235)
 
-### 485. Reinforcement Learning for Special Education: Aligning LLM Tutors to Diverse Learners through Disability-Adaptive Training
+### 488. Reinforcement Learning for Special Education: Aligning LLM Tutors to Diverse Learners through Disability-Adaptive Training
 *Unggi Lee, Jihoi Na, Yeil Jeong, Haeun Park, Yeonju Jang*, 2026, arXiv (cs.CY), preprint
 [arxiv](https://arxiv.org/abs/2605.30670)
 
-### 486. Efficient Process Reward Modeling via Contrastive Mutual Information
+### 489. Efficient Process Reward Modeling via Contrastive Mutual Information
 *Nakyung Lee, Sangwoo Hong, Jungwoo Lee*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2604.10660)
 
-### 487. COMPOSITE-Stem
+### 490. COMPOSITE-Stem
 *Kyle Waters, Lucas Nuzzi, Tadhg Looram, Alessandro Tomasiello, Ariel Ghislain Kemogne Kamdoum, Bikun Li, +6 more*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2604.09836)
 
-### 488. LightningRL: Breaking the Accuracy-Parallelism Trade-off of Block-wise dLLMs via Reinforcement Learning
+### 491. LightningRL: Breaking the Accuracy-Parallelism Trade-off of Block-wise dLLMs via Reinforcement Learning
 *Yanzhe Hu, Yijie Jin, Pengfei Liu, Kai Yu, Zhijie Deng*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2603.13319)
 
-### 489. Unlocking Cognitive Capabilities and Analyzing the Perception-Logic Trade-off
+### 492. Unlocking Cognitive Capabilities and Analyzing the Perception-Logic Trade-off
 *Longyin Zhang, Shuo Sun, Yingxu He, Won Cheng Yi Lewis, Muhammad Huzaifah Bin Md Shahrin, Hardik Bhupendra Sailor, +6 more*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2602.23730)
 
-### 490. KNIGHT: Knowledge Graph-Driven Multiple-Choice Question Generation with Adaptive Hardness Calibration
+### 493. KNIGHT: Knowledge Graph-Driven Multiple-Choice Question Generation with Adaptive Hardness Calibration
 *Mohammad Amanlou, Erfan Shafiee Moghaddam, Yasaman Amou Jafari, Mahdi Noori, Farhan Farsi, Behnam Bahrak*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2602.20135)
 
-### 491. ConvexBench: Can LLMs Recognize Convex Functions?
+### 494. ConvexBench: Can LLMs Recognize Convex Functions?
 *Yepeng Liu, Yu Huang, Yu-Xiang Wang, Yingbin Liang, Yuheng Bu*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2602.01075)
 
-### 492. CircuChain: Disentangling Competence and Compliance in LLM Circuit Analysis
+### 495. CircuChain: Disentangling Competence and Compliance in LLM Circuit Analysis
 *Mayank Ravishankara*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2602.15037)
 
-### 493. Agentic Wireless Optimization: Workflow Automation, Algorithm Design, and Multi-Timescale Network Operations
+### 496. Agentic Wireless Optimization: Workflow Automation, Algorithm Design, and Multi-Timescale Network Operations
 *Yuan Guo, Zixiang Ren, Ruihua Luo, Yilong Chen, Ya-Feng Liu, Xianghao Yu, +2 more*, 2026, arXiv (eess.SP), preprint
 [arxiv](https://arxiv.org/abs/2611.05887)
 
-### 494. ContextEvolve: Multi-Agent Context Compression for Systems Code Optimization
+### 497. ContextEvolve: Multi-Agent Context Compression for Systems Code Optimization
 *Hongyuan Su, Yu Zheng, Yong Li*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2602.02597)
 
-### 495. QiboAgent: a practitioner's guideline to open source assistants for Quantum Computing code development
+### 498. QiboAgent: a practitioner's guideline to open source assistants for Quantum Computing code development
 *Lorenzo Esposito, Andrea Papaluca, Stefano Carrazza*, 2026, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2603.15538)
 
-### 496. Statopia: A Prover--Library Ecosystem for Automated Formalization and Proof Discovery in Statistics
+### 499. Statopia: A Prover--Library Ecosystem for Automated Formalization and Proof Discovery in Statistics
 *Ziyuan Chen, Tong Gan, Wei Zhang, Ruofei Fang, Boyue Tang, Zhenhua Lin, +1 more*, 2026, arXiv (stat.CO), preprint
 [arxiv](https://arxiv.org/abs/2611.11110)
 
-### 497. OR-Space: A Full-Lifecycle Workspace Benchmark for Industrial Optimization Agents
+### 500. OR-Space: A Full-Lifecycle Workspace Benchmark for Industrial Optimization Agents
 *Chenyu Zhou, Xinyun Lu, Jiangyue Zhao, Jianghao Lin, Dongdong Ge, Yinyu Ye*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2605.28158)
 
-### 498. From Language to Action: Enhancing LLM Task Efficiency with Task-Aware MCP Server Recommendation
+### 501. From Language to Action: Enhancing LLM Task Efficiency with Task-Aware MCP Server Recommendation
 *Shiyu He, Zhiman Chen, Yuqi Zhao, Neng Zhang, Ran Mo, Yutao Ma*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2604.17234)
 
-### 499. Turing Agent: Agentic Formal Verification for Mathematical Research
+### 502. Turing Agent: Agentic Formal Verification for Mathematical Research
 *Yang Chen, Qianyi Wang, Ronghui Yang, Zhanhao Li, Yu Cong, Chen Zhang, +6 more*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2611.21299)
 
-### 500. Exploring Joint-Embedding Predictive Architectures for Self-Supervised Representation Learning of Powder X-ray Diffraction Patterns
+### 503. Exploring Joint-Embedding Predictive Architectures for Self-Supervised Representation Learning of Powder X-ray Diffraction Patterns
 *Ming-Chiang Chang, Brian DeCost*, 2026, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2610.33310)
 
-### 501. There Is No Free Lunch in RLVR: Every pass@1 Gain Has a pass@k Price
+### 504. There Is No Free Lunch in RLVR: Every pass@1 Gain Has a pass@k Price
 *Yinuo Liu*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2610.39295)
 
-### 502. GTFormer: A Syntax-Free Graph Network Alternative to Transformers for 8192$\times$ Length Extrapolation in Linear Time
+### 505. GTFormer: A Syntax-Free Graph Network Alternative to Transformers for 8192$\times$ Length Extrapolation in Linear Time
 *Elisabeth Fink*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2610.37524)
 
-### 503. AutoHebb: Self-Modifying Neural Networks that Zero-Shot Infer and Continually Learn
+### 506. AutoHebb: Self-Modifying Neural Networks that Zero-Shot Infer and Continually Learn
 *Daniel Levine, David van Dijk, Kenneth Kay*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2610.40757)
 
-### 504. Coordination of Heterogeneous Teams with Uncertain Task Requirements
+### 507. Coordination of Heterogeneous Teams with Uncertain Task Requirements
 *Jongann Lee, Melkior Ornik*, 2026, arXiv (cs.MA), preprint
 [arxiv](https://arxiv.org/abs/2611.21828)
 
-### 505. Can LLMs Reliably Grade Olympiad Proofs? A Study of Mathematical Verification with LLMs
+### 508. Can LLMs Reliably Grade Olympiad Proofs? A Study of Mathematical Verification with LLMs
 *Azim Ospanov, Zijin Feng, Ding Ding, Chengwu Liu, Haoli Bai, Jiacheng Sun, +2 more*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2610.36767)
 
-### 506. Incentivizing Self-Learning in Large Language Models via Reinforcement Learning
+### 509. Incentivizing Self-Learning in Large Language Models via Reinforcement Learning
 *Lingkai Kong, Yuzhe Gu, Haiteng Zhao, Zijian Wu, Youqing Fang, Zhouqi Hua, +3 more*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2610.39671)
 
-### 507. Math Foundation Formalization Agent: A General-Purpose Approach to Formalizing Mathematical Foundations
+### 510. Math Foundation Formalization Agent: A General-Purpose Approach to Formalizing Mathematical Foundations
 *Jiaxin Xie, Guowei Dou, Xiang Ji, Wensheng Yu*, 2026, arXiv (cs.LO), preprint
 [arxiv](https://arxiv.org/abs/2611.02843)
 
-### 508. From Sorry to QED: Refining LLM Math Proofs via Angelic Execution
+### 511. From Sorry to QED: Refining LLM Math Proofs via Angelic Execution
 *Yanju Chen, Hanzhi Liu, Ruizhe Qian, Jiaming Shan, Xu Yang, Yufei Ding, +2 more*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2611.22103)
 
-### 509. Infinite Problem Generator: Verifiably Scaling Physics Reasoning Data with Agentic Workflows
+### 512. Infinite Problem Generator: Verifiably Scaling Physics Reasoning Data with Agentic Workflows
 *Aditya Sharan, Sriram Hebbale, Dhruv Kumar*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2603.14486)
 
-### 510. Construction-Verification: A Benchmark for Applied Mathematics in Lean 4
+### 513. Construction-Verification: A Benchmark for Applied Mathematics in Lean 4
 *Bowen Yang, Yi Yuan, Chenyi Li, Ziyu Wang, Liangqi Li, Bo Zhang, +2 more*, 2026, arXiv (cs.LO), preprint
 [arxiv](https://arxiv.org/abs/2602.01291)
 
-### 511. MathlibLemma: Folklore Lemma Generation and Benchmark for Formal Mathematics
+### 514. MathlibLemma: Folklore Lemma Generation and Benchmark for Formal Mathematics
 *Xinyu Liu, Zixuan Xie, Amir Moeini, Claire Chen, Shuze Daniel Liu, Yu Meng, +2 more*, 2026, arXiv (cs.LO), preprint
 [arxiv](https://arxiv.org/abs/2602.02561)
 
-### 512. Pipeline for Verifying LLM-Generated Mathematical Solutions
+### 515. Pipeline for Verifying LLM-Generated Mathematical Solutions
 *Varvara Sazonova, Dmitri Shmelkin, Stanislav Kikot, Vasily Motolygin*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2602.20770)
 
-### 513. ProofSketcher: Hybrid LLM + Lightweight Proof Checker for Reliable Math/Logic Reasoning
+### 516. ProofSketcher: Hybrid LLM + Lightweight Proof Checker for Reliable Math/Logic Reasoning
 *Kranthi Kommuru, Kunal Khanvilkar, Gaurav Parekh*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2604.06401)
 
-### 514. s2n-bignum-bench: A practical benchmark for evaluating low-level code reasoning of LLMs
+### 517. s2n-bignum-bench: A practical benchmark for evaluating low-level code reasoning of LLMs
 *Balaji Rao, John Harrison, Soonho Kong, Juneyoung Lee, Carlo Lipizzi*, 2026, arXiv (cs.PL), preprint
 [arxiv](https://arxiv.org/abs/2603.14628)
 
-### 515. Automated Feedback Generation for Undergraduate Mathematics: Development and Evaluation of an AI Teaching Assistant
+### 518. Automated Feedback Generation for Undergraduate Mathematics: Development and Evaluation of an AI Teaching Assistant
 *Aron Gohr, Marie-Amelie Lawn, Kevin Gao, Inigo Serjeant, Stephen Heslip*, 2026, arXiv (cs.CY), preprint
 [arxiv](https://arxiv.org/abs/2601.03458)
 
-### 516. MechMath: Sorrifier-Driven Formal Decomposition Workflow for Automated Theorem Proving
+### 519. MechMath: Sorrifier-Driven Formal Decomposition Workflow for Automated Theorem Proving
 *Ruichen Qiu, Yichuan Cao, Junqi Liu, Dakai Guo, Xiao-Shan Gao, Lihong Zhi, +1 more*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2603.24465)
 
-### 517. QED-Nano: Teaching a Tiny Model to Prove Hard Theorems
+### 520. QED-Nano: Teaching a Tiny Model to Prove Hard Theorems
 *LM-Provers, Yuxiao Qu, Amrith Setlur, Jasper Dekoninck, Edward Beeching, Jia Li, +3 more*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2604.04898)
 
-### 518. Thinking with Drafting: Optical Decompression via Logical Reconstruction
+### 521. Thinking with Drafting: Optical Decompression via Logical Reconstruction
 *Jingxuan Wei, Honghao He, Caijun Jia, Siyuan Li, Zheng Sun, Yuhang Xu, +6 more*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2602.11731)
 
-### 519. Reliable Use of Lemmas via Eligibility Reasoning and Section$-$Aware Reinforcement Learning
+### 522. Reliable Use of Lemmas via Eligibility Reasoning and Section$-$Aware Reinforcement Learning
 *Zhikun Xu, Xiaodong Yu, Ben Zhou, Jiang Liu, Jialian Wu, Ze Wang, +3 more*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2602.00998)
 
-### 520. Automated Optimization Modeling via a Localizable Error-Driven Perspective
+### 523. Automated Optimization Modeling via a Localizable Error-Driven Perspective
 *Weiting Liu, Han Wu, Yufei Kuang, Xiongwei Han, Tao Zhong, Jianfeng Feng, +1 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2602.11164)
 
-### 521. Closing the Loop: A Control-Theoretic Framework for Provably Stable Time Series Forecasting with LLMs
+### 524. Closing the Loop: A Control-Theoretic Framework for Provably Stable Time Series Forecasting with LLMs
 *Xingyu Zhang, Jingyao Wang, Zeen Song, Changwen Zheng, Wenwen Qiang*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2602.12756)
 
-### 522. Towards Real-World Industrial-Scale Verification: LLM-Driven Theorem Proving on seL4
+### 525. Towards Real-World Industrial-Scale Verification: LLM-Driven Theorem Proving on seL4
 *Jianyu Zhang, Fuyuan Zhang, Jiayi Lu, Jilin Hu, Xiaoyi Yin, Long Zhang, +2 more*, 2026, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2602.08384)
 
-### 523. Behavioral Generative Agents for Power Dispatch and Auction
+### 526. Behavioral Generative Agents for Power Dispatch and Auction
 *Shaoze Li, Justin S. Kim, Cong Chen*, 2026, arXiv (eess.SY), preprint
 [arxiv](https://arxiv.org/abs/2603.08477)
 
-### 524. Dream-COP: Guiding Algorithm Discovery for Combinatorial Optimization Problems in an Experience World
+### 527. Dream-COP: Guiding Algorithm Discovery for Combinatorial Optimization Problems in an Experience World
 *Kuan Xu, Jianming Wang, Ni Zhang, Yaoxin Wu, Yong Wang, Zhiguang Cao*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2610.36618)
 
-### 525. Optimal Subgroup Discovery at Every Support Threshold
+### 528. Optimal Subgroup Discovery at Every Support Threshold
 *Lincen Yang, Qi Huang, Niki van Stein, Thomas Bäck, Matthijs van Leeuwen, Zhong Li*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2611.03053)
 
-### 526. KnowEvo: Knowledge Evolution for Protein Optimization
+### 529. KnowEvo: Knowledge Evolution for Protein Optimization
 *Zijie Xing, Xingyue Liu, Runze Wang, Luoming Hu, Yanming Shen*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2611.09013)
 
-### 527. Hierarchical Cooperative GFlowNets
+### 530. Hierarchical Cooperative GFlowNets
 *Pedro Dall'Antonia, Juan Belieni, Ana Carolina Erthal, Saullo H. G. de Oliveira, Eliezer de Souza da Silva, Diego Mesquita*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2610.33968)
 
-### 528. An Empirical Study of Reinforcement Learning Scaling Laws
+### 531. An Empirical Study of Reinforcement Learning Scaling Laws
 *Zeyu Zheng, Clare Lyle, Khimya Khetarpal, Will Dabney*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2610.33420)
 
-### 529. READY: Reward Discovery for Meta-Black-Box Optimization
+### 532. READY: Reward Discovery for Meta-Black-Box Optimization
 *Zechuan Huang, Zhiguang Cao, Hongshu Guo, Yue-Jiao Gong, Zeyuan Ma*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2601.21847)
 
-### 530. Binding Mode Matters: Hotspot-Aware Drug Discovery via Explorative Preferences
+### 533. Binding Mode Matters: Hotspot-Aware Drug Discovery via Explorative Preferences
 *Dingshuo Chen, Hao Yang, Kuangqi Zhou, Zhixun Li, Qiang Liu, Xiangxiang Zeng, +2 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2611.14956)
 
-### 531. Contribution-aware Token Compression for Efficient Video Understanding via Reinforcement Learning
+### 534. Contribution-aware Token Compression for Efficient Video Understanding via Reinforcement Learning
 *Yinchao Ma, Qiang Zhou, Zhibin Wang, Xianing Chen, Hanqing Yang, Jun Song, +1 more*, 2026, arXiv (cs.CV), preprint
 [arxiv](https://arxiv.org/abs/2602.01649)
 
-### 532. Learning to Ideate for Machine Learning Engineering Agents
+### 535. Learning to Ideate for Machine Learning Engineering Agents
 *Yunxiang Zhang, Kang Zhou, Zhichao Xu, Kiran Ramnath, Yun Zhou, Sangmin Woo, +2 more*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2601.17596)
 
-### 533. BrainwashedLLM: Jailbreaking via Automated Adversarial Chain of Thoughts Discovery
+### 536. BrainwashedLLM: Jailbreaking via Automated Adversarial Chain of Thoughts Discovery
 *Masoud Poorghaffar Aghdam, Göktuğ Serdar Yıldırım, Sinem Sav*, 2026, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2611.04717)
 
-### 534. From Single-Agent Self-Discovery to Multi-Agent Adaptation: Scaling Laws of Partner Feedback and Convention Rigidity in Meta Reinforcement Learning Algorithms
+### 537. From Single-Agent Self-Discovery to Multi-Agent Adaptation: Scaling Laws of Partner Feedback and Convention Rigidity in Meta Reinforcement Learning Algorithms
 *Haomin Luo, Ersha Li*, 2026, arXiv (cs.MA), preprint
 [arxiv](https://arxiv.org/abs/2611.01742)
 
-### 535. Recommender regret for improving regularised RL estimation with bandits and MCTS
+### 538. Recommender regret for improving regularised RL estimation with bandits and MCTS
 *Danilo Vucetic, Alexandre Larouche, Mohammad Pedramfar, Audrey Durand, Gauthier Gidel*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2610.32910)
 
-### 536. Silence the Judge: Reinforcement Learning with Self-Verifier via Latent Geometric Clustering
+### 539. Silence the Judge: Reinforcement Learning with Self-Verifier via Latent Geometric Clustering
 *Nonghai Zhang, Weitao Ma, Zhanyu Ma, Jun Xu, Jiuchong Gao, Jinghua Hao, +2 more*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2601.08427)
 
-### 537. Towards Execution-Grounded Automated AI Research
+### 540. Towards Execution-Grounded Automated AI Research
 *Chenglei Si, Zitong Yang, Yejin Choi, Emmanuel Candès, Diyi Yang, Tatsunori Hashimoto*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2601.14525)
 
-### 538. Assessing the Impact of Retrieval-Augmented Generation on Algorithmic Problem-Solving
+### 541. Assessing the Impact of Retrieval-Augmented Generation on Algorithmic Problem-Solving
 *Gabriel Souza Baggio, Gabriel Machado Lunardi, Guilherme Medeiros Machado, Subhankar Maity, Faiza Belbachir, José Palazzo Moreira de Oliveira*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2611.09791)
 
-### 539. Not All Correct Fixes Run Alike: An Empirical Study of Patch Performance in Repository-Level Issue Resolution
+### 542. Not All Correct Fixes Run Alike: An Empirical Study of Patch Performance in Repository-Level Issue Resolution
 *Han Peng, Xing Hu, Feifei Niu, Huan Li, Xin Xia*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2610.13563)
 
-### 540. Software Engineering LLMs: Why We Need Them and How Software Engineering Helps Build Them
+### 543. Software Engineering LLMs: Why We Need Them and How Software Engineering Helps Build Them
 *Amir M. Ebrahimi, Mohammed Mehedi Hasan, Seyed Shayan Daneshvar, Jiahuei Lin, Gopi Krishnan Rajbahadur, Ahmed E. Hassan*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2610.33851)
 
-### 541. ArchBench: Benchmarking Generative-AI for Software Architecture Tasks
+### 544. ArchBench: Benchmarking Generative-AI for Software Architecture Tasks
 *Bassam Adnan, Aviral Gupta, Sreemaee Akshathala, Karthik Vaidhyanathan*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2603.17833)
 
-### 542. AI for Mathematics: Progress, Challenges, and Prospects
+### 545. AI for Mathematics: Progress, Challenges, and Prospects
 *Haocheng Ju, Bin Dong*, 2026, arXiv (math.HO), preprint
 [arxiv](https://arxiv.org/abs/2601.13209)
 
-### 543. The Future of AI-assisted Physics: Discovering, Verifying and Organizing Results via Formalization
+### 546. The Future of AI-assisted Physics: Discovering, Verifying and Organizing Results via Formalization
 *Sven Krippendorf, Leopoldo Sarra, Joseph Tooby-Smith*, 2026, arXiv (hep-ph), preprint
 [arxiv](https://arxiv.org/abs/2610.14059)
 
-### 544. Hodge Laplacian on $1$-forms of homogeneous $3$-spheres
+### 547. Hodge Laplacian on $1$-forms of homogeneous $3$-spheres
 *Jonas Henkel, Emilio A. Lauret*, 2026, arXiv (math.DG), preprint
 [arxiv](https://arxiv.org/abs/2605.05406)
 
-### 545. Certified Program Synthesis with a Multi-Modal Verifier
+### 548. Certified Program Synthesis with a Multi-Modal Verifier
 *Yueyang Feng, Dipesh Kafle, Vladimir Gladshtein, Vitaly Kurin, George Pîrlea, Qiyuan Zhao, +2 more*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2604.16584)
 
-### 546. Formal Disco: Scalable Open-Ended Generation of Formally Verified Programs
+### 549. Formal Disco: Scalable Open-Ended Generation of Formally Verified Programs
 *Gabriel Poesia, Simon Henniger, Tzu-Han Hsu, Yilun Du, Nada Amin*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2607.04631)
 
-### 547. Formal-Method-Guided Vibe Coding: Closing the Verification Loop on AI-Generated Safety-Critical Software Through Model-Driven Engineering
+### 550. Formal-Method-Guided Vibe Coding: Closing the Verification Loop on AI-Generated Safety-Critical Software Through Model-Driven Engineering
 *Ran Wei, Le Zhu, Haochi Wang, Jim Woodcock, Fang Yan, Simon Foster, +1 more*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2606.22413)
 
-### 548. Learning to Rank the Initial Branching Order of SAT Solvers
+### 551. Learning to Rank the Initial Branching Order of SAT Solvers
 *Arvid Eriksson, Gabriel Poesia, Roman Bresson, Karl Henrik Johansson, David Broman*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2603.07176)
 
-### 549. Speeding Up Mixed-Integer Programming Solvers with Sparse Learning for Branching
+### 552. Speeding Up Mixed-Integer Programming Solvers with Sparse Learning for Branching
 *Selin Bayramoğlu, George L Nemhauser, Nikolaos V Sahinidis*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2604.00094)
 
-### 550. Sequence-Structured Decision Learning for Branch-and-Bound in Mixed-Integer Linear Programming
+### 553. Sequence-Structured Decision Learning for Branch-and-Bound in Mixed-Integer Linear Programming
 *Tengfei Liu, Jinrun Liu, Bai Yan, Yuhui Shi, Qi Zhao*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2610.14835)
 
-### 551. BiFE: Search-Efficient Discovery of CPU-Only Branching Policies via LLM-based Bi-Fidelity Evolution
+### 554. BiFE: Search-Efficient Discovery of CPU-Only Branching Policies via LLM-based Bi-Fidelity Evolution
 *Ce Zhang, Bin Zhang, Zhiwei Xu, Hao Chen, Xinyue Lu, Shanwei Fan, +2 more*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2609.36735)
 
-### 552. Input convex neural networks as surrogates in mathematical optimisation
+### 555. Input convex neural networks as surrogates in mathematical optimisation
 *Yu Liu, Jan Kronqvist, Fabricio Oliveira*, 2026, arXiv (math.OC), preprint
 [arxiv](https://arxiv.org/abs/2608.09707)
 
-### 553. MILP-Evo: Closed-Loop Fully Automatic Design of MILP Solvers
+### 556. MILP-Evo: Closed-Loop Fully Automatic Design of MILP Solvers
 *Jinbiao Nie, Kewei Feng, Xiaoyuan Zhang, Shan Yin, Zizhuo Wang, Bin Dong*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2607.18252)
 
-### 554. Hierarchical Reinforcement Learning for Sparse-Reward Search in Commutative Algebra
+### 557. Hierarchical Reinforcement Learning for Sparse-Reward Search in Commutative Algebra
 *Giorgi Butbaia, Paul Orland, Coco Huang, Davide Passaro, Lucas Fagan, Michele Tarquini, +4 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2606.22922)
 
-### 555. Vancomycert: A Certified Neuro-Symbolic Drug Delivery System (Case Study)
+### 558. Vancomycert: A Certified Neuro-Symbolic Drug Delivery System (Case Study)
 *Alistair Sirman, Fleur Conway, Jessica Ciupa, Gusts Gustavs Grīnbergs, Ekaterina Komendantskaya, Thai Son Hoang, +4 more*, 2026, arXiv (cs.LO), preprint
 [arxiv](https://arxiv.org/abs/2606.19532)
 
-### 556. CktFormalizer: Autoformalization of Natural Language into Circuit Representations
+### 559. CktFormalizer: Autoformalization of Natural Language into Circuit Representations
 *Jing Xiong, Qi Han, Chenchen Ding, He Xiao, Zunhai Su, Chaofan Tao, +2 more*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2605.07782)
 
-### 557. Automating Formal Verification with Reinforcement Learning and Recursive Inference
+### 560. Automating Formal Verification with Reinforcement Learning and Recursive Inference
 *Max Tan*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2605.30914)
 
-### 558. Cost-Effective Automated Judging of Natural-Language Mathematical Proofs
+### 561. Cost-Effective Automated Judging of Natural-Language Mathematical Proofs
 *Benjamin Grayzel*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2608.00004)
 
-### 559. Do We Need Frontier Models to Verify Mathematical Proofs?
+### 562. Do We Need Frontier Models to Verify Mathematical Proofs?
 *Aaditya Naik, Guruprerana Shabadi, Rajeev Alur, Mayur Naik*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2604.02450)
 
-### 560. Training Dynamics of Transformers on Unbounded Inputs: Attention Learning Can Lag Output Layer Learning
+### 563. Training Dynamics of Transformers on Unbounded Inputs: Attention Learning Can Lag Output Layer Learning
 *Yaomengxi Han, Debarghya Ghoshdastidar*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2610.20337)
 
-### 561. Understanding Generalization and Forgetting in In-Context Continual Learning
+### 564. Understanding Generalization and Forgetting in In-Context Continual Learning
 *Guangyu Li, Meng Ding, Lijie Hu*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2605.28705)
 
-### 562. When Is a Task Vector Enough? An Empirical Theory of Implicit Multimodal ICL
+### 565. When Is a Task Vector Enough? An Empirical Theory of Implicit Multimodal ICL
 *Jiaqian Li*, 2026, arXiv (cs.CV), preprint
 [arxiv](https://arxiv.org/abs/2608.13385)
 
-### 563. How Do Transformers Learn to Associate Tokens: Gradient Leading Terms Bring Mechanistic Interpretability
+### 566. How Do Transformers Learn to Associate Tokens: Gradient Leading Terms Bring Mechanistic Interpretability
 *Shawn Im, Changdae Oh, Zhen Fang, Sharon Li*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2601.19208)
 
-### 564. Disentangling the Expressivity of RoPE
+### 567. Disentangling the Expressivity of RoPE
 *Selim Jerad, Anej Svete, Jiaoda Li, Ryan Cotterell*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2608.11909)
 
-### 565. Approximation Theory for Lipschitz Continuous Transformers
+### 568. Approximation Theory for Lipschitz Continuous Transformers
 *Takashi Furuya, Davide Murari, Carola-Bibiane Schönlieb*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2602.15503)
 
-### 566. Quantitative Approximation Rates for Group Equivariant Learning
+### 569. Quantitative Approximation Rates for Group Equivariant Learning
 *Jonathan W. Siegel, Snir Hordan, Hannah Lawrence, Ali Syed, Nadav Dym*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2602.20370)
 
-### 567. Thinking in Graphs with CoMAP: A Shared Visual Workspace for Designing Project-Based Learning
+### 570. Thinking in Graphs with CoMAP: A Shared Visual Workspace for Designing Project-Based Learning
 *Ruijia Li, Bo Jiang*, 2026, arXiv (cs.CY), preprint
 [arxiv](https://arxiv.org/abs/2604.06200)
 
-### 568. Learning Augmented Exact Exponential Algorithms
+### 571. Learning Augmented Exact Exponential Algorithms
 *Tatiana Belova, Yuriy Dementiev, Danil Sagunov*, 2026, arXiv (cs.DS), preprint
 [arxiv](https://arxiv.org/abs/2606.18807)
 
-### 569. Combinatorial Optimization Augmented Machine Learning
+### 572. Combinatorial Optimization Augmented Machine Learning
 *Maximilian Schiffer, Heiko Hoppe, Yue Su, Louis Bouvier, Axel Parmentier*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2601.10583)
 
-### 570. Learning-Augmented Online Minimization with Dual Predictions
+### 573. Learning-Augmented Online Minimization with Dual Predictions
 *Christian Coester, Alexa Tudose, Alexander Turoczy*, 2026, arXiv (cs.DS), preprint
 [arxiv](https://arxiv.org/abs/2606.05380)
 
-### 571. Learning-Augmented Algorithms: Guarantees, Construction Mechanisms, and System-Level Implications
+### 574. Learning-Augmented Algorithms: Guarantees, Construction Mechanisms, and System-Level Implications
 *Hailiang Zhao, Xueyan Tang, Peng Chen, Zenong Ye, Tianjun Zhu, Jianwei Yin, +1 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2609.04787)
 
-### 572. Learning-Augmented Approximation for Unrelated-Machines Makespan Scheduling
+### 575. Learning-Augmented Approximation for Unrelated-Machines Makespan Scheduling
 *Kaito Baba, Evripidis Bampis, Giorgos Mitropoulos*, 2026, arXiv (cs.DS), preprint
 [arxiv](https://arxiv.org/abs/2606.13133)
 
-### 573. The geometry of invariant learning: an information-theoretic analysis of data augmentation and generalization
+### 576. The geometry of invariant learning: an information-theoretic analysis of data augmentation and generalization
 *Abdelali Bouyahia, Frédéric LeBlanc, Mario Marchand*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2602.14423)
 
-### 574. Asymptotically Robust Learning-Augmented Algorithms for Preemptive FIFO Buffer Management
+### 577. Asymptotically Robust Learning-Augmented Algorithms for Preemptive FIFO Buffer Management
 *Wen-Han Hsieh, Ya-Chun Liang*, 2026, arXiv (cs.DS), preprint
 [arxiv](https://arxiv.org/abs/2604.26349)
 
-### 575. A Data-Driven Predictive Framework for Inventory Optimization Using Context-Augmented Machine Learning Models
+### 578. A Data-Driven Predictive Framework for Inventory Optimization Using Context-Augmented Machine Learning Models
 *Anees Fatima, Mohammad Abdus Salam*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2601.05033)
 
-### 576. Learning-Augmented Online Scheduling with Parsimonious Preemption
+### 579. Learning-Augmented Online Scheduling with Parsimonious Preemption
 *Mugen Blue, Sungjin Im, Alexander Lindermayr*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2605.23255)
 
-### 577. Machine Learning Based Prediction of Surgical Outcomes in Chronic Rhinosinusitis from Clinical Data
+### 580. Machine Learning Based Prediction of Surgical Outcomes in Chronic Rhinosinusitis from Clinical Data
 *Sayeed Shafayet Chowdhury, Karen D'Souza, V. Siva Kakumani, Snehasis Mukhopadhyay, Shiaofen Fang, Rodney J. Schlosser, +6 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2602.17888)
 
-### 578. Compressing Value Predictions for Learning-Augmented Metrical Task Systems
+### 581. Compressing Value Predictions for Learning-Augmented Metrical Task Systems
 *Sizhe Li, Yecheng Li, Kun He*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2609.33580)
 
-### 579. Parsimonious Learning-Augmented Online Metric Matching
+### 582. Parsimonious Learning-Augmented Online Metric Matching
 *Yongho Shin, Phanu Vajanopath*, 2026, arXiv (cs.DS), preprint
 [arxiv](https://arxiv.org/abs/2605.26886)
 
-### 580. Towards Optimal Robustness in Learning-Augmented Paging
+### 583. Towards Optimal Robustness in Learning-Augmented Paging
 *Peng Chen, Hailiang Zhao, Xueyan Tang, Yixuan Wang, Shuiguang Deng*, 2026, arXiv (cs.DS), preprint
 [arxiv](https://arxiv.org/abs/2606.01342)
 
-### 581. Gaussian Process Bandit Optimization with Machine Learning Predictions and Application to Hypothesis Generation
+### 584. Gaussian Process Bandit Optimization with Machine Learning Predictions and Application to Hypothesis Generation
 *Xin Jennifer Chen, Yunjin Tong*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2601.22315)
 
-### 582. AquaAugmentor: A Novel Feature Augmentation Algorithm for Water Potability Prediction
+### 585. AquaAugmentor: A Novel Feature Augmentation Algorithm for Water Potability Prediction
 *Muntasir Tabasum, Al Zadid Sultan Bin Habib, Tanpia Tasnim, Md. Ekramul Islam, Md Younus Ahamed, Md Asif Bin Syed*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2607.15775)
 
-### 583. Evaluating and Improving Automated Repository-Level Rust Issue Resolution with LLM-based Agents
+### 586. Evaluating and Improving Automated Repository-Level Rust Issue Resolution with LLM-based Agents
 *Jiahong Xiang, Wenxiao He, Xihua Wang, Hongliang Tian, Yuqun Zhang*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2602.22764)
 
-### 584. REAgent: Requirement-Driven LLM Agents for Software Issue Resolution
+### 587. REAgent: Requirement-Driven LLM Agents for Software Issue Resolution
 *Shiqi Kuang, Zhao Tian, Kaiwei Lin, Chaofan Tao, Shaowei Wang, Haoli Bai, +2 more*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2604.06861)
 
-### 585. Advances and Frontiers of LLM-based Issue Resolution in Software Engineering: A Comprehensive Survey
+### 588. Advances and Frontiers of LLM-based Issue Resolution in Software Engineering: A Comprehensive Survey
 *Caihua Li, Lianghong Guo, Yanlin Wang, Daya Guo, Wei Tao, Zhenyu Shan, +6 more*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2601.11655)
 
-### 586. Coupling Planning with Episodic Memory in LLM Agents for Software Issue Resolution
+### 589. Coupling Planning with Episodic Memory in LLM Agents for Software Issue Resolution
 *Jiahao Zhang, Yifan Zhang, Yu Huang*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2608.06811)
 
-### 587. SWE-Adept: An LLM-Based Agentic Framework for Deep Codebase Analysis and Structured Issue Resolution
+### 590. SWE-Adept: An LLM-Based Agentic Framework for Deep Codebase Analysis and Structured Issue Resolution
 *Kang He, Kaushik Roy*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2603.01327)
 
-### 588. XRepoSkill: Learning Transferable Skills for Software Engineering Agents
+### 591. XRepoSkill: Learning Transferable Skills for Software Engineering Agents
 *Yaoqi Guo, Haoyang Zhou, Jiayi Zhang, Yiran Zhang, Yang Liu, Qiuyuan Chen, +4 more*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2609.36807)
 
-### 589. SWE-Gate: Passing Functional Tests Is Not Enough for Software Engineering Agents
+### 592. SWE-Gate: Passing Functional Tests Is Not Enough for Software Engineering Agents
 *Xin He, Yanlin Wang, Mingwei Liu, Jiachi Chen, Hongyu Zhang, Guanbin Li*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2609.04167)
 
-### 590. SWE-Doctor: Guiding Software Engineering Agents with Runtime Diagnosis from Multi-Faceted Bug Reproduction Tests
+### 593. SWE-Doctor: Guiding Software Engineering Agents with Runtime Diagnosis from Multi-Faceted Bug Reproduction Tests
 *Yaoqi Guo, Yang Liu, Jie M. Zhang, Yun Ma, Yiling Lou, Zhenpeng Chen*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2607.00990)
 
-### 591. Same Signal, Different Semantics: A Cross-Framework Behavioral Analysis of Software Engineering Agents
+### 594. Same Signal, Different Semantics: A Cross-Framework Behavioral Analysis of Software Engineering Agents
 *Wei Ma, Zhi Chen, Jingxu Gu, Tianling Li, Shangqing Liu, Lingxiao Jiang*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2605.18332)
 
-### 592. Evaluating LLM Agents on Automated Software Analysis Tasks
+### 595. Evaluating LLM Agents on Automated Software Analysis Tasks
 *Islem Bouzenia, Cristian Cadar, Michael Pradel*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2604.11270)
 
-### 593. Know Before Fix: QA-Driven Repository Knowledge Acquisition for Software Issue Resolution
+### 596. Know Before Fix: QA-Driven Repository Knowledge Acquisition for Software Issue Resolution
 *Haotian Lin, Silin Chen, Xiaodong Gu, Yuling Shi, Chengxi Pan, Jiaqi Ge, +5 more*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2607.11111)
 
-### 594. Agent Capsules: Quality-Gated Granularity Control for Multi-Agent LLM Pipelines
+### 597. Agent Capsules: Quality-Gated Granularity Control for Multi-Agent LLM Pipelines
 *Aninda Ray*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2605.00410)
 
-### 595. "Refactoring Runaway": Understanding and Mitigating Tangled Refactorings in Coding Agents for Issue Resolution
+### 598. "Refactoring Runaway": Understanding and Mitigating Tangled Refactorings in Coding Agents for Issue Resolution
 *Zhao Tian, Zifan Zhang, Tao Xiao, Dong Wang, Masanari Kondo, Junjie Chen, +1 more*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2605.22526)
 
-### 596. SkillForge: Self-Distilling Agents for Project-Specific Issue Resolution
+### 599. SkillForge: Self-Distilling Agents for Project-Specific Issue Resolution
 *Silin Chen, Han Li, Xiaodong Gu, Yuling Shi, Haibing Guan*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2608.18933)
 
-### 597. XAgent: eXecution-guided Agentic AI for Effective Localization and Resolution of GitHub Issues
+### 600. XAgent: eXecution-guided Agentic AI for Effective Localization and Resolution of GitHub Issues
 *Hieu Huynh, Patanamon Thongtanunam, Michael Fu, Bach Le, Kla Tantithamthavorn*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2609.09769)
 
-### 598. Knowledge-Centric Automated Issue Resolution: A Systematic Survey and Taxonomy
+### 601. Knowledge-Centric Automated Issue Resolution: A Systematic Survey and Taxonomy
 *Zhenxi Chen, Mingwei Liu, Zihao Wang, Zhanhui Ren, Leyan Hu, Xueying Du, +6 more*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2611.18569)
 
-### 599. Enforcing Code Reasoning in Agentic Scaffold for More Effective Issue Resolution
+### 602. Enforcing Code Reasoning in Agentic Scaffold for More Effective Issue Resolution
 *Changshu Liu, Ji young Kim, Alireza Ghazanfari, Saanvi Nallu, Reyhaneh Jabbarvand*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2610.23782)
 
-### 600. Dynamic analysis enhances issue resolution
+### 603. Dynamic analysis enhances issue resolution
 *Mingwei Liu, Zihao Wang, Zhenxi Chen, Zheng Pei, Yanlin Wang, Zibin Zheng*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2603.22048)
 
-### 601. Understanding Agent-Reactive Bugs at the Model-Harness Boundary: An Empirical Study of LLM Agent Issue Reports
+### 604. Understanding Agent-Reactive Bugs at the Model-Harness Boundary: An Empirical Study of LLM Agent Issue Reports
 *Jingyi Chen, Songqiang Chen, Hengcheng Zhu, Jialun Cao, Jiasi Shen, Shing-Chi Cheung*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2607.15684)
 
-### 602. LLM Agents Can See Code Repositories
+### 605. LLM Agents Can See Code Repositories
 *Dongjian Ma, Silin Chen, Yufei Yang, Yuling Shi, Yanfu Yan, Xiaodong Gu*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2606.14061)
 
-### 603. Rethinking the Value of Agent-Generated Tests for LLM-Based Software Engineering Agents
+### 606. Rethinking the Value of Agent-Generated Tests for LLM-Based Software Engineering Agents
 *Zhi Chen, Zhensu Sun, Yuling Shi, Chao Peng, Xiaodong Gu, David Lo, +1 more*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2602.07900)
 
-### 604. From Threads to Trajectories: A Multi-LLM Pipeline for Community Knowledge Extraction from GitHub Issue Discussions
+### 607. From Threads to Trajectories: A Multi-LLM Pipeline for Community Knowledge Extraction from GitHub Issue Discussions
 *Nazia Shehnaz Joynab, Soneya Binta Hossain*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2604.25880)
 
-### 605. A Large-Scale Study on the Development and Issues of Multi-Agent AI Systems
+### 608. A Large-Scale Study on the Development and Issues of Multi-Agent AI Systems
 *Daniel Liu, Krishna Upadhyay, Vinaik Chhetri, A. B. Siddique, Umar Farooq*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2601.07136)
 
-### 606. Beyond Fixed Tests: Repository-Level Issue Resolution as Coevolution of Code and Behavioral Constraints
+### 609. Beyond Fixed Tests: Repository-Level Issue Resolution as Coevolution of Code and Behavioral Constraints
 *Kefan Li, Yuan Yuan, Mengfei Wang, Shihao Zheng, Wei Wang, Ping Yang, +2 more*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2604.04580)
 
-### 607. Phoenix: Safe GitHub Issue Resolution via Multi-Agent LLMs
+### 610. Phoenix: Safe GitHub Issue Resolution via Multi-Agent LLMs
 *Kipngeno Koech, Muhammad Adam, Baimam Boukar Jean Jacques, Joao Barros*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2606.20243)
 
-### 608. SWE-Tester: Training Open-Source LLMs for Issue Reproduction in Real-World Repositories
+### 611. SWE-Tester: Training Open-Source LLMs for Issue Reproduction in Real-World Repositories
 *Aditya Bharat Soni, Rajat Ghosh, Vaishnavi Bhargava, Valerie Chen, Debojyoti Dutta*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2601.13713)
 
-### 609. Does Pass Rate Tell the Whole Story? Evaluating Design Constraint Compliance in LLM-based Issue Resolution
+### 612. Does Pass Rate Tell the Whole Story? Evaluating Design Constraint Compliance in LLM-based Issue Resolution
 *Kai Yu, Zhenhao Zhou, Junhao Zeng, Ying Wang, Xueying Du, Zhiqiang Yuan, +5 more*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2604.05955)
 
-### 610. LLVM-Bench: Benchmarking and Advancing Large Language Models for LLVM Compiler Issue Resolution
+### 613. LLVM-Bench: Benchmarking and Advancing Large Language Models for LLVM Compiler Issue Resolution
 *Zhao Tian, Yingquan Zhao, Chenyao Suo, Meng Wang, Junjie Chen*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2607.00700)
 
-### 611. Semantic Consensus: Process-Aware Conflict Detection and Resolution for Enterprise Multi-Agent LLM Systems
+### 614. Semantic Consensus: Process-Aware Conflict Detection and Resolution for Enterprise Multi-Agent LLM Systems
 *Vivek Acharya*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2604.16339)
 
-### 612. Beyond Leaderboard Ranks: Selecting Software Engineering Agents Under Budget Constraints
+### 615. Beyond Leaderboard Ranks: Selecting Software Engineering Agents Under Budget Constraints
 *Srinath Srinivasan, Tim Menzies*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2611.21515)
 
-### 613. Navigating Epistemic Parity in LLM Agents: A Benchmark for Cross-Source Conflict Resolution Between Memory and Procedural Skills
+### 616. Navigating Epistemic Parity in LLM Agents: A Benchmark for Cross-Source Conflict Resolution Between Memory and Procedural Skills
 *Prakhar Pandey*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2610.33128)
 
-### 614. PAIChecker: Uncovering and Checking PR-Issue Misalignment in SWE-Bench-Like Benchmarks
+### 617. PAIChecker: Uncovering and Checking PR-Issue Misalignment in SWE-Bench-Like Benchmarks
 *Manyi Wang, Junjielong Xu, Pinjia He*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2607.28587)
 
-### 615. CR-Bench: Evaluating the Real-World Utility of AI Code Review Agents
+### 618. CR-Bench: Evaluating the Real-World Utility of AI Code Review Agents
 *Kristen Pereira, Neelabh Sinha, Rajat Ghosh, Debojyoti Dutta*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2603.11078)
 
-### 616. PonyEval: Evaluating LLM-Based Program Repair for Capability-Safe and Actor-Oriented Pony Software
+### 619. PonyEval: Evaluating LLM-Based Program Repair for Capability-Safe and Actor-Oriented Pony Software
 *Bang Xie, Hao Liu, Zhenyu Shi, Zhiyuan Peng, Xin Yin, Chenhao Ying, +5 more*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2609.27832)
 
-### 617. ReProAgent: Tool-Augmented Multi-Stage Agentic Generation of Bug Reproduction Tests from Issue Reports
+### 620. ReProAgent: Tool-Augmented Multi-Stage Agentic Generation of Bug Reproduction Tests from Issue Reports
 *Quanjun Zhang, Yi Zheng, Ye Shang, Weifeng Sun, Haichuan Hu, Chunrong Fang, +2 more*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2607.09123)
 
-### 618. Automated Root-Cause Subclassification and No-Code Fix Generation for Invalid Bug Reports
+### 621. Automated Root-Cause Subclassification and No-Code Fix Generation for Invalid Bug Reports
 *Mahmut Furkan Gon, Emre Dinc, Tevfik Emre Sungur, Eray Tuzun*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2605.17561)
 
-### 619. RepoAtlas: Guiding Coding Agents via Evolving Multimodal Repository Views
+### 622. RepoAtlas: Guiding Coding Agents via Evolving Multimodal Repository Views
 *Yunxiang Zhang, Haiquan Wang, JiaWei Guo, Hanyang Xia, Yan Chen, Tong Chen, +2 more*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2609.16936)
 
-### 620. SWE-Cycle: Benchmarking Code Agents across the Complete Issue Resolution Cycle
+### 623. SWE-Cycle: Benchmarking Code Agents across the Complete Issue Resolution Cycle
 *Hao Guan, Lingyue Fu, Shao Zhang, Yaoming Zhu, Kangning Zhang, Lin Qiu, +5 more*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2605.13139)
 
-### 621. NINJA: A Navigator-Inspector Joint Architecture for Context-Efficient Issue Localization
+### 624. NINJA: A Navigator-Inspector Joint Architecture for Context-Efficient Issue Localization
 *Wenkai Fang, Shunyu Liu, Wei Luo, Zihao Wu, Yang Zhou, Tongya Zheng, +5 more*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2611.10027)
 
-### 622. SWE-TRACE: Optimizing Long-Horizon SWE Agents Through Rubric Process Reward Models and Heuristic Test-Time Scaling
+### 625. SWE-TRACE: Optimizing Long-Horizon SWE Agents Through Rubric Process Reward Models and Heuristic Test-Time Scaling
 *Hao Han, Jin Xie, Xuehao Ma, Weiquan Zhu, Ziyao Zhang, ZhiLiang Long, +2 more*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2604.14820)
 
-### 623. TraceLite: Efficient Trace Reduction for SWE Agents via Optical Compression and Redundancy Removal
+### 626. TraceLite: Efficient Trace Reduction for SWE Agents via Optical Compression and Redundancy Removal
 *Jingyu Xiao, Qianxi Liu, Yintong Huo, Yuan Jiang, Michael R. Lyu*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2610.28612)
 
-### 624. FastContext: Training Efficient Repository Explorer for Coding Agents
+### 627. FastContext: Training Efficient Repository Explorer for Coding Agents
 *Shaoqiu Zhang, Maoquan Wang, Yuling Shi, Yuhang Wang, Xiaodong Gu, Yongqiang Yao, +6 more*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2606.14066)
 
-### 625. SWE-Proof: Can Language Models Resolve Real-World Issues with Machine-Checked Proofs?
+### 628. SWE-Proof: Can Language Models Resolve Real-World Issues with Machine-Checked Proofs?
 *George Ma, Benjamin Mikek, Haoyu Li, Ferhat Erata, Yuhao Zhang, Zeren Shui, +6 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2609.21190)
 
-### 626. RealSWE: A Compositional Evaluation of Coding Agents under Realistic User Requests
+### 629. RealSWE: A Compositional Evaluation of Coding Agents under Realistic User Requests
 *Gyuhyeong Kim, Hyojung Gwon, Jeonghyeon Kim, Kyuhong Shim, Sunjae Lee*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2608.27831)
 
-### 627. Online Monitoring and Corrective Steering of Programming Agents
+### 630. Online Monitoring and Corrective Steering of Programming Agents
 *Shuyang Liu, Saman Dehghan, Ji Young Kim, Jatin Ganhotra, Martin Hirzel, Reyhaneh Jabbarvand*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2608.06701)
 
-### 628. Can LLMs Fix It Without Code? Toward Automated Verification of No-Code Bug Fixes
+### 631. Can LLMs Fix It Without Code? Toward Automated Verification of No-Code Bug Fixes
 *Utku Boran Torun, Veli Karakaya, Eray Tüzün*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2610.11963)
 
-### 629. FlowPlan: Reducing the Token Cost of Coding Agents with Abstraction-Guided Planning and Verification
+### 632. FlowPlan: Reducing the Token Cost of Coding Agents with Abstraction-Guided Planning and Verification
 *Melika Sepidband, Jiho Shin, Song Wang, Hadi Hemmati*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2611.13241)
 
-### 630. What Makes a Good Bug Report for an AI Agent?
+### 633. What Makes a Good Bug Report for an AI Agent?
 *Lara Khatib, Noble Saji Mathews, Meiyappan Nagappan, Pengyu Nie, Thomas Zimmermann*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2607.07593)
 
-### 631. From Plan to Action: How Well Do Agents Follow the Plan?
+### 634. From Plan to Action: How Well Do Agents Follow the Plan?
 *Shuyang Liu, Saman Dehghan, Jatin Ganhotra, Martin Hirzel, Reyhaneh Jabbarvand*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2604.12147)
 
-### 632. Refine After Generation: Toward Correct and Concise Patches in LLM-based Program Repair
+### 635. Refine After Generation: Toward Correct and Concise Patches in LLM-based Program Repair
 *Wenqiang Luo, Jacky Keung, Xiaoyu Shi, Yicheng Sun, Boyang Yang, Zhou Yang, +1 more*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2608.13292)
 
-### 633. PerfAgent: Profiler-Guided Iterative Refinement for Repository-Level Code Optimization
+### 636. PerfAgent: Profiler-Guided Iterative Refinement for Repository-Level Code Optimization
 *Ryan Deng, Yuanzhe Liu, Bastian Lipka, Yao Ma, Xuhao Chen, Tim Kaler, +1 more*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2607.19653)
 
-### 634. Where Do Large Language Models Fail on Competitive Programming? A Taxonomy of Failures by Algorithm Type and Difficulty Rating
+### 637. Where Do Large Language Models Fail on Competitive Programming? A Taxonomy of Failures by Algorithm Type and Difficulty Rating
 *Ayush Kumar Jha, Shalini Jha*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2606.05228)
 
-### 635. InteractBench: Benchmarking LLMs on Competitive Programming under Unrevealed Information
+### 638. InteractBench: Benchmarking LLMs on Competitive Programming under Unrevealed Information
 *Jiaze Li, Aocheng Shen, Bing Liu, Boyu Zhang, Xiaoxuan Fan, Qiankun Zhang, +1 more*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2608.29632)
 
-### 636. LLMs versus the Halting Problem: Characterizing Program Termination Reasoning
+### 639. LLMs versus the Halting Problem: Characterizing Program Termination Reasoning
 *Oren Sultan, Jordi Armengol-Estape, Pascal Kesseli, Julien Vanegue, Dafna Shahaf, Yossi Adi, +1 more*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2601.18987)
 
-### 637. Idea First, Code Later: Disentangling Problem Solving from Code Generation in Evaluating LLMs for Competitive Programming
+### 640. Idea First, Code Later: Disentangling Problem Solving from Code Generation in Evaluating LLMs for Competitive Programming
 *Sama Hadhoud, Alaa Elsetohy, Frederikus Hudi, Jan Christian Blaise Cruz, Steven Halim, Alham Fikri Aji*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2601.11332)
 
-### 638. Cast a Wider Net: Coordinated Pass@K Policy Optimization for Code Reasoning
+### 641. Cast a Wider Net: Coordinated Pass@K Policy Optimization for Code Reasoning
 *Yilong Li, Suman Banerjee, Tong Che*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2605.27000)
 
-### 639. A-ProS: Towards Reliable Autonomous Programming Through Multi-Model Feedback
+### 642. A-ProS: Towards Reliable Autonomous Programming Through Multi-Model Feedback
 *Anika Tabassum, Md Sifat Hossain, Md. Fahim Arefin, Tariqul Islam, Tarannum Shaila Zaman*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2605.18073)
 
-### 640. Self-Improving Language Models with Bidirectional Evolutionary Search
+### 643. Self-Improving Language Models with Bidirectional Evolutionary Search
 *Guowei Xu, Zhenting Qi, Huangyuan Su, Weirui Ye, Himabindu Lakkaraju, Sham M. Kakade, +1 more*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2605.28814)
 
-### 641. Teaching Code LLMs to Reason with Intermediate Formal Specifications
+### 644. Teaching Code LLMs to Reason with Intermediate Formal Specifications
 *Minh Le-Anh, Cuong Chi Le, Tien N. Nguyen*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2607.04232)
 
-### 642. Automating Parent Selection Configuration in Genetic Programming with Agentic AI
+### 645. Automating Parent Selection Configuration in Genetic Programming with Agentic AI
 *Jose Guadalupe Hernandez, Jui-Hsuan Chang, Anil Kumar Saini, Xi Li, Jason H. Moore*, 2026, arXiv (cs.NE), preprint
 [arxiv](https://arxiv.org/abs/2608.17172)
 
-### 643. A Fast Quantitative Analyzer for NetKAT
+### 646. A Fast Quantitative Analyzer for NetKAT
 *Thomas Lu, Qiancheng Fu, Kevin Batz, Oliver Bøving, Tiago Ferreira, Mark Moeller, +2 more*, 2026, arXiv (cs.PL), preprint
 [arxiv](https://arxiv.org/abs/2607.14420)
 
-### 644. Adaptive Generate-Rank-Verify: Inference-Time Search with Costly Verification
+### 647. Adaptive Generate-Rank-Verify: Inference-Time Search with Costly Verification
 *Shaddin Dughmi, Mahdi Haghifam, Yusuf Hakan Kalayci*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2605.17609)
 
-### 645. Rate or Fate? RLV$^\varepsilon$R: Reinforcement Learning with Verifiable Noisy Rewards
+### 648. Rate or Fate? RLV$^\varepsilon$R: Reinforcement Learning with Verifiable Noisy Rewards
 *Ali Rad, Khashayar Filom, Darioush Keivan, Peyman Mohajerin Esfahani, Ehsan Kamalinejad*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2601.04411)
 
-### 646. Guiding LLM-based Loop Invariant Synthesis via Feedback on Local Reasoning Errors
+### 649. Guiding LLM-based Loop Invariant Synthesis via Feedback on Local Reasoning Errors
 *Tianchi Li, Zhenyu Yan, Junhao Liu, Peng Di, Xin Zhang*, 2026, arXiv (cs.PL), preprint
 [arxiv](https://arxiv.org/abs/2605.17914)
 
-### 647. InvWeaver: Deductive Feedback for Invariant Synthesis in Interacting-Loop Programs
+### 650. InvWeaver: Deductive Feedback for Invariant Synthesis in Interacting-Loop Programs
 *Guangyuan Wu, Weining Cao, Zehui Tan, Yuan Yao, Hengfeng Wei, Taolue Chen, +1 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2607.05478)
 
-### 648. LimICE: Integrating LLM into ICE Framework for Efficient Loop Invariant Inference
+### 651. LimICE: Integrating LLM into ICE Framework for Efficient Loop Invariant Inference
 *Kai Fan, ShiWen Yu, GuangSheng Fan, HaoAng Chi, WanWei Liu, Ji Wang*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2607.27606)
 
-### 649. Not All Invariants Are Equal: Curating Training Data to Accelerate Program Verification with SLMs
+### 652. Not All Invariants Are Equal: Curating Training Data to Accelerate Program Verification with SLMs
 *Ido Pinto, Yizhak Yisrael Elboher, Haoze Wu, Nina Narodytska, Guy Katz*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2603.15510)
 
-### 650. ConVer: Using Contracts and Loop Invariant Synthesis for Scalable Formal Software Verification
+### 653. ConVer: Using Contracts and Loop Invariant Synthesis for Scalable Formal Software Verification
 *Muhammad A. A. Pirzada, Weiqi Wang, Yiannis Charalambous, Konstantin Korovin, Lucas C. Cordeiro*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2605.27051)
 
-### 651. Learning from Mutants: Teaching Small Language Models to Synthesise Loop Invariants
+### 654. Learning from Mutants: Teaching Small Language Models to Synthesise Loop Invariants
 *Daragh King, Vasileios Koutavas*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2611.19569)
 
-### 652. Neuro-Symbolic Generation and Validation of Memory-Aware Formal Function Specifications
+### 655. Neuro-Symbolic Generation and Validation of Memory-Aware Formal Function Specifications
 *Liao Zhang, Tong Chen, Xiwei Wu, Qi Liu, Xiyu Zhai, Xinqi Wang, +1 more*, 2026, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2603.13414)
 
-### 653. HyCO: A Hybrid Neural Solver for Combinatorial Optimization
+### 656. HyCO: A Hybrid Neural Solver for Combinatorial Optimization
 *Yuheng Li, Di Yang, Haipeng Chen, Yanhai Xiong*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2609.07990)
 
-### 654. Leveraging Structural Constraints for Diffusion-based Neural TSP Solvers
+### 657. Leveraging Structural Constraints for Diffusion-based Neural TSP Solvers
 *Mickaël Basson, Philippe Preux*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2606.09343)
 
-### 655. Compute Time Scaling with Recursive Models for Combinatorial Optimization
+### 658. Compute Time Scaling with Recursive Models for Combinatorial Optimization
 *Zhengxi Zhang, Paul Swoboda*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2609.34585)
 
-### 656. Large Language Model for Operations Research Formulation Selection in Multi-Warehouse Inventory Allocation
+### 659. Large Language Model for Operations Research Formulation Selection in Multi-Warehouse Inventory Allocation
 *Jintao Xu, Yingzheng Ma, Jiong Dong, Yongzhi Qi, Jianshen Zhang*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2607.25956)
 
-### 657. Large Language Models for Operations Research: A Comprehensive Survey
+### 660. Large Language Models for Operations Research: A Comprehensive Survey
 *Xianchao Xiu, Jianhao Li, Jun Fan, Wanquan Liu*, 2026, arXiv (math.OC), preprint
 [arxiv](https://arxiv.org/abs/2605.20849)
 
-### 658. Canonical Intermediate Representation for LLM-based optimization problem formulation and code generation
+### 661. Canonical Intermediate Representation for LLM-based optimization problem formulation and code generation
 *Zhongyuan Lyu, Shuoyu Hu, Lujie Liu, Hongxia Yang, Ming LI*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2602.02029)
 
-### 659. Ask Before You Optimize: Dynamic Pre-Formulation Clarification for Interactive Optimization
+### 662. Ask Before You Optimize: Dynamic Pre-Formulation Clarification for Interactive Optimization
 *Sihan Ge, Yichen Lin, Chenyu Zhou, Jianghao Lin, Tao Yao, Dongdong Ge*, 2026, arXiv (math.OC), preprint
 [arxiv](https://arxiv.org/abs/2609.05258)
 
-### 660. AutoOR: Scalably Post-training LLMs to Autoformulate Operations Research Problems
+### 663. AutoOR: Scalably Post-training LLMs to Autoformulate Operations Research Problems
 *Sumeet Ramesh Motwani, Chuan Du, Aleksander Petrov, Christopher Davis, Philip Torr, Antonio Papania-Davis, +1 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2604.16804)
 
-### 661. FormuEvo: LLM-Guided Evolution for Discovering Solver-Efficient Mixed-Integer Programming Formulations
+### 664. FormuEvo: LLM-Guided Evolution for Discovering Solver-Efficient Mixed-Integer Programming Formulations
 *Haofeng Yuan, Jianing Peng, Jieyi Bi, Ni Zhang, Shiji Song, Zhiguang Cao*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2608.23353)
 
-### 662. OPT-Engine: Benchmarking the Limits of LLMs in Optimization Modeling via Complexity Scaling
+### 665. OPT-Engine: Benchmarking the Limits of LLMs in Optimization Modeling via Complexity Scaling
 *Yitian Chen, Cheng Cheng, Yinan Sun, Zi Ling, Dongdong Ge*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2601.19924)
 
-### 663. JOR-Bench: Japanese Operations Research Benchmarks for Large Language Models
+### 666. JOR-Bench: Japanese Operations Research Benchmarks for Large Language Models
 *Yuu Jinnai*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2607.16777)
 
-### 664. Adaptive Simulation Experiment for LLM Policy Optimization
+### 667. Adaptive Simulation Experiment for LLM Policy Optimization
 *Mingjie Hu, Siyang Gao, Jian-qiang Hu, Enlu Zhou*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2604.08779)
 
-### 665. FrontierOR: Benchmarking LLMs' Capacity for Efficient Algorithm Design in Large-Scale Optimization
+### 668. FrontierOR: Benchmarking LLMs' Capacity for Efficient Algorithm Design in Large-Scale Optimization
 *Minwei Kong, Chonghe Jiang, Ao Qu, Wenbin Ouyang, Zhaoming Zeng, Xiaotong Guo, +6 more*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2605.25246)
 
-### 666. The FrontierOR Challenge: Agentic Algorithm Design for Operations Research
+### 669. The FrontierOR Challenge: Agentic Algorithm Design for Operations Research
 *Hai Wang, Bretislav Hajek, Chonghe Jiang, Minwei Kong, Ao Qu, Huatian Gong, +3 more*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2611.26171)
 
-### 667. Text2Model: Modeling Copilots for Text-to-Model Translation
+### 670. Text2Model: Modeling Copilots for Text-to-Model Translation
 *Serdar Kadioglu, Karthik Uppuluri, Akash Singirikonda*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2604.12955)
 
-### 668. ConstraintBench: Benchmarking LLM Constraint Reasoning on Direct Optimization
+### 671. ConstraintBench: Benchmarking LLM Constraint Reasoning on Direct Optimization
 *Joseph Tso, Preston Schmittou, Quan Huynh, Jibran Hutchins*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2602.22465)
 
-### 669. Reliable LLM-Powered Decision Engines for Large-Scale Supply Chain Operations: Architecture, Safety, and Performance Guarantees
+### 672. Reliable LLM-Powered Decision Engines for Large-Scale Supply Chain Operations: Architecture, Safety, and Performance Guarantees
 *Nirmal Kumar Jingar*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2608.24889)
 
-### 670. ORLoopBench: Solver-in-the-Loop Benchmarks for Self-Correction and Behavioral Rationality in Operations Research
+### 673. ORLoopBench: Solver-in-the-Loop Benchmarks for Self-Correction and Behavioral Rationality in Operations Research
 *Ruicheng Ao, David Simchi-Levi, Xinshang Wang*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2601.21008)
 
-### 671. TriVAL: A Tri-Validation Framework for Faithful Automatic Optimization Modeling
+### 674. TriVAL: A Tri-Validation Framework for Faithful Automatic Optimization Modeling
 *Ziyang Fang, JinXi Wang, Jinghui Zhong, Yew-Soon Ong*, 2026, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2605.23966)
 
-### 672. NED-Tree: Bridging the Semantic Gap with Nonlinear Element Decomposition Tree for LLM Nonlinear Optimization Modeling
+### 675. NED-Tree: Bridging the Semantic Gap with Nonlinear Element Decomposition Tree for LLM Nonlinear Optimization Modeling
 *Zhijing Hu, Yufan Deng, Haoyang Liu, Changjun Fan*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2604.01588)
 
-### 673. Solver-Verified Formulation Generation and Selection for Multi-Warehouse Inventory Allocation Using Large Language Models
+### 676. Solver-Verified Formulation Generation and Selection for Multi-Warehouse Inventory Allocation Using Large Language Models
 *Jintao Xu, Yingzheng Ma, Jiong Dong, Yongzhi Qi, Jianshen Zhang, Dongyang Geng, +1 more*, 2026, arXiv (math.OC), preprint
 [arxiv](https://arxiv.org/abs/2606.29366)
 
-### 674. Bilevel Optimization of Agent Skills via Monte Carlo Tree Search
+### 677. Bilevel Optimization of Agent Skills via Monte Carlo Tree Search
 *Chenyi Huang, Haoting Zhang, Jingxu Xu, Zeyu Zheng, Yunduan Lin*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2604.15709)
 
-### 675. Embedded Arena: Iterative Optimization via Hardware Feedback
+### 678. Embedded Arena: Iterative Optimization via Hardware Feedback
 *Zhihan Zhang, Alexander Le Metzger, Jiuyang Lyu, Chun-Cheng Chang, Jiayi Shao, Yujia Liu, +6 more*, 2026, arXiv (cs.AR), preprint
 [arxiv](https://arxiv.org/abs/2606.16190)
 
-### 676. A Sequential Decision Framework for Evaluating LLM-Guided Search
+### 679. A Sequential Decision Framework for Evaluating LLM-Guided Search
 *Siqing Huo, Andrew Parry, Debasis Ganguly, Mark Smucker, Charles L. A. Clarke*, 2026, arXiv (cs.IR), preprint
 [arxiv](https://arxiv.org/abs/2610.39231)
 
-### 677. Distributed Hybrid Parallelism for Large Language Models: Comparative Study and System Design Guide
+### 680. Distributed Hybrid Parallelism for Large Language Models: Comparative Study and System Design Guide
 *Hossam Amer, Rezaul Karim, Ali Pourranjbar, Weiwei Zhang, Walid Ahmed, Boxing Chen*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2602.09109)
 
-### 678. GPU-to-Grid: Voltage Regulation via GPU Utilization Control
+### 681. GPU-to-Grid: Voltage Regulation via GPU Utilization Control
 *Zhirui Liang, Jae-Won Chung, Mosharaf Chowdhury, Jiasi Chen, Vladimir Dvorkin*, 2026, arXiv (eess.SY), preprint
 [arxiv](https://arxiv.org/abs/2602.05116)
 
-### 679. The Two-Hump Problem: Bridging the Difficulty Gap in Mathematical Reinforcement Learning
+### 682. The Two-Hump Problem: Bridging the Difficulty Gap in Mathematical Reinforcement Learning
 *Lucas Fagan, Michele Tarquini, Ali Shehper, Maksymilian Manko, Angus Gruen, Coco Huang, +3 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2606.21611)
 
-### 680. Discovering Lattice Reduction Strategies via Self-Play
-*Mohamed Malhou, Kristin Lauter, Ludovic Perret*, 2026, arXiv (cs.LG), preprint
-[arxiv](https://arxiv.org/abs/2606.15301)
-
-### 681. Shortcut Learning in Feature-Based Algorithm Selection
+### 683. Shortcut Learning in Feature-Based Algorithm Selection
 *Shuhei Tanaka, Shoichiro Tanaka, Toshiharu Hatanaka*, 2026, arXiv (cs.NE), preprint
 [arxiv](https://arxiv.org/abs/2611.20440)
 
-### 682. Augmenting Galaxy Catalogues using Machine Learning in the FLAMINGO Simulations
+### 684. Augmenting Galaxy Catalogues using Machine Learning in the FLAMINGO Simulations
 *Elliot Scott, Marika Asgari, Joop Schaye, Matthieu Schaller, Markus Michael Rau*, 2026, arXiv (astro-ph.CO), preprint
 [arxiv](https://arxiv.org/abs/2611.17425)
 
-### 683. What to Predict for Efficient Scheduling on Parallel Machines
+### 685. What to Predict for Efficient Scheduling on Parallel Machines
 *Evripidis Bampis, Bruno Escoffier, Dimitris Fotakis, Giorgos Mitropoulos, Michalis Xefteris*, 2026, arXiv (cs.DS), preprint
 [arxiv](https://arxiv.org/abs/2611.13980)
 
-### 684. Pareto-optimal Non-Clairvoyant Scheduling with Predictions
+### 686. Pareto-optimal Non-Clairvoyant Scheduling with Predictions
 *Ziyad Benomar, Vianney Perchet*, 2026, arXiv (cs.DS), preprint
 [arxiv](https://arxiv.org/abs/2610.32503)
 
-### 685. Decision-Focused Learning in MDPs: An Occupancy Measure Approach
+### 687. Decision-Focused Learning in MDPs: An Occupancy Measure Approach
 *Zihao Zhao, Ashwath K. Karunakaram, Ali Eshragh, Yuexing Li, Kai Wang*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2610.08384)
 
-### 686. Graph Data Augmentation via Contrastive Generator Inversion ($\texttt{DCBA}$)
+### 688. Graph Data Augmentation via Contrastive Generator Inversion ($\texttt{DCBA}$)
 *Mateusz Stolarski, Michał Czuba, Łukasz Kraiński, Katarzyna Musial, Paweł Prałat, Bogumił Kamiński, +1 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2610.05653)
 
-### 687. Robust Non-Clairvoyant Scheduling with Classification Models
+### 689. Robust Non-Clairvoyant Scheduling with Classification Models
 *Anthony Dugois, Vincent Fagnon, Giorgio Lucarelli*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2610.01343)
 
-### 688. Colorectal Cancer Segmentation with Adaptive Augmentation and Multi-Resolution Ensemble Models
+### 690. Colorectal Cancer Segmentation with Adaptive Augmentation and Multi-Resolution Ensemble Models
 *Ümit Mert Çağlar, Alptekin Temizel*, 2026, arXiv (eess.IV), preprint
 [arxiv](https://arxiv.org/abs/2609.38419)
 
-### 689. Understanding Private Evolution as Learning-Augmented Clustering
+### 691. Understanding Private Evolution as Learning-Augmented Clustering
 *Audra McMillan, Kunal Talwar, Felix Zhou*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2609.36678)
 
-### 690. Tree Search With Distributional Predictions
+### 692. Tree Search With Distributional Predictions
 *Michael Dinitz, Bob Dong*, 2026, arXiv (cs.DS), preprint
 [arxiv](https://arxiv.org/abs/2609.32260)
 
-### 691. Handwritten Digit Leakage from Smartphone Motion Sensors Across Unseen Users and Phone Models
+### 693. Handwritten Digit Leakage from Smartphone Motion Sensors Across Unseen Users and Phone Models
 *Constantino Álvarez Casado, Erkka Rantahalvari, Matteo Pedone, Matti Matilainen, Manuel Lage Cañellas, Le Nguyen, +3 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2609.32117)
 
-### 692. Adaptive multi-resolution Gaussian processes: Scalable exact inference with naturally data-sparse covariance matrices
+### 694. Adaptive multi-resolution Gaussian processes: Scalable exact inference with naturally data-sparse covariance matrices
 *Yanchuang Cao, Jun Liu, Tengchao Yu, Heng Yong*, 2026, arXiv (stat.ML), preprint
 [arxiv](https://arxiv.org/abs/2609.30348)
 
-### 693. Bi-HYCO: Bi-Objective Cooperative Learning for PDE Parameter Identification under Fragmented Observations
+### 695. Bi-HYCO: Bi-Objective Cooperative Learning for PDE Parameter Identification under Fragmented Observations
 *Umberto Biccari, Jun Chen, Roberto Morales, Enrique Zuazua*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2609.06511)
 
-### 694. ResLearn-XR: Residual Learning for Network Traffic and Quality-of-Experience-Aware Modeling in Extended Reality
+### 696. ResLearn-XR: Residual Learning for Network Traffic and Quality-of-Experience-Aware Modeling in Extended Reality
 *Yoga Suhas Kuruba Manjunath, Jie Gao, Lian Zhao*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2609.04493)
 
-### 695. Accelerating Reinforcement Learning via MPC Solver-Gradient Guidance for Weights-varying MPC
+### 697. Accelerating Reinforcement Learning via MPC Solver-Gradient Guidance for Weights-varying MPC
 *Baha Zarrouki, Arslan Thobani, Jasper Hoffmann, Mattia Piccinini, Rudolf Reiter, Felix Jahncke, +3 more*, 2026, arXiv (cs.RO), preprint
 [arxiv](https://arxiv.org/abs/2609.01061)
 
-### 696. TailBooster: A Dual-Layer Generative Framework for Extreme Value Augmentation with Operational Validity Enforcement
+### 698. TailBooster: A Dual-Layer Generative Framework for Extreme Value Augmentation with Operational Validity Enforcement
 *Karim Aly, Alexei Sharpanskykh, Jacco Hoekstra*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2608.11951)
 
-### 697. Learning-Based Stochastic Optimal Control with Infinite-Horizon Probabilistic Constraints
+### 699. Learning-Based Stochastic Optimal Control with Infinite-Horizon Probabilistic Constraints
 *Francesco Cordiano, Kanghui He, Bart De Schutter*, 2026, arXiv (math.OC), preprint
 [arxiv](https://arxiv.org/abs/2608.01151)
 
-### 698. A Consistency-Robustness Framework for Robust Optimization: Integrating Predictions into Robust Scheduling
+### 700. A Consistency-Robustness Framework for Robust Optimization: Integrating Predictions into Robust Scheduling
 *Yasser Alghouass, Eric Balkanski, Vineet Goyal, Nicole Megow*, 2026, arXiv (cs.DS), preprint
 [arxiv](https://arxiv.org/abs/2608.00848)
 
-### 699. When Rates Are Geometric: Rate-Certificate Transfer for Contact Splittings in Optimization
+### 701. When Rates Are Geometric: Rate-Certificate Transfer for Contact Splittings in Optimization
 *George A Kevrekidis*, 2026, arXiv (math.OC), preprint
 [arxiv](https://arxiv.org/abs/2607.23642)
 
-### 700. Online Fair Division with Budget Constraints
+### 702. Online Fair Division with Budget Constraints
 *Saar Cohen, Nicholas Teh, Paul W. Goldberg, Michael J. Wooldridge*, 2026, arXiv (cs.GT), preprint
 [arxiv](https://arxiv.org/abs/2607.23310)
 
-### 701. Online Scheduling with a Stochastic Signal
+### 703. Online Scheduling with a Stochastic Signal
 *Romain Cosson, Jingwei Li, Alexander Lindermayr, Jens Schlöter*, 2026, arXiv (cs.DS), preprint
 [arxiv](https://arxiv.org/abs/2607.17784)
 
-### 702. cGAP: Generalized Association Plots with HOMALS-Guided Heatmaps for Visualization of High-Dimensional Categorical Data
+### 704. cGAP: Generalized Association Plots with HOMALS-Guided Heatmaps for Visualization of High-Dimensional Categorical Data
 *Chun-houh Chen, Shun-Chuan Chang, Chiun-How Kao, Yi-Ju Lee, Shang-Ying Shiu, Yin-Jing Tien, +2 more*, 2026, arXiv (stat.ML), preprint
 [arxiv](https://arxiv.org/abs/2607.15018)
 
-### 703. A Graph Neural Network Model for Real-Time Gesture Recognition Based on sEMG Signals
+### 705. A Graph Neural Network Model for Real-Time Gesture Recognition Based on sEMG Signals
 *Pragatheeswaran Vipulanandan, Kamal Premaratne, Manohar Murthi*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2607.07850)
 
-### 704. Task-Conditioned Synthetic Data Generation for Improving Machine Learning Performance in Agricultural Prediction Tasks
+### 706. Task-Conditioned Synthetic Data Generation for Improving Machine Learning Performance in Agricultural Prediction Tasks
 *Hamid Ebrahimy, Moritz Lucas, Martin Atzmueller*, 2026, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2607.09751)
 
-### 705. FUTO Swipe: Layout-Agnostic Neural Swipe Decoding
+### 707. FUTO Swipe: Layout-Agnostic Neural Swipe Decoding
 *David Lee Miller, Aleksandras Kostarevas*, 2026, arXiv (cs.HC), preprint
 [arxiv](https://arxiv.org/abs/2606.25247)
 
-### 706. Bayesian machine learning approach for recurrent events studies using Soft Bayesian Additive Regression Trees (SBART)
+### 708. Bayesian machine learning approach for recurrent events studies using Soft Bayesian Additive Regression Trees (SBART)
 *MengXing Chen, Debajyoti Sinha, Antonio Linero*, 2026, arXiv (stat.ME), preprint
 [arxiv](https://arxiv.org/abs/2606.12701)
 
-### 707. Machine-Learning Emulation of Satellite Greenhouse Gas Retrievals: Stability over Time
+### 709. Machine-Learning Emulation of Satellite Greenhouse Gas Retrievals: Stability over Time
 *Nugzar Gognadze, Motonobu Kanagawa, Yu Someya, Hisashi Yashiro*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2606.09313)
 
-### 708. From Estimates to Schedules: Learning-Augmented Restricted Assignment
+### 710. From Estimates to Schedules: Learning-Augmented Restricted Assignment
 *Michalis Xefteris*, 2026, arXiv (cs.DS), preprint
 [arxiv](https://arxiv.org/abs/2606.08377)
 
-### 709. Merging model-based control with multi-agent reinforcement learning for multi-agent cooperative teaming strategies
+### 711. Merging model-based control with multi-agent reinforcement learning for multi-agent cooperative teaming strategies
 *Christian Llanes, Spencer W. Jensen, Samuel Coogan*, 2026, arXiv (cs.RO), preprint
 [arxiv](https://arxiv.org/abs/2606.06011)
 
-### 710. REGAIN: REconciliation GAIN-driven Auxiliary Direction Learning
+### 712. REGAIN: REconciliation GAIN-driven Auxiliary Direction Learning
 *Weijia Li, Shun Hu, Yanfei Kang*, 2026, arXiv (stat.ML), preprint
 [arxiv](https://arxiv.org/abs/2606.04380)
 
-### 711. PR2: Predictive Routing Replay for MoE-Based LLM Reinforcement Learning
+### 713. PR2: Predictive Routing Replay for MoE-Based LLM Reinforcement Learning
 *Daize Dong, Junlin Chen, Haolong Jia, Jiang Liu, Jiawei Wu, Huanwei Di, +6 more*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2606.00395)
 
-### 712. Augmented Lagrangian Predictive Coding
+### 714. Augmented Lagrangian Predictive Coding
 *Jeffrey Seely, Julian Gould*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2605.31022)
 
-### 713. Supervised Distributional Reduction via Optimal Transport and Dependence Maximization
+### 715. Supervised Distributional Reduction via Optimal Transport and Dependence Maximization
 *Sai-Aakash Ramesh, Archit Sood, Andrew Corbett, Tim Dodwell*, 2026, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2605.27619)
 
-### 714. Tree Search With Predictions
+### 716. Tree Search With Predictions
 *Michael Dinitz, Bob Dong*, 2026, arXiv (cs.DS), preprint
 [arxiv](https://arxiv.org/abs/2605.27490)
 
-### 715. The Secretary Problem with a Stochastic Precursor
+### 717. The Secretary Problem with a Stochastic Precursor
 *Franziska Eberle, Alexander Lindermayr*, 2026, arXiv (cs.DS), preprint
 [arxiv](https://arxiv.org/abs/2605.22653)
 
-### 716. AI-Researcher: Autonomous Scientific Innovation
+### 718. AI-Researcher: Autonomous Scientific Innovation
 *Jiabin Tang, Lianghao Xia, Zhonghang Li, Chao Huang*, 2025, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2505.18705)
 
-### 717. MOOSE-Chem2: Exploring LLM Limits in Fine-Grained Scientific Hypothesis Discovery via Hierarchical Search
+### 719. MOOSE-Chem2: Exploring LLM Limits in Fine-Grained Scientific Hypothesis Discovery via Hierarchical Search
 *Zonglin Yang, Wanhao Liu, Ben Gao, Yujie Liu, Wei Li, Tong Xie, +4 more*, 2025, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2505.19209)
 
-### 718. A Survey on Mathematical Reasoning and Optimization with Large Language Models
+### 720. A Survey on Mathematical Reasoning and Optimization with Large Language Models
 *Ali Forootani*, 2025, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2503.17726)
 
-### 719. Learning Interestingness in Automated Mathematical Theory Formation
+### 721. Learning Interestingness in Automated Mathematical Theory Formation
 *George Tsoukalas, Rahul Saha, Amitayush Thakur, Sabrina Reguyal, Swarat Chaudhuri*, 2025, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2511.14778)
 
-### 720. The analogy theorem in Hoare logic
+### 722. The analogy theorem in Hoare logic
 *Nikitin Nikita*, 2025, arXiv (stat.ML), preprint
 [arxiv](https://arxiv.org/abs/2510.03685)
 
-### 721. CuDIP: Enhancing Theorem Proving in LLMs via Curriculum Learning-based Direct Preference Optimization
+### 723. CuDIP: Enhancing Theorem Proving in LLMs via Curriculum Learning-based Direct Preference Optimization
 *Shuming Shi, Ruobing Zuo, Gaolei He, Jianlin Wang, Chenyang Xu, Zhengfeng Yang*, 2025, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2502.18532)
 
-### 722. LeanProgress: Guiding Search for Neural Theorem Proving via Proof Progress Prediction
+### 724. LeanProgress: Guiding Search for Neural Theorem Proving via Proof Progress Prediction
 *Robert Joseph George, Suozhi Huang, Peiyang Song, Anima Anandkumar*, 2025, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2502.17925)
 
-### 723. Gaussian Process Regression -- Neural Network Hybrid with Optimized Redundant Coordinates
+### 725. Gaussian Process Regression -- Neural Network Hybrid with Optimized Redundant Coordinates
 *Sergei Manzhos, Manabu Ihara*, 2025, arXiv (stat.ML), preprint
 [arxiv](https://arxiv.org/abs/2509.08457)
 
-### 724. A Derandomization Framework for Structure Discovery: Applications in Neural Networks and Beyond
+### 726. A Derandomization Framework for Structure Discovery: Applications in Neural Networks and Beyond
 *Nikos Tsikouras, Yorgos Pantis, Ioannis Mitliagkas, Christos Tzamos*, 2025, arXiv (stat.ML), preprint
 [arxiv](https://arxiv.org/abs/2510.19382)
 
-### 725. FormalMATH: Benchmarking Formal Mathematical Reasoning of Large Language Models
+### 727. FormalMATH: Benchmarking Formal Mathematical Reasoning of Large Language Models
 *Zhouliang Yu, Ruotian Peng, Keyi Ding, Yizhe Li, Zhongyuan Peng, Minghao Liu, +6 more*, 2025, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2505.02735)
 
-### 726. Enhancing Mathematical Reasoning in Large Language Models with Self-Consistency-Based Hallucination Detection
+### 728. Enhancing Mathematical Reasoning in Large Language Models with Self-Consistency-Based Hallucination Detection
 *MingShan Liu, Jialing Fang*, 2025, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2504.09440)
 
-### 727. Solving Inequality Proofs with Large Language Models
+### 729. Solving Inequality Proofs with Large Language Models
 *Pan Lu, Jiayi Sheng, Luna Lyu, Jikai Jin, Tony Xia, Alex Gu, +1 more*, 2025, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2506.07927)
 
-### 728. Scaling Generative Verifiers For Natural Language Mathematical Proof Verification And Selection
+### 730. Scaling Generative Verifiers For Natural Language Mathematical Proof Verification And Selection
 *Sadegh Mahdavi, Branislav Kisacanin, Shubham Toshniwal, Wei Du, Ivan Moshkov, George Armstrong, +3 more*, 2025, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2511.13027)
 
-### 729. From Proof to Program: Characterizing Tool-Induced Reasoning Hallucinations in Large Language Models
+### 731. From Proof to Program: Characterizing Tool-Induced Reasoning Hallucinations in Large Language Models
 *Farima Fatahi Bayat, Pouya Pezeshkpour, Estevam Hruschka*, 2025, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2511.10899)
 
-### 730. One Example Shown, Many Concepts Known! Counterexample-Driven Conceptual Reasoning in Mathematical LLMs
+### 732. One Example Shown, Many Concepts Known! Counterexample-Driven Conceptual Reasoning in Mathematical LLMs
 *Yinghui Li, Jiayi Kuang, Haojing Huang, Zhikun Xu, Xinnian Liang, Yi Yu, +6 more*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2502.10454)
 
-### 731. Towards Advanced Mathematical Reasoning for LLMs via First-Order Logic Theorem Proving
+### 733. Towards Advanced Mathematical Reasoning for LLMs via First-Order Logic Theorem Proving
 *Chuxue Cao, Mengze Li, Juntao Dai, Jinluan Yang, Zijian Zhao, Shengyu Zhang, +4 more*, 2025, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2506.17104)
 
-### 732. StatEval: A Comprehensive Benchmark for Large Language Models in Statistics
+### 734. StatEval: A Comprehensive Benchmark for Large Language Models in Statistics
 *Yuchen Lu, Run Yang, Yichen Zhang, Shuguang Yu, Runpeng Dai, Ziwei Wang, +6 more*, 2025, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2510.09517)
 
-### 733. HERMES: Towards Efficient and Verifiable Mathematical Reasoning in LLMs
+### 735. HERMES: Towards Efficient and Verifiable Mathematical Reasoning in LLMs
 *Azim Ospanov, Zijin Feng, Jiacheng Sun, Haoli Bai, Xin Shen, Farzan Farnia*, 2025, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2511.18760)
 
-### 734. Towards Robust Mathematical Reasoning
+### 736. Towards Robust Mathematical Reasoning
 *Thang Luong, Dawsen Hwang, Hoang H. Nguyen, Golnaz Ghiasi, Yuri Chervonyi, Insuk Seo, +6 more*, 2025, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2511.01846)
 
-### 735. Latent Guided Sampling for Combinatorial Optimization
+### 737. Latent Guided Sampling for Combinatorial Optimization
 *Sobihan Surendran, Adeline Fermanian, Sylvain Le Corff*, 2025, arXiv (stat.ML), preprint
 [arxiv](https://arxiv.org/abs/2506.03672)
 
-### 736. Deep k-grouping: An Unsupervised Learning Framework for Combinatorial Optimization on Graphs and Hypergraphs
+### 738. Deep k-grouping: An Unsupervised Learning Framework for Combinatorial Optimization on Graphs and Hypergraphs
 *Sen Bai, Chunqi Yang, Xin Bai, Xin Zhang, Zhengang Jiang*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2505.20972)
 
-### 737. Algorithm Discovery With LLMs: Evolutionary Search Meets Reinforcement Learning
+### 739. Algorithm Discovery With LLMs: Evolutionary Search Meets Reinforcement Learning
 *Anja Surina, Amin Mansouri, Lars Quaedvlieg, Amal Seddas, Maryna Viazovska, Emmanuel Abbe, +1 more*, 2025, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2504.05108)
 
-### 738. STRCMP: Integrating Graph Structural Priors with Language Models for Combinatorial Optimization
+### 740. STRCMP: Integrating Graph Structural Priors with Language Models for Combinatorial Optimization
 *Xijun Li, Jiexiang Yang, Jinghao Wang, Bo Peng, Jianguo Yao, Haibing Guan*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2506.11057)
 
-### 739. Focused Skill Discovery: Learning to Control Specific State Variables while Minimizing Side Effects
+### 741. Focused Skill Discovery: Learning to Control Specific State Variables while Minimizing Side Effects
 *Jonathan Colaço Carr, Qinyi Sun, Cameron Allen*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2510.04901)
 
-### 740. Hierarchical Reinforcement Learning with Targeted Causal Interventions
+### 742. Hierarchical Reinforcement Learning with Targeted Causal Interventions
 *Sadegh Khorasani, Saber Salehkaleybar, Negar Kiyavash, Matthias Grossglauser*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2507.04373)
 
-### 741. CrystalGym: A New Benchmark for Materials Discovery Using Reinforcement Learning
+### 743. CrystalGym: A New Benchmark for Materials Discovery Using Reinforcement Learning
 *Prashant Govindarajan, Mathieu Reymond, Antoine Clavaud, Mariano Phielipp, Santiago Miret, Sarath Chandar*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2509.23156)
 
-### 742. FlowQ-Net: A Generative Framework for Automated Quantum Circuit Design
+### 744. FlowQ-Net: A Generative Framework for Automated Quantum Circuit Design
 *Jun Dai, Michael Rizvi-Martel, Guillaume Rabusseau*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2510.26688)
 
-### 743. From Quantum Annealing to Alloy Discovery: Towards Accelerated Design of High-Entropy Alloys
+### 745. From Quantum Annealing to Alloy Discovery: Towards Accelerated Design of High-Entropy Alloys
 *Diego Ibarra-Hoyos, Peter Connors, Ho Jang, Nathan Grain, Israel Klich, Gia-Wei Chern, +3 more*, 2025, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2511.05750)
 
-### 744. Advancing Multi-Step Mathematical Reasoning in Large Language Models through Multi-Layered Self-Reflection with Auto-Prompting
+### 746. Advancing Multi-Step Mathematical Reasoning in Large Language Models through Multi-Layered Self-Reflection with Auto-Prompting
 *André de Souza Loureiro, Jorge Valverde-Rebaza, Julieta Noguez, David Escarcega, Ricardo Marcacini*, 2025, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2506.23888)
 
-### 745. SWE-Debate: Competitive Multi-Agent Debate for Software Issue Resolution
+### 747. SWE-Debate: Competitive Multi-Agent Debate for Software Issue Resolution
 *Han Li, Yuling Shi, Shaoxin Lin, Xiaodong Gu, Heng Lian, Xin Wang, +3 more*, 2025, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2507.23348)
 
-### 746. Agentic Software Issue Resolution with Large Language Models: A Survey
+### 748. Agentic Software Issue Resolution with Large Language Models: A Survey
 *Zhonghao Jiang, David Lo, Zhongxin Liu*, 2025, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2512.22256)
 
-### 747. CXXCrafter: An LLM-Based Agent for Automated C/C++ Open Source Software Building
+### 749. CXXCrafter: An LLM-Based Agent for Automated C/C++ Open Source Software Building
 *Zhengmin Yu, Yuan Zhang, Ming Wen, Yinan Nie, Wenhui Zhang, Min Yang*, 2025, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2505.21069)
 
-### 748. Domain Switching on the Pareto Front: Multi-Objective Deep Kernel Learning in Automated Piezoresponse Force Microscopy
+### 750. Domain Switching on the Pareto Front: Multi-Objective Deep Kernel Learning in Automated Piezoresponse Force Microscopy
 *Yu Liu, Utkarsh Pratiush, Kamyar Barakati, Hiroshi Funakubo, Ching-Che Lin, Jaegyu Kim, +2 more*, 2025, arXiv (cond-mat.mtrl-sci), preprint
 [arxiv](https://arxiv.org/abs/2506.08073)
 
-### 749. Beyond Final Code: A Process-Oriented Error Analysis of Software Development Agents in Real-World GitHub Scenarios
+### 751. Beyond Final Code: A Process-Oriented Error Analysis of Software Development Agents in Real-World GitHub Scenarios
 *Zhi Chen, Wei Ma, Lingxiao Jiang*, 2025, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2503.12374)
 
-### 750. LLM-ProS: Analyzing Large Language Models' Performance in Competitive Problem Solving
+### 752. LLM-ProS: Analyzing Large Language Models' Performance in Competitive Problem Solving
 *Md Sifat Hossain, Anika Tabassum, Md. Fahim Arefin, Tarannum Shaila Zaman*, 2025, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2502.04355)
 
-### 751. Leveraging Partial SMILES Validation Scheme for Enhanced Drug Design in Reinforcement Learning Frameworks
+### 753. Leveraging Partial SMILES Validation Scheme for Enhanced Drug Design in Reinforcement Learning Frameworks
 *Xinyu Wang, Jinbo Bi, Minghu Song*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2505.00530)
 
-### 752. Ineq-Comp: Benchmarking Human-Intuitive Compositional Reasoning in Automated Theorem Proving on Inequalities
+### 754. Ineq-Comp: Benchmarking Human-Intuitive Compositional Reasoning in Automated Theorem Proving on Inequalities
 *Haoyu Zhao, Yihan Geng, Shange Tang, Yong Lin, Bohan Lyu, Hongzhou Lin, +2 more*, 2025, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2505.12680)
 
-### 753. Mathematical exploration and discovery at scale
+### 755. Mathematical exploration and discovery at scale
 *Bogdan Georgiev, Javier Gómez-Serrano, Terence Tao, Adam Zsolt Wagner*, 2025, arXiv (cs.NE), preprint
 [arxiv](https://arxiv.org/abs/2511.02864)
 
-### 754. Trae Agent: An LLM-based Agent for Software Engineering with Test-time Scaling
+### 756. Trae Agent: An LLM-based Agent for Software Engineering with Test-time Scaling
 *Trae Research Team, Pengfei Gao, Zhao Tian, Xiangxin Meng, Xinchen Wang, Ruida Hu, +6 more*, 2025, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2507.23370)
 
-### 755. IMProofBench: Benchmarking AI on Research-Level Mathematical Proof Generation
+### 757. IMProofBench: Benchmarking AI on Research-Level Mathematical Proof Generation
 *Johannes Schmitt, Gergely Bérczi, Jasper Dekoninck, Jeremy Feusi, Tim Gehrunger, Raphael Appenzeller, +6 more*, 2025, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2509.26076)
 
-### 756. Lean Meets Theoretical Computer Science: Scalable Synthesis of Theorem Proving Challenges in Formal-Informal Pairs
+### 758. Lean Meets Theoretical Computer Science: Scalable Synthesis of Theorem Proving Challenges in Formal-Informal Pairs
 *Terry Jingchen Zhang, Wenyuan Jiang, Rongchuan Liu, Yisong Wang, Junran Yang, Ning Wang, +3 more*, 2025, arXiv (cs.LO), preprint
 [arxiv](https://arxiv.org/abs/2508.15878)
 
-### 757. Neural Theorem Proving: Generating and Structuring Proofs for Formal Verification
+### 759. Neural Theorem Proving: Generating and Structuring Proofs for Formal Verification
 *Balaji Rao, William Eiers, Carlo Lipizzi*, 2025, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2504.17017)
 
-### 758. Steering LLMs for Formal Theorem Proving
+### 760. Steering LLMs for Formal Theorem Proving
 *Shashank Kirtania, Arun Iyer*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2502.15507)
 
-### 759. ProofAug: Efficient Neural Theorem Proving via Fine-grained Proof Structure Analysis
+### 761. ProofAug: Efficient Neural Theorem Proving via Fine-grained Proof Structure Analysis
 *Haoxiong Liu, Jiacheng Sun, Zhenguo Li, Andrew C Yao*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2501.18310)
 
-### 760. Proceedings The 13th International Workshop on Theorem proving components for Educational software
+### 762. Proceedings The 13th International Workshop on Theorem proving components for Educational software
 *Julien Narboux, Walther Neuper, Pedro Quaresma*, 2025, arXiv (cs.LO), preprint
 [arxiv](https://arxiv.org/abs/2505.04677)
 
-### 761. Proving the Coding Interview: A Benchmark for Formally Verified Code Generation
+### 763. Proving the Coding Interview: A Benchmark for Formally Verified Code Generation
 *Quinn Dougherty, Ronak Mehta*, 2025, arXiv (cs.SE), preprint
 [arxiv](https://arxiv.org/abs/2502.05714)
 
-### 762. A Minimalist Proof Language for Neural Theorem Proving over Isabelle/HOL
+### 764. A Minimalist Proof Language for Neural Theorem Proving over Isabelle/HOL
 *Qiyuan Xu, Renxi Wang, Peixin Wang, Haonan Li, Conrad Watt*, 2025, arXiv (cs.PL), preprint
 [arxiv](https://arxiv.org/abs/2507.18885)
 
-### 763. Bourbaki: Self-Generated and Goal-Conditioned MDPs for Theorem Proving
+### 765. Bourbaki: Self-Generated and Goal-Conditioned MDPs for Theorem Proving
 *Matthieu Zimmer, Xiaotong Ji, Rasul Tutunov, Anthony Bordg, Jun Wang, Haitham Bou Ammar*, 2025, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2507.02726)
 
-### 764. Goedel-Prover-V2: Scaling Formal Theorem Proving with Scaffolded Data Synthesis and Self-Correction
+### 766. Goedel-Prover-V2: Scaling Formal Theorem Proving with Scaffolded Data Synthesis and Self-Correction
 *Yong Lin, Shange Tang, Bohan Lyu, Ziran Yang, Jui-Hui Chung, Haoyu Zhao, +6 more*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2508.03613)
 
-### 765. MINIF2F-DAFNY: LLM-Guided Mathematical Theorem Proving via Auto-Active Verification
+### 767. MINIF2F-DAFNY: LLM-Guided Mathematical Theorem Proving via Auto-Active Verification
 *Mantas Baksys, Stefan Zetzsche, Olivier Bouissou, Sean B. Holden*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2512.10187)
 
-### 766. APOLLO: Automated LLM and Lean Collaboration for Advanced Formal Reasoning
+### 768. APOLLO: Automated LLM and Lean Collaboration for Advanced Formal Reasoning
 *Azim Ospanov, Farzan Farnia, Roozbeh Yousefzadeh*, 2025, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2505.05758)
 
-### 767. Goedel-Prover: A Frontier Model for Open-Source Automated Theorem Proving
+### 769. Goedel-Prover: A Frontier Model for Open-Source Automated Theorem Proving
 *Yong Lin, Shange Tang, Bohan Lyu, Jiayun Wu, Hongzhou Lin, Kaiyu Yang, +5 more*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2502.07640)
 
-### 768. Accelerating Machine Learning Systems via Category Theory: Applications to Spherical Attention for Gene Regulatory Networks
+### 770. Accelerating Machine Learning Systems via Category Theory: Applications to Spherical Attention for Gene Regulatory Networks
 *Vincent Abbott, Kotaro Kamiya, Gerard Glowacki, Yu Atsumi, Gioele Zardini, Yoshihiro Maruyama*, 2025, arXiv (math.CT), preprint
 [arxiv](https://arxiv.org/abs/2505.09326)
 
-### 769. Theory Foundation of Physics-Enhanced Residual Learning
+### 771. Theory Foundation of Physics-Enhanced Residual Learning
 *Shixiao Liang, Wang Chen, Keke Long, Peng Zhang, Xiaopeng Li, Jintao Ke*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2509.00348)
 
-### 770. Geometric Meta-Learning via Coupled Ricci Flow: Unifying Knowledge Representation and Quantum Entanglement
+### 772. Geometric Meta-Learning via Coupled Ricci Flow: Unifying Knowledge Representation and Quantum Entanglement
 *Ming Lei, Christophe Baehr*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2503.19867)
 
-### 771. Verifying Numerical Methods with Isabelle/HOL
+### 773. Verifying Numerical Methods with Isabelle/HOL
 *Dustin Bryant, Jonathan Julian Huerta y Munive, Simon Foster*, 2025, arXiv (cs.LO), preprint
 [arxiv](https://arxiv.org/abs/2511.20550)
 
-### 772. Advocate for Complete Benchmarks for Formal Reasoning with Formal/Informal Statements and Formal/Informal Proofs
+### 774. Advocate for Complete Benchmarks for Formal Reasoning with Formal/Informal Statements and Formal/Informal Proofs
 *Roozbeh Yousefzadeh, Xuenan Cao*, 2025, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2507.04719)
 
-### 773. Gödel's Poetry
+### 775. Gödel's Poetry
 *Kelly J. Davis*, 2025, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2512.14252)
 
-### 774. Advancing Scientific Discovery and Complex Optimization through Distributed Quantum Neural Networks
+### 776. Advancing Scientific Discovery and Complex Optimization through Distributed Quantum Neural Networks
 *Seongmin Kim, In-Saeng Suh*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2503.00221)
 
-### 775. Training Hybrid Neural Networks with Multimode Optical Nonlinearities Using Digital Twins
+### 777. Training Hybrid Neural Networks with Multimode Optical Nonlinearities Using Digital Twins
 *Ilker Oguz, Louis J. E. Suter, Jih-Liang Hsieh, Mustafa Yildirim, Niyazi Ulas Dinc, Christophe Moser, +1 more*, 2025, arXiv (physics.optics), preprint
 [arxiv](https://arxiv.org/abs/2501.07991)
 
-### 776. Nearest-Better Network for Visualizing and Analyzing Combinatorial Optimization Problems: A Unified Tool
+### 778. Nearest-Better Network for Visualizing and Analyzing Combinatorial Optimization Problems: A Unified Tool
 *Yiya Diao, Changhe Li, Sanyou Zeng, Xinye Cai, Wenjian Luo, Shengxiang Yang, +1 more*, 2025, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2507.22440)
 
-### 777. A Convexity-dependent Two-Phase Training Algorithm for Deep Neural Networks
+### 779. A Convexity-dependent Two-Phase Training Algorithm for Deep Neural Networks
 *Tomas Hrycej, Bernhard Bermeitinger, Massimo Pavone, Götz-Henrik Wiegand, Siegfried Handschuh*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2510.25366)
 
-### 778. Hybrid Quantum Neural Networks with Variational Quantum Regressor for Enhancing QSPR Modeling of CO2-Capturing Amine
+### 780. Hybrid Quantum Neural Networks with Variational Quantum Regressor for Enhancing QSPR Modeling of CO2-Capturing Amine
 *Hyein Cho, Jeonghoon Kim, Hocheol Lim*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2503.00388)
 
-### 779. None To Optima in Few Shots: Bayesian Optimization with MDP Priors
+### 781. None To Optima in Few Shots: Bayesian Optimization with MDP Priors
 *Diantong Li, Kyunghyun Cho, Chong Liu*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2511.01006)
 
-### 780. FAQNAS: FLOPs-aware Hybrid Quantum Neural Architecture Search using Genetic Algorithm
+### 782. FAQNAS: FLOPs-aware Hybrid Quantum Neural Architecture Search using Genetic Algorithm
 *Muhammad Kashif, Shaf Khalid, Alberto Marchisio, Nouhaila Innan, Muhammad Shafique*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2511.10062)
 
-### 781. Neural surrogates for designing gravitational wave detectors
+### 783. Neural surrogates for designing gravitational wave detectors
 *Carlos Ruiz-Gonzalez, Sören Arlt, Sebastian Lehner, Arturs Berzins, Yehonathan Drori, Rana X Adhikari, +2 more*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2511.19364)
 
-### 782. Gradient GA: Gradient Genetic Algorithm for Drug Molecular Design
+### 784. Gradient GA: Gradient Genetic Algorithm for Drug Molecular Design
 *Chris Zhuang, Debadyuti Mukherjee, Yingzhou Lu, Tianfan Fu, Ruqi Zhang*, 2025, arXiv (q-bio.BM), preprint
 [arxiv](https://arxiv.org/abs/2502.09860)
 
-### 783. Neural Predictive Control to Coordinate Discrete- and Continuous-Time Models for Time-Series Analysis with Control-Theoretical Improvements
+### 785. Neural Predictive Control to Coordinate Discrete- and Continuous-Time Models for Time-Series Analysis with Control-Theoretical Improvements
 *Haoran Li, Muhao Guo, Yang Weng, Hanghang Tong*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2508.01833)
 
-### 784. Optimal Rejection-Free Path Sampling
+### 786. Optimal Rejection-Free Path Sampling
 *Gianmarco Lazzeri, Peter G. Bolhuis, Roberto Covino*, 2025, arXiv (physics.chem-ph), preprint
 [arxiv](https://arxiv.org/abs/2503.21037)
 
-### 785. An Efficient Local Search Approach for Polarized Community Discovery in Signed Networks
+### 787. An Efficient Local Search Approach for Polarized Community Discovery in Signed Networks
 *Linus Aronsson, Morteza Haghir Chehreghani*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2502.02197)
 
-### 786. Winning the Lottery by Preserving Network Training Dynamics with Concrete Ticket Search
+### 788. Winning the Lottery by Preserving Network Training Dynamics with Concrete Ticket Search
 *Tanay Arora, Christof Teuscher*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2512.07142)
 
-### 787. Towards Training-free Automatic Proxy Discovery via Large Language Models for Mixed Precision Quantization
+### 789. Towards Training-free Automatic Proxy Discovery via Large Language Models for Mixed Precision Quantization
 *Haidong Kang, Jun Du, Guo Yu*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2512.07419)
 
-### 788. Multi-Exit Kolmogorov-Arnold Networks: enhancing accuracy and parsimony
+### 790. Multi-Exit Kolmogorov-Arnold Networks: enhancing accuracy and parsimony
 *James Bagrow, Josh Bongard*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2506.03302)
 
-### 789. The Convergence of Dynamic Routing between Capsules
+### 791. The Convergence of Dynamic Routing between Capsules
 *Daoyuan Ye, Juntao Li, Yiting Shen*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2501.06240)
 
-### 790. Optimizing Data Distribution and Kernel Performance for Efficient Training of Chemistry Foundation Models: A Case Study with MACE
+### 792. Optimizing Data Distribution and Kernel Performance for Efficient Training of Chemistry Foundation Models: A Case Study with MACE
 *Jesun Firoz, Franco Pellegrini, Mario Geiger, Darren Hsu, Jenna A. Bilbrey, Han-Yi Chou, +6 more*, 2025, arXiv (cs.DC), preprint
 [arxiv](https://arxiv.org/abs/2504.10700)
 
-### 791. Efficient Training of Deep Networks using Guided Spectral Data Selection: A Step Toward Learning What You Need
+### 793. Efficient Training of Deep Networks using Guided Spectral Data Selection: A Step Toward Learning What You Need
 *Mohammadreza Sharifi, Ahad Harati*, 2025, arXiv (cs.CV), preprint
 [arxiv](https://arxiv.org/abs/2507.04269)
 
-### 792. An Investigation of Robustness of LLMs in Mathematical Reasoning: Benchmarking with Mathematically-Equivalent Transformation of Advanced Mathematical Problems
+### 794. An Investigation of Robustness of LLMs in Mathematical Reasoning: Benchmarking with Mathematically-Equivalent Transformation of Advanced Mathematical Problems
 *Yuren Hao, Xiang Wan, ChengXiang Zhai*, 2025, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2508.08833)
 
-### 793. Reliable Fine-Grained Evaluation of Natural Language Math Proofs
+### 795. Reliable Fine-Grained Evaluation of Natural Language Math Proofs
 *Wenjie Ma, Andrei Cojocaru, Neel Kolhe, Bradley Louie, Robin Said Sharif, Haihan Zhang, +3 more*, 2025, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2510.13888)
 
-### 794. The Karp Dataset
+### 796. The Karp Dataset
 *Mason DiCicco, Eamon Worden, Conner Olsen, Nikhil Gangaram, Daniel Reichman, Neil Heffernan*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2501.14705)
 
-### 795. Conjecturing: An Overlooked Step in Formal Mathematical Reasoning
+### 797. Conjecturing: An Overlooked Step in Formal Mathematical Reasoning
 *Jasivan Alex Sivakumar, Philipp Borchert, Ronald Cardenas, Gerasimos Lampouras*, 2025, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2510.11986)
 
-### 796. Putnam-AXIOM: A Functional and Static Benchmark for Measuring Higher Level Mathematical Reasoning in LLMs
+### 798. Putnam-AXIOM: A Functional and Static Benchmark for Measuring Higher Level Mathematical Reasoning in LLMs
 *Aryan Gulati, Brando Miranda, Eric Chen, Emily Xia, Kai Fronsdal, Bruno Dumont, +2 more*, 2025, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2508.08292)
 
-### 797. AMO-Bench: Large Language Models Still Struggle in High School Math Competitions
+### 799. AMO-Bench: Large Language Models Still Struggle in High School Math Competitions
 *Shengnan An, Xunliang Cai, Xuezhi Cao, Xiaoyu Li, Yehao Lin, Junlin Liu, +5 more*, 2025, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2510.26768)
 
-### 798. Saturation-Driven Dataset Generation for LLM Mathematical Reasoning in the TPTP Ecosystem
+### 800. Saturation-Driven Dataset Generation for LLM Mathematical Reasoning in the TPTP Ecosystem
 *Valentin Quesnel, Damien Sileo*, 2025, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2509.06809)
 
-### 799. Reasoning Models Reason Well, Until They Don't
+### 801. Reasoning Models Reason Well, Until They Don't
 *Revanth Rameshkumar, Jimson Huang, Yunxin Sun, Fei Xia, Abulhair Saparov*, 2025, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2510.22371)
 
-### 800. Using Large Language Models to Study Mathematical Practice
+### 802. Using Large Language Models to Study Mathematical Practice
 *William D'Alessandro*, 2025, arXiv (math.HO), preprint
 [arxiv](https://arxiv.org/abs/2507.02873)
 
-### 801. RealMath: A Continuous Benchmark for Evaluating Language Models on Research-Level Mathematics
+### 803. RealMath: A Continuous Benchmark for Evaluating Language Models on Research-Level Mathematics
 *Jie Zhang, Cezara Petrui, Kristina Nikolić, Florian Tramèr*, 2025, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2505.12575)
 
-### 802. Hilbert: Recursively Building Formal Proofs with Informal Reasoning
+### 804. Hilbert: Recursively Building Formal Proofs with Informal Reasoning
 *Sumanth Varambally, Thomas Voice, Yanchao Sun, Zhifeng Chen, Rose Yu, Ke Ye*, 2025, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2509.22819)
 
-### 803. DAG-Math: Graph-of-Thought Guided Mathematical Reasoning in LLMs
+### 805. DAG-Math: Graph-of-Thought Guided Mathematical Reasoning in LLMs
 *Yuanhe Zhang, Ilja Kuzborskij, Jason D. Lee, Chenlei Leng, Fanghui Liu*, 2025, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2510.19842)
 
-### 804. RIMO: An Easy-to-Evaluate, Hard-to-Solve Olympiad Benchmark for Advanced Mathematical Reasoning
+### 806. RIMO: An Easy-to-Evaluate, Hard-to-Solve Olympiad Benchmark for Advanced Mathematical Reasoning
 *Ziye Chen, Chengwei Qin, Yao Shu*, 2025, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2509.07711)
 
-### 805. Rethinking Fine-Tuning when Scaling Test-Time Compute: Limiting Confidence Improves Mathematical Reasoning
+### 807. Rethinking Fine-Tuning when Scaling Test-Time Compute: Limiting Confidence Improves Mathematical Reasoning
 *Feng Chen, Allan Raventos, Nan Cheng, Surya Ganguli, Shaul Druckmann*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2502.07154)
 
-### 806. Evaluating Frontier LLMs on PhD-Level Mathematical Reasoning: A Benchmark on a Textbook in Theoretical Computer Science about Randomized Algorithms
+### 808. Evaluating Frontier LLMs on PhD-Level Mathematical Reasoning: A Benchmark on a Textbook in Theoretical Computer Science about Randomized Algorithms
 *Yang Cao, Yubin Chen, Xuyang Guo, Zhao Song, Song Yue, Jiahao Zhang, +1 more*, 2025, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2512.13978)
 
-### 807. Hierarchical Attention Generates Better Proofs
+### 809. Hierarchical Attention Generates Better Proofs
 *Jianlong Chen, Chao Li, Yang Yuan, Andrew C Yao*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2504.19188)
 
-### 808. AICrypto: Evaluating Cryptography Capabilities of Large Language Models
-*Yu Wang, Yijian Liu, Liheng Ji, Han Luo, Wenjie Li, Xiaofei Zhou, +6 more*, 2025, arXiv (cs.CR), preprint
-[arxiv](https://arxiv.org/abs/2507.09580)
-
-### 809. Scaling Natural-Language Graph-Based Test Time Compute for Automated Theorem Proving
+### 810. Scaling Natural-Language Graph-Based Test Time Compute for Automated Theorem Proving
 *Vincent Li, Tim Knappe, Yule Fu, Kevin Han, Kevin Zhu*, 2025, arXiv (cs.CL), preprint
 [arxiv](https://arxiv.org/abs/2503.11657)
 
-### 810. Generative Adversarial Reasoner: Enhancing LLM Reasoning with Adversarial Reinforcement Learning
+### 811. Generative Adversarial Reasoner: Enhancing LLM Reasoning with Adversarial Reinforcement Learning
 *Qihao Liu, Luoxin Ye, Wufei Ma, Yu-Cheng Chou, Alan Yuille*, 2025, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2512.16917)
 
-### 811. Seed-Prover: Deep and Broad Reasoning for Automated Theorem Proving
+### 812. Seed-Prover: Deep and Broad Reasoning for Automated Theorem Proving
 *Luoxin Chen, Jinming Gu, Liankai Huang, Wenhao Huang, Zhicheng Jiang, Allan Jie, +6 more*, 2025, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2507.23726)
 
-### 812. Gödel Test: Can Large Language Models Solve Easy Conjectures?
+### 813. Gödel Test: Can Large Language Models Solve Easy Conjectures?
 *Moran Feldman, Amin Karbasi*, 2025, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2509.18383)
 
-### 813. Prover Agent: An Agent-Based Framework for Formal Mathematical Proofs
+### 814. Prover Agent: An Agent-Based Framework for Formal Mathematical Proofs
 *Kaito Baba, Chaoran Liu, Shuhei Kurita, Akiyoshi Sannai*, 2025, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2506.19923)
 
-### 814. Reliable Proof Generation with LLMs via Analogical Retrieval and Symbolic Verification: A Case Study in Euclidean Geometry
+### 815. Reliable Proof Generation with LLMs via Analogical Retrieval and Symbolic Verification: A Case Study in Euclidean Geometry
 *Oren Sultan, Eitan Stern, Dafna Shahaf*, 2025, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2505.14479)
 
-### 815. Advancing mathematics research with generative AI
+### 816. Advancing mathematics research with generative AI
 *Lisa Carbone*, 2025, arXiv (math.HO), preprint
 [arxiv](https://arxiv.org/abs/2511.07420)
 
-### 816. A Differentiable Measure of Algebraic Complexity: Provably Exact Discovery of Group Structures
+### 817. A Differentiable Measure of Algebraic Complexity: Provably Exact Discovery of Group Structures
 *Dongsung Huh, Lior Horesh, Halyun Jeong*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2511.23152)
 
-### 817. APEX: Approximate-but-exhaustive search for ultra-large combinatorial synthesis libraries
+### 818. APEX: Approximate-but-exhaustive search for ultra-large combinatorial synthesis libraries
 *Aryan Pedawi, Jordi Silvestre-Ryan, Bradley Worley, Darren J Hsu, Kushal S Shah, Elias Stehle, +2 more*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2510.24380)
 
-### 818. Variables Ordering Optimization in Boolean Characteristic Set Method Using Simulated Annealing and Machine Learning-based Time Prediction
+### 819. Variables Ordering Optimization in Boolean Characteristic Set Method Using Simulated Annealing and Machine Learning-based Time Prediction
 *Minzhong Luo, Yudong Sun, Yin Long*, 2025, arXiv (cs.CR), preprint
 [arxiv](https://arxiv.org/abs/2509.14754)
 
-### 819. Graph Neural Networks vs Convolutional Neural Networks for Graph Domination Number Prediction
+### 820. Graph Neural Networks vs Convolutional Neural Networks for Graph Domination Number Prediction
 *Randy Davila, Beyzanur Ispir*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2511.18150)
 
-### 820. Neuro-Symbolic AI for Analytical Solutions of Differential Equations
+### 821. Neuro-Symbolic AI for Analytical Solutions of Differential Equations
 *Orestis Oikonomou, Levi Lingsch, Dana Grund, Siddhartha Mishra, Georgios Kissas*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2502.01476)
 
-### 821. Quantum Computing and AI: Perspectives on Advanced Automation in Science and Engineering
+### 822. Quantum Computing and AI: Perspectives on Advanced Automation in Science and Engineering
 *Tadashi Kadowaki*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2505.10012)
 
-### 822. Discovering Algorithms with Computational Language Processing
+### 823. Discovering Algorithms with Computational Language Processing
 *Theo Bourdais, Abeynaya Gnanasekaran, Houman Owhadi, Tuhin Sahai*, 2025, arXiv (cs.AI), preprint
 [arxiv](https://arxiv.org/abs/2507.03190)
 
-### 823. BOAD: Discovering Hierarchical Software Engineering Agents via Bandit Optimization
+### 824. BOAD: Discovering Hierarchical Software Engineering Agents via Bandit Optimization
 *Iris Xu, Guangtao Zeng, Zexue He, Charles Jin, Aldo Pareja, Dan Gutfreund, +2 more*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2512.23631)
 
-### 824. Improving Monte Carlo Tree Search for Symbolic Regression
+### 825. Improving Monte Carlo Tree Search for Symbolic Regression
 *Zhengyao Huang, Daniel Zhengyu Huang, Tiannan Xiao, Dina Ma, Zhenyu Ming, Hao Shi, +1 more*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2509.15929)
 
-### 825. LOD: Latent Objective Discovery in Heterogeneous Multi-Agent Reinforcement Learning
+### 826. LOD: Latent Objective Discovery in Heterogeneous Multi-Agent Reinforcement Learning
 *Ke Sun, Zhaoyang Shi*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2505.09756)
 
-### 826. Automated Discovery of Gadgets in Quantum Circuits for Efficient Reinforcement Learning
+### 827. Automated Discovery of Gadgets in Quantum Circuits for Efficient Reinforcement Learning
 *Oleg M. Yevtushenko, Florian Marquardt*, 2025, arXiv (quant-ph), preprint
 [arxiv](https://arxiv.org/abs/2509.24666)
 
-### 827. REINFORCE-ING Chemical Language Models for Drug Discovery
+### 828. REINFORCE-ING Chemical Language Models for Drug Discovery
 *Morgan Thomas, Albert Bou, Jose Carlos Gómez-Tamayo, Gary Tresadern, Mazen Ahmad, Gianni De Fabritiis*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2501.15971)
 
-### 828. D3HRL: A Distributed Hierarchical Reinforcement Learning Approach Based on Causal Discovery and Spurious Correlation Detection
+### 829. D3HRL: A Distributed Hierarchical Reinforcement Learning Approach Based on Causal Discovery and Spurious Correlation Detection
 *Chenran Zhao, Dianxi Shi, Mengzhu Wang, Jianqiang Xia, Huanhuan Yang, Songchang Jin, +2 more*, 2025, arXiv (cs.LG), preprint
 [arxiv](https://arxiv.org/abs/2505.01979)
-
-### 829. Quantum Agents for Algorithmic Discovery
-*Iordanis Kerenidis, El-Amine Cherrat*, 2025, arXiv (quant-ph), preprint
-[arxiv](https://arxiv.org/abs/2510.08159)
 
 ### 830. Scaling the Automated Discovery of Quantum Circuits via Reinforcement Learning with Gadgets
 *Jan Olle, Oleg M. Yevtushenko, Florian Marquardt*, 2025, arXiv (quant-ph), preprint

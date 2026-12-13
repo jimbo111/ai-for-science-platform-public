@@ -21,7 +21,7 @@ Scope: Language models as simulated survey respondents and economic agents, agen
 [doi](https://doi.org/10.52202/075280-0441), [arxiv](https://arxiv.org/abs/2305.14314)
 
 ### 5. An Introduction to MCMC for Machine Learning
-*Christophe Andrieu, Nando de Freitas, Arnaud Doucet B, Michael I. Jordan*, 2003, Machine Learning, 2,525 citations
+*Christophe Andrieu, Nando de Freitas, Arnaud Doucet B, Michael I. Jordan*, 2003, Machine Learning, 3,251 citations
 [doi](https://doi.org/10.1023/a:1020281327116)
 
 ### 6. The Interaction of Person-Affect-Cognition-Execution (I-PACE) model for addictive behaviors: Update, generalization to addictive behaviors beyond internet-use disorders, and specification of the process character of addictive behaviors
@@ -176,489 +176,489 @@ Scope: Language models as simulated survey respondents and economic agents, agen
 *Stephen V. Shepherd*, 2010, Frontiers in Integrative Neuroscience, 388 citations
 [doi](https://doi.org/10.3389/fnint.2010.00005)
 
-### 44. Deep Reinforcement Learning for Automated Stock Trading: An Ensemble Strategy
+### 44. Agentic Large Language Models, a survey
+*Aske Plaat, Max van Duijn, Niki van Stein, Mike Preuss, Peter van der Putten, Kees Joost Batenburg*, 2025, arXiv (cs.AI), 361 citations
+[doi](https://doi.org/10.1613/jair.1.18675), [arxiv](https://arxiv.org/abs/2503.23037)
+
+### 45. Deep Reinforcement Learning for Automated Stock Trading: An Ensemble Strategy
 *Hongyang Yang, Xiao-Yang Liu, Shan Zhong, Anwar Walid*, 2020, ACM International Conference on AI in Finance (ICAIF), 347 citations
 [doi](https://doi.org/10.1145/3383455.3422540)
 
-### 45. Mapping poverty using mobile phone and satellite data
+### 46. Mapping poverty using mobile phone and satellite data
 *Jessica E. Steele, Pål Sundsøy, Carla Pezzulo, Victor A. Alegana, Tomas J. Bird, Joshua Evan Blumenstock, +6 more*, 2017, Journal of The Royal Society Interface, 340 citations
 [doi](https://doi.org/10.1098/rsif.2016.0690)
 
-### 46. Contextual social cognition and the behavioral variant of frontotemporal dementia
+### 47. Contextual social cognition and the behavioral variant of frontotemporal dementia
 *Agustín M. Ibáñez, Facundo Francisco Manes*, 2012, Neurology, 338 citations
 [doi](https://doi.org/10.1212/wnl.0b013e3182518375)
 
-### 47. Deep reinforcement learning for energy management in a microgrid with flexible demand
+### 48. Deep reinforcement learning for energy management in a microgrid with flexible demand
 *Taha Abdelhalim Nakabi, Pekka Toivanen*, 2020, Sustainable Energy Grids and Networks, 333 citations
 [doi](https://doi.org/10.1016/j.segan.2020.100413)
 
-### 48. AgentSociety: Large-Scale Simulation of LLM-Driven Generative Agents Advances Understanding of Human Behaviors and Society
+### 49. AgentSociety: Large-Scale Simulation of LLM-Driven Generative Agents Advances Understanding of Human Behaviors and Society
 *Jinghua Piao, Yuwei Yan, Jun Zhang, Nian Li, Junbo Yan, Xiaochong Lan, +6 more*, 2025, arXiv (cs.SI), 326 citations
 [doi](https://doi.org/10.26599/if.2026.9710004), [arxiv](https://arxiv.org/abs/2502.08691)
 
-### 49. S$^3$: Social-network Simulation System with Large Language Model-Empowered Agents
+### 50. S$^3$: Social-network Simulation System with Large Language Model-Empowered Agents
 *Chen Gao, Xiaochong Lan, Zhihong Lu, Jinzhu Mao, Jinghua Piao, Huandong Wang, +2 more*, 2023, arXiv (Cornell University), 326 citations
 [doi](https://doi.org/10.48550/arxiv.2307.14984), [arxiv](https://arxiv.org/abs/2307.14984)
 
-### 50. Using Large Language Models to Simulate Multiple Humans and Replicate Human Subject Studies
+### 51. Using Large Language Models to Simulate Multiple Humans and Replicate Human Subject Studies
 *Gati Aher, Rosa I. Arriaga, Adam Tauman Kalai*, 2022, arXiv (Cornell University), 325 citations
 [doi](https://doi.org/10.48550/arxiv.2208.10264), [arxiv](https://arxiv.org/abs/2208.10264)
 
-### 51. The Science of Detecting LLM-Generated Text
+### 52. The Science of Detecting LLM-Generated Text
 *Ruixiang Tang, Yu-Neng Chuang, Xia Hu*, 2024, Communications of the ACM, 312 citations
 [doi](https://doi.org/10.1145/3624725)
 
-### 52. Deep Reinforcement Learning for Trading
+### 53. Deep Reinforcement Learning for Trading
 *Zihao Zhang, Stefan Zohren, Stephen Roberts*, 2020, The Journal of Financial Data Science, 310 citations
 [doi](https://doi.org/10.3905/jfds.2020.1.030)
 
-### 53. Semiparametric Doubly Robust Targeted Double Machine Learning: A Review
+### 54. Semiparametric Doubly Robust Targeted Double Machine Learning: A Review
 *Edward H. Kennedy*, 2024, Chapman & Hall/CRC eBooks, 309 citations
 [doi](https://doi.org/10.1201/9781003216223-10)
 
-### 54. From LLMs to LLM-based Agents for Software Engineering: A Survey of Current, Challenges and Future
+### 55. From LLMs to LLM-based Agents for Software Engineering: A Survey of Current, Challenges and Future
 *Haolin Jin, Li Huang, Haipeng Cai, Jun Yan, Bo Li, Huaming Chen*, 2024, arXiv (Cornell University), 306 citations
 [doi](https://doi.org/10.48550/arxiv.2408.02479), [arxiv](https://arxiv.org/abs/2408.02479)
 
-### 55. Transforming Cooling Optimization for Green Data Center via Deep Reinforcement Learning
+### 56. Transforming Cooling Optimization for Green Data Center via Deep Reinforcement Learning
 *Yuanlong Li, Yonggang Wen, Dacheng Tao, Kyle Guan*, 2019, IEEE Transactions on Cybernetics, 305 citations
 [doi](https://doi.org/10.1109/tcyb.2019.2927410)
 
-### 56. Non-Determinism of "Deterministic" LLM Settings
+### 57. Non-Determinism of "Deterministic" LLM Settings
 *Berk Atil, Aykent, Sarp, Chittams, Alexa, Fu, Lisheng, Rebecca J. Passonneau, Radcliffe, Evan, +6 more*, 2024, arXiv (Cornell University), 301 citations
 [doi](https://doi.org/10.48550/arxiv.2408.04667), [arxiv](https://arxiv.org/abs/2408.04667)
 
-### 57. A comprehensive survey on automatic text summarization with exploration of LLM-based methods
+### 58. A comprehensive survey on automatic text summarization with exploration of LLM-based methods
 *Yang Zhang, Hanlei Jin, Dan Meng, Jun Wang, Jinghua Tan*, 2025, Neurocomputing, 294 citations
 [doi](https://doi.org/10.1016/j.neucom.2025.131928)
 
-### 58. Machine Learning for Sociology
+### 59. Machine Learning for Sociology
 *Mario D. Molina, Filiz Garip*, 2019, Annual Review of Sociology, 294 citations
 [doi](https://doi.org/10.1146/annurev-soc-073117-041106)
 
-### 59. Real-Time Energy Management of a Microgrid Using Deep Reinforcement Learning
+### 60. Real-Time Energy Management of a Microgrid Using Deep Reinforcement Learning
 *Ying Ji, Jianhui Wang, Jiacan Xu, Xiaoke Fang, Huaguang Zhang*, 2019, Energies, 293 citations
 [doi](https://doi.org/10.3390/en12122291)
 
-### 60. Deep Reinforcement Learning for Mobile 5G and Beyond: Fundamentals, Applications, and Challenges
+### 61. Deep Reinforcement Learning for Mobile 5G and Beyond: Fundamentals, Applications, and Challenges
 *Zehui Xiong, Yang Zhang, Dusit Tao Niyato, Ruilong Deng, Ping Wang, Li-Chun Wang*, 2019, IEEE Vehicular Technology Magazine, 293 citations
 [doi](https://doi.org/10.1109/mvt.2019.2903655)
 
-### 61. A Survey of Deep Reinforcement Learning in Video Games
+### 62. A Survey of Deep Reinforcement Learning in Video Games
 *Kun Shao, Zhentao Tang, Yuanheng Zhu, Li, Nannan, Dongbin Zhao*, 2019, arXiv (Cornell University), 286 citations
 [doi](https://doi.org/10.48550/arxiv.1912.10944), [arxiv](https://arxiv.org/abs/1912.10944)
 
-### 62. TradingAgents: Multi-Agents LLM Financial Trading Framework
+### 63. TradingAgents: Multi-Agents LLM Financial Trading Framework
 *Yijia Xiao, Edward Sun, Di Luo, Wei Wang*, 2024, arXiv (q-fin.TR), 284 citations
 [doi](https://doi.org/10.48550/arxiv.2412.20138), [arxiv](https://arxiv.org/abs/2412.20138)
 
-### 63. How is machine learning useful for macroeconomic forecasting?
+### 64. How is machine learning useful for macroeconomic forecasting?
 *Philippe Goulet Coulombe, Maxime Leroux, Dalibor Stevanović, Stéphane Surprenant*, 2022, Journal of Applied Econometrics, 283 citations
 [doi](https://doi.org/10.1002/jae.2910)
 
-### 64. Deep Reinforcement Learning and Its Neuroscientific Implications
+### 65. Deep Reinforcement Learning and Its Neuroscientific Implications
 *Matthew Botvinick, Jane X. Wang, Will Dabney, Kevin J. Miller, Zeb L. Kurth-Nelson*, 2020, Neuron, 280 citations
 [doi](https://doi.org/10.1016/j.neuron.2020.06.014)
 
-### 65. Does Synthetic Data Generation of LLMs Help Clinical Text Mining?
+### 66. Does Synthetic Data Generation of LLMs Help Clinical Text Mining?
 *Ruixiang Tang, Xiaotian Han, Xiaoqian Jiang, Xia Hu*, 2023, arXiv (Cornell University), 271 citations
 [doi](https://doi.org/10.48550/arxiv.2303.04360), [arxiv](https://arxiv.org/abs/2303.04360)
 
-### 66. Comparison of Deep Reinforcement Learning and Model Predictive Control for Adaptive Cruise Control
+### 67. Comparison of Deep Reinforcement Learning and Model Predictive Control for Adaptive Cruise Control
 *Yuan Sheng Lin, John McPhee, Nasser L. Azad*, 2020, IEEE Transactions on Intelligent Vehicles, 248 citations
 [doi](https://doi.org/10.1109/tiv.2020.3012947)
 
-### 67. Human Cognition and 1/f Scaling.
+### 68. Human Cognition and 1/f Scaling.
 *Guy C. Van Orden, John G. Holden, Michael T. Turvey*, 2005, Journal of Experimental Psychology General, 246 citations
 [doi](https://doi.org/10.1037/0096-3445.134.1.117)
 
-### 68. Deep reinforcement learning for imbalanced classification
+### 69. Deep reinforcement learning for imbalanced classification
 *Enlu Lin, Qiong Chen, Xiaoming Qi*, 2020, Applied Intelligence, 244 citations
 [doi](https://doi.org/10.1007/s10489-020-01637-z)
 
-### 69. Statistical learning and probabilistic prediction in music cognition: mechanisms of stylistic enculturation
+### 70. Statistical learning and probabilistic prediction in music cognition: mechanisms of stylistic enculturation
 *Marcus Thomas Pearce*, 2018, Annals of the New York Academy of Sciences, 238 citations
 [doi](https://doi.org/10.1111/nyas.13654)
 
-### 70. On Generative Agents in Recommendation
+### 71. On Generative Agents in Recommendation
 *An Zhang, Yuxin Chen, Leheng Sheng, Xiang Wang, Tat‐Seng Chua*, 2024, International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR), 235 citations
 [doi](https://doi.org/10.1145/3626772.3657844), [arxiv](https://arxiv.org/abs/2310.10108)
 
-### 71. Causal mediation analysis with double machine learning
+### 72. Causal mediation analysis with double machine learning
 *Helmut Farbmacher, Martin Huber, Lukáš Lafférs, Henrika Langen, Martin Spindler*, 2022, Econometrics Journal, 235 citations
 [doi](https://doi.org/10.1093/ectj/utac003)
 
-### 72. Distort-and-Recover: Color Enhancement Using Deep Reinforcement Learning
+### 73. Distort-and-Recover: Color Enhancement Using Deep Reinforcement Learning
 *Jongchan Park, Joon‐Young Lee, Donggeun Yoo, In So Kweon*, 2018, IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings - IEEE Computer Society Conference on Computer Vision and Pattern Recognition/Proceedings, 232 citations
 [doi](https://doi.org/10.1109/cvpr.2018.00621)
 
-### 73. OASIS: Open Agent Social Interaction Simulations with One Million Agents
+### 74. OASIS: Open Agent Social Interaction Simulations with One Million Agents
 *Ziyi Yang, Zaibin Zhang, Zirui Zheng, Yuxian Jiang, Ziyue Gan, Zhiyu Wang, +6 more*, 2024, arXiv (cs.CL), 231 citations
 [doi](https://doi.org/10.48550/arxiv.2411.11581), [arxiv](https://arxiv.org/abs/2411.11581)
 
-### 74. Deep reinforcement learning in medical imaging: A literature review
+### 75. Deep reinforcement learning in medical imaging: A literature review
 *Shuai Zhou, Ngan Le, Khoa Luu, Hien Van Nguyen, Nicholas Ayache*, 2021, Medical Image Analysis, 229 citations
 [doi](https://doi.org/10.1016/j.media.2021.102193)
 
-### 75. ChainForge: A Visual Toolkit for Prompt Engineering and LLM Hypothesis Testing
+### 76. ChainForge: A Visual Toolkit for Prompt Engineering and LLM Hypothesis Testing
 *Ian Arawjo, Chelse Swoopes, Priyan Vaithilingam, MARTIN P. WATTENBERG, Elena Leah Glassman*, 2024, CHI Conference on Human Factors in Computing Systems, 223 citations
 [doi](https://doi.org/10.1145/3613904.3642016)
 
-### 76. A foundation model to predict and capture human cognition
+### 77. A foundation model to predict and capture human cognition
 *Marcel Binz, Elif Akata, Matthias Bethge, Franziska Brändle, Fred Callaway, Julian Coda-Forno, +6 more*, 2025, Nature, 218 citations
 [doi](https://doi.org/10.1038/s41586-025-09215-4)
 
-### 77. Machine learning in agricultural and applied economics
+### 78. Machine learning in agricultural and applied economics
 *Hugo Storm, Kathy Baylis, Thomas Heckelei*, 2019, European Review of Agricultural Economics, 218 citations
 [doi](https://doi.org/10.1093/erae/jbz033)
 
-### 78. Open-source LLMs for text annotation: a practical guide for model setting and fine-tuning
+### 79. Open-source LLMs for text annotation: a practical guide for model setting and fine-tuning
 *Meysam Alizadeh, Maël Kubli, Zeynab Samei, Shirin Dehghani, Mohammadmasiha Zahedivafa, Juan Diego Bermeo, +2 more*, 2024, Journal of Computational Social Science, 215 citations
 [doi](https://doi.org/10.1007/s42001-024-00345-9)
 
-### 79. Large Language Models Empowered Agent-based Modeling and Simulation: A Survey and Perspectives
+### 80. Large Language Models Empowered Agent-based Modeling and Simulation: A Survey and Perspectives
 *Chen Gao, Xiaochong Lan, Nian Li, Yuan Yuan, Jingtao Ding, Zhilun Zhou, +2 more*, 2023, arXiv (cs.AI), 197 citations
 [doi](https://doi.org/10.1057/s41599-024-03611-3), [arxiv](https://arxiv.org/abs/2312.11970)
 
-### 80. Machine Learning Time Series Regressions With an Application to Nowcasting
+### 81. Machine Learning Time Series Regressions With an Application to Nowcasting
 *Andrii Babii, Éric Ghysels, Jonas Striaukas*, 2021, Journal of Business and Economic Statistics, 193 citations
 [doi](https://doi.org/10.1080/07350015.2021.1899933)
 
-### 81. Comprehensive Review of Deep Reinforcement Learning Methods and Applications in Economics
+### 82. Comprehensive Review of Deep Reinforcement Learning Methods and Applications in Economics
 *Amirhosein Mosavi, Pedram Ghamisi, Yaser Faghan, Puhong Duan, Sina Ardabili, Ely Salwana, +1 more*, 2020, Mathematics, 190 citations
 [doi](https://doi.org/10.3390/math8101640)
 
-### 82. Deep Reinforcement Learning for Economic Dispatch of Virtual Power Plant in Internet of Energy
+### 83. Deep Reinforcement Learning for Economic Dispatch of Virtual Power Plant in Internet of Energy
 *Lin Lin, Xin Guan, Yu Peng, Ning Wang, Sabita Maharjan, Tomoaki Otsuki Ohtsuki*, 2020, IEEE Internet of Things Journal, 189 citations
 [doi](https://doi.org/10.1109/jiot.2020.2966232)
 
-### 83. LLM as a Mastermind: A Survey of Strategic Reasoning with Large Language Models
+### 84. LLM as a Mastermind: A Survey of Strategic Reasoning with Large Language Models
 *Yadong Zhang, Shaoguang Mao, Tao Ge, Xun Wang, Adrian de Wynter, Yan Xia, +4 more*, 2024, arXiv (cs.CL), 186 citations
 [doi](https://doi.org/10.48550/arxiv.2404.01230), [arxiv](https://arxiv.org/abs/2404.01230)
 
-### 84. Generative agent-based modeling with actions grounded in physical, social, or digital space using Concordia
+### 85. Generative agent-based modeling with actions grounded in physical, social, or digital space using Concordia
 *Alexander Sasha Vezhnevets, John P. Agapiou, Avia Aharon, Ron Ziv, Jayd Matyas, Edgar A. Duéñez-Guzmán, +4 more*, 2023, arXiv (cs.AI), 186 citations
 [doi](https://doi.org/10.48550/arxiv.2312.03664), [arxiv](https://arxiv.org/abs/2312.03664)
 
-### 85. Investigating Cultural Alignment of Large Language Models
+### 86. Investigating Cultural Alignment of Large Language Models
 *Badr AlKhamissi, Muhammad ElNokrashy, Mai AlKhamissi, Mona Diab*, 2024, arXiv (cs.CL), 182 citations
 [doi](https://doi.org/10.18653/v1/2024.acl-long.671), [arxiv](https://arxiv.org/abs/2402.13231)
 
-### 86. Challenges and Countermeasures for Adversarial Attacks on Deep Reinforcement Learning
+### 87. Challenges and Countermeasures for Adversarial Attacks on Deep Reinforcement Learning
 *Inaam Ilahi, Muhammad Usama, Junaid Qadir, Muhammad Umar Janjua, Ala Al‐Fuqaha, Dinh Thai Hoang, +1 more*, 2021, IEEE Transactions on Artificial Intelligence, 181 citations
 [doi](https://doi.org/10.1109/tai.2021.3111139)
 
-### 87. Double/Debiased Machine Learning for Treatment and Causal Parameters
+### 88. Double/Debiased Machine Learning for Treatment and Causal Parameters
 *Victor Chernozhukov, Denis Chetverikov, Mert Demirer, Esther Duflo, Christian Hansen, Whitney K. Newey, +1 more*, 2016, RePEc: Research Papers in Economics, 180 citations
 [doi](https://doi.org/10.48550/arxiv.1608.00060), [arxiv](https://arxiv.org/abs/1608.00060)
 
-### 88. A Generalizable and Accessible Approach to Machine Learning with Global Satellite Imagery
+### 89. A Generalizable and Accessible Approach to Machine Learning with Global Satellite Imagery
 *Esther Rolf, Jonathan Proctor, Tamma A. Carleton, Ian Wesley Bolliger, Vaishaal Shankar, Miyabi Ishihara, +2 more*, 2020, Nature Communications, 179 citations
 [doi](https://doi.org/10.2139/ssrn.3727121)
 
-### 89. Human and artificial cognition
+### 90. Human and artificial cognition
 *George Siemens, Fernando Marmolejo‐Ramos, Florence C. Gabriel, Kelsey E. Medeiros, Rebecca L. Marrone, Srécko Joksimovíc, +1 more*, 2022, Computers and Education Artificial Intelligence, 177 citations
 [doi](https://doi.org/10.1016/j.caeai.2022.100107)
 
-### 90. The hierarchically mechanistic mind: an evolutionary systems theory of the human brain, cognition, and behavior
+### 91. The hierarchically mechanistic mind: an evolutionary systems theory of the human brain, cognition, and behavior
 *Paul Benjamin Badcock, Karl John Friston, Maxwell J. D. Ramstead, Annemie Ploeger, Jakob Hohwy*, 2019, Cognitive Affective & Behavioral Neuroscience, 175 citations
 [doi](https://doi.org/10.3758/s13415-019-00721-3)
 
-### 91. AI for social science and social science of AI: A Survey
+### 92. AI for social science and social science of AI: A Survey
 *Ruoxi Xu, Yingfei Sun, Mengjie Ren, Shiguang Guo, Ruotong Pan, Hongyu Lin, +2 more*, 2024, arXiv (cs.CL), 174 citations
 [doi](https://doi.org/10.1016/j.ipm.2024.103665), [arxiv](https://arxiv.org/abs/2401.11839)
 
-### 92. Automatic Debiased Machine Learning of Causal and Structural Effects
+### 93. Automatic Debiased Machine Learning of Causal and Structural Effects
 *Victor Chernozhukov, Whitney K. Newey, Rahul Singh*, 2022, Econometrica, 170 citations
 [doi](https://doi.org/10.3982/ecta18515)
 
-### 93. The political preferences of LLMs
+### 94. The political preferences of LLMs
 *David Rozado*, 2024, PLoS ONE, 166 citations
 [doi](https://doi.org/10.1371/journal.pone.0306621)
 
-### 94. Frontiers: Can Large Language Models Capture Human Preferences?
+### 95. Frontiers: Can Large Language Models Capture Human Preferences?
 *Ali Goli, Amandeep Singh*, 2024, Marketing Science, 163 citations
 [doi](https://doi.org/10.1287/mksc.2023.0306)
 
-### 95. AI-Augmented Surveys: Leveraging Large Language Models and Surveys for Opinion Prediction
+### 96. AI-Augmented Surveys: Leveraging Large Language Models and Surveys for Opinion Prediction
 *Junsol Kim, Byungkyu Lee*, 2023, arXiv (cs.CL), 161 citations
 [doi](https://doi.org/10.48550/arxiv.2305.09620), [arxiv](https://arxiv.org/abs/2305.09620)
 
-### 96. Contrasting Linguistic Patterns in Human and LLM-Generated News Text
+### 97. Contrasting Linguistic Patterns in Human and LLM-Generated News Text
 *Alberto Muñoz-Ortiz, Carlos Gómez‐Rodríguez, David Vilares*, 2024, Artificial Intelligence Review, 160 citations
 [doi](https://doi.org/10.1007/s10462-024-10903-2)
 
-### 97. Cognitive Bias in Decision-Making with LLMs
+### 98. Cognitive Bias in Decision-Making with LLMs
 *Jessica Maria Echterhoff, Yao Liu, Abeer Alessa, Julian McAuley, Zexue He*, 2024, Findings of the Association for Computational Linguistics: EMNLP (Findings of EMNLP), 160 citations
 [doi](https://doi.org/10.18653/v1/2024.findings-emnlp.739)
 
-### 98. Quantifying the Persona Effect in LLM Simulations
+### 99. Quantifying the Persona Effect in LLM Simulations
 *Tiancheng Hu, Nigel Collier*, 2024, Proceedings of the conference - Association for Computational Linguistics. Meeting, 157 citations
 [doi](https://doi.org/10.18653/v1/2024.acl-long.554)
 
-### 99. Electric Vehicle Charging Management Based on Deep Reinforcement Learning
+### 100. Electric Vehicle Charging Management Based on Deep Reinforcement Learning
 *Sichen Li, Weihao Hu, Di Cao, Tomislav Dragičević, Qi Huang, Zhe Chen, +1 more*, 2022, Journal of Modern Power Systems and Clean Energy, 154 citations
 [doi](https://doi.org/10.35833/mpce.2020.000460)
 
-### 100. The AI Economist: Taxation policy design via two-level deep multiagent reinforcement learning
+### 101. The AI Economist: Taxation policy design via two-level deep multiagent reinforcement learning
 *Stephan Zheng, Alexander Trott, Sunil Srinivasa, David C. Parkes, Richard Socher*, 2022, Science Advances, 150 citations
 [doi](https://doi.org/10.1126/sciadv.abk2607)
 
-### 101. From substitution to redefinition: A framework of machine learning‐based science assessment
+### 102. From substitution to redefinition: A framework of machine learning‐based science assessment
 *Xiaoming Zhaı, Kevin C. Haudek, Lehong Shi, Ross H. Nehm, Mark Urban‐Lurain*, 2020, Journal of Research in Science Teaching, 145 citations
 [doi](https://doi.org/10.1002/tea.21658)
 
-### 102. Human Behavior Cognition Using Smartphone Sensors
+### 103. Human Behavior Cognition Using Smartphone Sensors
 *Ling Pei, Robert E. Guinness, Ruizhi Chen, Jingbin Liu, Heidi Kuusniemi, Yuwei Chen, +2 more*, 2013, Sensors, 145 citations
 [doi](https://doi.org/10.3390/s130201402)
 
-### 103. LLM Social Simulations Are a Promising Research Method
+### 104. LLM Social Simulations Are a Promising Research Method
 *Jacy Reese Anthis, Ryan Liu, S. Richardson, Austin C. Kozlowski, Bernard Koch, Evans, James, +2 more*, 2025, arXiv (Cornell University), 142 citations
 [doi](https://doi.org/10.48550/arxiv.2504.02234), [arxiv](https://arxiv.org/abs/2504.02234)
 
-### 104. Combined heat and power system intelligent economic dispatch: A deep reinforcement learning approach
+### 105. Combined heat and power system intelligent economic dispatch: A deep reinforcement learning approach
 *Suyang Zhou, Zijian Hu, Wei Gu, Meng Jiang, Meng Chen, Qiteng Hong, +1 more*, 2020, International Journal of Electrical Power & Energy Systems, 142 citations
 [doi](https://doi.org/10.1016/j.ijepes.2020.106016)
 
-### 105. Recent Developments in Causal Inference and Machine Learning
+### 106. Recent Developments in Causal Inference and Machine Learning
 *Jennie E. Brand, Xiang Zhou, Yu Feng Xie*, 2023, Annual Review of Sociology, 140 citations
 [doi](https://doi.org/10.1146/annurev-soc-030420-015345)
 
-### 106. Systematic Biases in LLM Simulations of Debates
+### 107. Systematic Biases in LLM Simulations of Debates
 *Amir Taubenfeld, Yaniv Dover, Roi Reichart, Ariel Goldstein*, 2024, Conference on Empirical Methods in Natural Language Processing (EMNLP), 136 citations
 [doi](https://doi.org/10.18653/v1/2024.emnlp-main.16)
 
-### 107. Deep reinforcement learning for turbulent drag reduction in channel flows
+### 108. Deep reinforcement learning for turbulent drag reduction in channel flows
 *Luca Guastoni, Jean Rabault, Philipp Schlatter, Hossein Azizpour, Ricardo Vinuesa*, 2023, The European Physical Journal E, 136 citations
 [doi](https://doi.org/10.1140/epje/s10189-023-00285-8)
 
-### 108. Nowcasting GDP using machine-learning algorithms: A real-time assessment
+### 109. Nowcasting GDP using machine-learning algorithms: A real-time assessment
 *Adam Richardson, Thomas van Florenstein Mulder, Tuğrul Vehbi*, 2020, International Journal of Forecasting, 134 citations
 [doi](https://doi.org/10.1016/j.ijforecast.2020.10.005)
 
-### 109. A Computational Framework for Behavioral Assessment of LLM Therapists
+### 110. A Computational Framework for Behavioral Assessment of LLM Therapists
 *Yu Ying Chiu, Ashish Sharma, Inna Wanyin Lin, Tim Althoff*, 2024, arXiv (Cornell University), 131 citations
 [doi](https://doi.org/10.48550/arxiv.2401.00820), [arxiv](https://arxiv.org/abs/2401.00820)
 
-### 110. Human Creativity in the Age of LLMs: Randomized Experiments on Divergent and Convergent Thinking
+### 111. Human Creativity in the Age of LLMs: Randomized Experiments on Divergent and Convergent Thinking
 *Harsh Kumar, Jonathan Vincentius, Ewan Jordan, Ashton Anderson*, 2025, CHI Conference on Human Factors in Computing Systems, 130 citations
 [doi](https://doi.org/10.1145/3706598.3714198)
 
-### 111. From Individual to Society: A Survey on Social Simulation Driven by Large Language Model-based Agents
+### 112. From Individual to Society: A Survey on Social Simulation Driven by Large Language Model-based Agents
 *Xinyi Mou, Xuanwen Ding, Qi He, Liang Wang, Jingcong Liang, Xinnong Zhang, +5 more*, 2024, arXiv (cs.CL), 130 citations
 [doi](https://doi.org/10.1145/3800683), [arxiv](https://arxiv.org/abs/2412.03563)
 
-### 112. Take caution in using LLMs as human surrogates
+### 113. Take caution in using LLMs as human surrogates
 *Yuan Gao, Dokyun Lee, Gordon Burtch, Sina Fazelpour*, 2025, Proceedings of the National Academy of Sciences, 129 citations
 [doi](https://doi.org/10.1073/pnas.2501660122)
 
-### 113. Bias Testing and Mitigation in LLM-based Code Generation
+### 114. Bias Testing and Mitigation in LLM-based Code Generation
 *Dong Huang, Jie M. Zhang, Qingwen Bu, Xiaofei Xie, Junjie Chen, Heming Cui*, 2025, ACM Transactions on Software Engineering and Methodology, 128 citations
 [doi](https://doi.org/10.1145/3724117)
 
-### 114. Reinforcement and deep reinforcement learning-based solutions for machine maintenance planning, scheduling policies, and optimization
+### 115. Reinforcement and deep reinforcement learning-based solutions for machine maintenance planning, scheduling policies, and optimization
 *Oluwaseyi Ogunfowora, Homayoun Najjaran*, 2023, Journal of Manufacturing Systems, 128 citations
 [doi](https://doi.org/10.1016/j.jmsy.2023.07.014)
 
-### 115. Deep Reinforcement Learning Solutions for Energy Microgrids Management
+### 116. Deep Reinforcement Learning Solutions for Energy Microgrids Management
 *Vincent François-Lavet, David Taralla, Damien Ernst, Raphael Fonteneau D*, 2016, ORBi (University of Liège), 128 citations
 [link](https://openalex.org/W2559108640)
 
-### 116. Performance and biases of Large Language Models in public opinion simulation
+### 117. Performance and biases of Large Language Models in public opinion simulation
 *Yao Qu, Jue Wang*, 2024, Humanities and Social Sciences Communications, 127 citations
 [doi](https://doi.org/10.1057/s41599-024-03609-x)
 
-### 117. Mapping of machine learning approaches for description, prediction, and causal inference in the social and health sciences
+### 118. Mapping of machine learning approaches for description, prediction, and causal inference in the social and health sciences
 *Anja K. Leist, Matthias Klee, Jung Hyun Kim, David H. Rehkopf, Stéphane Bordas, Graciela Muniz Terrera, +1 more*, 2022, Science Advances, 127 citations
 [doi](https://doi.org/10.1126/sciadv.abk1942)
 
-### 118. Deep dive into machine learning density functional theory for materials science and chemistry
+### 119. Deep dive into machine learning density functional theory for materials science and chemistry
 *Lenz Fiedler, Karan Shah, Michael Bußmann, Attila Cangi*, 2022, Physical Review Materials, 127 citations
 [doi](https://doi.org/10.1103/physrevmaterials.6.040301)
 
-### 119. Double Debiased Machine Learning Nonparametric Inference with Continuous Treatments
+### 120. Double Debiased Machine Learning Nonparametric Inference with Continuous Treatments
 *Kyle Colangelo, Ying-Ying Lee*, 2020, arXiv (econ.EM), 124 citations
 [doi](https://doi.org/10.1080/07350015.2025.2505487), [arxiv](https://arxiv.org/abs/2004.03036)
 
-### 120. On Deep Reinforcement Learning for Traffic Engineering in SD-WAN
+### 121. On Deep Reinforcement Learning for Traffic Engineering in SD-WAN
 *Sebastian Troìa, Federico Sapienza, Leonardo Varè, Guido Alberto Maier*, 2020, IEEE Journal on Selected Areas in Communications, 118 citations
 [doi](https://doi.org/10.1109/jsac.2020.3041385)
 
-### 121. Applied Causal Inference Powered by ML and AI
+### 122. Applied Causal Inference Powered by ML and AI
 *Victor Chernozhukov, Christian Hansen, Nathan Kallus, Martin Spindler, Vasilis Syrgkanis*, 2024, arXiv (econ.EM), 114 citations
 [doi](https://doi.org/10.48550/arxiv.2403.02467), [arxiv](https://arxiv.org/abs/2403.02467)
 
-### 122. Generative agent‐based modeling: an introduction and tutorial
+### 123. Generative agent‐based modeling: an introduction and tutorial
 *Navid Ghaffarzadegan, Aritra Majumdar, Ross Williams, Niyousha Hosseinichimeh*, 2024, System Dynamics Review, 114 citations
 [doi](https://doi.org/10.1002/sdr.1761)
 
-### 123. TnT-LLM: Text Mining at Scale with Large Language Models
+### 124. TnT-LLM: Text Mining at Scale with Large Language Models
 *Mengting Wan, Tara Safavi, Sujay Kumar Jauhar, Yujin Kim, Scott Counts, Jennifer Neville, +6 more*, 2024, ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD), 110 citations
 [doi](https://doi.org/10.1145/3637528.3671647)
 
-### 124. DoubleML -- An Object-Oriented Implementation of Double Machine Learning in R
+### 125. DoubleML -- An Object-Oriented Implementation of Double Machine Learning in R
 *Philipp Bach, Victor Chernozhukov, Malte S. Kurz, Martin Spindler, Sven Klaassen*, 2021, arXiv (stat.ML), 110 citations
 [doi](https://doi.org/10.18637/jss.v108.i03), [arxiv](https://arxiv.org/abs/2103.09603)
 
-### 125. Double machine learning for treatment and causal parameters
+### 126. Double machine learning for treatment and causal parameters
 *Victor Chernozhukov, Denis Chetverikov, Mert Demirer, Esther Duflo, Christian Hansen, Whitney K. Newey*, 2017, (unknown venue), 108 citations
 [doi](https://doi.org/10.1920/wp.cem.2016.4916)
 
-### 126. LLMs and generative agent-based models for complex systems research
+### 127. LLMs and generative agent-based models for complex systems research
 *Yikang Lu, Alberto Aleta, Chunpeng Du, Lei Shi, Yamir Moreno*, 2024, Physics of Life Reviews, 107 citations
 [doi](https://doi.org/10.1016/j.plrev.2024.10.013)
 
-### 127. Improving the Signal‐to‐Noise Ratio of Seismological Datasets by Unsupervised Machine Learning
+### 128. Improving the Signal‐to‐Noise Ratio of Seismological Datasets by Unsupervised Machine Learning
 *Yangkang Chen, Mi Zhang, Min Bai, Wei Chen*, 2019, Seismological Research Letters, 107 citations
 [doi](https://doi.org/10.1785/0220190028)
 
-### 128. A Deep Learning Approach for Population Estimation from Satellite Imagery
+### 129. A Deep Learning Approach for Population Estimation from Satellite Imagery
 *Caleb Robinson, Fred Hohman, Bistra Dilkina*, 2017, (unknown venue), 107 citations
 [doi](https://doi.org/10.1145/3149858.3149863)
 
-### 129. How Far Are We on the Decision-Making of LLMs? Evaluating LLMs' Gaming Ability in Multi-Agent Environments
+### 130. How Far Are We on the Decision-Making of LLMs? Evaluating LLMs' Gaming Ability in Multi-Agent Environments
 *Jen-tse Huang, Eric John Li, Man Ho Lam, Tian Liang, Wenxuan Wang, Youliang Yuan, +4 more*, 2024, arXiv (Cornell University), 105 citations
 [doi](https://doi.org/10.48550/arxiv.2403.11807), [arxiv](https://arxiv.org/abs/2403.11807)
 
-### 130. Understanding User Experience in Large Language Model Interactions
+### 131. Understanding User Experience in Large Language Model Interactions
 *Jiayin Wang, Weizhi Ma, Peijie Sun, Min Zhang, Jian‐Yun Nie*, 2024, arXiv (Cornell University), 104 citations
 [doi](https://doi.org/10.48550/arxiv.2401.08329), [arxiv](https://arxiv.org/abs/2401.08329)
 
-### 131. Game-theoretic LLM: Agent Workflow for Negotiation Games
+### 132. Game-theoretic LLM: Agent Workflow for Negotiation Games
 *Wenyue Hua, Ollie Liu, Li, Lingyao, Alfonso Amayuelas, Julie Chen, Li Jiang, +6 more*, 2024, arXiv (Cornell University), 100 citations
 [doi](https://doi.org/10.48550/arxiv.2411.05990), [arxiv](https://arxiv.org/abs/2411.05990)
 
-### 132. Machine-assisted quantitizing designs: augmenting humanities and social sciences with artificial intelligence
+### 133. Machine-assisted quantitizing designs: augmenting humanities and social sciences with artificial intelligence
 *Andres Karjus*, 2023, arXiv (cs.CL), 100 citations
 [doi](https://doi.org/10.1057/s41599-025-04503-w), [arxiv](https://arxiv.org/abs/2309.14379)
 
-### 133. SurrealDriver: Designing LLM-powered Generative Driver Agent Framework based on Human Drivers’ Driving-thinking Data
+### 134. SurrealDriver: Designing LLM-powered Generative Driver Agent Framework based on Human Drivers’ Driving-thinking Data
 *Ye Jin, Ruoxuan Yang, Zhijie Yi, Xiaoxi Shen, Huiling Peng, Xiaoan Liu, +6 more*, 2024, IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 99 citations
 [doi](https://doi.org/10.1109/iros58592.2024.10802229)
 
-### 134. On the Resilience of LLM-Based Multi-Agent Collaboration with Faulty Agents
+### 135. On the Resilience of LLM-Based Multi-Agent Collaboration with Faulty Agents
 *Jen-tse Huang, Jiaxu Zhou, Jin, Tailin, Zhou, Xuhui, Zixi Chen, Wenxuan Wang, +3 more*, 2024, arXiv (Cornell University), 98 citations
 [doi](https://doi.org/10.48550/arxiv.2408.00989), [arxiv](https://arxiv.org/abs/2408.00989)
 
-### 135. The Value Added of Machine Learning to Causal Inference: Evidence from Revisited Studies
+### 136. The Value Added of Machine Learning to Causal Inference: Evidence from Revisited Studies
 *Anna Baiardi, Andrea A. Naghi*, 2020, Econometrics Journal, 97 citations
 [doi](https://doi.org/10.1093/ectj/utae004)
 
-### 136. Opinion dynamics in social networks: from models to data
+### 137. Opinion dynamics in social networks: from models to data
 *Antonio F. Peralta, János Kertész, Gerardo Íñiguez*, 2025, Edward Elgar Publishing eBooks, 96 citations
 [doi](https://doi.org/10.4337/9781802207309.00042)
 
-### 137. RAG and RAU: A Survey on Retrieval-Augmented Language Model in Natural Language Processing
+### 138. RAG and RAU: A Survey on Retrieval-Augmented Language Model in Natural Language Processing
 *Yucheng Hu, Yuxing Lu*, 2024, arXiv (Cornell University), 95 citations
 [doi](https://doi.org/10.48550/arxiv.2404.19543), [arxiv](https://arxiv.org/abs/2404.19543)
 
-### 138. The simulation of judgment in LLMs
+### 139. The simulation of judgment in LLMs
 *Edoardo Loru, Jacopo Nudo, Niccolò Di Marco, Alessandro Santirocchi, Roberto Atzeni, Matteo Cinelli, +3 more*, 2025, Proceedings of the National Academy of Sciences, 93 citations
 [doi](https://doi.org/10.1073/pnas.2518443122)
 
-### 139. Simulating Opinion Dynamics with Networks of LLM-based Agents
+### 140. Simulating Opinion Dynamics with Networks of LLM-based Agents
 *Yun-Shiuan Chuang, Agam Goyal, Nikunj Harlalka, Siddharth Suresh, Robert Hawkins, Sijia Yang, +3 more*, 2023, arXiv (physics.soc-ph), 92 citations
 [doi](https://doi.org/10.48550/arxiv.2311.09618), [arxiv](https://arxiv.org/abs/2311.09618)
 
-### 140. Mapping the sustainable development goals (SDGs) in science, technology and innovation: application of machine learning in SDG-oriented artefact detection
+### 141. Mapping the sustainable development goals (SDGs) in science, technology and innovation: application of machine learning in SDG-oriented artefact detection
 *Arash Hajikhani, Arho Suominen*, 2022, Scientometrics, 92 citations
 [doi](https://doi.org/10.1007/s11192-022-04358-x)
 
-### 141. Lateral Phishing With Large Language Models: A Large Organization Comparative Study
+### 142. Lateral Phishing With Large Language Models: A Large Organization Comparative Study
 *Mazal Bethany, Athanasios Galiopoulos, Emet Bethany, Mohammad Bahrami Karkevandi, Nicole Beebe, Nishant Vishwamitra, +1 more*, 2024, arXiv (cs.CR), 91 citations
 [doi](https://doi.org/10.1109/access.2025.3555500), [arxiv](https://arxiv.org/abs/2401.09727)
 
-### 142. Artificial intelligence chatbots and large language models in dental education: Worldwide survey of educators
+### 143. Artificial intelligence chatbots and large language models in dental education: Worldwide survey of educators
 *Sergio E. Uribe, Ilze Maldupa, Argyro Kavadella, Maha El Tantawi, Akhilanand Chaurasia, Margherita Fontana, +3 more*, 2024, European Journal Of Dental Education, 90 citations
 [doi](https://doi.org/10.1111/eje.13009)
 
-### 143. A Survey on (M)LLM-Based GUI Agents
+### 144. A Survey on (M)LLM-Based GUI Agents
 *Tang, Fei, Haolei Xu, Hang Zhang, Siqi Chen, Xingyu Wu, Yongliang Shen, +6 more*, 2025, arXiv (Cornell University), 88 citations
 [doi](https://doi.org/10.48550/arxiv.2504.13865), [arxiv](https://arxiv.org/abs/2504.13865)
 
-### 144. The Limitations of Large Language Models for Understanding Human Language and Cognition
+### 145. The Limitations of Large Language Models for Understanding Human Language and Cognition
 *Christine F. Cuskley, Rebecca J. H. Woods, Molly Flaherty*, 2024, Open Mind, 88 citations
 [doi](https://doi.org/10.1162/opmi_a_00160)
 
-### 145. Editorial: The art and science of learning design
+### 146. Editorial: The art and science of learning design
 *Yishay Mor, Brock Craft, Davinia Hernández‐Leo*, 2013, Research in Learning Technology, 88 citations
 [doi](https://doi.org/10.3402/rlt.v21i0.22513)
 
-### 146. LLM-Based Agents for Tool Learning: A Survey
+### 147. LLM-Based Agents for Tool Learning: A Survey
 *Weikai Xu, Chengrui Huang, Shen Gao, Shuo Shang*, 2025, Data Science and Engineering, 87 citations
 [doi](https://doi.org/10.1007/s41019-025-00296-9)
 
-### 147. MAPPING POVERTY IN THE PHILIPPINES USING MACHINE LEARNING, SATELLITE IMAGERY, AND CROWD-SOURCED GEOSPATIAL INFORMATION
+### 148. MAPPING POVERTY IN THE PHILIPPINES USING MACHINE LEARNING, SATELLITE IMAGERY, AND CROWD-SOURCED GEOSPATIAL INFORMATION
 *Isabelle Tingzon, Ardie Orden, Kyeongryeol Go, Stephanie Sy, Vedran Sekara, Ingmar G. Weber, +3 more*, 2019, The international archives of the photogrammetry, remote sensing and spatial information sciences/International archives of the photogrammetry, remote sensing and spatial information sciences, 85 citations
 [doi](https://doi.org/10.5194/isprs-archives-xlii-4-w19-425-2019)
 
-### 148. Large Language Model Hacking: Quantifying the Hidden Risks of Using LLMs for Text Annotation
+### 149. Large Language Model Hacking: Quantifying the Hidden Risks of Using LLMs for Text Annotation
 *Baumann, Joachim, Paul Röttger, Aleksandra Urman, Albert Wendsjö, Flor Miriam Plaza-del-Arco, Johannes B. Gruber, +1 more*, 2025, arXiv (Cornell University), 84 citations
 [doi](https://doi.org/10.48550/arxiv.2509.08825), [arxiv](https://arxiv.org/abs/2509.08825)
 
-### 149. Deep reinforcement learning for process design: Review and perspective
+### 150. Deep reinforcement learning for process design: Review and perspective
 *Qinghe Gao, Artur M. Schweidtmann*, 2024, Current Opinion in Chemical Engineering, 84 citations
 [doi](https://doi.org/10.1016/j.coche.2024.101012), [arxiv](https://arxiv.org/abs/2308.07822)
 
-### 150. A decade of in-text citation analysis based on natural language processing and machine learning techniques: an overview of empirical studies
+### 151. A decade of in-text citation analysis based on natural language processing and machine learning techniques: an overview of empirical studies
 *Sehrish Iqbal, Saeed‐Ul Hassan, Naif Radi Aljohani, Salem Alelyani, Raheel Nawaz, Lutz Bornmann*, 2021, Scientometrics, 83 citations
 [doi](https://doi.org/10.1007/s11192-021-04055-1)
 
-### 151. Do LLM Agents Exhibit Social Behavior?
+### 152. Do LLM Agents Exhibit Social Behavior?
 *Yan Leng, Yuanyuan*, 2023, RePEc: Research Papers in Economics, 82 citations
 [doi](https://doi.org/10.48550/arxiv.2312.15198), [arxiv](https://arxiv.org/abs/2312.15198)
 
-### 152. Insights into human cognition from intracranial EEG: A review of audition, memory, internal cognition, and causality
+### 153. Insights into human cognition from intracranial EEG: A review of audition, memory, internal cognition, and causality
 *Elizabeth L. Johnson, Julia W. Y. Kam, Athina Tzovara, Robert Thomas Knight*, 2020, Journal of Neural Engineering, 82 citations
 [doi](https://doi.org/10.1088/1741-2552/abb7a5)
 
-### 153. Machine Learning and Big Data in the Impact Literature. A Bibliometric Review with Scientific Mapping in Web of Science
+### 154. Machine Learning and Big Data in the Impact Literature. A Bibliometric Review with Scientific Mapping in Web of Science
 *Jesús López-Belmonte, Adrián Segura Robles, Antonio-José Moreno-Guerrero, María Elena Parra González*, 2020, Symmetry, 82 citations
 [doi](https://doi.org/10.3390/sym12040495)
 
-### 154. Codebook LLMs: Evaluating LLMs as Measurement Tools for Political Science Concepts
+### 155. Codebook LLMs: Evaluating LLMs as Measurement Tools for Political Science Concepts
 *Andrew Halterman, Katherine A. Keith*, 2025, Political Analysis, 80 citations
 [doi](https://doi.org/10.1017/pan.2025.10017)
 
-### 155. Multi-Branch Deep Learning Framework for Land Scene Classification in Satellite Imagery
+### 156. Multi-Branch Deep Learning Framework for Land Scene Classification in Satellite Imagery
 *Sultan Daud Khan, Saleh M. Basalamah*, 2023, Remote Sensing, 80 citations
 [doi](https://doi.org/10.3390/rs15133408)
 
-### 156. Machine Learning in Policy Evaluation: New Tools for Causal Inference
+### 157. Machine Learning in Policy Evaluation: New Tools for Causal Inference
 *Noémi Kreif, Karla Diaz‐Ordaz*, 2019, Oxford University Press eBooks, 80 citations
 [doi](https://doi.org/10.1093/acrefore/9780190625979.013.256)
 
-### 157. Simulating Human Strategic Behavior: Comparing Single and Multi-agent LLMs
+### 158. Simulating Human Strategic Behavior: Comparing Single and Multi-agent LLMs
 *Karthik Sreedhar, Lydia Chilton*, 2024, arXiv (Cornell University), 79 citations
 [doi](https://doi.org/10.48550/arxiv.2402.08189), [arxiv](https://arxiv.org/abs/2402.08189)
 
-### 158. ddml: Double/debiased machine learning in Stata
+### 159. ddml: Double/debiased machine learning in Stata
 *Achim Ahrens, Christian Hansen, Mark E. Schaffer, Thomas Wiemann*, 2024, The Stata Journal Promoting communications on statistics and Stata, 79 citations
 [doi](https://doi.org/10.1177/1536867x241233641)
 
-### 159. Reliance on Science by Inventors: Hybrid Extraction of In-Text Patent-to-Article Citations
+### 160. Reliance on Science by Inventors: Hybrid Extraction of In-Text Patent-to-Article Citations
 *Matt Marx, Aaron Fuegi*, 2020, Journal of Economics & Management Strategy, 78 citations
 [doi](https://doi.org/10.2139/ssrn.3718899)
 
-### 160. Centaur: a foundation model of human cognition
+### 161. Centaur: a foundation model of human cognition
 *Marcel Binz, Elif Akata, Matthias Bethge, Franziska Brändle, Fred Callaway, Julian Coda-Forno, +6 more*, 2024, arXiv (cs.LG), 76 citations
 [doi](https://doi.org/10.31234/osf.io/d6jeb), [arxiv](https://arxiv.org/abs/2410.20268)
 
-### 161. ALYMPICS: LLM Agents Meet Game Theory -- Exploring Strategic Decision-Making with AI Agents
+### 162. ALYMPICS: LLM Agents Meet Game Theory -- Exploring Strategic Decision-Making with AI Agents
 *Shaoguang Mao, Yuzhe Cai, Yan Xia, Wenshan Wu, Xun Wang, Fengyi Wang, +2 more*, 2023, arXiv (Cornell University), 76 citations
 [doi](https://doi.org/10.48550/arxiv.2311.03220), [arxiv](https://arxiv.org/abs/2311.03220)
 
-### 162. The potential existential threat of large language models to online survey research
+### 163. The potential existential threat of large language models to online survey research
 *Sean Jeremy Westwood*, 2025, Proceedings of the National Academy of Sciences, 75 citations
 [doi](https://doi.org/10.1073/pnas.2518075122)
 
-### 163. The Memorization Problem: Can We Trust LLMs' Economic Forecasts?
+### 164. The Memorization Problem: Can We Trust LLMs' Economic Forecasts?
 *Alejandro Lopez-Lira, Yuehua Tang, Mingyin Zhu*, 2025, SSRN Electronic Journal, 75 citations
 [doi](https://doi.org/10.2139/ssrn.5217505)
-
-### 164. Agentic Large Language Models, a survey
-*Aske Plaat, Max van Duijn, Niki van Stein, Mike Preuss, Peter van der Putten, Kees Joost Batenburg*, 2025, arXiv (cs.AI), 74 citations
-[doi](https://doi.org/10.1613/jair.1.18675), [arxiv](https://arxiv.org/abs/2503.23037)
 
 ### 165. MEGAnno+: A Human-LLM Collaborative Annotation System
 *Hannah Kim, Kushan Mitra, Rafael Li Chen, Sajjadur Rahman, Dan Zhang*, 2024, Conference of the European Chapter of the Association for Computational Linguistics, 72 citations
